@@ -140,13 +140,15 @@ describe('exam courses', () => {
       }
     });
 
-    it('has a note for a topic only where the routine and the bank can find it', async () => {
+    it('routes every routine task to a topic, a note or a monthly capsule', async () => {
       const wb = await loadExam(ExamKey.WbpscClerk);
       const notes = wb.course?.notes.topics ?? [];
       for (const n of notes) expect(['english', 'gs', 'arithmetic'], n.key).toContain(n.group);
       for (const day of wb.course?.plan.days ?? []) {
         for (const task of day.tasks) {
-          if (task.kind === 'learn' || task.kind === 'drill') expect(wb.bank.topicByKey.has(task.topic) || wb.course?.notes.byKey.has(task.topic), task.topic).toBe(true);
+          if (task.kind === 'drill') expect(wb.bank.topicByKey.has(task.topic), task.topic).toBe(true);
+          // A learn task points at a bank topic's note or at a monthly current-affairs capsule (ca-YYYY-MM).
+          if (task.kind === 'learn') expect(wb.bank.topicByKey.has(task.topic) || /^ca-\d{4}-\d{2}$/.test(task.topic), task.topic).toBe(true);
         }
       }
     });

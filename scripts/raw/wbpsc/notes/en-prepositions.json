@@ -1,0 +1,852 @@
+{
+  "key": "en-prepositions",
+  "group": "english",
+  "title": "Prepositions",
+  "lang": "en",
+  "minutes": 15,
+  "summary": "One-blank 'fill in the correct preposition' questions, about 3 per paper (19 in the six official papers): fixed pairs after a verb or adjective (accede to, rely on, afraid of), in/on/at of place and time, since/for, between/among, beside/besides and set phrases like 'in due course'.",
+  "recall": [
+    "Look at the word just before the blank: accede to, rely on, search for, approve of, afraid of, good at, preoccupied with, successful in, rule over.",
+    "Time: at 6 p.m., at night / on Monday, on 26th December, on the morning of 5th May / in the morning, in May, in 2026; nothing before next, last, this, every.",
+    "Place: at a point (at the airport), on a surface (on the bed), in an enclosed space (in the room); into = movement inside.",
+    "since + starting point (since this morning, since 2019) with a perfect tense; for + length (for two hours); ago with the simple past.",
+    "between = two (Sita and Meera quarrelled between themselves); among = three or more.",
+    "beside = next to (sat beside the girl); besides = in addition to (teaches Mathematics besides English).",
+    "-ior words take to, never than: senior to, junior to, superior to, inferior to, prior to; prefer tea to coffee.",
+    "by + a means or a body part: travel by bus, by metro; seized him by the arm — but on foot. Also: accused of, charged with, married to."
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "What the exam asks"
+    },
+    {
+      "t": "p",
+      "text": "Prepositions are one of the two most-asked English types: 19 of the 180 English questions in the six official Clerkship papers (2019 Forenoon 7, 2019 Afternoon 4; 2023 Sessions I-IV: 2, 1, 3 and 2). Every one was a single blank, 'Fill in the blank with the appropriate (correct) preposition', with four prepositions as options. No rule-naming, no theory — only the right word in a sentence. What was tested:"
+    },
+    {
+      "t": "list",
+      "ordered": false,
+      "items": [
+        "**Fixed pair after a verb or adjective (11 of 19):** searching for drugs, acceded to my request, rely on our own efforts, did not approve of, afraid of the tiger, good at Chemistry, preoccupied with his studies, successful in completing, ruled over a vast kingdom, looked at the painting, seized him by his arm.",
+        "**Place (3):** sat under the tree, sat beside the little girl, left his phone on the bed.",
+        "**Time (1):** We’ve been working since this morning.",
+        "**Look-alike pairs (2):** quarrelled between themselves (two girls), teaches Mathematics besides English.",
+        "**Means and set phrases (2):** travel by the metro railway, in due course."
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Core rules"
+    },
+    {
+      "t": "rule",
+      "title": "Fixed pairs decide most questions",
+      "text": "Many verbs, adjectives and nouns always take one preposition. No rule decides it — learn the pair: accede **to**, rely **on**, afraid **of**, good **at**.\nThe same word can change its preposition with its meaning: agree **with** a person, agree **to** a proposal."
+    },
+    {
+      "t": "rule",
+      "title": "Time: at, on, in",
+      "text": "**at** + clock time or a point: at 6 p.m., at noon, at night\n**on** + day or date: on Monday, on 26th December, on the morning of 5th May\n**in** + part of the day, month, season, year: in the morning, in May, in summer, in 2026\nNo preposition before next, last, this, every, today, tomorrow, yesterday: I will come next Monday."
+    },
+    {
+      "t": "rule",
+      "title": "Place: at, on, in, into",
+      "text": "**at** + a point or address: at the door, at the airport, at 12 Park Street\n**on** + a surface: on the bed, on the wall, on the floor\n**in** + inside a space or area: in the room, in the garden, in Kolkata\n**into** + movement to the inside: He jumped into the river."
+    },
+    {
+      "t": "rule",
+      "title": "since, for, ago",
+      "text": "**since** + starting point, with a perfect tense: We have been working since this morning; since 2019\n**for** + length of time: for two hours, for ten years\n**ago** + simple past: He left two years ago."
+    },
+    {
+      "t": "rule",
+      "title": "between, among",
+      "text": "**between** = two: between Sita and Meera; always between … **and** …\n**among** = three or more, a group: Divide the sweets among the five boys.\nAn object pronoun follows a preposition: between you and me."
+    },
+    {
+      "t": "rule",
+      "title": "beside / besides, by / with",
+      "text": "**beside** = next to (sat beside the girl); **besides** = in addition to (teaches Mathematics besides English)\n**by** + the doer or a means: written by Tagore, travel by bus; **with** + the instrument: cut with a knife\n**by** + body part after seize, catch, hold, pull: seized him by the arm"
+    },
+    {
+      "t": "h",
+      "text": "Shortcuts"
+    },
+    {
+      "t": "trick",
+      "title": "Look one word left",
+      "text": "The word just before the blank fixes the preposition, not the noun after it. Say the pair aloud: 'rely …?' → on, 'accede …?' → to, 'approve …?' → of, 'search …?' → for."
+    },
+    {
+      "t": "trick",
+      "title": "Since when? For how long?",
+      "text": "Ask the question the blank answers.\n'Since when?' → this morning, Monday, 2019 → **since**\n'For how long?' → two hours, a week, ten years → **for**"
+    },
+    {
+      "t": "trick",
+      "title": "Count the heads",
+      "text": "Two people or things → **between**; three or more → **among**. Sita and Meera = 2 → between."
+    },
+    {
+      "t": "trick",
+      "title": "Swap test for beside / besides",
+      "text": "Put 'in addition to' in the blank. If it fits → **besides**. If 'next to' fits → **beside**."
+    },
+    {
+      "t": "trick",
+      "title": "Moving or resting?",
+      "text": "A verb of movement (jump, fall, come, walk) → **into / onto**. A verb of rest (is, sit, keep, leave) → **in / on / at**. 'He left his phone ___ the bed' — the phone rests on top → on."
+    },
+    {
+      "t": "trick",
+      "title": "-ior words take to",
+      "text": "senior, junior, superior, inferior, prior + **to**, never 'than'. prefer and preferable also take to: I prefer tea to coffee."
+    },
+    {
+      "t": "h",
+      "text": "Memory hooks"
+    },
+    {
+      "t": "mnemonic",
+      "cue": "IN → ON → AT: big to small",
+      "text": "**In** the biggest stretch (year, month, city, country), **on** the middle (a day, a date, a surface), **at** the smallest point (clock time, a spot). In 2026 → on 26th December → at 10 a.m."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "Since = Start, For = Full stretch",
+      "text": "S goes with S: since + the Starting point. F goes with F: for + the Full length of time."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "BesideS has an extra S — something extra",
+      "text": "besides = in addition (one more thing); beside = by the side (place)."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "Be-TWEEN sounds like 'two'",
+      "text": "between = two; among = a crowd of three or more."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "Keep-away words take FROM",
+      "text": "abstain, refrain, prevent, prohibit, escape, exempt, free, different — all mean keeping away or apart, so all take **from**."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "Feeling and knowing words take OF",
+      "text": "afraid, fond, proud, ashamed, jealous, envious, tired, sure, aware, conscious + **of**. The deer is afraid of the tiger."
+    },
+    {
+      "t": "h",
+      "text": "High-yield tables"
+    },
+    {
+      "t": "p",
+      "text": "★ = asked in an official Clerkship paper. Read the left column aloud, ten rows a day, until each pair sounds right."
+    },
+    {
+      "t": "table",
+      "head": [
+        "Word + preposition",
+        "Example"
+      ],
+      "rows": [
+        [
+          "abide **by**",
+          "abide by the rules"
+        ],
+        [
+          "absorbed **in**",
+          "absorbed in a book"
+        ],
+        [
+          "abstain **from**",
+          "abstain from voting"
+        ],
+        [
+          "accede **to** ★",
+          "He acceded to my request."
+        ],
+        [
+          "access **to**",
+          "access to clean water"
+        ],
+        [
+          "accused **of**",
+          "accused of theft"
+        ],
+        [
+          "accustomed **to**",
+          "accustomed to hard work"
+        ],
+        [
+          "acquitted **of**",
+          "acquitted of the charge"
+        ],
+        [
+          "addicted **to**",
+          "addicted to gambling"
+        ],
+        [
+          "adhere **to**",
+          "adhere to the plan"
+        ],
+        [
+          "afraid **of** ★",
+          "The deer is afraid of the tiger."
+        ],
+        [
+          "aim **at**",
+          "aim at the target"
+        ],
+        [
+          "alight **from**",
+          "alight from the bus"
+        ],
+        [
+          "apologise **to** (a person) **for** (a fault)",
+          "He apologised to her for the delay."
+        ],
+        [
+          "approve **of** ★",
+          "She did not approve of his rude reply."
+        ],
+        [
+          "ashamed **of**",
+          "ashamed of his conduct"
+        ],
+        [
+          "assure (someone) **of**",
+          "He assured me of his help."
+        ],
+        [
+          "attend **to** (= look after)",
+          "The nurse attended to the patient."
+        ],
+        [
+          "avail oneself **of**",
+          "Avail yourself of this chance."
+        ],
+        [
+          "averse **to**",
+          "averse to hard work"
+        ],
+        [
+          "aware **of**",
+          "aware of the danger"
+        ],
+        [
+          "believe **in**",
+          "believe in God"
+        ],
+        [
+          "beware **of**",
+          "Beware of dogs."
+        ],
+        [
+          "blame (someone) **for**",
+          "They blamed him for the loss."
+        ],
+        [
+          "boast **of**",
+          "boast of his wealth"
+        ],
+        [
+          "capable **of**",
+          "capable of doing the work"
+        ],
+        [
+          "charged **with** (a crime)",
+          "charged with murder"
+        ],
+        [
+          "comply **with**",
+          "comply with the order"
+        ],
+        [
+          "confide **in**",
+          "confide in a friend"
+        ],
+        [
+          "conform **to**",
+          "conform to the rules"
+        ],
+        [
+          "congratulate (someone) **on**",
+          "We congratulated him on his success."
+        ],
+        [
+          "conscious **of**",
+          "conscious of his faults"
+        ],
+        [
+          "consist **of**",
+          "Water consists of hydrogen and oxygen."
+        ],
+        [
+          "contrary **to**",
+          "contrary to my advice"
+        ],
+        [
+          "conversant **with**",
+          "conversant with the rules"
+        ],
+        [
+          "cope **with**",
+          "cope with the pressure"
+        ],
+        [
+          "cure **for** (noun)",
+          "There is no cure for the common cold."
+        ],
+        [
+          "depend **on**",
+          "depend on his parents"
+        ],
+        [
+          "deprive (someone) **of**",
+          "deprived of his rights"
+        ],
+        [
+          "desirous **of**",
+          "desirous of success"
+        ],
+        [
+          "devoid **of**",
+          "devoid of common sense"
+        ],
+        [
+          "devoted **to**",
+          "devoted to his work"
+        ],
+        [
+          "different **from**",
+          "different from his brother"
+        ],
+        [
+          "dispense **with**",
+          "dispense with formalities"
+        ],
+        [
+          "dispose **of**",
+          "dispose of the waste"
+        ],
+        [
+          "eligible **for**",
+          "eligible for the post"
+        ],
+        [
+          "endowed **with**",
+          "endowed with talent"
+        ],
+        [
+          "entitled **to**",
+          "entitled to a pension"
+        ],
+        [
+          "envious **of**",
+          "envious of his success"
+        ],
+        [
+          "escape **from**",
+          "escaped from jail"
+        ],
+        [
+          "exempt **from**",
+          "exempt from tax"
+        ],
+        [
+          "famous **for**",
+          "Darjeeling is famous for tea."
+        ],
+        [
+          "feed **on**",
+          "Cows feed on grass."
+        ],
+        [
+          "fond **of**",
+          "fond of music"
+        ],
+        [
+          "free **from**",
+          "free from worry"
+        ],
+        [
+          "good **at** ★",
+          "Ram was good at Chemistry."
+        ],
+        [
+          "grateful **to** (a person) **for** (a thing)",
+          "I am grateful to you for your help."
+        ],
+        [
+          "guilty **of**",
+          "guilty of murder"
+        ],
+        [
+          "hanker **after**",
+          "hanker after fame"
+        ],
+        [
+          "ignorant **of**",
+          "ignorant of the facts"
+        ],
+        [
+          "**in** due course ★",
+          "We will let you know in due course."
+        ],
+        [
+          "indifferent **to**",
+          "indifferent to praise"
+        ],
+        [
+          "indulge **in**",
+          "indulge in gossip"
+        ],
+        [
+          "inferior **to**",
+          "This cloth is inferior to that."
+        ],
+        [
+          "insist **on**",
+          "He insisted on paying."
+        ],
+        [
+          "interested **in**",
+          "interested in music"
+        ],
+        [
+          "jealous **of**",
+          "jealous of her friend"
+        ],
+        [
+          "junior **to**",
+          "He is junior to me."
+        ],
+        [
+          "key **to** (noun)",
+          "Hard work is the key to success."
+        ],
+        [
+          "laugh **at**",
+          "They laughed at him."
+        ],
+        [
+          "look **at** ★",
+          "He looked at the painting on the wall."
+        ],
+        [
+          "married **to**",
+          "She is married to a doctor."
+        ],
+        [
+          "object **to**",
+          "object to his remarks"
+        ],
+        [
+          "objection **to** (noun)",
+          "no objection to the plan"
+        ],
+        [
+          "persist **in**",
+          "persist in his efforts"
+        ],
+        [
+          "prefer (A) **to** (B)",
+          "I prefer tea to coffee."
+        ],
+        [
+          "preferable **to**",
+          "Death is preferable to dishonour."
+        ],
+        [
+          "preoccupied **with** ★",
+          "too preoccupied with his studies"
+        ],
+        [
+          "preside **over**",
+          "preside over the meeting"
+        ],
+        [
+          "prevent (someone) **from**",
+          "Rain prevented us from going."
+        ],
+        [
+          "prior **to**",
+          "prior to the meeting"
+        ],
+        [
+          "proficient **in**",
+          "proficient in English"
+        ],
+        [
+          "prohibit (someone) **from**",
+          "prohibited from smoking"
+        ],
+        [
+          "proud **of**",
+          "proud of her son"
+        ],
+        [
+          "refrain **from**",
+          "refrain from smoking"
+        ],
+        [
+          "rely **on** ★",
+          "We should rely on our own efforts."
+        ],
+        [
+          "remind (someone) **of**",
+          "He reminds me of my father."
+        ],
+        [
+          "reply **to**",
+          "reply to the letter"
+        ],
+        [
+          "resort **to**",
+          "resort to violence"
+        ],
+        [
+          "respect **for** (noun)",
+          "respect for elders"
+        ],
+        [
+          "rich **in**",
+          "rich in minerals"
+        ],
+        [
+          "rob (someone) **of**",
+          "They robbed him of his watch."
+        ],
+        [
+          "rule **over** ★",
+          "Akbar ruled over a vast kingdom."
+        ],
+        [
+          "satisfied **with**",
+          "satisfied with the result"
+        ],
+        [
+          "search **for** ★",
+          "The customs were searching for drugs."
+        ],
+        [
+          "seize (someone) **by** (a body part) ★",
+          "The policeman seized him by his arm."
+        ],
+        [
+          "senior **to**",
+          "She is senior to me."
+        ],
+        [
+          "similar **to**",
+          "similar to mine"
+        ],
+        [
+          "succeed **in**",
+          "He succeeded in passing the test."
+        ],
+        [
+          "successful **in** ★",
+          "successful in completing the job"
+        ],
+        [
+          "suffer **from**",
+          "suffer from fever"
+        ],
+        [
+          "superior **to**",
+          "This pen is superior to that."
+        ],
+        [
+          "sure **of**",
+          "sure of success"
+        ],
+        [
+          "suspicious **of**",
+          "suspicious of strangers"
+        ],
+        [
+          "sympathise **with**",
+          "sympathise with the poor"
+        ],
+        [
+          "tired **of** (= bored)",
+          "tired of waiting"
+        ],
+        [
+          "travel **by** (a means of transport) ★",
+          "I travel to my office by the metro railway."
+        ],
+        [
+          "true **to**",
+          "true to his word"
+        ],
+        [
+          "vie **with**",
+          "The two teams vied with each other."
+        ],
+        [
+          "worthy **of**",
+          "worthy of praise"
+        ],
+        [
+          "yield **to**",
+          "yield to pressure"
+        ]
+      ]
+    },
+    {
+      "t": "p",
+      "text": "Same word, different preposition — the Commission likes to offer the other one:"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Word",
+        "First use",
+        "Second use"
+      ],
+      "rows": [
+        [
+          "agree",
+          "**with** a person: I agree with you.",
+          "**to** a proposal: He agreed to my plan."
+        ],
+        [
+          "angry",
+          "**with** a person: angry with his son",
+          "**at** a thing: angry at the delay"
+        ],
+        [
+          "arrive",
+          "**at** a building or small place: arrived at the station",
+          "**in** a city or country: arrived in Kolkata"
+        ],
+        [
+          "deal",
+          "**in** (trade): He deals in cotton.",
+          "**with** (handle): deal with the problem"
+        ],
+        [
+          "die",
+          "**of** a disease: died of malaria",
+          "**for** a cause: died for the country"
+        ],
+        [
+          "engaged",
+          "**in** (busy with): engaged in research",
+          "**to** (promised in marriage): engaged to Rahul"
+        ],
+        [
+          "familiar",
+          "**with** (you know it): I am familiar with the road.",
+          "**to** (it is known to you): The road is familiar to me."
+        ],
+        [
+          "good",
+          "**at** (skilled): good at Chemistry ★",
+          "**for** (useful, healthy): Milk is good for health."
+        ],
+        [
+          "interfere",
+          "**in** (meddle): interfere in others' affairs",
+          "**with** (hinder): Noise interferes with my work."
+        ],
+        [
+          "part",
+          "**with** a thing: parted with his money",
+          "**from** a person: parted from his friends"
+        ],
+        [
+          "responsible",
+          "**for** a thing: responsible for the loss",
+          "**to** a person: responsible to the manager"
+        ],
+        [
+          "result",
+          "**in** the effect: Carelessness results in accidents.",
+          "**from** the cause: Accidents result from carelessness."
+        ],
+        [
+          "time",
+          "**in** time (early enough): We reached in time for the train.",
+          "**on** time (punctual): The train left on time."
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Preposition",
+        "Time",
+        "Place"
+      ],
+      "rows": [
+        [
+          "at",
+          "clock time, a point: at 6 p.m., at noon, at night, at present",
+          "a point or address: at the door, at the airport, at 12 Park Street"
+        ],
+        [
+          "on",
+          "day, date: on Monday, on 26th December, on my birthday",
+          "a surface: on the bed ★, on the wall, on the floor"
+        ],
+        [
+          "in",
+          "part of the day, month, season, year: in the morning, in May, in 2026",
+          "inside a space or area: in the room, in the garden, in Kolkata"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "since (starting point)",
+        "for (length of time)"
+      ],
+      "rows": [
+        [
+          "since this morning ★",
+          "for two hours"
+        ],
+        [
+          "since Monday",
+          "for three days"
+        ],
+        [
+          "since 2019",
+          "for seven years"
+        ],
+        [
+          "since childhood",
+          "for a long time"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Worked examples"
+    },
+    {
+      "t": "example",
+      "q": "Fill in the blank with the correct preposition:\nWe’ve been working ________ this morning.\n(A) in  (B) at  (C) since  (D) on",
+      "steps": [
+        "'We’ve been working' is present perfect continuous: the work began in the past and is still going on.",
+        "With a perfect tense, a starting point takes since; a length of time takes for.",
+        "Ask 'Since when?' → this morning. It is a starting point, not a length.",
+        "So: We’ve been working since this morning."
+      ],
+      "answer": "(C) since",
+      "source": "Clerkship 2023 · Session IV, Q4"
+    },
+    {
+      "t": "example",
+      "q": "Fill in the blank with an appropriate preposition from the list below:\nSita and Meera quarrelled _______ themselves.\n(A) among  (B) between  (C) with  (D) for",
+      "steps": [
+        "Count the people: Sita and Meera = 2.",
+        "Two → between; three or more → among.",
+        "'with' needs the other person after it (Sita quarrelled with Meera), not 'themselves'.",
+        "So: Sita and Meera quarrelled between themselves."
+      ],
+      "answer": "(B) between",
+      "source": "Clerkship 2019 · Forenoon, Q86"
+    },
+    {
+      "t": "example",
+      "q": "Insert the correct preposition in the following sentence:\nHe acceded ________ my request.\n(A) for  (B) of  (C) on  (D) to",
+      "steps": [
+        "Look one word left: 'acceded'.",
+        "'Accede' means agree to or grant (a request, a demand).",
+        "It is a fixed pair: accede to — like agree to, consent to, yield to.",
+        "So: He acceded to my request."
+      ],
+      "answer": "(D) to",
+      "source": "Clerkship 2023 · Session I, Q2"
+    },
+    {
+      "t": "example",
+      "q": "Our Sir teaches Mathematics ________ English.\nChoose the correct option:\n(A) across  (B) beside  (C) besides  (D) over",
+      "steps": [
+        "Meaning needed: he teaches English and Mathematics too.",
+        "Swap test: 'teaches Mathematics in addition to English' fits; 'next to English' does not.",
+        "in addition to = besides; next to = beside.",
+        "So: Our Sir teaches Mathematics besides English."
+      ],
+      "answer": "(C) besides",
+      "source": "Clerkship 2023 · Session IV, Q25"
+    },
+    {
+      "t": "example",
+      "q": "Fill in the blank with the appropriate preposition from those given below:\nHe left his phone ______ the bed.\n(A) at  (B) in  (C) on  (D) to",
+      "steps": [
+        "'left' is a verb of rest: the phone is not moving.",
+        "The phone lies on the top surface of the bed.",
+        "Surface → on; inside an enclosed space → in; a point → at; 'to' shows movement.",
+        "So: He left his phone on the bed."
+      ],
+      "answer": "(C) on",
+      "source": "Clerkship 2023 · Session II, Q5"
+    },
+    {
+      "t": "example",
+      "q": "Fill in the blank with the correct preposition:\nShe was born ______ the morning of 5th May.\n(A) in  (B) on  (C) at  (D) since",
+      "steps": [
+        "'in the morning' is right only for a morning in general.",
+        "Here the morning belongs to a date (5th May), so it is a particular day.",
+        "Day or date → on.",
+        "'since' needs a perfect tense and a starting point; 'was born' is simple past.",
+        "So: She was born on the morning of 5th May."
+      ],
+      "answer": "(B) on",
+      "source": "Practice"
+    },
+    {
+      "t": "h",
+      "text": "Traps"
+    },
+    {
+      "t": "trap",
+      "text": "**beside / besides swapped.** Both have been asked, each time with the other word as a wrong option: 'The cat sneaked in and sat ___ the little girl' → beside ('besides' offered, 2019 Afternoon); 'Our Sir teaches Mathematics ___ English' → besides ('beside' offered, 2023 Session IV)."
+    },
+    {
+      "t": "trap",
+      "text": "**among for two people.** 'Sita and Meera quarrelled ___ themselves' put 'among' as option (A). Two people → between (2019 Forenoon)."
+    },
+    {
+      "t": "trap",
+      "text": "**in / at / on for a starting point.** 'We’ve been working ___ this morning' offered in, at and on. With have/has been + -ing, a starting point takes since. And never 'since two hours' — a length takes for."
+    },
+    {
+      "t": "trap",
+      "text": "**A preposition that suits the noun but not the verb.** 'searching ___ drugs at the airport' offered on, in and at — the verb search takes for. 'afraid ___ the tiger' offered from — afraid takes of. 'did not approve ___ her returning' offered for, on and to — approve takes of."
+    },
+    {
+      "t": "trap",
+      "text": "**'than' after -ior words.** He is senior to me (not senior than me); this is superior to that; prior to the meeting."
+    },
+    {
+      "t": "trap",
+      "text": "**accused of vs charged with.** He was accused of theft; he was charged with theft. 'accused with' and 'charged of' are wrong."
+    },
+    {
+      "t": "trap",
+      "text": "**married to, not married with.** She is married to a doctor. With the verb, no preposition at all: She married a doctor."
+    },
+    {
+      "t": "trap",
+      "text": "**An extra preposition where none is needed.** discuss the matter (not discuss about), attend the meeting (attend to = look after), enter the room, reach Kolkata, resemble his father, order tea, The house comprises five rooms (but it consists of five rooms). And nothing before next, last, this, every: I will come next Monday."
+    },
+    {
+      "t": "trap",
+      "text": "**in vs into.** Movement to the inside → into (He jumped into the river); position → in (The fish is in the river). 'sat into the little girl' was a wrong option in 2019 Afternoon."
+    },
+    {
+      "t": "trap",
+      "text": "**by foot.** by bus, by train, by metro, by air — but on foot."
+    }
+  ]
+}
