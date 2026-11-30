@@ -1,0 +1,501 @@
+{
+  "mock": 11,
+  "section": "english",
+  "questions": [
+    {
+      "id": "m11e01",
+      "topic": "en-prepositions",
+      "q": "Visitors are requested to refrain ___ talking loudly in the library.",
+      "options": [
+        "of",
+        "against",
+        "from",
+        "to"
+      ],
+      "answer": "C",
+      "explanation": "'Refrain' takes 'from': to refrain from doing something is to keep oneself from doing it. 'Refrain of', 'refrain against' and 'refrain to' are not standard usage.",
+      "difficulty": 1
+    },
+    {
+      "id": "m11e02",
+      "topic": "en-prepositions",
+      "q": "When all peaceful methods failed, the police had to resort ___ force to disperse the mob.",
+      "options": [
+        "to",
+        "for",
+        "at",
+        "on"
+      ],
+      "answer": "A",
+      "explanation": "'Resort to' means to turn to something, usually unpleasant, as a means of achieving an aim (resort to force, resort to violence). No other preposition is used with 'resort' in this sense.",
+      "difficulty": 2
+    },
+    {
+      "id": "m11e03",
+      "topic": "en-prepositions",
+      "q": "This book of adventure stories is replete ___ thrilling incidents.",
+      "options": [
+        "of",
+        "in",
+        "by",
+        "with"
+      ],
+      "answer": "D",
+      "explanation": "'Replete' (well filled or supplied) is followed by 'with': replete with errors, replete with incidents. 'Full' takes 'of', but 'replete of' is not standard.",
+      "difficulty": 2
+    },
+    {
+      "id": "m11e04",
+      "topic": "en-prepositions",
+      "q": "The highwaymen robbed the traveller ___ all his money.",
+      "options": [
+        "from",
+        "of",
+        "off",
+        "with"
+      ],
+      "answer": "B",
+      "explanation": "We rob a person of a thing (rob someone of something). 'From' is wrong here because the person, not the money, is the object of 'rob'; compare 'steal money from someone'.",
+      "difficulty": 1
+    },
+    {
+      "id": "m11e05",
+      "topic": "en-phrasal-verbs",
+      "q": "After studying the X-ray, the doctor ruled out the possibility of a fracture.\nHere 'ruled out' means",
+      "options": [
+        "excluded",
+        "confirmed",
+        "suspected",
+        "explained"
+      ],
+      "answer": "A",
+      "explanation": "'Rule out' means to exclude or eliminate something as a possibility. 'Confirmed' is the opposite: the doctor decided that there was no fracture.",
+      "difficulty": 1
+    },
+    {
+      "id": "m11e06",
+      "topic": "en-phrasal-verbs",
+      "q": "The new government has promised to ___ corruption from public life.",
+      "options": [
+        "root for",
+        "root around",
+        "root out",
+        "root against"
+      ],
+      "answer": "C",
+      "explanation": "'Root out' means to remove or destroy something completely, as a weed is pulled out by the roots. 'Root for' means to support or cheer for someone and 'root around' means to search untidily, so neither fits 'from public life'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m11e07",
+      "topic": "en-idioms",
+      "q": "The file has been lying in the office for months because of red tape.\nHere 'red tape' means",
+      "options": [
+        "a shortage of staff",
+        "excessive official rules and formalities that cause delay",
+        "a red ribbon used to tie files",
+        "the strictness of an honest officer"
+      ],
+      "answer": "B",
+      "explanation": "'Red tape' means rigid official rules and formalities that delay action. The red ribbon once used to tie official papers gave the idiom its name, but the idiom itself refers to bureaucratic delay.",
+      "difficulty": 1
+    },
+    {
+      "id": "m11e08",
+      "topic": "en-idioms",
+      "q": "When the stranger promised to double her money in a week, Rumi smelt a rat.\nHere 'smelt a rat' means",
+      "options": [
+        "felt frightened",
+        "became greedy",
+        "felt sick",
+        "suspected that something was wrong"
+      ],
+      "answer": "D",
+      "explanation": "'To smell a rat' means to suspect a trick or that something is wrong. Rumi did not trust the stranger's offer, so 'became greedy' is the opposite of her reaction.",
+      "difficulty": 1
+    },
+    {
+      "id": "m11e09",
+      "topic": "en-idioms",
+      "q": "Ratan's letter sounded cheerful, but reading between the lines, his mother knew that he was homesick.\nHere 'reading between the lines' means",
+      "options": [
+        "understanding the hidden meaning",
+        "reading every word very slowly",
+        "reading the letter again and again",
+        "reading the letter aloud"
+      ],
+      "answer": "A",
+      "explanation": "'To read between the lines' means to understand a meaning that is implied but not openly stated. The letter never said that Ratan was homesick; his mother sensed it.",
+      "difficulty": 2
+    },
+    {
+      "id": "m11e10",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Reluctant' is",
+      "options": [
+        "Eager",
+        "Reliable",
+        "Unwilling",
+        "Relevant"
+      ],
+      "answer": "C",
+      "explanation": "'Reluctant' means unwilling or hesitant to do something. 'Eager' is its opposite, while 'Reliable' and 'Relevant' only look similar.",
+      "difficulty": 1
+    },
+    {
+      "id": "m11e11",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Quell' is",
+      "options": [
+        "Provoke",
+        "Suppress",
+        "Question",
+        "Quarrel"
+      ],
+      "answer": "B",
+      "explanation": "'Quell' means to put an end to or suppress (quell a riot, quell one's fears). 'Provoke' means the opposite, to stir up, and 'Question' and 'Quarrel' merely begin with the same letters.",
+      "difficulty": 2
+    },
+    {
+      "id": "m11e12",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Remorse' is",
+      "options": [
+        "Revenge",
+        "Pleasure",
+        "Reward",
+        "Regret"
+      ],
+      "answer": "D",
+      "explanation": "'Remorse' is a deep feeling of regret or guilt for a wrong one has done. 'Revenge' and 'Reward' only sound similar, and 'Pleasure' is unrelated.",
+      "difficulty": 1
+    },
+    {
+      "id": "m11e13",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Ruthless' is",
+      "options": [
+        "Merciful",
+        "Cruel",
+        "Heartless",
+        "Pitiless"
+      ],
+      "answer": "A",
+      "explanation": "'Ruthless' means having no pity or mercy, so its opposite is 'Merciful'. 'Cruel', 'Heartless' and 'Pitiless' are synonyms of 'ruthless'.",
+      "difficulty": 1
+    },
+    {
+      "id": "m11e14",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Refute' is",
+      "options": [
+        "Disprove",
+        "Contradict",
+        "Confirm",
+        "Rebut"
+      ],
+      "answer": "C",
+      "explanation": "'Refute' means to prove a statement or argument to be false; its opposite is 'Confirm', to show that it is true. 'Disprove', 'Contradict' and 'Rebut' are close in meaning to 'refute'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m11e15",
+      "topic": "en-one-word",
+      "q": "A person who dishonestly pretends to have medical knowledge and skill is called a/an",
+      "options": [
+        "Surgeon",
+        "Quack",
+        "Physician",
+        "Chemist"
+      ],
+      "answer": "B",
+      "explanation": "A 'quack' is a person who falsely claims to have medical skill. A 'surgeon' and a 'physician' are qualified doctors, and a 'chemist' prepares and sells medicines.",
+      "difficulty": 1
+    },
+    {
+      "id": "m11e16",
+      "topic": "en-one-word",
+      "q": "The minimum number of members who must be present for a meeting to transact its business validly is called the",
+      "options": [
+        "Majority",
+        "Quota",
+        "Assembly",
+        "Quorum"
+      ],
+      "answer": "D",
+      "explanation": "A 'quorum' is the minimum number of members whose presence makes a meeting valid. A 'quota' is a fixed share or limit, and a 'majority' is the greater part of the members or votes.",
+      "difficulty": 2
+    },
+    {
+      "id": "m11e17",
+      "topic": "en-spelling",
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Questionaire",
+        "Questionnare",
+        "Questionnaire",
+        "Quesstionnaire"
+      ],
+      "answer": "C",
+      "explanation": "'Questionnaire' (a printed set of questions for a survey) has a double 'n' and ends in '-aire'. The other forms drop an 'n', drop the 'i' or double the 's'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m11e18",
+      "topic": "en-spelling",
+      "q": "Queen Victoria's ___ lasted for more than sixty years.",
+      "options": [
+        "reign",
+        "rein",
+        "rain",
+        "range"
+      ],
+      "answer": "A",
+      "explanation": "'Reign' is the period during which a king or queen rules; Victoria reigned from 1837 to 1901. 'Rein' is a strap used to control a horse and 'rain' is water falling from clouds; all three sound alike.",
+      "difficulty": 1
+    },
+    {
+      "id": "m11e19",
+      "topic": "en-voice",
+      "q": "Change the voice: The police did not catch the thief.",
+      "options": [
+        "The thief is not caught by the police.",
+        "The thief was not caught by the police.",
+        "The thief was not being caught by the police.",
+        "The thief did not caught by the police."
+      ],
+      "answer": "B",
+      "explanation": "A simple past negative ('did not catch') becomes 'was/were not + past participle' in the passive. Option A wrongly changes the tense to the present, and option C turns it into the past continuous.",
+      "difficulty": 1
+    },
+    {
+      "id": "m11e20",
+      "topic": "en-voice",
+      "q": "Change the voice: Who has broken this jug?",
+      "options": [
+        "By whom this jug has been broken?",
+        "By whom was this jug broken?",
+        "By whom has this jug broken?",
+        "By whom has this jug been broken?"
+      ],
+      "answer": "D",
+      "explanation": "In the passive, 'Who' becomes 'By whom', and the present perfect 'has broken' becomes 'has been broken', with the auxiliary placed before the subject as in a question. Option A has statement word order, and option B changes the tense to the simple past.",
+      "difficulty": 2
+    },
+    {
+      "id": "m11e21",
+      "topic": "en-narration",
+      "q": "Choose the correct indirect form: Mrs. Roy said to Ratan, 'Wait here till I return.'",
+      "options": [
+        "Mrs. Roy told Ratan to wait there till she returned.",
+        "Mrs. Roy told Ratan to wait here till she returns.",
+        "Mrs. Roy told Ratan that he waits there till she returned.",
+        "Mrs. Roy told Ratan to wait there till he returned."
+      ],
+      "answer": "A",
+      "explanation": "An order is reported with 'told/ordered + to-infinitive'; 'here' becomes 'there', 'I' (the speaker, Mrs. Roy) becomes 'she', and 'return' becomes 'returned' after the past reporting verb. Option D wrongly changes 'I' to 'he', as if Ratan were the one returning.",
+      "difficulty": 2
+    },
+    {
+      "id": "m11e22",
+      "topic": "en-transformation",
+      "q": "In the sentence 'I do not know when he will come', the clause 'when he will come' is a/an",
+      "options": [
+        "Adjective clause",
+        "Adverb clause",
+        "Noun clause",
+        "Principal clause"
+      ],
+      "answer": "C",
+      "explanation": "The clause 'when he will come' is the object of the verb 'know' (I do not know what?), so it is a Noun clause. It would be an Adverb clause only if it told us the time of another action, as in 'I will go when he comes'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m11e23",
+      "topic": "en-transformation",
+      "q": "Change into a complex sentence: Rita is sure of her success.",
+      "options": [
+        "Rita is sure and she will succeed.",
+        "Rita is sure that she will succeed.",
+        "Rita is sure of succeeding.",
+        "Rita surely succeeds."
+      ],
+      "answer": "B",
+      "explanation": "A complex sentence needs a subordinate clause, so the phrase 'of her success' is expanded into the noun clause 'that she will succeed'. Option A is a compound sentence and option C is still a simple sentence.",
+      "difficulty": 2
+    },
+    {
+      "id": "m11e24",
+      "topic": "en-parts-of-speech",
+      "q": "Rupa rose early to catch the first train.\nThe word 'early' in this sentence is a/an",
+      "options": [
+        "Adjective",
+        "Adverb",
+        "Noun",
+        "Preposition"
+      ],
+      "answer": "B",
+      "explanation": "'Early' tells us when Rupa rose, so it modifies the verb 'rose' and is an Adverb. In 'an early train' it would be an adjective, because there it qualifies a noun.",
+      "difficulty": 2
+    },
+    {
+      "id": "m11e25",
+      "topic": "en-tense-agreement",
+      "q": "Either Raju or his brothers ___ responsible for this mess.",
+      "options": [
+        "is",
+        "was",
+        "has been",
+        "are"
+      ],
+      "answer": "D",
+      "explanation": "When subjects are joined by 'either...or' or 'neither...nor', the verb agrees with the subject nearer to it. Here the nearer subject, 'his brothers', is plural, so the plural verb 'are' is correct.",
+      "difficulty": 2
+    },
+    {
+      "id": "m11e26",
+      "topic": "en-tense-agreement",
+      "q": "I will phone you as soon as I ___ Kolkata.",
+      "options": [
+        "reach",
+        "will reach",
+        "reached",
+        "would reach"
+      ],
+      "answer": "A",
+      "explanation": "In a clause of time beginning with 'as soon as', 'when', 'before' or 'until', the simple present is used for a future action. 'Will reach' is a common error, and 'reached'/'would reach' do not match the future 'will phone'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m11e27",
+      "topic": "en-fill-in",
+      "q": "___ Rupnarayan flows past Kolaghat.",
+      "options": [
+        "A",
+        "An",
+        "The",
+        "No article"
+      ],
+      "answer": "C",
+      "explanation": "Names of rivers take the definite article: the Ganga, the Hooghly, the Rupnarayan. Names of towns such as Kolaghat take no article.",
+      "difficulty": 1
+    },
+    {
+      "id": "m11e28",
+      "topic": "en-fill-in",
+      "q": "The workers cut huge blocks of stone from the ___ at the foot of the hill.",
+      "options": [
+        "query",
+        "quarrel",
+        "quarter",
+        "quarry"
+      ],
+      "answer": "D",
+      "explanation": "A 'quarry' is a large open pit from which stone is cut or dug out. 'Query' means a question, 'quarrel' an angry argument and 'quarter' a fourth part or a district, so they only look alike.",
+      "difficulty": 2
+    },
+    {
+      "id": "m11e29",
+      "topic": "en-misc",
+      "q": "The feminine gender of 'ram' (the animal) is",
+      "options": [
+        "Ewe",
+        "Doe",
+        "Hind",
+        "Mare"
+      ],
+      "answer": "A",
+      "explanation": "A male sheep is a 'ram' and a female sheep is an 'ewe'. 'Doe' is the female of a buck (deer, hare, rabbit), 'hind' of a stag, and 'mare' of a horse.",
+      "difficulty": 1
+    },
+    {
+      "id": "m11e30",
+      "topic": "en-misc",
+      "q": "The anxious mother passed a sleepless night.— The figure of speech used here is",
+      "options": [
+        "Personification",
+        "Transferred epithet",
+        "Hyperbole",
+        "Oxymoron"
+      ],
+      "answer": "B",
+      "explanation": "The epithet 'sleepless' really belongs to the mother, not to the night; it has been transferred from the person to the night, so the figure is a Transferred epithet. Nothing is exaggerated, so it is not a hyperbole.",
+      "difficulty": 3
+    },
+    {
+      "id": "m11e31",
+      "topic": "en-prepositions",
+      "q": "Rima took several months to recover ___ the shock of her father's death.",
+      "options": [
+        "of",
+        "from",
+        "over",
+        "after"
+      ],
+      "answer": "B",
+      "explanation": "'Recover' takes 'from': recover from an illness, a shock or a loss. 'Over' goes with 'get' (get over a shock), not with 'recover'.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m11e32",
+      "topic": "en-prepositions",
+      "q": "It is a week since I wrote to him, but he has not yet replied ___ my letter.",
+      "options": [
+        "on",
+        "for",
+        "at",
+        "to"
+      ],
+      "answer": "D",
+      "explanation": "We reply to a letter, a question or a person. 'Replied on' and 'replied for' are common errors.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m11e33",
+      "topic": "en-idioms",
+      "q": "The leaders agreed to the merger, but the rank and file of the party opposed it.\nHere 'the rank and file' means",
+      "options": [
+        "the senior leaders",
+        "the paid officials",
+        "the ordinary members",
+        "the opposition parties"
+      ],
+      "answer": "C",
+      "explanation": "'The rank and file' means the ordinary members of an organisation as distinct from its leaders; originally it meant the ordinary soldiers as opposed to the officers.",
+      "difficulty": 2,
+      "spare": true
+    },
+    {
+      "id": "m11e34",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Robust' is",
+      "options": [
+        "Sturdy",
+        "Feeble",
+        "Rough",
+        "Rude"
+      ],
+      "answer": "A",
+      "explanation": "'Robust' means strong and healthy, that is, sturdy. 'Feeble' is its opposite, while 'Rough' and 'Rude' only resemble it in sound.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m11e35",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Rancour' is",
+      "options": [
+        "Kindness",
+        "Clamour",
+        "Courage",
+        "Bitterness"
+      ],
+      "answer": "D",
+      "explanation": "'Rancour' means deep and long-lasting bitterness or resentment. 'Kindness' is nearly its opposite, and 'Clamour' (loud noise) merely rhymes with it.",
+      "difficulty": 2,
+      "spare": true
+    }
+  ]
+}

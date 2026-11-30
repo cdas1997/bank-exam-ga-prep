@@ -1,0 +1,534 @@
+{
+  "key": "en-voice",
+  "group": "english",
+  "title": "Active & Passive Voice",
+  "lang": "en",
+  "minutes": 15,
+  "summary": "About 2 questions a paper (12 of the 180 English questions in the six official papers): change a whole sentence from active to passive (8) or passive to active (4) and pick the right option. The tested points are the continuous tense, two objects, prepositional verbs (laughed at), will/may and 'It was expected that'.",
+  "recall": [
+    "Active → passive in 4 steps: the object becomes the subject, add **be** in the same tense, put the main verb in V3, then **by** + the doer in object form. The verb and the tense never change.",
+    "-ing → **being** (is building → is being built); has/have/had → **been** (has written → has been written); will/can/may/must → **be** (will help → will be helped).",
+    "Two objects: the person becomes the subject and the thing stays after the verb. Ronny was taught Mathematics by the tutor; He was refused admittance by the guard.",
+    "Prepositional verbs keep their preposition: He was laughed at by all his friends; The doctor was sent for.",
+    "Passive → active: the word after **by** becomes the subject (by me → I). If no doer is given, use They / Someone / People / One: The crazy girl was laughed at → They laughed at the crazy girl.",
+    "Imperative: **Let + object + be + V3** (Open the door → Let the door be opened). With please → You are requested to ...",
+    "Questions: Did he write it? → Was it written by him? Who wrote it? → **By whom** was it written? Whom did you invite? → **Who** was invited by you?",
+    "Not always by: known **to**, pleased/satisfied/filled/covered **with**, surprised/shocked **at**, interested **in**."
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "What the exam asks"
+    },
+    {
+      "t": "p",
+      "text": "Voice gave **12 of the 180 English questions** in the six official papers (2019 Forenoon 2, 2019 Afternoon 3; 2023 Sessions I-IV: 3, 2, 2 and 0). That is about 2 per paper. Every question gives a whole sentence and four rewritten sentences. The wording is 'Change the voice', 'Change from Active to Passive voice, choosing from the options below', 'What is the most appropriate passive form of the following sentence' or 'The Active Voice of the above sentence will be'. 8 asked active → passive and 4 asked passive → active. 'The mason is building the wall' was set twice in 2023. What was tested:"
+    },
+    {
+      "t": "list",
+      "ordered": false,
+      "items": [
+        "**Continuous tense → being + V3 (3):** The mason is building the wall (twice); The boys are flying kites in the sky.",
+        "**Future and modal (3):** The society will help the poor children with money; I will consult the resources at the archives and undertake a tour across the city; Many things may be accomplished by a little effort (to active).",
+        "**Two objects (2):** The tutor taught Ronny Mathematics for two years; The guard refused him admittance.",
+        "**Prepositional verb laugh at (2):** All his friends laughed at him; The crazy girl was laughed at (to active).",
+        "**Simple past back to active (1):** The gate was opened by the peon.",
+        "**'It ... that' clause (1):** It was expected by the Romans that they would conquer Carthage (to active).",
+        "Passive verb forms also turn up inside tense questions. In 2019 Afternoon Q76 the answer was 'Mr. Basu **has been appointed** the Chairman', and 'was been appointed' and 'had being appointed' were the wrong options. Imperative and interrogative voice have not been asked yet. They are standard Madhyamik items, so learn the two patterns below."
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Core rules"
+    },
+    {
+      "t": "rule",
+      "title": "Active → passive in 4 steps",
+      "text": "1. The **object** of the active becomes the subject.\n2. Add **be** in the same tense as the active verb, agreeing with the new subject (is/am/are, was/were, being, been, be).\n3. Put the main verb in **V3** (past participle): build → built, fly → flown, teach → taught.\n4. Move the active subject to the end as **by + object form** (by me, by him, by them). Drop it if it only means people in general.\nThe main verb and the tense never change: The boys are flying kites → Kites **are being flown** by the boys."
+    },
+    {
+      "t": "rule",
+      "title": "Tense key: being, been, be",
+      "text": "Continuous (is/am/are/was/were + -ing) → is/am/are/was/were **being** + V3\nPerfect (has/have/had + V3) → has/have/had **been** + V3\nFuture and every modal (will, shall, can, could, may, might, must, should, would, ought to, has to) → modal + **be** + V3. The modal itself never changes (may stays may).\nNo passive: the perfect continuous and future continuous tenses, and verbs without an object (go, come, die, sleep, happen; the rain stopped)."
+    },
+    {
+      "t": "rule",
+      "title": "Two objects (give, teach, tell, show, send, offer, ask, refuse)",
+      "text": "Exam form: the **person** becomes the subject, the **thing** stays right after the verb, then comes by + the doer.\nThe tutor taught Ronny Mathematics → **Ronny was taught Mathematics by the tutor.**\nThe guard refused him admittance → **He was refused admittance by the guard.**\nAlso correct: make the thing the subject and put **to** before the person. Mathematics was taught **to** Ronny by the tutor (never 'for Ronny')."
+    },
+    {
+      "t": "rule",
+      "title": "Prepositional verbs keep the preposition",
+      "text": "laugh at, look after, look into, send for, listen to, take care of: the preposition stays right after the V3.\nAll his friends laughed at him → He was **laughed at** by all his friends.\nThey sent for the doctor → The doctor was **sent for**."
+    },
+    {
+      "t": "rule",
+      "title": "Imperative: orders and requests",
+      "text": "Order or advice: **Let + object + be + V3**. Open the door → Let the door be opened.\nNegative: Do not touch the wire → Let the wire not be touched (older books: Let not the wire be touched).\nWith please or kindly: **You are requested to + V1**. Please help me → You are requested to help me.\nAn order can also become You are ordered to ..., and advice You are advised to ...."
+    },
+    {
+      "t": "rule",
+      "title": "Questions",
+      "text": "Yes/no question: the helping verb comes first. Did he write the letter? → **Was** the letter written by him? (do/does/did change to am/is/are/was/were.)\nHas she finished the work? → Has the work been finished by her? Can you solve this sum? → Can this sum be solved by you?\nWho (the doer) → **By whom**: Who wrote this letter? → By whom was this letter written?\nWhom (the object) → **Who**: Whom did you invite? → Who was invited by you?\nWhat, why, when, where and how stay first: Why did you beat the dog? → Why was the dog beaten by you?"
+    },
+    {
+      "t": "rule",
+      "title": "Passive → active",
+      "text": "The word after **by** becomes the subject, in subject form (by me → I, by him → he, by them → they).\nThe passive subject becomes the object. be + V3 becomes the active verb in the **same tense**: was opened → opened, is being built → is building, may be accomplished → may accomplish.\nIf there is no doer, or by is followed by a thing that cannot act (such as a little effort), use **They, Someone, People** or **One**.\nIt was expected by the Romans that they would conquer Carthage → The Romans expected that they would conquer Carthage → **The Romans expected to conquer Carthage.**"
+    },
+    {
+      "t": "h",
+      "text": "Shortcuts"
+    },
+    {
+      "t": "trick",
+      "title": "Same verb, same tense: the 5-second filter",
+      "text": "Strike out any option that changes the verb (receive help, was not admitted, was not granted, let him in). Strike out any option that changes the tense (are flown for are flying, built for is building, were laughing for laughed). In the official papers this filter alone leaves one or two options."
+    },
+    {
+      "t": "trick",
+      "title": "Look for the helper",
+      "text": "If the active has -ing, the passive must have **being**. If it has has/have/had, the passive must have **been**. If it has will/can/may/must, the passive has plain **be**. An option without the right helper is wrong at a glance: 'is building' needs 'is being built'."
+    },
+    {
+      "t": "trick",
+      "title": "Who does what to whom?",
+      "text": "Read the option as a picture. If the wall builds the mason, or the poor children help the society, strike it out. Both were options in the papers."
+    },
+    {
+      "t": "trick",
+      "title": "Find the by (passive → active)",
+      "text": "The noun after by is the new subject. If there is no by, the subject is They / One / Someone. By + a thing that cannot act (effort, money, hard work) shows the means, not the doer. Keep it where it is and use One: Many things may be accomplished by a little effort → One may accomplish many things by a little effort."
+    },
+    {
+      "t": "trick",
+      "title": "Keep the doer",
+      "text": "Sometimes two options are both good passives and only one keeps 'by + doer'. The key takes the one with the doer. In 2023 Session III Q20 the answer was 'The resources will be consulted by me ...', not the same sentence without 'by me'. Drop the doer only when it means people in general (by people, by someone)."
+    },
+    {
+      "t": "h",
+      "text": "Memory hooks"
+    },
+    {
+      "t": "mnemonic",
+      "cue": "ING → BEING, HAVE → BEEN, WILL → BE",
+      "text": "The three helpers of the passive. Say one for each tense: is writing → is **being** written; has written → has **been** written; will write → will **be** written."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "O-B-3-By",
+      "text": "**O**bject first, **B**e in the same tense, the verb in its **3**rd form, **By** + the doer at the end: the four steps in order."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "By takes ME, never I",
+      "text": "by is a preposition, so the pronoun after it is always in object form: by me, by us, by him, by her, by them, by whom. 'consulted by I' was a wrong option in 2023."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "Person promoted, thing stays",
+      "text": "With two objects the person is promoted to subject and the thing waits behind the verb: Ronny was taught Mathematics; He was refused admittance."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "The preposition is glued to its verb",
+      "text": "Where laugh goes, at goes: laughed at, looked after, sent for, listened to. 'He was laughed by his friends' is wrong."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "Order → LET ... BE; Please → REQUESTED",
+      "text": "Shut the door → Let the door be shut. Please shut the door → You are requested to shut the door."
+    },
+    {
+      "t": "h",
+      "text": "High-yield tables"
+    },
+    {
+      "t": "p",
+      "text": "Tense by tense, with one sentence. Learn the right-hand column by heart. The bold part is all that changes."
+    },
+    {
+      "t": "table",
+      "head": [
+        "Tense",
+        "Active",
+        "Passive"
+      ],
+      "rows": [
+        [
+          "Simple present",
+          "He writes a letter.",
+          "A letter **is written** by him."
+        ],
+        [
+          "Present continuous",
+          "He is writing a letter.",
+          "A letter **is being written** by him."
+        ],
+        [
+          "Present perfect",
+          "He has written a letter.",
+          "A letter **has been written** by him."
+        ],
+        [
+          "Simple past",
+          "He wrote a letter.",
+          "A letter **was written** by him."
+        ],
+        [
+          "Past continuous",
+          "He was writing a letter.",
+          "A letter **was being written** by him."
+        ],
+        [
+          "Past perfect",
+          "He had written a letter.",
+          "A letter **had been written** by him."
+        ],
+        [
+          "Simple future",
+          "He will write a letter.",
+          "A letter **will be written** by him."
+        ],
+        [
+          "Future perfect",
+          "He will have written a letter.",
+          "A letter **will have been written** by him."
+        ],
+        [
+          "Modals",
+          "He can / may / must / should write a letter.",
+          "A letter **can / may / must / should be written** by him."
+        ],
+        [
+          "ought to / has to",
+          "He ought to / has to write a letter.",
+          "A letter **ought to / has to be written** by him."
+        ],
+        [
+          "Perfect continuous, future continuous",
+          "He has been writing a letter. He will be writing a letter.",
+          "No passive. Reject any option with 'been being' or 'be being'."
+        ]
+      ]
+    },
+    {
+      "t": "p",
+      "text": "Pronouns: after by, use the right column. Going from passive back to active, use the left column."
+    },
+    {
+      "t": "table",
+      "head": [
+        "Subject form",
+        "Object form (after by)"
+      ],
+      "rows": [
+        [
+          "I",
+          "me"
+        ],
+        [
+          "we",
+          "us"
+        ],
+        [
+          "you",
+          "you"
+        ],
+        [
+          "he",
+          "him"
+        ],
+        [
+          "she",
+          "her"
+        ],
+        [
+          "it",
+          "it"
+        ],
+        [
+          "they",
+          "them"
+        ],
+        [
+          "who",
+          "whom"
+        ]
+      ]
+    },
+    {
+      "t": "p",
+      "text": "Not always by: these verbs of feeling and state take another preposition in the passive. **by** marks the doer and **with** marks the instrument."
+    },
+    {
+      "t": "table",
+      "head": [
+        "Active",
+        "Passive"
+      ],
+      "rows": [
+        [
+          "Everybody knows him.",
+          "He is known **to** everybody."
+        ],
+        [
+          "His work pleased me.",
+          "I was pleased **with** his work."
+        ],
+        [
+          "His answer satisfied the teacher.",
+          "The teacher was satisfied **with** his answer."
+        ],
+        [
+          "Smoke filled the room.",
+          "The room was filled **with** smoke."
+        ],
+        [
+          "Snow covered the hills.",
+          "The hills were covered **with** snow."
+        ],
+        [
+          "The news surprised us.",
+          "We were surprised **at** the news."
+        ],
+        [
+          "The news shocked her.",
+          "She was shocked **at** the news."
+        ],
+        [
+          "Music interests me.",
+          "I am interested **in** music."
+        ],
+        [
+          "The box contains toys.",
+          "Toys are contained **in** the box."
+        ],
+        [
+          "The robber killed him with a knife.",
+          "He was killed **with** a knife **by** the robber."
+        ],
+        [
+          "The society will help the poor children with money.",
+          "The poor children will be helped **by** the society **with** money."
+        ]
+      ]
+    },
+    {
+      "t": "p",
+      "text": "All 12 voice questions in the official papers, with the official answer (the 2019 answers come from the provisional key, because no final key was published)."
+    },
+    {
+      "t": "table",
+      "head": [
+        "Paper · Q",
+        "Given sentence",
+        "Official answer",
+        "Point tested"
+      ],
+      "rows": [
+        [
+          "2019 Forenoon · Q77",
+          "The crazy girl was laughed at.",
+          "They laughed at the crazy girl.",
+          "No doer → They; 'at' stays"
+        ],
+        [
+          "2019 Forenoon · Q84",
+          "The boys are flying kites in the sky.",
+          "Kites are being flown by the boys in the sky.",
+          "are + -ing → are being + V3"
+        ],
+        [
+          "2019 Afternoon · Q74",
+          "The tutor taught Ronny Mathematics for two years.",
+          "Ronny was taught Mathematics by the tutor for two years.",
+          "Two objects: person → subject"
+        ],
+        [
+          "2019 Afternoon · Q75",
+          "The society will help the poor children with money.",
+          "The poor children will be helped by the society with money.",
+          "will → will be + V3; 'with money' stays"
+        ],
+        [
+          "2019 Afternoon · Q87",
+          "Many things may be accomplished by a little effort.",
+          "One may accomplish many things by a little effort.",
+          "No real doer → One; 'may' stays"
+        ],
+        [
+          "2023 Session I · Q11",
+          "The mason is building the wall.",
+          "The wall is being built by the mason.",
+          "is + -ing → is being + V3"
+        ],
+        [
+          "2023 Session I · Q17",
+          "The guard refused him admittance.",
+          "He was refused admittance by the guard.",
+          "Two objects: person → subject"
+        ],
+        [
+          "2023 Session I · Q29",
+          "All his friends laughed at him.",
+          "He was laughed at by all his friends.",
+          "'at' stays; keep 'all'"
+        ],
+        [
+          "2023 Session II · Q4",
+          "The gate was opened by the peon.",
+          "The peon opened the gate.",
+          "was + V3 → simple past"
+        ],
+        [
+          "2023 Session II · Q8",
+          "It was expected by the Romans that they would conquer Carthage.",
+          "The Romans expected to conquer Carthage.",
+          "by the Romans → subject; that-clause → to + verb"
+        ],
+        [
+          "2023 Session III · Q8",
+          "The mason is building the wall.",
+          "The wall is being built by the mason.",
+          "Repeat of Session I Q11"
+        ],
+        [
+          "2023 Session III · Q20",
+          "I will consult the resources at the archives and undertake a tour across the city.",
+          "The resources will be consulted by me at the archives and a tour across the city will be undertaken.",
+          "Both clauses passive; by me, not by I"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Worked examples"
+    },
+    {
+      "t": "example",
+      "q": "What is the most appropriate passive form of the following sentence:\nThe mason is building the wall.\n(A) The wall is being built by the mason.\n(B) The wall is been build by the mason.\n(C) The mason build wall.\n(D) The mason is built by the wall.",
+      "steps": [
+        "Tense: 'is building' = is + -ing = present continuous.",
+        "Continuous → is/are being + V3. build → built, so the verb must be 'is being built'.",
+        "The object 'the wall' becomes the subject, and 'the mason' moves to the end: by the mason.",
+        "(B) has 'been' for 'being' and V1 'build'. (C) is not passive at all. (D) makes the wall the builder.",
+        "So: The wall is being built by the mason. (The same sentence was set again in Session III, Q8.)"
+      ],
+      "answer": "(A) The wall is being built by the mason.",
+      "source": "Clerkship 2023 · Session I, Q11"
+    },
+    {
+      "t": "example",
+      "q": "Change the voice:\nThe guard refused him admittance.\n(A) The guard refused to let him in.\n(B) Admission was not granted to him by the guard.\n(C) He was not admitted by the guard.\n(D) He was refused admittance by the guard.",
+      "steps": [
+        "'refused' has two objects: him (a person) and admittance (a thing).",
+        "The person becomes the subject: him → He. The thing stays after the verb: refused admittance.",
+        "Simple past 'refused' → was refused. The doer goes to the end: by the guard.",
+        "(A) is still active. (B) and (C) change the verb (granted, admitted), and a voice change never changes the verb.",
+        "So: He was refused admittance by the guard."
+      ],
+      "answer": "(D) He was refused admittance by the guard.",
+      "source": "Clerkship 2023 · Session I, Q17"
+    },
+    {
+      "t": "example",
+      "q": "Change from Passive to Active Voice, choosing from the options below:\nThe crazy girl was laughed at.\n(A) They laughed at the crazy girl.\n(B) At the crazy girl they laughed.\n(C) They were laughed at by the crazy girl.\n(D) The crazy girl laughed at them.",
+      "steps": [
+        "There is no 'by ...', so the doer is unknown and the active subject is 'They'.",
+        "'was laughed at' is the simple past passive, so the active verb is 'laughed at'. The preposition 'at' stays with the verb.",
+        "The passive subject 'the crazy girl' becomes the object: laughed at the crazy girl.",
+        "(B) only jumbles the word order. (C) is still passive. (C) and (D) make the girl the one who laughs.",
+        "So: They laughed at the crazy girl."
+      ],
+      "answer": "(A) They laughed at the crazy girl.",
+      "source": "Clerkship 2019 · Forenoon, Q77"
+    },
+    {
+      "t": "example",
+      "q": "Change from Passive to Active voice, choosing from the options below:\nMany things may be accomplished by a little effort.\n(A) They may accomplish many things by little effort.\n(B) They can accomplish many things by little effort.\n(C) One may accomplish by little effort many things.\n(D) One may accomplish many things by a little effort.",
+      "steps": [
+        "'by a little effort' shows the means, not a doer, because effort cannot act. There is no doer, so the subject is the general 'One'.",
+        "'may be accomplished' → 'may accomplish'. The modal 'may' stays, but (B) changes it to 'can'.",
+        "Keep every word: 'a little effort' means some effort. A, B and C drop 'a', and 'little effort' means hardly any effort.",
+        "Keep the normal order: subject + verb + object + phrase. (C) pushes the object to the end.",
+        "So: One may accomplish many things by a little effort."
+      ],
+      "answer": "(D) One may accomplish many things by a little effort.",
+      "source": "Clerkship 2019 · Afternoon, Q87"
+    },
+    {
+      "t": "example",
+      "q": "Change the voice:\nWho wrote this letter?\n(A) Who was this letter written?\n(B) By whom this letter was written?\n(C) By whom was this letter written?\n(D) By who was this letter wrote?",
+      "steps": [
+        "'Who' is the doer. In the passive the doer goes after 'by' in object form, so who → by whom.",
+        "'wrote' is simple past, so it becomes was + V3: was written.",
+        "A question keeps question order, with the helping verb before the subject: was this letter written.",
+        "(A) drops 'by'. (B) uses statement order. (D) has 'who' after 'by' and V2 'wrote'.",
+        "So: By whom was this letter written?"
+      ],
+      "answer": "(C) By whom was this letter written?",
+      "source": "Practice"
+    },
+    {
+      "t": "example",
+      "q": "Change the voice:\nPost this letter at once.\n(A) This letter is posted at once.\n(B) Let this letter be posted at once.\n(C) Let this letter is posted at once.\n(D) This letter must post at once.",
+      "steps": [
+        "An order with no subject is an imperative sentence.",
+        "The pattern is Let + object + be + V3. The object is 'this letter', and post → posted.",
+        "After Let the verb is always plain 'be', so (C) is wrong. (A) is a statement, not an order. (D) makes the letter do the posting.",
+        "So: Let this letter be posted at once. (If it began with Please, the answer would be: You are requested to post this letter at once.)"
+      ],
+      "answer": "(B) Let this letter be posted at once.",
+      "source": "Practice"
+    },
+    {
+      "t": "h",
+      "text": "Traps"
+    },
+    {
+      "t": "trap",
+      "text": "**The tense slips one step.** The Commission's favourite wrong option keeps the right words but the wrong tense: 'Kites are flown by the boys' for 'are flying' (2019 Forenoon Q84), 'The mason built the wall' for 'is building' (2023 Session III Q8), 'His friends were laughing at him' for 'laughed' (2023 Session I Q29)."
+    },
+    {
+      "t": "trap",
+      "text": "**been for being, V1 for V3.** In 'The wall is been build by the mason' (2023 Session I Q11), the continuous tense needs being and the verb must be V3 (built). In a tense question, 'was been appointed' and 'had being appointed' were wrong options; the answer was 'has been appointed' (2019 Afternoon Q76). 'was been' and 'is been' are never correct."
+    },
+    {
+      "t": "trap",
+      "text": "**Doer and receiver swapped.** 'The mason is built by the wall', 'The society will be helped by the poor children', 'He laughed at all his friends' and 'The crazy girl laughed at them' were all offered as options."
+    },
+    {
+      "t": "trap",
+      "text": "**Right meaning, different verb.** 'The poor children will receive help from the society' (2019 Afternoon Q75), 'Admission was not granted to him by the guard' and 'He was not admitted by the guard' (2023 Session I Q17) mean the same thing. They are still wrong, because a voice change keeps the same main verb."
+    },
+    {
+      "t": "trap",
+      "text": "**Still in the old voice.** When the active was asked for, 'It was expected that Carthage would be conquered by the Romans' was offered, but it is still passive (2023 Session II Q8). When the passive was asked for, 'The guard refused to let him in' was offered, but it is still active."
+    },
+    {
+      "t": "trap",
+      "text": "**by I, and a half-done change.** 'The resources will be consulted by I at the archives and I will undertake a tour' (2023 Session III Q20) has the wrong pronoun and leaves the second clause active. Another option dropped 'will be' from the second clause ('a tour across the city undertaken'). Change every clause and write by me."
+    },
+    {
+      "t": "trap",
+      "text": "**Two objects in the wrong order.** 'Ronny was taught by the tutor Mathematics' and 'Ronny was taught by the tutor for two years, Mathematics' put by + the doer before the thing. 'Mathematics was taught for Ronny' uses the wrong preposition, because teach takes to (2019 Afternoon Q74)."
+    },
+    {
+      "t": "trap",
+      "text": "**A small word lost, changed or added.** 'His friends laughed at him' lost 'all' (2023 Session I Q29). 'by little effort' lost 'a', and 'little' alone means hardly any (2019 Afternoon Q87). 'They can accomplish' changed 'may' to 'can'. 'The peon opened the closed gate' added 'closed' (2023 Session II Q4)."
+    },
+    {
+      "t": "trap",
+      "text": "**Passive of a verb with no object.** 'By the time we reached home the rain had been stopped' is wrong, because the rain stopped by itself; the answer was 'had stopped' (2019 Afternoon Q80). 'have' meaning possess or suffer has no passive either: 'he had a cold', never 'was had' (2023 Session II Q24)."
+    },
+    {
+      "t": "trap",
+      "text": "**by where another preposition belongs.** Everybody knows him → He is known **to** everybody, not 'known by'. In the same way: pleased **with**, interested **in**, surprised **at**."
+    },
+    {
+      "t": "trap",
+      "text": "**A lost preposition, or is after Let.** 'He was laughed by his friends' drops at, so it is wrong. 'Let the door is opened' is wrong too, because after Let you always use plain be: Let the door be opened."
+    }
+  ]
+}

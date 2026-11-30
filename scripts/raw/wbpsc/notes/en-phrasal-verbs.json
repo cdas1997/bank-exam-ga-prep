@@ -1,0 +1,989 @@
+{
+  "key": "en-phrasal-verbs",
+  "group": "english",
+  "title": "Phrasal Verbs",
+  "lang": "en",
+  "minutes": 20,
+  "summary": "Replace an underlined verb with the phrasal verb of the same meaning, from four options built on one verb (put off / put out / pull off / pull out) — 13 questions in the six official 2019 and 2023 papers, up to 4 in one session.",
+  "recall": [
+    "Format: 'Replace the underlined verb with the appropriate phrasal verb' — 13 questions in six papers; options = one verb with four particles, often with one or two fake words.",
+    "Asked so far (1): postpone = put off, succeed = come off, demolish = pull down, stop smoking = give up, quarrel = fall out, incur debt = run into.",
+    "Asked so far (2): increase = step up, discover = find out, escape = got away, remove socks = take off, appear = turn up, visit = call on; 'could not solve the problem, decided to give ___' → up.",
+    "Keep the tense, change only the verb part: escaped → got away; has quarrelled → has fallen out; was demolished → was pulled down; did not succeed → did not come off.",
+    "put off (postpone) / put out (extinguish) / pull off (succeed in a hard task); turn up (appear) / turn down (reject) / turn out (prove to be) / turn in (submit; go to bed).",
+    "call on (visit) / off (cancel) / up (phone) / for (demand); give up (quit) / in (surrender) / off (emit) / out (distribute) / away (give free; reveal).",
+    "look into (investigate) / after (take care of) / for (search) / up to (respect) / down upon (despise) / forward to + -ing (wait eagerly for).",
+    "Strike fakes first (steep up, made down, find under, given on); three-word verbs are one unit: put up with = tolerate, run out of = have none left, do away with = abolish."
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "What the exam asks"
+    },
+    {
+      "t": "p",
+      "text": "Phrasal verbs gave **13 questions** in the six official papers: 2 in 2019 Forenoon, none in 2019 Afternoon, and 4, 2, 4 and 1 in 2023 Sessions I, II, III and IV. Almost every question is the same type: one plain verb in a sentence is underlined, and you pick the phrasal verb with the same meaning from four options. The underlined words so far: postpone, succeed, demolish, stop (smoking), quarrel, incur (debt), increase, discover, escape, remove (socks), appear and visit, plus 'give ___' for someone who could not solve a problem."
+    },
+    {
+      "t": "list",
+      "ordered": false,
+      "items": [
+        "**Replace the underlined verb (11 of 13):** 'Replace the underlined verb with the appropriate phrasal verb from those given below: Please postpone the decision till Monday.' Options: put off / put out / pull off / pull out.",
+        "**Called an 'idiom', but the answer is a phrasal verb (2 of 13):** 'Complete the idiom … he decided to give ___' (off / up / out / back) in 2019; 'He has incurred debt' (run up to / run out of / run through / run into) in 2023.",
+        "**How the four options are built:** one verb with four particles (come on / in / along / off; fallen in / out / over / down; turn out / up / upon / in; call for / on / up / off); one particle with four verbs (pulled / turned / gone / made down); two verbs × two particles (put off / put out / pull off / pull out; step into / steep into / step up / steep up); or four forms of one verb (getting away / got in / get away / got away)."
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Core rules"
+    },
+    {
+      "t": "rule",
+      "title": "What a phrasal verb is",
+      "text": "Phrasal verb = verb + particle (up, down, off, out, in, on, into, over, after …).\nThe two words work as ONE verb with a new meaning: give up = stop, put off = postpone, look into = investigate.\nIn the exam, one plain verb is underlined: pick the phrasal verb that means the same."
+    },
+    {
+      "t": "rule",
+      "title": "Keep the form of the underlined verb",
+      "text": "The particle never changes; only the verb part changes its form.\nhas / have / had or is / was + 3rd form: has quarrelled → has fallen out; was demolished → was pulled down.\nSimple past → simple past: escaped → got away.\nAfter do / did / must / will / to, or in a command → base form: did not succeed → did not come off; must increase → must step up; Please postpone → Please put off."
+    },
+    {
+      "t": "rule",
+      "title": "Three-word phrasal verbs are one unit",
+      "text": "put up with = tolerate; run out of = have none left; do away with = abolish; make up for = compensate; come up with = think of; look up to = respect; look down upon = despise; look forward to = wait eagerly for.\nDrop the last word and the meaning changes: put up (display, give lodging) ≠ put up with (tolerate)."
+    },
+    {
+      "t": "rule",
+      "title": "The sentence picks the meaning",
+      "text": "Many phrasal verbs have more than one meaning, so read the whole sentence.\ntake off = remove (clothes) / (a plane) leave the ground; turn up = appear / increase (the volume); put up = display / give lodging; take in = deceive / understand / give shelter."
+    },
+    {
+      "t": "h",
+      "text": "Shortcuts"
+    },
+    {
+      "t": "trick",
+      "title": "Plug in and read aloud",
+      "text": "Put each option in place of the underlined verb, in the same tense, and read the sentence.\nOnly one keeps the original meaning: 'The plan did not come off' sounds right; 'The plan did not come along' means it made no progress, not that it failed."
+    },
+    {
+      "t": "trick",
+      "title": "Strike the fakes first",
+      "text": "The 2023 papers often filled the options with words that are not phrasal verbs at all: steep up, steep into, made down, find under, find inside, given on.\nCross them out first; usually only two real choices are left."
+    },
+    {
+      "t": "trick",
+      "title": "Particle compass (a guide for guessing, not a law)",
+      "text": "UP = increase / complete: step up, speed up, use up, give up\nDOWN = destroy / reject / reduce: pull down, turn down, cut down, bring down\nOFF = cancel / postpone / remove / leave: call off, put off, take off, set off\nOUT = discover / end / extinguish: find out, make out, die out, put out, run out of\nIN = enter / submit / yield: break into, hand in, turn in, give in\nON = continue / visit / wear: carry on, go on, call on, put on\nOVER = recover / take control / examine: get over, take over, look over\nExceptions exist (turn up = appear, take in = deceive), so the table below has the last word."
+    },
+    {
+      "t": "trick",
+      "title": "Third forms you need",
+      "text": "give – gave – given; fall – fell – fallen; take – took – taken; get – got – got; come – came – come; run – ran – run; go – went – gone; put – put – put; bring – brought – brought; find – found – found; make – made – made.\npull, turn, step, call, look and carry are regular: pulled, turned, stepped, called, looked, carried."
+    },
+    {
+      "t": "trick",
+      "title": "Opposite pairs: learn two for one",
+      "text": "put on (wear) ↔ take off (remove)\nlook up to (respect) ↔ look down upon (despise)\nstep up (increase) ↔ cut down (reduce)\nset up (establish) ↔ wind up (close a business)\nturn on ↔ turn off (switch)"
+    },
+    {
+      "t": "h",
+      "text": "Memory hooks"
+    },
+    {
+      "t": "mnemonic",
+      "cue": "PUT — one evening at home",
+      "text": "Put ON your coat (wear), put OUT the fire (extinguish), put OFF the party (postpone), put UP a notice (display), and put UP WITH the noise (tolerate)."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "TURN — the interview day",
+      "text": "She turned UP late (appeared), turned DOWN the job (rejected), it turned OUT to be a mistake (proved to be), so she turned IN early (went to bed)."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "CALL — four things you do with a friend",
+      "text": "Call UP = phone him; call ON = visit him; call OFF = cancel the trip; call FOR = demand (The plan calls for patience).\nA person is called ON; a place is called AT."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "GIVE — the smoker who quit",
+      "text": "He gave UP smoking (stopped) because the cigarettes gave OFF smoke (emitted). He gave AWAY the packets (gave free) and never gave IN to the urge again (yielded). The teacher gave OUT the papers (distributed)."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "LOOK — follow the eyes",
+      "text": "UP TO = eyes up = respect; DOWN UPON = eyes down = despise; INTO = eyes inside = investigate; AFTER = eyes following the child = take care; FOR = eyes searching = search; FORWARD TO = eyes on the future = wait eagerly."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "TAKE — getting ready for yoga",
+      "text": "Take OFF your socks (remove), take UP yoga (start a hobby); you take AFTER your father (resemble); don't be taken IN by a fake guru (deceived)."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "Pictures for the tricky answers",
+      "text": "Friends fall OUT of the circle → quarrel.\nThe show came OFF well → succeeded.\nYou run INTO debt as you run into a wall → incur.\nSteps go UP → step up = increase ('steep' with double e is tea soaking in water — a fake option)."
+    },
+    {
+      "t": "h",
+      "text": "Phrasal verbs to memorise"
+    },
+    {
+      "t": "p",
+      "text": "**Bold** = the answer to a question in an official Clerkship paper. Learn the table one verb family at a time (all the call-, give-, look-, put-, take-, turn- rows together), because the Commission sets one verb with four different particles."
+    },
+    {
+      "t": "table",
+      "head": [
+        "Phrasal verb",
+        "Meaning",
+        "Example"
+      ],
+      "rows": [
+        [
+          "account for",
+          "explain; form (a part of a total)",
+          "He could not account for the missing money."
+        ],
+        [
+          "back out (of)",
+          "withdraw from a promise or deal",
+          "He backed out of the deal at the last moment."
+        ],
+        [
+          "bear out",
+          "confirm, support (a statement)",
+          "The facts bear out his story."
+        ],
+        [
+          "blow up",
+          "explode; destroy by explosion",
+          "The rebels blew up the bridge."
+        ],
+        [
+          "break down",
+          "stop working (a machine); lose control of feelings",
+          "Our car broke down on the highway."
+        ],
+        [
+          "break into",
+          "enter by force",
+          "Thieves broke into the shop last night."
+        ],
+        [
+          "break off",
+          "end suddenly (talks, a relationship)",
+          "The two countries broke off talks."
+        ],
+        [
+          "break out",
+          "start suddenly (fire, war, disease)",
+          "A fire broke out in the market."
+        ],
+        [
+          "bring about",
+          "cause to happen",
+          "Computers have brought about great changes."
+        ],
+        [
+          "bring down",
+          "reduce (prices); cause to fall",
+          "The government brought down the price of rice."
+        ],
+        [
+          "bring out",
+          "publish, launch; reveal",
+          "The publisher brought out a new edition."
+        ],
+        [
+          "bring up",
+          "raise (a child); mention (a topic)",
+          "She was brought up by her grandmother."
+        ],
+        [
+          "call at",
+          "visit (a place) briefly",
+          "I called at the post office on my way home."
+        ],
+        [
+          "call for",
+          "demand, require",
+          "The situation calls for patience."
+        ],
+        [
+          "call off",
+          "cancel",
+          "The match was called off because of rain."
+        ],
+        [
+          "**call on**",
+          "visit (a person)",
+          "He decided to call on him at his home."
+        ],
+        [
+          "call up",
+          "telephone; summon (for army service)",
+          "Call me up when you get home."
+        ],
+        [
+          "carry on",
+          "continue",
+          "Carry on with your work."
+        ],
+        [
+          "carry out",
+          "do, execute (an order, a plan)",
+          "The soldiers carried out the order."
+        ],
+        [
+          "come across",
+          "find or meet by chance",
+          "I came across an old photo in the drawer."
+        ],
+        [
+          "come along",
+          "progress; go with someone",
+          "How is your project coming along?"
+        ],
+        [
+          "**come off**",
+          "succeed, happen as planned",
+          "The plan did not come off."
+        ],
+        [
+          "come round",
+          "regain consciousness; agree after refusing",
+          "The patient came round after an hour."
+        ],
+        [
+          "come up with",
+          "think of (an idea, a plan)",
+          "She came up with a smart solution."
+        ],
+        [
+          "cut down (on)",
+          "reduce; cut (a tree) to the ground",
+          "The doctor told him to cut down on sugar."
+        ],
+        [
+          "die out",
+          "become extinct, disappear",
+          "Dinosaurs died out long ago."
+        ],
+        [
+          "do away with",
+          "abolish, get rid of",
+          "The government did away with the old law."
+        ],
+        [
+          "do without",
+          "manage without",
+          "We cannot do without water."
+        ],
+        [
+          "drop in",
+          "visit casually, without notice",
+          "Drop in whenever you are free."
+        ],
+        [
+          "fall back on",
+          "rely on in time of need",
+          "He fell back on his savings."
+        ],
+        [
+          "fall in",
+          "collapse inward; form a line (soldiers)",
+          "The roof fell in after the storm."
+        ],
+        [
+          "**fall out (with)**",
+          "quarrel",
+          "He has fallen out with her."
+        ],
+        [
+          "fill in",
+          "complete (a form)",
+          "Fill in the application form."
+        ],
+        [
+          "**find out**",
+          "discover (a fact)",
+          "Experts are trying to find out the cause of the accident."
+        ],
+        [
+          "**get away**",
+          "escape",
+          "The thieves got away with the stolen money."
+        ],
+        [
+          "get along / get on (with)",
+          "be friendly with; manage",
+          "She gets along well with her neighbours."
+        ],
+        [
+          "get over",
+          "recover from (an illness, a shock)",
+          "He soon got over his illness."
+        ],
+        [
+          "get through",
+          "pass (an exam); finish",
+          "She got through the test easily."
+        ],
+        [
+          "give away",
+          "give free; reveal (a secret)",
+          "He gave away all his old books."
+        ],
+        [
+          "give back",
+          "return",
+          "Give back the book tomorrow."
+        ],
+        [
+          "give in (to)",
+          "surrender, yield",
+          "The enemy finally gave in."
+        ],
+        [
+          "give off",
+          "emit (smell, smoke, heat)",
+          "Rotten eggs give off a bad smell."
+        ],
+        [
+          "give out",
+          "distribute; stop working, run out",
+          "The teacher gave out the question papers."
+        ],
+        [
+          "**give up**",
+          "stop (a habit); stop trying, abandon",
+          "I have given up smoking."
+        ],
+        [
+          "go down",
+          "sink; decrease",
+          "Prices have gone down this month."
+        ],
+        [
+          "go off",
+          "explode; (an alarm) ring; (food) go bad",
+          "The bomb went off at noon."
+        ],
+        [
+          "go on",
+          "continue; happen",
+          "Go on with the story."
+        ],
+        [
+          "go through",
+          "examine carefully; suffer, experience",
+          "He went through the papers before signing."
+        ],
+        [
+          "hand in",
+          "submit",
+          "Hand in your answer scripts now."
+        ],
+        [
+          "hand over",
+          "give (charge, control) to another",
+          "The thief was handed over to the police."
+        ],
+        [
+          "hold on",
+          "wait (especially on the phone)",
+          "Hold on, I will call him."
+        ],
+        [
+          "hold up",
+          "delay; rob (with weapons)",
+          "The train was held up by fog."
+        ],
+        [
+          "keep on",
+          "continue",
+          "She kept on talking."
+        ],
+        [
+          "keep up with",
+          "stay level with",
+          "Walk fast to keep up with us."
+        ],
+        [
+          "lay off",
+          "dismiss (workers) for lack of work",
+          "The factory laid off 200 workers."
+        ],
+        [
+          "let down",
+          "disappoint, fail to help",
+          "Never let your friends down."
+        ],
+        [
+          "look after",
+          "take care of",
+          "She looks after her old parents."
+        ],
+        [
+          "look down upon",
+          "despise, think inferior",
+          "Never look down upon the poor."
+        ],
+        [
+          "look for",
+          "search for",
+          "I am looking for my keys."
+        ],
+        [
+          "look forward to",
+          "wait eagerly for (+ noun or -ing)",
+          "I look forward to meeting you."
+        ],
+        [
+          "look into",
+          "investigate",
+          "The police are looking into the matter."
+        ],
+        [
+          "look out",
+          "be careful (a warning)",
+          "Look out! A car is coming."
+        ],
+        [
+          "look over",
+          "examine quickly",
+          "Please look over my essay."
+        ],
+        [
+          "look up",
+          "search (a word) in a dictionary; improve",
+          "Look up the word in a dictionary."
+        ],
+        [
+          "look up to",
+          "respect, admire",
+          "Students look up to a good teacher."
+        ],
+        [
+          "make out",
+          "understand or see with difficulty",
+          "I can't make out his handwriting."
+        ],
+        [
+          "make up",
+          "invent (a story, an excuse); become friends again",
+          "He made up an excuse for being late."
+        ],
+        [
+          "make up for",
+          "compensate",
+          "Work hard to make up for lost time."
+        ],
+        [
+          "pass away",
+          "die (polite)",
+          "His grandfather passed away last year."
+        ],
+        [
+          "pass out",
+          "faint",
+          "She passed out in the heat."
+        ],
+        [
+          "**pull down**",
+          "demolish",
+          "The building was pulled down last year."
+        ],
+        [
+          "pull off",
+          "succeed in something difficult",
+          "The team pulled off a surprise win."
+        ],
+        [
+          "pull out",
+          "withdraw; (a train) leave the station",
+          "The army pulled out of the town."
+        ],
+        [
+          "**put off**",
+          "postpone",
+          "Please put off the decision till Monday."
+        ],
+        [
+          "put on",
+          "wear; gain (weight)",
+          "Put on your raincoat."
+        ],
+        [
+          "put out",
+          "extinguish",
+          "The firemen put out the fire."
+        ],
+        [
+          "put up",
+          "display (a notice); give someone a place to stay",
+          "The list has been put up on the notice-board."
+        ],
+        [
+          "put up with",
+          "tolerate",
+          "I cannot put up with his rudeness."
+        ],
+        [
+          "run after",
+          "chase",
+          "The dog ran after the cat."
+        ],
+        [
+          "run away",
+          "flee",
+          "The boy ran away from home."
+        ],
+        [
+          "**run into**",
+          "meet by chance; get into (debt, trouble)",
+          "He has run into debt."
+        ],
+        [
+          "run out of",
+          "have no more left",
+          "We have run out of sugar."
+        ],
+        [
+          "run over",
+          "knock down with a vehicle",
+          "A dog was run over by a bus."
+        ],
+        [
+          "run through",
+          "use up quickly; read or practise quickly",
+          "He ran through his fortune in a year."
+        ],
+        [
+          "see off",
+          "go to the station or airport to say goodbye",
+          "We saw him off at the airport."
+        ],
+        [
+          "set in",
+          "begin and continue (a season, a disease)",
+          "The monsoon has set in."
+        ],
+        [
+          "set off / set out",
+          "start a journey",
+          "They set off at dawn."
+        ],
+        [
+          "set up",
+          "establish",
+          "He set up a school in his village."
+        ],
+        [
+          "stand by",
+          "support; be ready",
+          "Stand by your friends in bad times."
+        ],
+        [
+          "stand for",
+          "represent; tolerate (in negatives)",
+          "UN stands for United Nations."
+        ],
+        [
+          "**step up**",
+          "increase",
+          "He must step up the production."
+        ],
+        [
+          "step into",
+          "enter; take over (a role)",
+          "She stepped into her father's shoes."
+        ],
+        [
+          "take after",
+          "resemble (an elder relative)",
+          "She takes after her mother."
+        ],
+        [
+          "take in",
+          "deceive; understand; give shelter",
+          "Don't be taken in by his sweet words."
+        ],
+        [
+          "**take off**",
+          "remove (clothes, shoes); (a plane) leave the ground",
+          "Please take off your socks before you enter the room."
+        ],
+        [
+          "take over",
+          "take control of",
+          "The new manager took over last week."
+        ],
+        [
+          "take to",
+          "start (a habit); begin to like",
+          "He took to drinking."
+        ],
+        [
+          "take up",
+          "start (a hobby, a job); occupy (space, time)",
+          "She took up painting."
+        ],
+        [
+          "turn down",
+          "reject; lower (the volume)",
+          "He turned down the job offer."
+        ],
+        [
+          "turn in",
+          "submit; go to bed",
+          "I usually turn in at ten."
+        ],
+        [
+          "turn on / turn off",
+          "switch on / switch off",
+          "Turn off the fan before you leave."
+        ],
+        [
+          "turn out",
+          "prove to be; produce",
+          "The rumour turned out to be false."
+        ],
+        [
+          "**turn up**",
+          "appear, arrive; increase (the volume)",
+          "She did not turn up for the interview on time."
+        ],
+        [
+          "turn upon (turn on)",
+          "attack suddenly, turn against",
+          "The dog turned upon its master."
+        ],
+        [
+          "wear out",
+          "become useless by long use; tire",
+          "My shoes have worn out."
+        ],
+        [
+          "wind up",
+          "bring to an end; close (a business)",
+          "They wound up the meeting at five."
+        ],
+        [
+          "wipe out",
+          "destroy completely",
+          "The flood wiped out the village."
+        ],
+        [
+          "work out",
+          "solve, calculate; exercise",
+          "Can you work out this sum?"
+        ]
+      ]
+    },
+    {
+      "t": "p",
+      "text": "The same verbs the other way round — the exam gives you the plain word and asks for the phrasal verb:"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Underlined word",
+        "Phrasal verb",
+        "Do not confuse with"
+      ],
+      "rows": [
+        [
+          "postpone, delay",
+          "**put off**",
+          "put out = extinguish; pull off = succeed in a hard task"
+        ],
+        [
+          "succeed (a plan)",
+          "**come off**",
+          "come along = progress; come on = begin, hurry"
+        ],
+        [
+          "demolish",
+          "**pull down**",
+          "turn down = reject; go down = sink"
+        ],
+        [
+          "stop (a habit), stop trying",
+          "**give up**",
+          "give in to = surrender to; give off = emit"
+        ],
+        [
+          "quarrel",
+          "**fall out**",
+          "fall in = collapse, line up; fall over = tumble"
+        ],
+        [
+          "incur (debt)",
+          "**run into**",
+          "run out of = have none left; run through = use up"
+        ],
+        [
+          "increase",
+          "**step up**",
+          "step into = enter, take over a role; 'steep' = soak"
+        ],
+        [
+          "discover",
+          "**find out**",
+          "find in / find under / find inside = not phrasal verbs"
+        ],
+        [
+          "escape",
+          "**get away**",
+          "get in = enter"
+        ],
+        [
+          "remove (clothes, shoes)",
+          "**take off**",
+          "take in = deceive, absorb, give shelter"
+        ],
+        [
+          "appear, arrive",
+          "**turn up**",
+          "turn out = prove to be; turn in = submit, go to bed"
+        ],
+        [
+          "visit (a person)",
+          "**call on**",
+          "call up = phone; call off = cancel; call for = demand"
+        ],
+        [
+          "cancel",
+          "call off",
+          "call on = visit"
+        ],
+        [
+          "tolerate, bear",
+          "put up with",
+          "put up = display, give lodging"
+        ],
+        [
+          "extinguish",
+          "put out",
+          "put off = postpone"
+        ],
+        [
+          "investigate",
+          "look into",
+          "look after = take care of"
+        ],
+        [
+          "take care of",
+          "look after",
+          "look for = search"
+        ],
+        [
+          "respect, admire",
+          "look up to",
+          "look down upon = despise"
+        ],
+        [
+          "reject, refuse",
+          "turn down",
+          "turn up = appear"
+        ],
+        [
+          "resemble",
+          "take after",
+          "take to = begin to like"
+        ],
+        [
+          "deceive",
+          "take in",
+          "take off = remove"
+        ],
+        [
+          "recover",
+          "get over",
+          "get through = pass (an exam)"
+        ],
+        [
+          "continue",
+          "carry on / go on",
+          "carry out = execute"
+        ],
+        [
+          "abolish",
+          "do away with",
+          "do without = manage without"
+        ],
+        [
+          "establish",
+          "set up",
+          "set off = start a journey"
+        ],
+        [
+          "explode",
+          "blow up / go off",
+          "break out = start suddenly"
+        ],
+        [
+          "emit",
+          "give off",
+          "give out = distribute"
+        ],
+        [
+          "surrender, yield",
+          "give in",
+          "give up = stop"
+        ],
+        [
+          "meet by chance",
+          "come across / run into",
+          "come along = progress"
+        ],
+        [
+          "exhaust (a supply)",
+          "run out of",
+          "run into = meet, incur"
+        ],
+        [
+          "compensate",
+          "make up for",
+          "make out = understand with difficulty"
+        ],
+        [
+          "raise (a child)",
+          "bring up",
+          "bring about = cause"
+        ],
+        [
+          "die",
+          "pass away",
+          "pass out = faint"
+        ],
+        [
+          "submit",
+          "hand in / turn in",
+          "hand over = give charge to another"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Worked examples"
+    },
+    {
+      "t": "example",
+      "q": "Replace the underlined verb with the appropriate phrasal verb from those given below:\nPlease **postpone** the decision till Monday.\n(A) put off  (B) put out  (C) pull off  (D) pull out",
+      "steps": [
+        "postpone = move to a later time",
+        "put off = postpone ✓",
+        "put out = extinguish (a fire); pull off = succeed in something difficult; pull out = withdraw",
+        "'Please ___' is a request, so the base form fits: Please put off the decision till Monday."
+      ],
+      "answer": "(A) put off",
+      "source": "Clerkship 2023 · Session III, Q3"
+    },
+    {
+      "t": "example",
+      "q": "Replace the underlined verb with the appropriate phrasal verb from those given below:\nThe plan did not **succeed**.\n(A) come on  (B) come in  (C) come along  (D) come off",
+      "steps": [
+        "Same verb, four particles — the particle decides",
+        "come on = begin, hurry up; come in = enter; come along = progress, go with someone",
+        "come off = succeed, happen as planned ✓",
+        "After 'did not' use the base form: The plan did not come off."
+      ],
+      "answer": "(D) come off",
+      "source": "Clerkship 2023 · Session I, Q16"
+    },
+    {
+      "t": "example",
+      "q": "Replace the underlined verb with the appropriate phrasal verb from those given below:\nHe has **quarrelled** with her.\n(A) fallen in  (B) fallen out  (C) fallen over  (D) fallen down",
+      "steps": [
+        "quarrel = argue angrily and stop being friendly",
+        "fall out (with someone) = quarrel ✓",
+        "fall in = collapse inward or line up; fall over and fall down = tumble to the ground",
+        "'has' needs the 3rd form: fall – fell – fallen → He has fallen out with her."
+      ],
+      "answer": "(B) fallen out",
+      "source": "Clerkship 2023 · Session I, Q27"
+    },
+    {
+      "t": "example",
+      "q": "Replace the underlined verb with the appropriate phrasal verb from those given below:\nThe thieves **escaped** with the stolen money.\n(A) getting away  (B) got in  (C) get away  (D) got away",
+      "steps": [
+        "escape = get away",
+        "Strike (B): get in = enter, the opposite idea",
+        "'escaped' is simple past, so the answer must be simple past too",
+        "get away is present; getting away is an -ing form and cannot be the main verb alone",
+        "got away is past ✓ → The thieves got away with the stolen money."
+      ],
+      "answer": "(D) got away",
+      "source": "Clerkship 2023 · Session III, Q17"
+    },
+    {
+      "t": "example",
+      "q": "Replace the underlined word with the appropriate idiom from those given below:\nHe has **incurred** debt.\n(A) run up to  (B) run out of  (C) run through  (D) run into",
+      "steps": [
+        "The question says 'idiom', but all four options are phrasal verbs of run",
+        "incur debt = get into debt → run into debt ✓",
+        "run out of = have none left; run through = use up quickly",
+        "run up to = run towards someone (the expression 'run up a debt' has no 'to')",
+        "run – ran – run, so: He has run into debt."
+      ],
+      "answer": "(D) run into",
+      "source": "Clerkship 2023 · Session II, Q11"
+    },
+    {
+      "t": "example",
+      "q": "Replace the underlined verb with the appropriate phrasal verb:\nI cannot **tolerate** his rudeness any longer.\n(A) put up  (B) put up with  (C) put off  (D) put on",
+      "steps": [
+        "tolerate = bear, accept something unpleasant",
+        "put up with = tolerate ✓ (a three-word phrasal verb)",
+        "put up alone = display or give lodging; put off = postpone; put on = wear",
+        "After 'cannot' use the base form: I cannot put up with his rudeness any longer."
+      ],
+      "answer": "(B) put up with",
+      "source": "Practice"
+    },
+    {
+      "t": "h",
+      "text": "Traps"
+    },
+    {
+      "t": "trap",
+      "text": "**Right verb, wrong tense.** For 'The thieves escaped' the options were getting away / got in / get away / got away (2023 Session III). 'get away' has the right meaning but the wrong tense; only 'got away' matches 'escaped'. Likewise 'has quarrelled' → 'has fallen out', 'was demolished' → 'was pulled down'."
+    },
+    {
+      "t": "trap",
+      "text": "**Look-alike fakes.** 'steep up' and 'steep into' sat beside 'step up' and 'step into' (2023 Session II); 'made down' beside 'pulled down' (2023 Session I); 'find under' and 'find inside' beside 'find out' (2023 Session III). 'Steep' means soak; the others are not phrasal verbs."
+    },
+    {
+      "t": "trap",
+      "text": "**give in to ≠ give up.** For 'I have stopped smoking' the options included 'given in to' (2023 Session I). 'Give in to smoking' means you surrendered to the habit — the opposite of stopping. 'Given to' (= in the habit of) is also wrong. Answer: given up."
+    },
+    {
+      "t": "trap",
+      "text": "**put off / put out / pull off.** put off = postpone; put out = extinguish; pull off = succeed in something difficult. All three were options in one 2023 question. Also note: a plan 'comes off' (succeeds by itself), while a person 'pulls off' a difficult plan."
+    },
+    {
+      "t": "trap",
+      "text": "**turn up ≠ turn out.** For 'She did not appear for the interview on time' (2023 Session IV) the answer is turn up (appear, arrive). turn out = prove to be (The rumour turned out to be false); turn in = submit or go to bed; turn upon = attack."
+    },
+    {
+      "t": "trap",
+      "text": "**take off ≠ take in.** For 'remove your socks' the answer is take off (2023 Session III). take in means deceive, understand or give shelter — never remove."
+    },
+    {
+      "t": "trap",
+      "text": "**The call family.** call on = visit a person (2019 Forenoon answer); call at = visit a place; call up = phone; call off = cancel; call for = demand. Don't pick 'call up' for 'visit' just because it sounds friendly."
+    },
+    {
+      "t": "trap",
+      "text": "**The word 'idiom' in the question.** 2019 Forenoon ('he decided to give ___': off / up / out / back → up) and 2023 Session II ('incurred debt' → run into) called them idioms. They are phrasal verbs — use the same method."
+    },
+    {
+      "t": "trap",
+      "text": "**Dropping or adding a word.** put up (display) ≠ put up with (tolerate); look up (search a word) ≠ look up to (respect); run into (incur, meet) ≠ run out of (have none left). And 'look forward to' takes -ing: I look forward to meeting you, not 'to meet you'."
+    }
+  ]
+}

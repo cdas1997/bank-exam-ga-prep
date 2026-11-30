@@ -1,0 +1,1534 @@
+{
+  "key": "en-one-word",
+  "group": "english",
+  "title": "One-Word Substitution",
+  "lang": "en",
+  "minutes": 20,
+  "summary": "0-4 questions per paper (11 in the six official papers): give the one word for a definition, give the meaning of a word (atheist, ophthalmologist, cartography), or fill a blank with the exact word, past same-family and look-alike traps.",
+  "recall": [
+    "Fit every clue: 'secretly and illegally, across a border' = smuggler, not criminal; 'plants only' = herbivorous, not omnivorous.",
+    "'One who …' → person noun (-ist, -er, -ian); 'cannot be …ed' → in- / il- / im- / ir- + -ible / -able (inexplicable, illegible, invincible, indelible).",
+    "Endings: -logy study, -graphy drawing / writing, -cide killing, -phobia fear, -mania craze, -cracy rule, -vorous eating, mis- hatred, phil- love.",
+    "Atheist = no God; Agnostic = cannot know; Theist = believes; Misanthrope hates mankind, Misogynist women, Misogamist marriage.",
+    "Lexicographer = dictionaries, Cartographer = maps, Psephologist = elections, Curator = museum, Philatelist = stamps, Numismatist = coins.",
+    "Doctors: ophthalmo eye, derma skin, cardio heart, neuro brain and nerves, nephro kidney, paed children, ortho bones, onco cancer.",
+    "Patricide father, Matricide mother, Fratricide brother, Sororicide sister, Regicide king, Genocide race, Infanticide infant, Homicide any person.",
+    "Twins: Aviary birds / Apiary bees; Entomology insects / Etymology words; Emigrant out / Immigrant in; Biennial 2 years / Biannual twice a year."
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "What the exam asks"
+    },
+    {
+      "t": "p",
+      "text": "One-word substitution came in five of the six official Clerkship papers: 11 questions in all (2019 Forenoon 2, 2019 Afternoon 3, 2023 Session I 1, Session II 1, Session III 0, Session IV 4). Every one was a plain one-mark question with four single-word options, at Madhyamik level. The three wrong options are almost always words of the same family (other -ologists, other -vorous words, other -nyms) or a broader word that half fits."
+    },
+    {
+      "t": "list",
+      "ordered": false,
+      "items": [
+        "**Definition → word:** 'Give one word substitution for a person who compiles dictionaries' (Lexicographer); 'Find from below the word that means a boy who frightens weaker boys' (Bully); 'An animal that feeds on plants is called' (Herbivorous); 'A word that is spelt or pronounced like another word but have completely different meaning is known as a/an' (Homonym).",
+        "**Word → meaning:** 'Who is an atheist?'; 'An ophthalmologist deals with'; 'Cartography is the study of'.",
+        "**Blank in a sentence:** 'A ___ is a person who gets things secretly and illegally into or out of a country' (smuggler); 'We buy meat from a ___' (Butcher); 'An action which is most difficult and almost impossible to explain is ___' (inexplicable)."
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Core rules"
+    },
+    {
+      "t": "rule",
+      "title": "Fit every clue in the definition",
+      "text": "The answer must cover all the key words, not just one.\n'secretly **and** illegally, into or out of a country' → smuggler (not criminal, not exporter).\n'hot-dry regions, spines, **no leaves**' → cactus (not creeper, not eucalyptus)."
+    },
+    {
+      "t": "rule",
+      "title": "Match the word class",
+      "text": "'a person who / one who …' → a person noun: -ist, -er, -or, -ian, -ant (atheist, smuggler, librarian).\n'which cannot be …ed' → adjective: in- / il- / im- / ir- + -ible / -able (inexplicable, illegible, impenetrable, irreparable).\n'the study of …' → noun in -logy / -graphy / -ics; 'an animal that feeds on …' → adjective in -vorous."
+    },
+    {
+      "t": "rule",
+      "title": "Root + ending = meaning",
+      "text": "Most answers are built from two parts: a root that says WHAT and an ending that says WHAT KIND.\ntheo (God) + -ist (person) = theist; a- (not) + theist = atheist.\ncarto (map) + -graphy (drawing) = cartography; frater (brother) + -cide (killing) = fratricide."
+    },
+    {
+      "t": "h",
+      "text": "Shortcuts"
+    },
+    {
+      "t": "trick",
+      "title": "Cut the word, then read the options",
+      "text": "For 'Who is …? / … deals with / … is the study of' questions, split the word first and say its meaning before looking at the options:\noph-thalmo-logist = eye + specialist → diseases of the eye.\ncarto-graphy = map + drawing → maps.\nThen tick the option that matches the root, never the one that only shares letters (Carts, Cartoons, aesthetic)."
+    },
+    {
+      "t": "trick",
+      "title": "Borrow the root from a word you already know",
+      "text": "gyn = woman (gynaecologist) → misogynist = hater of women.\ngam = marriage (monogamy) → misogamist = hater of marriage.\nanthrop = man (anthropology) → misanthrope, philanthropist.\nbiblio = book (bibliography) → bibliophile; aqua / hydro = water → aquarium, hydrophobia.\npyro = fire (pyre) → pyromania; geno = race (gene) → genocide."
+    },
+    {
+      "t": "trick",
+      "title": "Strike out the wrong word class first",
+      "text": "In a blank, the words round it decide the class:\n'A ___ is a person …' → a person noun (smuggler).\n'… to explain is ___.' → an adjective (inexplicable).\nOptions of the wrong class go at once; often only two remain."
+    },
+    {
+      "t": "trick",
+      "title": "Prefer the exact word over the broad one",
+      "text": "If two options both seem to fit, the exam wants the narrow, exact one:\nplants only → Herbivorous, not Omnivorous (plants + flesh).\nsecretly and illegally across a border → smuggler, not criminal.\nimpossible to explain → inexplicable, not indescribable or unavoidable."
+    },
+    {
+      "t": "table",
+      "head": [
+        "Root / ending",
+        "Meaning",
+        "Examples"
+      ],
+      "rows": [
+        [
+          "a- / an-",
+          "not, without",
+          "atheist, anarchy, anonymous"
+        ],
+        [
+          "omni-",
+          "all",
+          "omniscient, omnipotent, omnivorous"
+        ],
+        [
+          "mono- / poly-",
+          "one / many",
+          "monotheist, monarchy / polytheist, polyglot"
+        ],
+        [
+          "auto-",
+          "self",
+          "autocracy, autobiography"
+        ],
+        [
+          "theo",
+          "God",
+          "theist, atheist, theocracy"
+        ],
+        [
+          "phil- / -phile",
+          "love, lover",
+          "philanthropist, philatelist, bibliophile"
+        ],
+        [
+          "mis-",
+          "hatred",
+          "misanthrope, misogynist, misogamist"
+        ],
+        [
+          "anthrop",
+          "man, mankind",
+          "anthropology, misanthrope"
+        ],
+        [
+          "gyn / gynae",
+          "woman",
+          "gynaecologist, misogynist, gynocracy"
+        ],
+        [
+          "gam",
+          "marriage",
+          "misogamist, monogamy"
+        ],
+        [
+          "biblio",
+          "book",
+          "bibliophile, bibliomania"
+        ],
+        [
+          "-cide",
+          "killing",
+          "homicide, genocide, insecticide"
+        ],
+        [
+          "-phobia",
+          "fear",
+          "hydrophobia, claustrophobia"
+        ],
+        [
+          "-mania",
+          "craze, uncontrollable urge",
+          "kleptomania, pyromania"
+        ],
+        [
+          "-cracy / -archy",
+          "rule, government",
+          "democracy, monarchy, anarchy"
+        ],
+        [
+          "-logy / -logist",
+          "study / expert",
+          "geology, ornithologist"
+        ],
+        [
+          "-graphy / -grapher",
+          "writing, drawing, recording",
+          "cartography, lexicographer, calligraphy"
+        ],
+        [
+          "-vorous",
+          "eating",
+          "herbivorous, carnivorous"
+        ],
+        [
+          "in- / il- / im- / ir- + -ible / -able",
+          "cannot be …ed",
+          "inexplicable, illegible, impenetrable, irreparable"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Memory hooks"
+    },
+    {
+      "t": "mnemonic",
+      "cue": "Atheist says NO; Agnostic says DON'T KNOW",
+      "text": "a- = not. A-theist = no God. A-gnostic = no knowledge (Greek gnosis = knowing): 'nobody can know whether God exists'. Theist = yes, God exists."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "oPHTHalmologist: two h's for two eyes",
+      "text": "PH + TH, two h's like two eyes → the eye doctor. The spelling trap is 'opthalmologist' (one h missing)."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "PATernal, MATernal, FRATernity, SORORity, REGal + -cide",
+      "text": "pater = father, mater = mother, frater = brother, soror = sister, rex / regis = king. Add -cide = killing: patricide, matricide, fratricide, sororicide, regicide."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "AVIation → AVIary",
+      "text": "Avi = bird (aviation = flying like a bird), so aviary = birds. The other one, aPiary, is for bees (Latin apis = bee); P for Pollen."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "ENTomology = ANTs",
+      "text": "Entomology sounds like 'ant' → insects. Etymology = the story of words (Greek etymon = true meaning of a word)."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "NUMismatist counts NUMbers on coins",
+      "text": "Coins carry numbers (₹1, ₹2, ₹5) → numismatist. The other collector, the philatelist, collects stamps."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "LEXICON, CHART, PEBBLE, CARE",
+      "text": "Lexicon = dictionary → lexicographer. Carte / chart = map → cartographer. Greek psephos = pebble (Greeks voted with pebbles) → psephologist studies elections. Curator comes from Latin cura = care: he cares for a museum."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "EMigrant Exits; IMmigrant comes IN",
+      "text": "E = exit: an emigrant leaves his country. IM = in: an immigrant comes into a new country to live."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "biANNual = twice in one ANNum; biENNial ↔ millENNium",
+      "text": "Biannual = twice a year. Biennial = once every two years ('enn' = years, as in millennium, centennial)."
+    },
+    {
+      "t": "h",
+      "text": "Asked in the official papers"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Definition or word asked",
+        "Answer",
+        "Wrong options given",
+        "Clerkship paper"
+      ],
+      "rows": [
+        [
+          "Plant of hot-dry regions, spines but no leaves",
+          "Cactus",
+          "Creeper, Eucalyptus, Sugarcane",
+          "2019 Forenoon Q78"
+        ],
+        [
+          "Person who gets things secretly and illegally into or out of a country",
+          "smuggler",
+          "importer, criminal, exporter",
+          "2019 Forenoon Q81"
+        ],
+        [
+          "A boy who frightens weaker boys",
+          "Bully",
+          "Tramp, Hypocrite, Trespasser",
+          "2019 Afternoon Q84"
+        ],
+        [
+          "Action almost impossible to explain",
+          "inexplicable",
+          "unavoidable, indescribable, incoherent",
+          "2019 Afternoon Q93"
+        ],
+        [
+          "We buy meat from a ___",
+          "Butcher",
+          "Green grocer, Broker, Baker",
+          "2019 Afternoon Q98"
+        ],
+        [
+          "An ophthalmologist deals with",
+          "diseases of the eye",
+          "brain, respiratory system, skin",
+          "2023 Session I Q19"
+        ],
+        [
+          "Person who compiles dictionaries",
+          "Lexicographer",
+          "Psephologist, Curator, Cartographer",
+          "2023 Session II Q26"
+        ],
+        [
+          "Word spelt or pronounced like another but with a different meaning",
+          "Homonym",
+          "Synonym, Antonym, Paronym",
+          "2023 Session IV Q1"
+        ],
+        [
+          "Animal that feeds on plants",
+          "Herbivorous",
+          "Carnivorous, Insectivorous, Omnivorous",
+          "2023 Session IV Q2"
+        ],
+        [
+          "Who is an atheist?",
+          "One who does not believe in the existence of God",
+          "believer, 'confused' (agnostic), follower of aesthetic principles",
+          "2023 Session IV Q22"
+        ],
+        [
+          "Cartography is the study of",
+          "Maps",
+          "Carts, Graphic Art, Cartoons",
+          "2023 Session IV Q30"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "High-yield words to memorise"
+    },
+    {
+      "t": "p",
+      "text": "Cover the right-hand column and say the word aloud; tick the ones you miss and revise only those next time. (adj.) marks an adjective that describes the person."
+    },
+    {
+      "t": "table",
+      "head": [
+        "Person — belief, character, habit",
+        "One word"
+      ],
+      "rows": [
+        [
+          "One who does not believe in the existence of God",
+          "Atheist"
+        ],
+        [
+          "One who believes in God",
+          "Theist"
+        ],
+        [
+          "One who holds that nobody can know whether God exists",
+          "Agnostic"
+        ],
+        [
+          "One who believes in only one God",
+          "Monotheist"
+        ],
+        [
+          "One who believes in many gods",
+          "Polytheist"
+        ],
+        [
+          "One who hates mankind",
+          "Misanthrope"
+        ],
+        [
+          "One who loves mankind and helps others, often with money",
+          "Philanthropist"
+        ],
+        [
+          "One who hates women",
+          "Misogynist"
+        ],
+        [
+          "One who hates marriage",
+          "Misogamist"
+        ],
+        [
+          "One who thinks only of his own interest",
+          "Egoist"
+        ],
+        [
+          "One who talks too much about himself",
+          "Egotist"
+        ],
+        [
+          "One who lives for the good of others",
+          "Altruist"
+        ],
+        [
+          "One who always expects the best",
+          "Optimist"
+        ],
+        [
+          "One who always expects the worst",
+          "Pessimist"
+        ],
+        [
+          "One who pretends to be what he is not",
+          "Hypocrite"
+        ],
+        [
+          "One who frightens or hurts weaker people",
+          "Bully"
+        ],
+        [
+          "One who flatters to win favour",
+          "Sycophant"
+        ],
+        [
+          "One who spends money wastefully",
+          "Spendthrift"
+        ],
+        [
+          "One who hoards money and hates to spend",
+          "Miser"
+        ],
+        [
+          "One who eats too much",
+          "Glutton"
+        ],
+        [
+          "One who never takes alcoholic drinks",
+          "Teetotaller"
+        ],
+        [
+          "One who does not eat meat or fish",
+          "Vegetarian"
+        ],
+        [
+          "One who eats human flesh",
+          "Cannibal"
+        ],
+        [
+          "One who walks in his sleep",
+          "Somnambulist"
+        ],
+        [
+          "One who talks in his sleep",
+          "Somniloquist"
+        ],
+        [
+          "One who can use both hands equally well",
+          "Ambidextrous (adj.)"
+        ],
+        [
+          "One who knows many languages",
+          "Polyglot"
+        ],
+        [
+          "One who knows everything",
+          "Omniscient (adj.)"
+        ],
+        [
+          "One who is all-powerful",
+          "Omnipotent (adj.)"
+        ],
+        [
+          "One who is present everywhere",
+          "Omnipresent (adj.)"
+        ],
+        [
+          "One who cannot be corrected or reformed",
+          "Incorrigible (adj.)"
+        ],
+        [
+          "One who believes anything easily",
+          "Credulous (adj.)"
+        ],
+        [
+          "One who doubts what others believe",
+          "Sceptic"
+        ],
+        [
+          "One who gives up worldly pleasures",
+          "Ascetic"
+        ],
+        [
+          "One who lives alone, away from society",
+          "Hermit / Recluse"
+        ],
+        [
+          "One who loves books",
+          "Bibliophile"
+        ],
+        [
+          "One who loves his country",
+          "Patriot"
+        ],
+        [
+          "One who betrays his country",
+          "Traitor"
+        ],
+        [
+          "One who gives up his religion",
+          "Apostate"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Person — life and work",
+        "One word"
+      ],
+      "rows": [
+        [
+          "One who compiles dictionaries",
+          "Lexicographer"
+        ],
+        [
+          "One who draws maps",
+          "Cartographer"
+        ],
+        [
+          "One who studies elections and voting",
+          "Psephologist"
+        ],
+        [
+          "One in charge of a museum or collection",
+          "Curator"
+        ],
+        [
+          "One in charge of a library",
+          "Librarian"
+        ],
+        [
+          "One who collects stamps",
+          "Philatelist"
+        ],
+        [
+          "One who collects coins",
+          "Numismatist"
+        ],
+        [
+          "One who sells meat",
+          "Butcher"
+        ],
+        [
+          "One who sells fruit and vegetables",
+          "Greengrocer"
+        ],
+        [
+          "One who makes bread and cakes",
+          "Baker"
+        ],
+        [
+          "One who sells flowers",
+          "Florist"
+        ],
+        [
+          "One who mends shoes",
+          "Cobbler"
+        ],
+        [
+          "One who designs buildings",
+          "Architect"
+        ],
+        [
+          "One who writes plays",
+          "Dramatist / Playwright"
+        ],
+        [
+          "One who checks accounts officially",
+          "Auditor"
+        ],
+        [
+          "One who buys and sells for others for a commission",
+          "Broker"
+        ],
+        [
+          "One who takes goods secretly and illegally into or out of a country",
+          "Smuggler"
+        ],
+        [
+          "One who enters another's land without permission",
+          "Trespasser"
+        ],
+        [
+          "One who copies another's writing and passes it off as his own",
+          "Plagiarist"
+        ],
+        [
+          "One chosen by both sides to settle a dispute",
+          "Arbitrator"
+        ],
+        [
+          "One who represents his country in a foreign country",
+          "Ambassador"
+        ],
+        [
+          "One who does a thing for pleasure, not for pay",
+          "Amateur"
+        ],
+        [
+          "One who is new to a job, a beginner",
+          "Novice"
+        ],
+        [
+          "One who cannot read or write",
+          "Illiterate"
+        ],
+        [
+          "One who has lost both parents",
+          "Orphan"
+        ],
+        [
+          "A woman whose husband is dead / a man whose wife is dead",
+          "Widow / Widower"
+        ],
+        [
+          "One who leaves his own country to settle in another",
+          "Emigrant"
+        ],
+        [
+          "One who comes into a country to settle there",
+          "Immigrant"
+        ],
+        [
+          "One who flees his country to escape danger",
+          "Refugee"
+        ],
+        [
+          "One who travels to a holy place",
+          "Pilgrim"
+        ],
+        [
+          "One who travels on foot",
+          "Pedestrian"
+        ],
+        [
+          "One who moves from place to place with no settled home",
+          "Nomad"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Specialist for …",
+        "One word"
+      ],
+      "rows": [
+        [
+          "Diseases of the eye",
+          "Ophthalmologist"
+        ],
+        [
+          "Spectacles (makes or sells them)",
+          "Optician"
+        ],
+        [
+          "Skin diseases",
+          "Dermatologist"
+        ],
+        [
+          "Heart diseases",
+          "Cardiologist"
+        ],
+        [
+          "Brain and nerves",
+          "Neurologist"
+        ],
+        [
+          "Kidneys",
+          "Nephrologist"
+        ],
+        [
+          "Lungs (respiratory system)",
+          "Pulmonologist"
+        ],
+        [
+          "Children",
+          "Paediatrician"
+        ],
+        [
+          "Women (pregnancy and childbirth)",
+          "Gynaecologist"
+        ],
+        [
+          "Bones and joints",
+          "Orthopaedist"
+        ],
+        [
+          "Teeth",
+          "Dentist"
+        ],
+        [
+          "Crooked teeth (straightening)",
+          "Orthodontist"
+        ],
+        [
+          "Cancer",
+          "Oncologist"
+        ],
+        [
+          "Mental illness",
+          "Psychiatrist"
+        ],
+        [
+          "Feet",
+          "Chiropodist / Podiatrist"
+        ],
+        [
+          "Old people",
+          "Geriatrician"
+        ],
+        [
+          "Blood",
+          "Haematologist"
+        ],
+        [
+          "Treatment by operation",
+          "Surgeon"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Place where …",
+        "One word"
+      ],
+      "rows": [
+        [
+          "Birds are kept",
+          "Aviary"
+        ],
+        [
+          "Bees are kept (many hives)",
+          "Apiary"
+        ],
+        [
+          "Fish are kept in a glass tank",
+          "Aquarium"
+        ],
+        [
+          "Wild animals are kept for people to see",
+          "Zoo"
+        ],
+        [
+          "Horses are kept",
+          "Stable"
+        ],
+        [
+          "Dogs are kept",
+          "Kennel"
+        ],
+        [
+          "Pigs are kept",
+          "Sty (pigsty)"
+        ],
+        [
+          "Cattle are kept",
+          "Byre (cowshed)"
+        ],
+        [
+          "Grain is stored",
+          "Granary"
+        ],
+        [
+          "Arms and ammunition are stored",
+          "Arsenal / Armoury"
+        ],
+        [
+          "Coins are made",
+          "Mint"
+        ],
+        [
+          "Dead bodies are kept for identification or post-mortem",
+          "Mortuary"
+        ],
+        [
+          "The dead are buried",
+          "Cemetery / Graveyard"
+        ],
+        [
+          "Dead bodies are burnt",
+          "Crematorium"
+        ],
+        [
+          "Orphans are looked after",
+          "Orphanage"
+        ],
+        [
+          "Monks live",
+          "Monastery"
+        ],
+        [
+          "Nuns live",
+          "Convent / Nunnery"
+        ],
+        [
+          "Clothes are kept",
+          "Wardrobe"
+        ],
+        [
+          "Old and rare objects are shown",
+          "Museum"
+        ],
+        [
+          "Paintings are shown",
+          "(Art) Gallery"
+        ],
+        [
+          "Fruit trees are grown",
+          "Orchard"
+        ],
+        [
+          "Grapevines are grown",
+          "Vineyard"
+        ],
+        [
+          "Young plants are raised for sale",
+          "Nursery"
+        ],
+        [
+          "Aircraft are kept",
+          "Hangar"
+        ],
+        [
+          "Ships are built or repaired",
+          "Dockyard"
+        ],
+        [
+          "Stars and planets are watched",
+          "Observatory"
+        ],
+        [
+          "Scientific experiments are done",
+          "Laboratory"
+        ],
+        [
+          "Beer is made",
+          "Brewery"
+        ],
+        [
+          "Animal skins are made into leather",
+          "Tannery"
+        ],
+        [
+          "Old public records are kept",
+          "Archives"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Killing of …",
+        "One word"
+      ],
+      "rows": [
+        [
+          "Oneself",
+          "Suicide"
+        ],
+        [
+          "A human being",
+          "Homicide"
+        ],
+        [
+          "Father",
+          "Patricide"
+        ],
+        [
+          "Mother",
+          "Matricide"
+        ],
+        [
+          "Brother",
+          "Fratricide"
+        ],
+        [
+          "Sister",
+          "Sororicide"
+        ],
+        [
+          "Wife",
+          "Uxoricide"
+        ],
+        [
+          "Husband",
+          "Mariticide"
+        ],
+        [
+          "One's son or daughter",
+          "Filicide"
+        ],
+        [
+          "A parent or close relative",
+          "Parricide"
+        ],
+        [
+          "A new-born child",
+          "Infanticide"
+        ],
+        [
+          "An unborn child",
+          "Foeticide"
+        ],
+        [
+          "A king",
+          "Regicide"
+        ],
+        [
+          "A whole race or community",
+          "Genocide"
+        ],
+        [
+          "Insects (a substance that kills them)",
+          "Insecticide"
+        ],
+        [
+          "Germs",
+          "Germicide"
+        ],
+        [
+          "Weeds and unwanted plants",
+          "Herbicide"
+        ],
+        [
+          "Pests",
+          "Pesticide"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Fear of … / Craze for …",
+        "One word"
+      ],
+      "rows": [
+        [
+          "Fear of water",
+          "Hydrophobia"
+        ],
+        [
+          "Fear of heights",
+          "Acrophobia"
+        ],
+        [
+          "Fear of closed or narrow spaces",
+          "Claustrophobia"
+        ],
+        [
+          "Fear of open or crowded public places",
+          "Agoraphobia"
+        ],
+        [
+          "Fear of darkness or night",
+          "Nyctophobia"
+        ],
+        [
+          "Fear of fire",
+          "Pyrophobia"
+        ],
+        [
+          "Fear of death",
+          "Thanatophobia"
+        ],
+        [
+          "Fear of spiders",
+          "Arachnophobia"
+        ],
+        [
+          "Fear of snakes",
+          "Ophidiophobia"
+        ],
+        [
+          "Fear of dogs",
+          "Cynophobia"
+        ],
+        [
+          "Fear or hatred of foreigners",
+          "Xenophobia"
+        ],
+        [
+          "Craze for stealing (without need)",
+          "Kleptomania"
+        ],
+        [
+          "Craze for setting things on fire",
+          "Pyromania"
+        ],
+        [
+          "Craze for power; belief in one's own greatness",
+          "Megalomania"
+        ],
+        [
+          "Uncontrollable craving for alcohol",
+          "Dipsomania"
+        ],
+        [
+          "Craze for collecting books",
+          "Bibliomania"
+        ],
+        [
+          "Obsession with one single idea or thing",
+          "Monomania"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Government by …",
+        "One word"
+      ],
+      "rows": [
+        [
+          "The people",
+          "Democracy"
+        ],
+        [
+          "A king or queen",
+          "Monarchy"
+        ],
+        [
+          "One person with absolute power",
+          "Autocracy"
+        ],
+        [
+          "A few persons",
+          "Oligarchy"
+        ],
+        [
+          "The rich",
+          "Plutocracy"
+        ],
+        [
+          "Nobles (the high-born class)",
+          "Aristocracy"
+        ],
+        [
+          "Government officials",
+          "Bureaucracy"
+        ],
+        [
+          "Priests, in the name of God",
+          "Theocracy"
+        ],
+        [
+          "Old people",
+          "Gerontocracy"
+        ],
+        [
+          "Women",
+          "Gynocracy"
+        ],
+        [
+          "The mob",
+          "Mobocracy / Ochlocracy"
+        ],
+        [
+          "Two rulers",
+          "Diarchy / Dyarchy"
+        ],
+        [
+          "People of merit and ability",
+          "Meritocracy"
+        ],
+        [
+          "Technical experts",
+          "Technocracy"
+        ],
+        [
+          "Corrupt rulers who steal from the state",
+          "Kleptocracy"
+        ],
+        [
+          "No government at all; lawlessness",
+          "Anarchy"
+        ],
+        [
+          "A State with an elected head, not a king",
+          "Republic"
+        ],
+        [
+          "One who rules for a king who is a child or absent",
+          "Regent"
+        ],
+        [
+          "A decision agreed to by everyone",
+          "Unanimous (adj.)"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Science — study of …",
+        "One word"
+      ],
+      "rows": [
+        [
+          "Maps and map-making",
+          "Cartography"
+        ],
+        [
+          "Elections and voting",
+          "Psephology"
+        ],
+        [
+          "Birds",
+          "Ornithology"
+        ],
+        [
+          "Insects",
+          "Entomology"
+        ],
+        [
+          "Origin and history of words",
+          "Etymology"
+        ],
+        [
+          "Fossils (ancient life)",
+          "Palaeontology"
+        ],
+        [
+          "Ancient remains of man's past",
+          "Archaeology"
+        ],
+        [
+          "Earthquakes",
+          "Seismology"
+        ],
+        [
+          "Weather and climate",
+          "Meteorology"
+        ],
+        [
+          "Mankind (human races and cultures)",
+          "Anthropology"
+        ],
+        [
+          "Stars, planets and other heavenly bodies",
+          "Astronomy"
+        ],
+        [
+          "The supposed influence of stars on human life",
+          "Astrology"
+        ],
+        [
+          "Rocks and the structure of the earth",
+          "Geology"
+        ],
+        [
+          "Plants",
+          "Botany"
+        ],
+        [
+          "Animals",
+          "Zoology"
+        ],
+        [
+          "Fish",
+          "Ichthyology"
+        ],
+        [
+          "Reptiles and amphibians (snakes, frogs)",
+          "Herpetology"
+        ],
+        [
+          "Cells",
+          "Cytology"
+        ],
+        [
+          "Diseases",
+          "Pathology"
+        ],
+        [
+          "Old age",
+          "Gerontology"
+        ],
+        [
+          "The mind and behaviour",
+          "Psychology"
+        ],
+        [
+          "Society",
+          "Sociology"
+        ],
+        [
+          "Population",
+          "Demography"
+        ],
+        [
+          "Crime and criminals",
+          "Criminology"
+        ],
+        [
+          "Coins",
+          "Numismatics"
+        ],
+        [
+          "Stamps (collecting)",
+          "Philately"
+        ],
+        [
+          "Handwriting (to judge character)",
+          "Graphology"
+        ],
+        [
+          "The art of beautiful handwriting",
+          "Calligraphy"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Animals and plants",
+        "One word"
+      ],
+      "rows": [
+        [
+          "Feeds on flesh",
+          "Carnivorous"
+        ],
+        [
+          "Feeds on plants",
+          "Herbivorous"
+        ],
+        [
+          "Feeds on both plants and flesh",
+          "Omnivorous"
+        ],
+        [
+          "Feeds on insects",
+          "Insectivorous"
+        ],
+        [
+          "Feeds on fruit",
+          "Frugivorous"
+        ],
+        [
+          "Feeds on grain and seeds",
+          "Granivorous"
+        ],
+        [
+          "Feeds on fish",
+          "Piscivorous"
+        ],
+        [
+          "Lives both on land and in water",
+          "Amphibian"
+        ],
+        [
+          "Active at night",
+          "Nocturnal"
+        ],
+        [
+          "Lives on another plant or animal and feeds on it",
+          "Parasite"
+        ],
+        [
+          "Plant of hot-dry regions with spines but no leaves",
+          "Cactus"
+        ],
+        [
+          "Plant that grows along the ground or up a support",
+          "Creeper"
+        ],
+        [
+          "Trees that shed all their leaves once a year",
+          "Deciduous"
+        ],
+        [
+          "Trees that stay green all the year",
+          "Evergreen"
+        ],
+        [
+          "Plant that lives for many years",
+          "Perennial"
+        ],
+        [
+          "Animal with a backbone / without a backbone",
+          "Vertebrate / Invertebrate"
+        ],
+        [
+          "No longer in existence (a species)",
+          "Extinct"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Words and 'cannot be' adjectives",
+        "One word"
+      ],
+      "rows": [
+        [
+          "Word spelt or pronounced like another but different in meaning",
+          "Homonym"
+        ],
+        [
+          "Word with the same meaning",
+          "Synonym"
+        ],
+        [
+          "Word with the opposite meaning",
+          "Antonym"
+        ],
+        [
+          "Word that sounds like another but differs in spelling and meaning (right / write)",
+          "Homophone"
+        ],
+        [
+          "Word made from first letters (NATO, UNESCO)",
+          "Acronym"
+        ],
+        [
+          "Word that reads the same backwards (madam, level)",
+          "Palindrome"
+        ],
+        [
+          "Word made by rearranging letters (listen → silent)",
+          "Anagram"
+        ],
+        [
+          "False name used by a writer",
+          "Pseudonym (pen name)"
+        ],
+        [
+          "Life story written by the person himself",
+          "Autobiography"
+        ],
+        [
+          "Life story written by someone else",
+          "Biography"
+        ],
+        [
+          "Speech to oneself in a play",
+          "Soliloquy"
+        ],
+        [
+          "Speech made without preparation",
+          "Extempore / Impromptu"
+        ],
+        [
+          "Cannot be explained",
+          "Inexplicable"
+        ],
+        [
+          "Cannot be described",
+          "Indescribable"
+        ],
+        [
+          "Cannot be read (handwriting)",
+          "Illegible"
+        ],
+        [
+          "Cannot be heard",
+          "Inaudible"
+        ],
+        [
+          "Cannot be seen",
+          "Invisible"
+        ],
+        [
+          "Cannot be defeated",
+          "Invincible"
+        ],
+        [
+          "Cannot be avoided",
+          "Inevitable"
+        ],
+        [
+          "Cannot be cured",
+          "Incurable"
+        ],
+        [
+          "Cannot be rubbed out (ink, mark)",
+          "Indelible"
+        ],
+        [
+          "Cannot be satisfied",
+          "Insatiable"
+        ],
+        [
+          "Cannot be imitated",
+          "Inimitable"
+        ],
+        [
+          "Cannot be done without",
+          "Indispensable"
+        ],
+        [
+          "Cannot be pierced or entered",
+          "Impenetrable"
+        ],
+        [
+          "Cannot be repaired",
+          "Irreparable"
+        ],
+        [
+          "Fit to be eaten / not fit to be eaten",
+          "Edible / Inedible"
+        ],
+        [
+          "Fit to drink",
+          "Potable"
+        ],
+        [
+          "Easily broken",
+          "Fragile"
+        ],
+        [
+          "Lasting a very short time",
+          "Ephemeral / Transient"
+        ],
+        [
+          "Happening every year",
+          "Annual"
+        ],
+        [
+          "Happening twice a year",
+          "Biannual"
+        ],
+        [
+          "Happening once in two years",
+          "Biennial"
+        ],
+        [
+          "Hundredth anniversary",
+          "Centenary"
+        ],
+        [
+          "Period of ten years / a thousand years",
+          "Decade / Millennium"
+        ],
+        [
+          "Period of two weeks",
+          "Fortnight"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Worked examples"
+    },
+    {
+      "t": "example",
+      "q": "Give one word substitution for a person who compiles dictionaries.\n(A) Psephologist  (B) Lexicographer  (C) Curator  (D) Cartographer",
+      "steps": [
+        "Key words: a person + compiles + dictionaries",
+        "Lexicon = dictionary, -grapher = one who writes or records",
+        "Psephologist studies elections; curator looks after a museum; cartographer draws maps",
+        "Only lexicographer fits 'dictionaries'"
+      ],
+      "answer": "(B) Lexicographer",
+      "source": "Clerkship 2023 · Session II, Q26"
+    },
+    {
+      "t": "example",
+      "q": "Who is an atheist?\n(A) One who belives in the existence of God.  (B) One who is confused about the existence of God.  (C) One who does not believe in the existence of God.  (D) One who is a follower of aesthetic principles.",
+      "steps": [
+        "Split the word: a- (not) + theo (God) + -ist (person)",
+        "So an atheist does not believe that God exists",
+        "(A) describes a theist; (B) is the agnostic trap",
+        "(D) only uses the look-alike word 'aesthetic'"
+      ],
+      "answer": "(C) One who does not believe in the existence of God.",
+      "source": "Clerkship 2023 · Session IV, Q22"
+    },
+    {
+      "t": "example",
+      "q": "An ophthalmologist deals with\n(A) matters of the brain.  (B) diseases related to the respiratory system.  (C) diseases of the eye.  (D) a particular skin disease.",
+      "steps": [
+        "Split the word: ophthalmo (eye) + -logist (specialist)",
+        "Brain → neurologist; respiratory system → pulmonologist; skin → dermatologist",
+        "So an ophthalmologist is the eye specialist"
+      ],
+      "answer": "(C) diseases of the eye.",
+      "source": "Clerkship 2023 · Session I, Q19"
+    },
+    {
+      "t": "example",
+      "q": "Choose from the list below the most appropriate word to fill in the blank:\nA ___ is a person who gets things secretly and illegally into or out of a country.\n(A) importer  (B) criminal  (C) smuggler  (D) exporter",
+      "steps": [
+        "Clues: secretly + illegally + into or out of a country",
+        "Importer and exporter move goods across a border legally: they fail 'secretly and illegally'",
+        "Criminal is too broad: any law-breaker",
+        "Smuggler fits every clue"
+      ],
+      "answer": "(C) smuggler",
+      "source": "Clerkship 2019 · Forenoon, Q81"
+    },
+    {
+      "t": "example",
+      "q": "Choose from the list below the most appropriate word to fill in the blank:\nAn action which is most difficult and almost impossible to explain is ______.\n(A) unavoidable  (B) inexplicable  (C) indescribable  (D) incoherent",
+      "steps": [
+        "The blank follows 'is', so it needs an adjective of the 'cannot be …ed' type",
+        "Key verb: explain → in- (not) + explic (explain) + -able = inexplicable",
+        "unavoidable = cannot be avoided; indescribable = cannot be described; incoherent = not clear or connected"
+      ],
+      "answer": "(B) inexplicable",
+      "source": "Clerkship 2019 · Afternoon, Q93"
+    },
+    {
+      "t": "example",
+      "q": "Government by the rich is called\n(A) Oligarchy  (B) Plutocracy  (C) Autocracy  (D) Aristocracy",
+      "steps": [
+        "-cracy = rule, government; the root says by whom",
+        "pluto = wealth, so plutocracy = government by the rich",
+        "Oligarchy = by a few; autocracy = by one person with absolute power; aristocracy = by nobles"
+      ],
+      "answer": "(B) Plutocracy",
+      "source": "Practice"
+    },
+    {
+      "t": "h",
+      "text": "Traps"
+    },
+    {
+      "t": "trap",
+      "text": "**Atheist vs Agnostic.** 'One who is confused about the existence of God' was the trap option in Clerkship 2023 · Session IV, Q22: that describes an agnostic. Atheist = does not believe in God; agnostic = holds that nobody can know; theist = believes."
+    },
+    {
+      "t": "trap",
+      "text": "**Look-alike spelling.** 'Cartography is the study of' offered Carts and Cartoons (Clerkship 2023 · Session IV, Q30); 'atheist' offered 'aesthetic principles'. The answer comes from the root (carto = map), never from shared letters."
+    },
+    {
+      "t": "trap",
+      "text": "**The broader word.** Omnivorous for an animal that feeds on plants (answer Herbivorous), criminal for smuggler, unavoidable or indescribable for inexplicable. A word that half fits is still wrong."
+    },
+    {
+      "t": "trap",
+      "text": "**Same-family options.** The four options are often four experts or fields of one kind: Psephologist, Lexicographer, Curator, Cartographer (2023 Session II, Q26); brain, respiratory system, eye, skin for 'ophthalmologist' (2023 Session I, Q19); Carnivorous, Herbivorous, Insectivorous, Omnivorous (2023 Session IV, Q2). Fix the root of the question first, then pick."
+    },
+    {
+      "t": "trap",
+      "text": "**Homonym vs Homophone vs Paronym.** Homonym = spelt or pronounced like another word, different meaning (bank of a river / bank for money); homophone = sounds the same, spelt differently (right / write); paronym = from the same root (wise / wisdom). Paronym was the trap in Clerkship 2023 · Session IV, Q1."
+    },
+    {
+      "t": "trap",
+      "text": "**Twin words that swap.** Aviary (birds) / Apiary (bees); Entomology (insects) / Etymology (words); Astronomy (science of stars) / Astrology (stars and fate); Emigrant (goes out) / Immigrant (comes in); Biennial (every 2 years) / Biannual (twice a year); Egoist (thinks of self) / Egotist (talks of self); Optician (spectacles) / Ophthalmologist (eye doctor); Philatelist (stamps) / Numismatist (coins)."
+    },
+    {
+      "t": "trap",
+      "text": "**Spelling of the answer.** Options may differ by one letter: Ophthalmologist (not Opthalmologist), Psephologist (silent p), Trespasser, Millennium (double l, double n), Teetotaller, Paediatrician."
+    }
+  ]
+}

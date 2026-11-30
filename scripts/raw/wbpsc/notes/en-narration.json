@@ -1,0 +1,406 @@
+{
+  "key": "en-narration",
+  "group": "english",
+  "title": "Direct & Indirect Speech",
+  "lang": "en",
+  "minutes": 15,
+  "summary": "Rare but easy: 2 questions in the six papers (2019 Forenoon Q76, 2023 Session IV Q11), both asking for the correct indirect form of a 'He said (to me), “I have …”' statement from four options.",
+  "recall": [
+    "Statement: said → **said that**; said to me → **told me that**. Never 'told that' (told needs a person) and never 'said me'.",
+    "Tense one step back when the reporting verb is past: is/am → was, are → were, have/has → **had**, do/does → did, went → had gone, will → would, shall → should, can → could, may → might, must → had to; 'had + V3' stays.",
+    "No tense change when the reporting verb is present/future (He says that he is tired) or the words are a universal truth or habitual fact (the earth **moves** round the sun).",
+    "Pronouns by **SON**: 1st person follows the Subject of the reporting verb, 2nd person follows the Object, 3rd person No change — so 'I have' → '**he had**' (both official questions).",
+    "Questions: said to → **asked**; yes/no question → **if / whether**; wh-question → the wh-word itself; then statement order, no do/did, no '?': He asked me where I lived.",
+    "Commands: ordered / told / requested + person + **to** + verb; Don't → **not to**; 'please' is dropped: She requested me to wait.",
+    "Exclamations: Alas → exclaimed with sorrow that; Hurrah → exclaimed with joy that; May God … → prayed that God might …",
+    "Near → far: now → then, here → there, this → that, today → that day, tomorrow → the next day, yesterday → the previous day, ago → before."
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "What the exam asks"
+    },
+    {
+      "t": "p",
+      "text": "Direct & Indirect speech is a **rare but easy mark**: across the six official papers (2019 Forenoon and Afternoon, 2023 Sessions I-IV) it gave only **2 questions** — 2019 Forenoon Q76 and 2023 Session IV Q11 — and none in the other four papers. Both were the same kind: a **statement** in the present perfect ('I have …') with a past reporting verb ('He said' / 'He said to me'), and four options to pick the correct indirect form. The answer in both was the one option that made all the changes together: **that + he + had**. Expect 0-1 question; learn the statement rules thoroughly and the question, command and exclamation forms at Madhyamik level."
+    },
+    {
+      "t": "h",
+      "text": "Core rules"
+    },
+    {
+      "t": "rule",
+      "title": "Statement — the type both papers asked",
+      "text": "said → said that; said to + person → told + person + that.\nRemove the comma and the inverted commas; then change pronouns and tense.\nHe said to me, “I am busy.” → He told me that he was busy."
+    },
+    {
+      "t": "rule",
+      "title": "Tense: one step back (only when the reporting verb is past)",
+      "text": "Present → past: is/am → was, are → were, has/have → had, writes → wrote.\nPast → past perfect: wrote → had written; was writing → had been writing.\nPast perfect (had written) → no change.\nwill → would, shall → should, can → could, may → might, must → had to (or must)."
+    },
+    {
+      "t": "rule",
+      "title": "When the tense does NOT change",
+      "text": "1. The reporting verb is present or future: He says, “I am tired.” → He says that he is tired.\n2. The words are a universal truth or habitual fact: The teacher said, “The sun rises in the east.” → The teacher said that the sun rises in the east."
+    },
+    {
+      "t": "rule",
+      "title": "Pronouns: the SON rule",
+      "text": "1st person (I, me, my, we, us, our) → changes to the person of the **S**ubject of the reporting verb.\n2nd person (you, your) → changes to the person of the **O**bject of the reporting verb.\n3rd person (he, she, it, they) → **N**o change."
+    },
+    {
+      "t": "rule",
+      "title": "Questions",
+      "text": "said / said to → asked.\nYes/no question (begins with is, are, do, did, can, will, have …) → asked + if / whether.\nWh-question (what, where, why, how, who, when) → asked + the wh-word itself (no 'that').\nWrite it as a statement: subject before verb, do/does/did removed, full stop instead of '?'."
+    },
+    {
+      "t": "rule",
+      "title": "Commands and requests",
+      "text": "said to → ordered / told (command), requested (please, kindly), advised (advice).\nJoiner: to + base verb; Don't / Do not → not to.\n'Please' is dropped: She said to me, “Please wait.” → She requested me to wait.\nLet us … → proposed / suggested that we (they) should …"
+    },
+    {
+      "t": "rule",
+      "title": "Exclamations and wishes",
+      "text": "Alas / Ah → exclaimed with sorrow that; Hurrah → exclaimed with joy that.\nWhat a … ! / How … ! → exclaimed that it was very …: He said, “What a fine day it is!” → He exclaimed that it was a very fine day.\nMay God … (prayer) → prayed that God might …; Good morning → wished me good morning."
+    },
+    {
+      "t": "h",
+      "text": "Shortcuts"
+    },
+    {
+      "t": "trick",
+      "title": "Three-check elimination",
+      "text": "Go straight to the options and test each on three points, in this order:\n(1) right reporting verb + joiner (told me that / asked if / asked where / ordered … to),\n(2) pronoun changed by SON,\n(3) tense one step back.\nStrike an option out the moment it fails one check. In both official questions only one option survived all three."
+    },
+    {
+      "t": "trick",
+      "title": "'I have …' → look for 'that he had'",
+      "text": "For He said (to me), “I have …”, the answer must contain **that he had …** (she had, if the speaker is 'She'). Scan the options for that three-word chain: 2019 — 'told me that he had never seen'; 2023 — 'said that he had passed'."
+    },
+    {
+      "t": "trick",
+      "title": "The first word of the quote tells the type",
+      "text": "Helping verb (Is, Are, Do, Did, Can, Will, Have) → asked if / whether.\nWh-word (What, Where, Why, How) → asked + wh-word.\nBase verb (Open, Go, Don't) → ordered / told … to / not to.\nAlas / Hurrah / What a / How → exclaimed.\nMay → prayed / wished.\nAnything else → statement → that."
+    },
+    {
+      "t": "trick",
+      "title": "A '?' or 'did I' in an option = wrong",
+      "text": "An indirect question is a statement: it ends with a full stop and puts the subject before the verb. Any option with '?', 'did I', 'would I', 'do you' or 'that where' is out at once."
+    },
+    {
+      "t": "h",
+      "text": "Memory hooks"
+    },
+    {
+      "t": "mnemonic",
+      "cue": "SON = Subject, Object, No change (1-2-3)",
+      "text": "1st person follows the Subject, 2nd person follows the Object, 3rd person No change.\nHe said to me, “I love you.” → I → he (subject 'He'), you → me (object 'me'): He told me that he loved me."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "Tell THAT, Ask IF, Order TO, Exclaim THAT",
+      "text": "Statement → told … that; yes/no question → asked … if / whether (a wh-question keeps its own wh-word); command → ordered … to; exclamation → exclaimed … that."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "One step back — 'had' is the wall",
+      "text": "Every tense takes one step into the past: is → was, have → had, went → had gone. The past perfect already stands at the back wall, so 'had gone' stays 'had gone'."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "Near becomes far",
+      "text": "The words are now reported from a distance, so every 'near' word moves away: now → then, here → there, this → that, today → that day, tomorrow → the next day, yesterday → the previous day, ago → before."
+    },
+    {
+      "t": "h",
+      "text": "Tables to memorise"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Direct (reporting verb in the past)",
+        "Indirect",
+        "Example"
+      ],
+      "rows": [
+        [
+          "Present simple: write / writes",
+          "Past simple: wrote",
+          "“I write.” → he wrote"
+        ],
+        [
+          "Present continuous: am / is / are writing",
+          "Past continuous: was / were writing",
+          "“I am writing.” → he was writing"
+        ],
+        [
+          "Present perfect: have / has written",
+          "Past perfect: had written",
+          "“I have passed.” → he had passed (2023 Session IV)"
+        ],
+        [
+          "Present perfect continuous: have / has been writing",
+          "Past perfect continuous: had been writing",
+          "“I have been waiting.” → he had been waiting"
+        ],
+        [
+          "Past simple: wrote",
+          "Past perfect: had written",
+          "“I saw a tiger.” → he had seen a tiger"
+        ],
+        [
+          "Past continuous: was / were writing",
+          "Past perfect continuous: had been writing",
+          "“I was reading.” → he had been reading"
+        ],
+        [
+          "Past perfect: had written",
+          "No change: had written",
+          "“I had finished.” → he had finished"
+        ],
+        [
+          "will / shall",
+          "would / should",
+          "“I will go.” → he would go"
+        ],
+        [
+          "can / may",
+          "could / might",
+          "“I can swim.” → he could swim"
+        ],
+        [
+          "must",
+          "had to (or must)",
+          "“I must go.” → he had to go"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Direct sentence",
+        "Reporting verb",
+        "Joiner",
+        "Example"
+      ],
+      "rows": [
+        [
+          "Statement",
+          "said → said; said to → told",
+          "that",
+          "He said to me, “I am busy.” → He told me that he was busy."
+        ],
+        [
+          "Yes/no question",
+          "asked",
+          "if / whether",
+          "She said to me, “Are you ready?” → She asked me if I was ready."
+        ],
+        [
+          "Wh-question",
+          "asked",
+          "the wh-word itself",
+          "He said to me, “What do you want?” → He asked me what I wanted."
+        ],
+        [
+          "Command",
+          "ordered / told",
+          "to; Don't → not to",
+          "He said to me, “Shut the door.” → He ordered me to shut the door."
+        ],
+        [
+          "Request (please / kindly)",
+          "requested",
+          "to (please dropped)",
+          "She said to me, “Please help me.” → She requested me to help her."
+        ],
+        [
+          "Proposal (Let us)",
+          "proposed / suggested",
+          "that … should",
+          "He said to us, “Let us play.” → He proposed to us that we should play."
+        ],
+        [
+          "Exclamation",
+          "exclaimed with joy / sorrow",
+          "that",
+          "He said, “Alas! I am ruined.” → He exclaimed with sorrow that he was ruined."
+        ],
+        [
+          "Prayer / wish (May …)",
+          "prayed / wished",
+          "that … might",
+          "She said to me, “May God bless you!” → She prayed that God might bless me."
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Direct (near)",
+        "Indirect (far)"
+      ],
+      "rows": [
+        [
+          "now",
+          "then"
+        ],
+        [
+          "here",
+          "there"
+        ],
+        [
+          "this / these",
+          "that / those"
+        ],
+        [
+          "today",
+          "that day"
+        ],
+        [
+          "tonight",
+          "that night"
+        ],
+        [
+          "tomorrow",
+          "the next day / the following day"
+        ],
+        [
+          "yesterday",
+          "the previous day / the day before"
+        ],
+        [
+          "last night",
+          "the previous night / the night before"
+        ],
+        [
+          "next week",
+          "the following week"
+        ],
+        [
+          "ago",
+          "before"
+        ],
+        [
+          "thus",
+          "so"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Worked examples"
+    },
+    {
+      "t": "example",
+      "q": "Choose from the following the correct indirect form of the sentence given:\nHe said to me, ‘I have never seen such a brilliant boy in my life’.\n(A) That I have never seen such a brilliant boy in my life, he said to me.\n(B) Such a brilliant boy was never seen in my life, he told me.\n(C) The boy was so brilliant that he had never seen the like of him.\n(D) He told me that he had never seen such a brilliant boy in his life.",
+      "steps": [
+        "Type: statement with a past reporting verb and a person → 'said to me' becomes 'told me that'.",
+        "Pronouns by SON: I and my are 1st person and follow the subject 'He' → he, his.",
+        "Tense one step back: have seen → had seen; 'never' stays where it is.",
+        "Result: He told me that he had never seen such a brilliant boy in his life.",
+        "(A) keeps 'I have' and 'my'; (B) turns the sentence passive and keeps 'my'; (C) rewords it and changes the meaning."
+      ],
+      "answer": "(D) He told me that he had never seen such a brilliant boy in his life.",
+      "source": "Clerkship 2019 · Forenoon, Q76"
+    },
+    {
+      "t": "example",
+      "q": "Convert the following direct speech to indirect speech:\nHe said, “I have passed the examination.”\n(A) He said I am passed the examination.\n(B) He said that he had passed the examination.\n(C) He said that I passed the examination.\n(D) He has passed.",
+      "steps": [
+        "Type: statement; the reporting verb 'said' has no object, so it stays 'said' and takes 'that'.",
+        "Pronoun by SON: 'I' is 1st person and follows the subject 'He' → he.",
+        "Tense one step back: have passed (present perfect) → had passed (past perfect).",
+        "(A) has no 'that', keeps 'I' and makes the wrong verb 'am passed'; (C) keeps 'I' and uses the wrong tense; (D) drops the reporting verb and is not indirect speech."
+      ],
+      "answer": "(B) He said that he had passed the examination.",
+      "source": "Clerkship 2023 · Session IV, Q11"
+    },
+    {
+      "t": "example",
+      "q": "Choose the correct indirect form:\nHe said to me, “Where do you live?”\n(A) He asked me where did I live.\n(B) He told me where I lived.\n(C) He asked me where I lived.\n(D) He asked me that where I lived.",
+      "steps": [
+        "Type: wh-question → 'said to me' becomes 'asked me'; the joiner is 'where' itself.",
+        "Pronoun by SON: 'you' is 2nd person and follows the object 'me' → I.",
+        "Tense: do live (present simple) → lived; the helping verb 'do' disappears.",
+        "Statement order and a full stop: where I lived.",
+        "(A) keeps question order 'did I live'; (B) 'told' is for statements; (D) puts 'that' before 'where'."
+      ],
+      "answer": "(C) He asked me where I lived.",
+      "source": "Practice"
+    },
+    {
+      "t": "example",
+      "q": "Choose the correct indirect form:\nShe said to me, “Will you come tomorrow?”\n(A) She asked me if I would come the next day.\n(B) She asked me if I will come tomorrow.\n(C) She told me that I would come the next day.\n(D) She asked me whether would I come the next day.",
+      "steps": [
+        "Type: yes/no question (it begins with the helping verb 'Will') → asked me + if / whether.",
+        "Pronoun by SON: 'you' follows the object 'me' → I.",
+        "Tense: will → would.",
+        "Near → far: tomorrow → the next day.",
+        "Statement order: I would come, not 'would I come'.",
+        "(B) changes neither tense nor 'tomorrow'; (C) turns the question into a statement; (D) keeps question order."
+      ],
+      "answer": "(A) She asked me if I would come the next day.",
+      "source": "Practice"
+    },
+    {
+      "t": "example",
+      "q": "Choose the correct indirect form:\nThe teacher said to the boys, “Do not make a noise.”\n(A) The teacher told the boys that do not make a noise.\n(B) The teacher asked the boys if they did not make a noise.\n(C) The teacher ordered the boys not to make a noise.\n(D) The teacher ordered the boys to not making a noise.",
+      "steps": [
+        "Type: command (it begins with the verb 'Do not make') → ordered / told + the boys.",
+        "Joiner: Do not → not to + base verb: not to make.",
+        "No 'that' and no tense to change — 'to make' has no tense.",
+        "(A) keeps the command words after 'that'; (B) turns it into a question; (D) 'to not making' is wrong grammar."
+      ],
+      "answer": "(C) The teacher ordered the boys not to make a noise.",
+      "source": "Practice"
+    },
+    {
+      "t": "example",
+      "q": "Choose the correct indirect form:\nThe teacher said, “The earth moves round the sun.”\n(A) The teacher said that the earth had moved round the sun.\n(B) The teacher said that the earth moves round the sun.\n(C) The teacher told that the earth moves round the sun.\n(D) The teacher said that the earth was moving round the sun.",
+      "steps": [
+        "Type: statement with no object → said that.",
+        "The words are a universal truth, so the tense does not go back: 'moves' stays 'moves'.",
+        "(A) and (D) change the tense; (C) 'told' must have a person after it (told us that)."
+      ],
+      "answer": "(B) The teacher said that the earth moves round the sun.",
+      "source": "Practice"
+    },
+    {
+      "t": "h",
+      "text": "Traps"
+    },
+    {
+      "t": "trap",
+      "text": "**Half-changed options.** The Commission changes one thing and leaves another: 'He said that I passed the examination' (pronoun not changed, wrong tense) and 'He said I am passed the examination' (no 'that', nothing changed properly) — 2023 Session IV. The right option changes joiner, pronoun and tense together."
+    },
+    {
+      "t": "trap",
+      "text": "**Passive or reworded options.** 'Such a brilliant boy was never seen in my life, he told me' and 'The boy was so brilliant that he had never seen the like of him' (2019 Forenoon) sound clever but change the structure or the meaning. Indirect speech keeps the sentence and its meaning; only the reporting verb, joiner, pronouns, tense and near words change."
+    },
+    {
+      "t": "trap",
+      "text": "**'told that' and 'said me'.** Told always needs a person after it; said never takes one directly. said → said that; said to me → told me that."
+    },
+    {
+      "t": "trap",
+      "text": "**Question order kept.** 'asked me where did I live', 'asked me whether would I come' and 'asked me that where I lived' are all wrong: an indirect question is a statement — subject before verb, no do/did, no 'that' before the wh-word, no '?'."
+    },
+    {
+      "t": "trap",
+      "text": "**Past simple left unchanged.** He said, “I saw a tiger.” → He said that he **had seen** a tiger, not 'saw'. Students move the present tenses back but forget that the past simple also moves one step back."
+    },
+    {
+      "t": "trap",
+      "text": "**Near words not changed.** When the tense moves back, the time and place words must move too: She asked me if I would come **the next day** — not 'tomorrow'."
+    },
+    {
+      "t": "trap",
+      "text": "**Backshifting a universal truth.** For a universal truth or habitual fact the exam keeps the present tense: The teacher said that the earth **moves** round the sun. The tense also stays when the reporting verb is present: He says that he is tired."
+    },
+    {
+      "t": "trap",
+      "text": "**'Please' and 'Don't' carried over.** She requested me to wait — not 'requested me to please wait'; He ordered me not to go — not 'that don't go' or 'to not going'."
+    }
+  ]
+}

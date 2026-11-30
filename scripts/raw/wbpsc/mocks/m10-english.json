@@ -103,15 +103,15 @@
     {
       "id": "m10e08",
       "topic": "en-idioms",
-      "q": "Tourists who book hotel rooms at the last minute often have to pay through the ___.",
+      "q": "He walks two kilometres to save five rupees on vegetables but wastes thousands on useless gadgets; he is penny wise and pound ___.",
       "options": [
-        "mouth",
-        "nose",
-        "teeth",
-        "hand"
+        "careless",
+        "foolish",
+        "clever",
+        "poor"
       ],
       "answer": "B",
-      "explanation": "The idiom is 'pay through the nose', meaning to pay far too high a price for something. The other words do not form this idiom.",
+      "explanation": "The proverb is 'penny wise and pound foolish': careful about small sums but wasteful with large ones. The other words do not complete this saying.",
       "difficulty": 1
     },
     {
@@ -285,15 +285,15 @@
     {
       "id": "m10e21",
       "topic": "en-narration",
-      "q": "Choose the correct indirect form: Pratik said to me, 'I saw your brother here yesterday.'",
+      "q": "Choose the correct indirect form: Puja said, 'I am writing a letter now.'",
       "options": [
-        "Pratik told me that he saw my brother here yesterday.",
-        "Pratik told me that I had seen his brother there the day before.",
-        "Pratik told me that he had seen my brother there the day before.",
-        "Pratik said to me that he has seen my brother there the previous day."
+        "Puja said that she is writing a letter now.",
+        "Puja told that she was writing a letter then.",
+        "Puja said that she was writing a letter then.",
+        "Puja said that she had written a letter then."
       ],
       "answer": "C",
-      "explanation": "With a past reporting verb, simple past 'saw' becomes past perfect 'had seen', 'here' becomes 'there' and 'yesterday' becomes 'the day before'. 'I' refers to Pratik (he) and 'your' refers to the listener (my).",
+      "explanation": "With a past reporting verb, present continuous 'am writing' becomes past continuous 'was writing', 'I' becomes 'she' and 'now' becomes 'then'. 'Told' cannot be used without an object (told me/him), and 'had written' changes the meaning.",
       "difficulty": 2
     },
     {

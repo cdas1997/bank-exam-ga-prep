@@ -1,0 +1,1397 @@
+{
+  "key": "en-synonyms",
+  "group": "english",
+  "title": "Synonyms",
+  "lang": "en",
+  "minutes": 20,
+  "summary": "0-5 questions per paper (14 in the six official papers): pick the word with the same meaning, for a stand-alone word or an underlined word in a sentence, past look-alike, opposite and related-word traps.",
+  "recall": [
+    "Synonym = same meaning + same part of speech; choose the closest of the four, not a perfect dictionary match.",
+    "Four cuts: look-alike → opposite → wrong part of speech → related-but-different; the option left is the answer.",
+    "2019 pairs: Commence = Begin, Enormous = Huge, Essential = Vital, adequate = sufficient, Cautious = Careful, esteem = Respect, turned (into) = transformed.",
+    "2023 pairs: Equivocal = Ambiguous, Evidence = Proof, languid = Lazy, severed = Cut-off, Discrepancy = Variance, Verisimilitude = Truth, Lurk = Hide.",
+    "Roots: ver = true, simil = like, voc = voice, magn = great, anim = mind, bene = good, mal = bad, cred = believe, vid = see.",
+    "Look-alikes are never the answer: Commend = praise, Severe = harsh, Essence = noun, Efficient = works well, Notorious ≠ Famous, Eminent ≠ Imminent, Indolent ≠ Insolent.",
+    "Read the instruction word: synonym questions hide the opposite (Equivocal → Clear), antonym questions hide the synonym (Magnanimous → Generous).",
+    "Underlined word in a sentence: swap each option in and read again; the context decides."
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "What the exam asks"
+    },
+    {
+      "t": "p",
+      "text": "Synonyms came in five of the six official Clerkship papers: 14 questions in all out of 180 English questions (2019 Forenoon 5, 2019 Afternoon 2, 2023 Session I 1, Session II 0, Session III 4, Session IV 2). Each is a one-mark, one-look question with four single-word options. Most words are everyday Madhyamik words (Commence, Enormous, Essential, Cautious, Evidence, Lurk); 2023 added harder ones (Equivocal, Discrepancy, Verisimilitude, languid). The wrong options are chosen to trap you: a word that looks like the question word, the opposite word, or a related word that does not mean the same thing."
+    },
+    {
+      "t": "list",
+      "ordered": false,
+      "items": [
+        "**Stand-alone word:** 'Find the word which has the same meaning as ...', 'Find from below the word that means ...', 'A synonym of the word ... is', 'Select the word which is similar in meaning to ...', 'What is the synonym of ...?', 'What does the word ... mean?'",
+        "**Underlined word in a sentence (2019):** 'Replace the underlined word with the right alternative' (adequate → sufficient), and a word that befits the underlined part (turned → transformed).",
+        "**Close cousins:** antonym questions put a synonym among the options as a trap, and 2023 Session II asked for the one antonym pair among three synonym pairs (help-aid, cajole-coax, defriend-unfriend)."
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Core rules"
+    },
+    {
+      "t": "rule",
+      "title": "What counts as a synonym",
+      "text": "Same meaning + same part of speech.\nAdjective → adjective, noun → noun, verb → verb (severed → cut off, never severe)."
+    },
+    {
+      "t": "rule",
+      "title": "Closest, not perfect",
+      "text": "Pick the option nearest in meaning, even if it is not an exact dictionary match.\nVerisimilitude (appearance of truth) → Truth; languid (weak, listless) → Lazy."
+    },
+    {
+      "t": "rule",
+      "title": "Underlined word in a sentence",
+      "text": "Put each option in place of the underlined word and read the sentence again.\nThe answer keeps the sentence's meaning in that context: 'turned into a bird' → 'transformed into a bird'."
+    },
+    {
+      "t": "h",
+      "text": "Shortcuts"
+    },
+    {
+      "t": "trick",
+      "title": "Four cuts, then choose",
+      "text": "1. Cut the look-alike (Commend for Commence, Severe for severed, Essence for Essential).\n2. Cut the opposite (Clear for Equivocal, Enmity for esteem).\n3. Cut the wrong part of speech (a noun offered for an adjective).\n4. Cut the 'related but different' word (Documents for Evidence, Wise for Cautious).\nThe option left standing is almost always the answer."
+    },
+    {
+      "t": "trick",
+      "title": "Break the word: prefix + root + suffix",
+      "text": "An unknown word usually breaks into known parts (tables below):\ne + vid + ence = out + see → what makes a fact seen → proof\nmagn + anim + ous = great + mind → generous\nun + anim + ous = one + mind → agreed by all (here 'un' is from Latin unus, 'one', not 'not')\nin + cred + ible = not + believe + can be → unbelievable"
+    },
+    {
+      "t": "trick",
+      "title": "Plus or minus charge",
+      "text": "Decide first whether the word is good (+) or bad (−). The synonym has the same charge; an option with the opposite charge is out at once.\nesteem (+) → Respect (+), not Enmity (−); Notorious (−) → Infamous (−), not Famous (+); Cautious (+) → Careful (+)."
+    },
+    {
+      "t": "trick",
+      "title": "Test in a tiny sentence",
+      "text": "When two options look close, put the question word in a short sentence and swap each option in:\n'A thief lurked behind the door' → 'hid behind the door' ✓, 'leaned behind the door' ✗.\nKnown word → answer in 10 seconds; unknown word → make the four cuts and move on."
+    },
+    {
+      "t": "h",
+      "text": "Memory hooks"
+    },
+    {
+      "t": "mnemonic",
+      "cue": "COMMENCEment day = the day new life BEGINS",
+      "text": "A commencement is a graduation ceremony, the start of working life, so commence = begin. Commend (= recommend, praise) was the trap in 2019."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "SEVER and SEparate are twins",
+      "text": "Both come from the same Latin verb separare, so severed = separated = cut off. Severe (harsh) is only a look-alike."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "EQUI + VOCAL = two equal voices",
+      "text": "A word that speaks with two equal voices can be read two ways → equivocal = ambiguous. Its opposite is clear."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "VERI + SIMILITUDE = likeness to truth",
+      "text": "Latin veri = of the truth, similitudo = likeness. Verisimilitude = the appearance of being true → keyed answer Truth, not Similar."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "LANGUID → LANGUISH: both droop",
+      "text": "Both come from Latin languere, to be faint or weak. Languid = weak, listless, lazy."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "DIS-crepancy: two accounts that do not agree",
+      "text": "Latin discrepare = to differ (dis = apart). A discrepancy is a mismatch → variance, difference. Variety (many kinds) is the trap."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "InDolent is Dull; InSolent is Saucy",
+      "text": "Indolent = lazy, idle; insolent = rude, impudent."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "EMinent stands at the top; IMMinent is IMMediate",
+      "text": "Eminent = famous, distinguished; imminent = about to happen."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "NOTorious = NOT-nice fame",
+      "text": "Notorious = infamous, well known for something bad (a notorious criminal). Famous and renowned are good fame."
+    },
+    {
+      "t": "h",
+      "text": "Asked in the official papers"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Question word",
+        "Answer",
+        "Trap options given",
+        "Clerkship paper"
+      ],
+      "rows": [
+        [
+          "Commence",
+          "Begin",
+          "Commend, Comment, Announce",
+          "2019 Forenoon Q72"
+        ],
+        [
+          "Enormous",
+          "Huge",
+          "Famous, Normal, Incongruous",
+          "2019 Forenoon Q80"
+        ],
+        [
+          "'turned' (into a bird)",
+          "transformed",
+          "stuffed, put, puffed",
+          "2019 Forenoon Q82"
+        ],
+        [
+          "Essential",
+          "Vital",
+          "Essence, Unimportant, Irrelevant",
+          "2019 Forenoon Q94"
+        ],
+        [
+          "'adequate' (in a sentence)",
+          "sufficient",
+          "efficient, indefinite, subsequent",
+          "2019 Forenoon Q100"
+        ],
+        [
+          "Cautious",
+          "Careful",
+          "Wise, Peaceful, Courageous",
+          "2019 Afternoon Q90"
+        ],
+        [
+          "esteem",
+          "Respect",
+          "Enmity, Elegance, Famous",
+          "2019 Afternoon Q91"
+        ],
+        [
+          "Equivocal",
+          "Ambiguous",
+          "Equal, Vocal, Clear",
+          "2023 Session I Q3"
+        ],
+        [
+          "Evidence",
+          "Proof",
+          "Papers, Documents, Accounts",
+          "2023 Session III Q6"
+        ],
+        [
+          "languid",
+          "Lazy",
+          "Laughter, Lamp, Litter",
+          "2023 Session III Q10"
+        ],
+        [
+          "severed",
+          "Cut-off",
+          "Severe, Excess, Diminish",
+          "2023 Session III Q16"
+        ],
+        [
+          "Discrepancy",
+          "Variance",
+          "Variety, Analogy, Diffuse",
+          "2023 Session III Q18"
+        ],
+        [
+          "Verisimilitude",
+          "Truth",
+          "Similar, Verified, Familiar",
+          "2023 Session IV Q19"
+        ],
+        [
+          "Lurk",
+          "Hide",
+          "Lean, Play, Guide",
+          "2023 Session IV Q27"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "High-yield synonyms to memorise"
+    },
+    {
+      "t": "p",
+      "text": "Read one table a day aloud, covering the right column. A word marked (adj.) or with a phrase in brackets has other meanings too; the synonym shown is for that sense."
+    },
+    {
+      "t": "table",
+      "head": [
+        "Word (A–C)",
+        "Synonym"
+      ],
+      "rows": [
+        [
+          "Abandon",
+          "Desert, forsake"
+        ],
+        [
+          "Abate",
+          "Lessen, subside"
+        ],
+        [
+          "Abolish",
+          "End, do away with"
+        ],
+        [
+          "Abundant",
+          "Plentiful"
+        ],
+        [
+          "Accede (to)",
+          "Agree (to), consent"
+        ],
+        [
+          "Accord",
+          "Agreement"
+        ],
+        [
+          "Accumulate",
+          "Collect, gather"
+        ],
+        [
+          "Acquire",
+          "Obtain, gain"
+        ],
+        [
+          "Admonish",
+          "Warn, reprimand"
+        ],
+        [
+          "Adversity",
+          "Misfortune, hardship"
+        ],
+        [
+          "Affluent",
+          "Wealthy, rich"
+        ],
+        [
+          "Agile",
+          "Nimble, quick-moving"
+        ],
+        [
+          "Alleviate",
+          "Relieve, ease"
+        ],
+        [
+          "Altercation",
+          "Quarrel, heated argument"
+        ],
+        [
+          "Ambiguous",
+          "Unclear, equivocal"
+        ],
+        [
+          "Amiable",
+          "Friendly"
+        ],
+        [
+          "Ample",
+          "Plentiful, enough"
+        ],
+        [
+          "Animosity",
+          "Hatred, hostility"
+        ],
+        [
+          "Annihilate",
+          "Destroy completely, wipe out"
+        ],
+        [
+          "Apathy",
+          "Indifference"
+        ],
+        [
+          "Arduous",
+          "Difficult, laborious"
+        ],
+        [
+          "Astonish",
+          "Amaze, surprise"
+        ],
+        [
+          "Audacious",
+          "Bold, daring"
+        ],
+        [
+          "Authentic",
+          "Genuine"
+        ],
+        [
+          "Baffle",
+          "Puzzle, confuse"
+        ],
+        [
+          "Banish",
+          "Exile, expel"
+        ],
+        [
+          "Barren",
+          "Infertile, unproductive"
+        ],
+        [
+          "Benevolent",
+          "Kind, charitable"
+        ],
+        [
+          "Blunder",
+          "Mistake, error"
+        ],
+        [
+          "Brittle",
+          "Easily broken, fragile"
+        ],
+        [
+          "Cajole",
+          "Coax"
+        ],
+        [
+          "Callous",
+          "Unfeeling, heartless"
+        ],
+        [
+          "Candid",
+          "Frank, outspoken"
+        ],
+        [
+          "Captivity",
+          "Imprisonment, confinement"
+        ],
+        [
+          "Cease",
+          "Stop, end"
+        ],
+        [
+          "Compassion",
+          "Sympathy, pity"
+        ],
+        [
+          "Comprehend",
+          "Understand, grasp"
+        ],
+        [
+          "Conceal",
+          "Hide"
+        ],
+        [
+          "Conform",
+          "Comply, obey"
+        ],
+        [
+          "Conspicuous",
+          "Noticeable, prominent"
+        ],
+        [
+          "Contempt",
+          "Scorn, disdain"
+        ],
+        [
+          "Courteous",
+          "Polite"
+        ],
+        [
+          "Covet",
+          "Crave (what belongs to another)"
+        ],
+        [
+          "Credible",
+          "Believable"
+        ],
+        [
+          "Cunning",
+          "Crafty, sly"
+        ],
+        [
+          "Curb",
+          "Restrain, check"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Word (D–H)",
+        "Synonym"
+      ],
+      "rows": [
+        [
+          "Dearth",
+          "Scarcity, lack"
+        ],
+        [
+          "Deceive",
+          "Cheat, mislead"
+        ],
+        [
+          "Defer (a meeting)",
+          "Postpone, delay"
+        ],
+        [
+          "Deliberate (adj.)",
+          "Intentional"
+        ],
+        [
+          "Demolish",
+          "Pull down, destroy"
+        ],
+        [
+          "Denounce",
+          "Condemn publicly"
+        ],
+        [
+          "Despair",
+          "Hopelessness"
+        ],
+        [
+          "Diligent",
+          "Hard-working, industrious"
+        ],
+        [
+          "Dismal",
+          "Gloomy, dreary"
+        ],
+        [
+          "Docile",
+          "Obedient, easily managed"
+        ],
+        [
+          "Dwell",
+          "Reside, live"
+        ],
+        [
+          "Elated",
+          "Overjoyed, delighted"
+        ],
+        [
+          "Eloquent",
+          "Fluent, expressive"
+        ],
+        [
+          "Embellish",
+          "Decorate, adorn"
+        ],
+        [
+          "Eminent",
+          "Distinguished, famous"
+        ],
+        [
+          "Emulate",
+          "Imitate"
+        ],
+        [
+          "Endeavour",
+          "Attempt, effort"
+        ],
+        [
+          "Enigma",
+          "Mystery, puzzle"
+        ],
+        [
+          "Eradicate",
+          "Uproot, wipe out"
+        ],
+        [
+          "Exhausted",
+          "Tired out, worn out"
+        ],
+        [
+          "Expedite",
+          "Hasten, speed up"
+        ],
+        [
+          "Explicit",
+          "Clearly stated, definite"
+        ],
+        [
+          "Fabricate (a story)",
+          "Invent, make up"
+        ],
+        [
+          "Fallacy",
+          "Mistaken belief, misconception"
+        ],
+        [
+          "Fatigue",
+          "Tiredness, exhaustion"
+        ],
+        [
+          "Feeble",
+          "Weak, frail"
+        ],
+        [
+          "Ferocious",
+          "Fierce, savage"
+        ],
+        [
+          "Fortitude",
+          "Courage (in pain or trouble), endurance"
+        ],
+        [
+          "Frugal",
+          "Thrifty, economical"
+        ],
+        [
+          "Futile",
+          "Useless, fruitless"
+        ],
+        [
+          "Genuine",
+          "Real, authentic"
+        ],
+        [
+          "Gigantic",
+          "Huge, colossal"
+        ],
+        [
+          "Gratitude",
+          "Thankfulness"
+        ],
+        [
+          "Grief",
+          "Sorrow"
+        ],
+        [
+          "Gruelling",
+          "Exhausting, arduous"
+        ],
+        [
+          "Hamper",
+          "Hinder, obstruct"
+        ],
+        [
+          "Hasty",
+          "Hurried, rash"
+        ],
+        [
+          "Haughty",
+          "Arrogant, proud"
+        ],
+        [
+          "Hazard",
+          "Danger, risk"
+        ],
+        [
+          "Heed",
+          "Pay attention to, mind"
+        ],
+        [
+          "Hostile",
+          "Unfriendly, antagonistic"
+        ],
+        [
+          "Humble",
+          "Modest, meek"
+        ],
+        [
+          "Hypocrisy",
+          "Pretence, insincerity"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Word (I–O)",
+        "Synonym"
+      ],
+      "rows": [
+        [
+          "Illustrious",
+          "Famous, renowned"
+        ],
+        [
+          "Imminent",
+          "Impending, about to happen"
+        ],
+        [
+          "Impartial",
+          "Unbiased, fair"
+        ],
+        [
+          "Impeccable",
+          "Flawless, faultless"
+        ],
+        [
+          "Indolent",
+          "Lazy, idle"
+        ],
+        [
+          "Inevitable",
+          "Unavoidable"
+        ],
+        [
+          "Insolent",
+          "Rude, impudent"
+        ],
+        [
+          "Jeopardy",
+          "Danger, peril"
+        ],
+        [
+          "Jovial",
+          "Cheerful, jolly"
+        ],
+        [
+          "Keen",
+          "Eager"
+        ],
+        [
+          "Lament",
+          "Mourn, grieve"
+        ],
+        [
+          "Lavish",
+          "Extravagant, luxurious"
+        ],
+        [
+          "Lethargic",
+          "Sluggish, inactive"
+        ],
+        [
+          "Loyal",
+          "Faithful"
+        ],
+        [
+          "Lucid",
+          "Clear, easy to understand"
+        ],
+        [
+          "Magnanimous",
+          "Generous, big-hearted"
+        ],
+        [
+          "Malice",
+          "Spite, ill will"
+        ],
+        [
+          "Meagre",
+          "Scanty, inadequate"
+        ],
+        [
+          "Mitigate",
+          "Lessen, reduce (the harm)"
+        ],
+        [
+          "Morose",
+          "Sullen, gloomy"
+        ],
+        [
+          "Negligent",
+          "Careless"
+        ],
+        [
+          "Notorious",
+          "Infamous (known for something bad)"
+        ],
+        [
+          "Novice",
+          "Beginner"
+        ],
+        [
+          "Oblivion",
+          "Forgetfulness"
+        ],
+        [
+          "Obscure",
+          "Unclear, little-known"
+        ],
+        [
+          "Obstinate",
+          "Stubborn"
+        ],
+        [
+          "Ominous",
+          "Threatening, sinister"
+        ],
+        [
+          "Opulent",
+          "Wealthy, luxurious"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Word (P–Z)",
+        "Synonym"
+      ],
+      "rows": [
+        [
+          "Pacify",
+          "Calm, soothe"
+        ],
+        [
+          "Paucity",
+          "Scarcity, shortage"
+        ],
+        [
+          "Peculiar",
+          "Strange, odd"
+        ],
+        [
+          "Perilous",
+          "Dangerous"
+        ],
+        [
+          "Persuade",
+          "Convince"
+        ],
+        [
+          "Pious",
+          "Devout, religious"
+        ],
+        [
+          "Placid",
+          "Calm, undisturbed"
+        ],
+        [
+          "Plausible",
+          "Reasonable, likely"
+        ],
+        [
+          "Ponder",
+          "Think over, reflect"
+        ],
+        [
+          "Precise",
+          "Exact, accurate"
+        ],
+        [
+          "Proficient",
+          "Skilled, expert"
+        ],
+        [
+          "Prohibit",
+          "Forbid, ban"
+        ],
+        [
+          "Prosperity",
+          "Wealth, success"
+        ],
+        [
+          "Prudent",
+          "Wise, sensible"
+        ],
+        [
+          "Rebuke",
+          "Scold, reprimand"
+        ],
+        [
+          "Rectify",
+          "Correct, put right"
+        ],
+        [
+          "Refuge",
+          "Shelter"
+        ],
+        [
+          "Reluctant",
+          "Unwilling"
+        ],
+        [
+          "Remorse",
+          "Regret, repentance"
+        ],
+        [
+          "Renowned",
+          "Famous, celebrated"
+        ],
+        [
+          "Reverence",
+          "Deep respect, veneration"
+        ],
+        [
+          "Rigid",
+          "Stiff, inflexible"
+        ],
+        [
+          "Robust",
+          "Strong, sturdy"
+        ],
+        [
+          "Sagacious",
+          "Wise, shrewd"
+        ],
+        [
+          "Scanty",
+          "Meagre, insufficient"
+        ],
+        [
+          "Serene",
+          "Calm, peaceful"
+        ],
+        [
+          "Shrewd",
+          "Clever, astute"
+        ],
+        [
+          "Sincere",
+          "Honest, genuine"
+        ],
+        [
+          "Solitary",
+          "Lonely, alone"
+        ],
+        [
+          "Sporadic",
+          "Occasional, scattered"
+        ],
+        [
+          "Spurious",
+          "Fake, not genuine"
+        ],
+        [
+          "Stern",
+          "Strict, severe"
+        ],
+        [
+          "Strife",
+          "Conflict, struggle"
+        ],
+        [
+          "Subdue",
+          "Overpower, conquer"
+        ],
+        [
+          "Superficial",
+          "Shallow"
+        ],
+        [
+          "Tactful",
+          "Diplomatic, discreet"
+        ],
+        [
+          "Tedious",
+          "Boring, tiresome"
+        ],
+        [
+          "Tenacious",
+          "Persistent, determined"
+        ],
+        [
+          "Timid",
+          "Shy, fearful"
+        ],
+        [
+          "Tranquil",
+          "Quiet, peaceful"
+        ],
+        [
+          "Trivial",
+          "Unimportant, trifling"
+        ],
+        [
+          "Unanimous",
+          "Agreed by all, with one voice"
+        ],
+        [
+          "Vacant",
+          "Empty, unoccupied"
+        ],
+        [
+          "Vague",
+          "Unclear, indistinct"
+        ],
+        [
+          "Valiant",
+          "Brave, courageous"
+        ],
+        [
+          "Vanish",
+          "Disappear"
+        ],
+        [
+          "Venerable",
+          "Respected (for age), revered"
+        ],
+        [
+          "Verbose",
+          "Wordy"
+        ],
+        [
+          "Vigilant",
+          "Watchful, alert"
+        ],
+        [
+          "Vindictive",
+          "Revengeful, spiteful"
+        ],
+        [
+          "Wane",
+          "Decline, decrease"
+        ],
+        [
+          "Wary",
+          "Cautious, watchful"
+        ],
+        [
+          "Wicked",
+          "Evil, sinful"
+        ],
+        [
+          "Wrath",
+          "Anger, fury"
+        ],
+        [
+          "Yearn",
+          "Long for, crave"
+        ],
+        [
+          "Zeal",
+          "Enthusiasm, eagerness"
+        ],
+        [
+          "Zenith",
+          "Peak, highest point"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Look-alike traps"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Word",
+        "Means",
+        "Look-alike",
+        "Look-alike means"
+      ],
+      "rows": [
+        [
+          "Commence",
+          "begin",
+          "Commend",
+          "praise"
+        ],
+        [
+          "Sever(ed)",
+          "cut off, separate",
+          "Severe",
+          "harsh, serious"
+        ],
+        [
+          "Essential",
+          "vital (adjective)",
+          "Essence",
+          "core nature (noun)"
+        ],
+        [
+          "Adequate",
+          "sufficient, enough",
+          "Efficient",
+          "working well without waste"
+        ],
+        [
+          "Eminent",
+          "famous, distinguished",
+          "Imminent",
+          "about to happen"
+        ],
+        [
+          "Indolent",
+          "lazy",
+          "Insolent",
+          "rude"
+        ],
+        [
+          "Notorious",
+          "infamous (bad fame)",
+          "Famous",
+          "well known (good sense)"
+        ],
+        [
+          "Credible",
+          "believable",
+          "Credulous",
+          "too ready to believe"
+        ],
+        [
+          "Discrepancy",
+          "variance, mismatch",
+          "Variety",
+          "many different kinds"
+        ],
+        [
+          "Eligible",
+          "qualified, fit to be chosen",
+          "Illegible",
+          "cannot be read"
+        ],
+        [
+          "Lurk",
+          "hide and wait",
+          "Lean",
+          "thin; to bend or rest against"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Roots to decode unknown words"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Root",
+        "Meaning",
+        "Words"
+      ],
+      "rows": [
+        [
+          "ver",
+          "true",
+          "verify, verdict; verisimilitude = appearance of truth"
+        ],
+        [
+          "simil",
+          "like",
+          "similar, simile; verisimilitude"
+        ],
+        [
+          "voc / vok",
+          "voice, call",
+          "vocal, invoke; equivocal = ambiguous"
+        ],
+        [
+          "equi",
+          "equal",
+          "equidistant, equilibrium; equivocal"
+        ],
+        [
+          "magn",
+          "great",
+          "magnify, magnitude; magnanimous = generous"
+        ],
+        [
+          "anim",
+          "mind, spirit",
+          "magnanimous; unanimous = agreed by all; animosity = hatred"
+        ],
+        [
+          "bene",
+          "good, well",
+          "benefit, benefactor; benevolent = kind"
+        ],
+        [
+          "mal",
+          "bad",
+          "malnutrition; malice = spite; malevolent = wishing harm"
+        ],
+        [
+          "cred",
+          "believe",
+          "credible = believable; credulous = too ready to believe"
+        ],
+        [
+          "vid / vis",
+          "see",
+          "visible, vision; evidence = proof (what makes a fact seen)"
+        ],
+        [
+          "spec / spic",
+          "look",
+          "inspect, spectator; conspicuous = noticeable"
+        ],
+        [
+          "loqu",
+          "speak",
+          "eloquent = fluent; loquacious = talkative"
+        ],
+        [
+          "luc / lum",
+          "light",
+          "lucid = clear; illuminate = light up"
+        ],
+        [
+          "vit / viv",
+          "life",
+          "vital = essential; vivid = lively"
+        ],
+        [
+          "fort",
+          "strong",
+          "fortify, fortress; fortitude = courage"
+        ],
+        [
+          "grat",
+          "pleasing, thanks",
+          "grateful; gratitude = thankfulness"
+        ],
+        [
+          "path",
+          "feeling",
+          "sympathy; apathy = indifference"
+        ],
+        [
+          "dict",
+          "say",
+          "predict, dictate; verdict"
+        ],
+        [
+          "ced / cess",
+          "go, yield",
+          "proceed, recede; accede = agree"
+        ],
+        [
+          "sec / sect",
+          "cut",
+          "section, dissect, intersect"
+        ],
+        [
+          "mort",
+          "death",
+          "mortal, immortal"
+        ],
+        [
+          "ambi",
+          "both",
+          "ambiguous = unclear; ambivalent = in two minds"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Prefixes and suffixes"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Prefix / suffix",
+        "Meaning",
+        "Example"
+      ],
+      "rows": [
+        [
+          "a- / an-",
+          "without, not",
+          "apathy = indifference (no feeling)"
+        ],
+        [
+          "un- / in- / im- / il- / ir- / dis-",
+          "not",
+          "unwilling = reluctant; illegible = cannot be read; dishonest"
+        ],
+        [
+          "mis-",
+          "wrongly",
+          "mislead = deceive; misfortune = adversity"
+        ],
+        [
+          "mal-",
+          "badly",
+          "malpractice; malnutrition"
+        ],
+        [
+          "bene-",
+          "well",
+          "benefactor = helper"
+        ],
+        [
+          "anti- / contra-",
+          "against",
+          "antidote; contradict = deny"
+        ],
+        [
+          "ante- / pre-",
+          "before",
+          "antecedent; precaution, predict"
+        ],
+        [
+          "post-",
+          "after",
+          "postpone = defer"
+        ],
+        [
+          "re-",
+          "again, back",
+          "rebuild; recall"
+        ],
+        [
+          "sub-",
+          "under",
+          "subordinate; submarine"
+        ],
+        [
+          "super-",
+          "above, beyond",
+          "superior; supernatural"
+        ],
+        [
+          "trans-",
+          "across, change",
+          "transform = change; transport"
+        ],
+        [
+          "e- / ex-",
+          "out",
+          "exclude, expel; evict"
+        ],
+        [
+          "inter-",
+          "between",
+          "intervene, international"
+        ],
+        [
+          "co- / com- / con-",
+          "together, with",
+          "cooperate; combine; concur = agree"
+        ],
+        [
+          "omni-",
+          "all",
+          "omnipresent; omnipotent = all-powerful"
+        ],
+        [
+          "-ous / -ful",
+          "full of",
+          "courageous = brave; fearful = timid"
+        ],
+        [
+          "-less",
+          "without",
+          "careless = negligent; fearless = brave"
+        ],
+        [
+          "-able / -ible",
+          "can be",
+          "credible = can be believed; legible = can be read"
+        ],
+        [
+          "-ify / -ise",
+          "make",
+          "rectify = make right; pacify = make calm"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Worked examples"
+    },
+    {
+      "t": "example",
+      "q": "A synonym of the word ‘Equivocal’ is\n(A) Ambiguous  (B) Equal  (C) Clear  (D) Vocal",
+      "steps": [
+        "Equivocal = open to more than one meaning (equi = equal + voc = voice: two equal readings)",
+        "Equal and Vocal only copy parts of the spelling: look-alike traps",
+        "Clear is the opposite of equivocal: antonym trap",
+        "Ambiguous = having more than one meaning, also an adjective → same meaning"
+      ],
+      "answer": "(A) Ambiguous",
+      "source": "Clerkship 2023 · Session I, Q3"
+    },
+    {
+      "t": "example",
+      "q": "Select the word which is similar in meaning to ‘Discrepancy’:\n(A) Diffuse  (B) Variety  (C) Variance  (D) Analogy",
+      "steps": [
+        "Discrepancy (noun) = a difference or lack of agreement, e.g. between two accounts",
+        "Diffuse = spread out: different meaning and not a noun",
+        "Analogy = a likeness or similarity, nearly the opposite idea",
+        "Variety = many different kinds, not a mismatch: related-word trap",
+        "Variance = a difference or disagreement → same meaning"
+      ],
+      "answer": "(C) Variance",
+      "source": "Clerkship 2023 · Session III, Q18"
+    },
+    {
+      "t": "example",
+      "q": "What does the word Verisimilitude mean?\n(A) Truth  (B) Similar  (C) Verified  (D) Familiar",
+      "steps": [
+        "Break it: veri (true) + similitude (likeness) = likeness to truth",
+        "So it means the appearance of being true or real: a noun",
+        "Similar and Verified each copy one half of the word and are not nouns: look-alike traps",
+        "Familiar has nothing to do with truth",
+        "Truth is the noun that names what the word is about → closest meaning"
+      ],
+      "answer": "(A) Truth",
+      "source": "Clerkship 2023 · Session IV, Q19"
+    },
+    {
+      "t": "example",
+      "q": "What does the word severed mean?\n(A) Severe  (B) Cut-off  (C) Excess  (D) Diminish",
+      "steps": [
+        "severed is the past form of the verb sever = to cut off, separate",
+        "Severe (adjective) = harsh: it only looks like severed",
+        "Excess = too much; Diminish = to make smaller: neither means cut",
+        "Cut-off = cut and separated → same meaning"
+      ],
+      "answer": "(B) Cut-off",
+      "source": "Clerkship 2023 · Session III, Q16"
+    },
+    {
+      "t": "example",
+      "q": "Replace the underlined word with the right alternative from the options given:\nThe time allowed for the work should have been **adequate**.\n(A) indefinite  (B) subsequent  (C) efficient  (D) sufficient",
+      "steps": [
+        "The underlined word adequate = enough for the purpose",
+        "Try each option in the sentence: 'should have been sufficient' keeps the meaning",
+        "efficient (working well without waste) only sounds alike: look-alike trap",
+        "indefinite (without a fixed limit) and subsequent (coming later) change the meaning"
+      ],
+      "answer": "(D) sufficient",
+      "source": "Clerkship 2019 · Forenoon, Q100"
+    },
+    {
+      "t": "example",
+      "q": "Choose the word nearest in meaning to ‘Notorious’:\n(A) Famous  (B) Infamous  (C) Unknown  (D) Honest",
+      "steps": [
+        "Notorious = well known for something bad (a notorious criminal): a minus (−) word",
+        "Famous = well known in a good sense (+): the favourite trap",
+        "Unknown is the opposite of well known; Honest is a plus (+) quality",
+        "Infamous = well known for something bad → same charge, same meaning"
+      ],
+      "answer": "(B) Infamous",
+      "source": "Practice"
+    },
+    {
+      "t": "h",
+      "text": "Traps"
+    },
+    {
+      "t": "trap",
+      "text": "**The look-alike is bait.** The Commission's favourite wrong option looks or sounds like the question word: Commence → Commend, Comment; Essential → Essence; adequate → efficient (2019); Equivocal → Equal, Vocal; severed → Severe; Verisimilitude → Similar, Verified; Lurk → Lean (2023)."
+    },
+    {
+      "t": "trap",
+      "text": "**Same first letter means nothing.** For languid all four options began with L (Laughter, Lazy, Lamp, Litter); only Lazy shares the meaning (Clerkship 2023 · Session III, Q10)."
+    },
+    {
+      "t": "trap",
+      "text": "**The opposite sits among the options.** Equivocal → Clear (2023), esteem → Enmity and Essential → Unimportant (2019). In antonym questions it is reversed: the synonym is the trap (Magnanimous → Generous, Clerkship 2023 · Session I, Q12). Underline 'same meaning / synonym' or 'opposite / antonym' before you look at the options."
+    },
+    {
+      "t": "trap",
+      "text": "**Related is not the same.** Evidence → Documents or Papers (they may contain evidence; the synonym is Proof), Cautious → Wise (the synonym is Careful), Discrepancy → Variety (the synonym is Variance)."
+    },
+    {
+      "t": "trap",
+      "text": "**Wrong part of speech.** Essential is an adjective, Essence a noun; severed is a verb form, Severe an adjective; esteem is a noun or verb, Famous an adjective. A synonym must be the same part of speech."
+    },
+    {
+      "t": "trap",
+      "text": "**In a sentence, the context decides.** 'The handkerchief was turned into a bird by the magician': turned = transformed, not put, stuffed or puffed (Clerkship 2019 · Forenoon, Q82)."
+    },
+    {
+      "t": "trap",
+      "text": "**cred- words differ.** credible = believable, credulous = too ready to believe, creditable = deserving praise; credible, creditable, credulous and incredible were all options in one 2019 fill-in (answer credulous, Clerkship 2019 · Forenoon, Q74)."
+    }
+  ]
+}

@@ -1,0 +1,820 @@
+{
+  "key": "en-spelling",
+  "group": "english",
+  "title": "Spelling & Confusable Words",
+  "lang": "en",
+  "minutes": 20,
+  "summary": "1-3 questions in every paper (11 in the six 2019/2023 papers): pick the correctly spelt word, spot the one incorrect spelling, or fill a blank with the right one of several look-alike or sound-alike words (except/accept, bear/bare, later/latter).",
+  "recall": [
+    "Three formats, 1-3 questions a paper: **choose the correct spelling** (Ambitious, Satellite, Exaggerate, Hyphenated, Connotation), **identify the incorrect spelling** (Discent), **fill the blank with the right sound-alike** (except, bear, latter, swapped).",
+    "**latter** = the second of two — 'the latter half' was asked twice (2023 Sessions I and IV); **later** = afterwards; **latest** = most recent.",
+    "**bear** = endure (could not bear to see); **bare** = uncovered; **bore** = past tense of bear / make weary. **except** = leaving out; **accept** = receive, agree to; **expect** = look forward to.",
+    "Prefix + root, nothing lost at the joint: dis + satisfied = **dissatisfied**, dis + appear = **disappear**, mis + spell = **misspell**, con + notation = **connotation**, final + ly = **finally**.",
+    "Doubling: swap → **swapped**, begin → **beginning**, occur → **occurred**, travel → **travelled** (British); but visit → **visited**, and swipe → **swiped** (silent e dropped, no doubling).",
+    "**i before e except after c** (when it sounds 'ee'): believe, achieve, piece / receive, ceiling, receipt. Exceptions: seize, weird, protein.",
+    "principal = main, head (your PAL); principle = rule. stationary = standing still; stationery = paper, envelopes. affect = verb, effect = noun. lose ≠ loose. dessert (sweet) ≠ desert (sand).",
+    "Wrong options are made by dropping a double letter (Satelite, Exagerate, Conotation), adding one (Hyphennated, Conottation), changing the middle vowel (Exaggarate, Hyphanated) or putting c/s for t (Ambicious, Connotasion)."
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "What the exam asks"
+    },
+    {
+      "t": "p",
+      "text": "In the six official papers (2019 Forenoon and Afternoon, 2023 Sessions I-IV) spelling and confusable words gave **11 questions — 1 to 3 in every paper**, always in the English section. The words are everyday school-level words; the catch is one letter, or a word that sounds or looks like the right one. Three formats appear:"
+    },
+    {
+      "t": "list",
+      "ordered": false,
+      "items": [
+        "**Choose the correct spelling (5 questions):** Exaggerate, Hyphenated (2019 Forenoon); Ambitious, Satellite (2019 Afternoon); Connotation — worded 'Identify the correctly spelt word' (2023 Session IV). The three wrong options are misspellings of the same word.",
+        "**Identify the incorrect spelling (1 question):** Dissent / Decent / Descent / **Discent** (2023 Session II) — three real look-alike words and one fake.",
+        "**Fill the blank with the right look-alike or sound-alike word (5 questions):** except / expect / exceed / accept (2019 Forenoon); bear / bare / beer / bore and later / **latter** (2023 Session I); swapped / swiped (2023 Session III); later / **latter** again (2023 Session IV).",
+        "The same skill hides in vocabulary fill-ins: **eligible** vs illegible (2019 Afternoon Q83), **illegible** handwriting (2019 Forenoon Q99), **credulous** vs credible / creditable (2019 Forenoon Q74), **bored** vs bore / board / boring (2023 Session II Q3). And a word 'spelt or pronounced like another word but have completely different meaning' was answered **Homonym** (2023 Session IV Q1)."
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Core rules"
+    },
+    {
+      "t": "rule",
+      "title": "1. Prefix or suffix + root: nothing is lost at the joint",
+      "text": "Write the prefix in full, then the root in full. A double letter appears only where the two parts meet with the same letter.\ndis + satisfied = dissatisfied · dis + appear = disappear · mis + spell = misspell · un + necessary = unnecessary · il + legal = illegal · ir + regular = irregular · con + notation = connotation\nfinal + ly = finally · careful + ly = carefully · sudden + ness = suddenness"
+    },
+    {
+      "t": "rule",
+      "title": "2. Doubling the last consonant",
+      "text": "Before -ed, -ing, -er, -est, double the last consonant when the word ends in one vowel + one consonant and is either one syllable or stressed on its last syllable.\nswap → swapped · stop → stopped · plan → planned · run → running · hot → hotter\nbeGIN → beginning · ocCUR → occurred, occurrence · reFER → referred · comMIT → committed\nStress on an earlier syllable → no doubling: VISit → visited · OFfer → offered · LISten → listened\nBritish spelling (used in the papers) doubles a final l after a single vowel anyway: travel → travelled · quarrel → quarrelled · cancel → cancelled\nNever double w, x or y: fix → fixed · snow → snowing"
+    },
+    {
+      "t": "rule",
+      "title": "3. Silent e",
+      "text": "Drop the silent e before a suffix that starts with a vowel; keep it before a suffix that starts with a consonant.\nhope → hoping · come → coming · swipe → swiped · believe → believable\nhope → hopeful · care → careful · move → movement · excite → excitement\nExceptions: argue → argument · true → truly · due → duly · whole → wholly · nine → ninth\nKeep the e after a soft c or g before a or o: notice → noticeable · change → changeable · manage → manageable · courage → courageous"
+    },
+    {
+      "t": "rule",
+      "title": "4. Final y",
+      "text": "Consonant + y → change y to i before a suffix, but keep y before -ing.\nhappy → happiness · carry → carried · beauty → beautiful · busy → business · study → studies, but studying\nVowel + y → keep the y: play → played · enjoy → enjoyment · obey → obeyed\nLearn by heart: pay → paid · say → said · lay → laid · day → daily"
+    },
+    {
+      "t": "rule",
+      "title": "5. ie or ei",
+      "text": "i before e, except after c, when the sound is 'ee':\nbelieve · achieve · chief · field · piece · niece · relief / receive · deceive · ceiling · receipt · conceive · perceive\nWhen the sound is 'ay', write ei: neighbour · weigh · eight · vein · reign\nExceptions: seize · weird · protein. Other ei words to learn: foreign · height · their"
+    },
+    {
+      "t": "rule",
+      "title": "6. Small fixed endings",
+      "text": "The suffix -ful has one l: beautiful · careful · grateful · successful (only the word full has two).\nall- as a prefix has one l: already · always · almost · altogether · although (but all right is two words).\nuntil has one l (till has two).\n-sede only in supersede; -ceed only in exceed · proceed · succeed; all the others end in -cede: precede · concede · recede · accede. (procedure has one e.)"
+    },
+    {
+      "t": "rule",
+      "title": "7. -tious or -cious",
+      "text": "Noun in -tion → adjective in -tious: ambition → ambitious · caution → cautious · nutrition → nutritious · superstition → superstitious\nNoun in -ce or -cion → adjective in -cious: grace → gracious · space → spacious · malice → malicious · suspicion → suspicious\nOdd one to remember: conscience → conscientious"
+    },
+    {
+      "t": "rule",
+      "title": "8. Confusable words: part of speech first, meaning second",
+      "text": "Homophones sound alike but differ in spelling and meaning: bear / bare, principal / principle. The paper's term for a word spelt or pronounced like another but with a completely different meaning is a **homonym** (2023 Session IV, Q1).\nNoun with c, verb with s (British): advice / advise · practice / practise · licence / license · device / devise\nOther noun / verb pairs: effect (n.) / affect (v.) · breath (n.) / breathe (v.) · belief (n.) / believe (v.)"
+    },
+    {
+      "t": "h",
+      "text": "Shortcuts"
+    },
+    {
+      "t": "trick",
+      "title": "Look only where the options differ",
+      "text": "Line the four options up and find the one or two spots where they differ (g or gg? e or a? t or c?). Decide only those spots — the rest of the word is the same in all four.\nExaggerate / Exagarate / Exaggarate / Exagerate → only 'g or gg' and 'e or a' matter."
+    },
+    {
+      "t": "trick",
+      "title": "Build the word from its root",
+      "text": "Most items are a root you know + an ending: hyphen + ated → hyphenated (keeps the e of hyphen) · ambition → ambitious · con + notation → connotation · descend → descent (keeps the sc).\nName the root and its own letters settle the doubtful spot."
+    },
+    {
+      "t": "trick",
+      "title": "Say it as it is spelt",
+      "text": "Pronounce the hard part letter by letter in your head: Feb-ru-ar-y · Wed-nes-day · gov-ern-ment · en-vi-ron-ment · sat-el-lite · ex-ag-ger-ate. The swallowed or silent letter becomes audible."
+    },
+    {
+      "t": "trick",
+      "title": "'Incorrect spelling' = the word with no meaning",
+      "text": "In 'Identify the incorrect spelling' the other three options are usually real words that look alike (dissent, decent, descent). The fake one is a blend of them (dis + cent). Mark the word you cannot give a meaning to."
+    },
+    {
+      "t": "trick",
+      "title": "Sound-alike blank: grammar decides first",
+      "text": "After a modal (can, could not, will) → base verb: bear, accept, advise, lose.\nAfter 'the' and before a noun → adjective: the latter half · the principal reason · a stationary bus.\nBefore a noun, meaning 'leaving out' → preposition: All except Alok.\nThis usually leaves one or two options; meaning settles the rest."
+    },
+    {
+      "t": "trick",
+      "title": "'The ___ half' → latter",
+      "text": "If 'second (of two)' fits the blank, write latter; if 'afterwards' or 'at a later time' fits, write later.\n'The ___ half of …' has been asked twice (2023 Sessions I and IV) and the answer was latter both times."
+    },
+    {
+      "t": "h",
+      "text": "Memory hooks"
+    },
+    {
+      "t": "mnemonic",
+      "cue": "laTTer — two t's for the second of Two",
+      "text": "latter = the second of two (its partner is former). later = afterwards. latest = most recent."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "EXcept EXcludes, ACcept ACquires",
+      "text": "except = leaving out (All except Alok were present). accept = take, receive, agree to (accept a gift). expect = look forward to, anticipate (I expect rain)."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "A bear can bear a heavy load",
+      "text": "bear = carry, endure, tolerate (cannot bear the pain). bare = uncovered, empty (bare feet, bare hands). bore = past tense of bear, or to make someone weary (bored = feeling it; boring = causing it)."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "The principal is your PAL; a principle is a ruLE",
+      "text": "principal = main, chief (the principal reason); also the head of a school, and the sum of money lent at interest. principle = a rule, law or moral belief (a man of principle)."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "stationEry = Envelopes; stationAry = stAnds still",
+      "text": "stationery = paper, pens, envelopes. stationary = not moving (a stationary bus)."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "dessert has two s's — Sweet Stuff",
+      "text": "dessert = the sweet dish after a meal. desert = a sandy region (noun), or to abandon (verb)."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "RAVEN: Remember Affect = Verb, Effect = Noun",
+      "text": "The noise affects my sleep (verb). The noise has a bad effect on my sleep (noun)."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "lose has lost an o",
+      "text": "lose = fail to keep (lose a match). loose = not tight (a loose shirt)."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "dissent = dis + sent; descent comes from descend; decent = proper",
+      "text": "dissent = disagreement (the opposite of assent). descent = a going down — it keeps the sc of descend. decent = proper, respectable. 'Discent' is not a word (2023 Session II)."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "Hooks for the usual offenders",
+      "text": "necessary — one Collar, two Sleeves (1 c, 2 s)\naccommodate — big enough for two c's and two m's\nseparate — there is A RAT in sepARATe\ndefinitely — de-FINITE-ly\nbelieve — never beLIEve a LIE\npiece — a PIEce of PIE\ncalendar — ends in AR, like yeAR\ngrammar — don't MAR your gramMAR\nsatellite — sa-TEL-LITE: one t, then two l's\nillegible = il + legible (not readable); eligible = fit to be chosen"
+    },
+    {
+      "t": "h",
+      "text": "Asked in the official papers"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Paper",
+        "What was asked",
+        "Options",
+        "Answer"
+      ],
+      "rows": [
+        [
+          "2019 Forenoon, Q92",
+          "All ___ Alok were present during the meeting.",
+          "except / expect / exceed / accept",
+          "**except**"
+        ],
+        [
+          "2019 Forenoon, Q93",
+          "Correct spelling",
+          "Exaggerate / Exagarate / Exaggarate / Exagerate",
+          "**Exaggerate**"
+        ],
+        [
+          "2019 Forenoon, Q97",
+          "Correct spelling",
+          "Hyphanated / Hyphennated / Hyphannated / Hyphenated",
+          "**Hyphenated**"
+        ],
+        [
+          "2019 Afternoon, Q82",
+          "Correct spelling",
+          "Ambitious / Ambitous / Ambicious / Ambiteous",
+          "**Ambitious**"
+        ],
+        [
+          "2019 Afternoon, Q85",
+          "Correct spelling",
+          "Satellite / Satalite / Satallite / Satelite",
+          "**Satellite**"
+        ],
+        [
+          "2023 Session I, Q5",
+          "He could not ___ to see his brother in any kind of distress.",
+          "bare / beer / bore / bear",
+          "**bear**"
+        ],
+        [
+          "2023 Session I, Q28",
+          "The ___ half of the play was uninteresting.",
+          "later / latter / latest / late",
+          "**latter**"
+        ],
+        [
+          "2023 Session II, Q20",
+          "Incorrect spelling",
+          "Dissent / Decent / Descent / Discent",
+          "**Discent**"
+        ],
+        [
+          "2023 Session III, Q23",
+          "The medical reports got ___ at the diagnostic centre.",
+          "swapped / swiped / stunt / swish",
+          "**swapped**"
+        ],
+        [
+          "2023 Session IV, Q6",
+          "My research focuses on the ___ half of the eighteenth century.",
+          "later / latter / late / lateness",
+          "**latter**"
+        ],
+        [
+          "2023 Session IV, Q13",
+          "Correctly spelt word",
+          "Conotation / Conottation / Connotasion / Connotation",
+          "**Connotation**"
+        ],
+        [
+          "2019 Afternoon, Q83",
+          "A list of ___ candidates for the admission test has been put up on the notice-board.",
+          "illegible / honourable / eligible / ideal",
+          "**eligible**"
+        ],
+        [
+          "2019 Forenoon, Q99",
+          "The examiner could not understand the candidate's handwriting because it was ___.",
+          "distinct / shining / stylish / illegible",
+          "**illegible**"
+        ],
+        [
+          "2019 Forenoon, Q74",
+          "The man was so ___ that he believed that God Himself had drunk the milk offered.",
+          "credible / creditable / credulous / incredible",
+          "**credulous**"
+        ],
+        [
+          "2023 Session II, Q3",
+          "People get ___ and don't listen any more.",
+          "bore / board / bored / boring",
+          "**bored**"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Commonly misspelt words"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Correct spelling",
+        "Usual wrong form",
+        "Trouble spot"
+      ],
+      "rows": [
+        [
+          "accommodate",
+          "accomodate",
+          "cc and mm"
+        ],
+        [
+          "achieve",
+          "acheive",
+          "i before e"
+        ],
+        [
+          "address",
+          "adress",
+          "dd and ss"
+        ],
+        [
+          "**ambitious**",
+          "ambicious",
+          "ambition → -tious (asked 2019)"
+        ],
+        [
+          "argument",
+          "arguement",
+          "argue drops its e"
+        ],
+        [
+          "beginning",
+          "begining",
+          "beGIN → nn"
+        ],
+        [
+          "believe",
+          "beleive",
+          "i before e"
+        ],
+        [
+          "business",
+          "buisness",
+          "busy → busi + ness"
+        ],
+        [
+          "calendar",
+          "calender",
+          "ends in -ar"
+        ],
+        [
+          "cemetery",
+          "cemetary",
+          "three e's"
+        ],
+        [
+          "committee",
+          "commitee",
+          "mm, tt and ee"
+        ],
+        [
+          "conscience",
+          "concience",
+          "con + science"
+        ],
+        [
+          "**connotation**",
+          "conotation",
+          "con + notation (asked 2023)"
+        ],
+        [
+          "definitely",
+          "definately",
+          "de-finite-ly"
+        ],
+        [
+          "disappear",
+          "dissappear",
+          "dis + appear: one s"
+        ],
+        [
+          "dissatisfied",
+          "disatisfied",
+          "dis + satisfied: ss"
+        ],
+        [
+          "embarrass",
+          "embarass",
+          "rr and ss"
+        ],
+        [
+          "environment",
+          "enviroment",
+          "environ + ment"
+        ],
+        [
+          "**exaggerate**",
+          "exagerate",
+          "gg, then -erate (asked 2019)"
+        ],
+        [
+          "February",
+          "Febuary",
+          "Feb-ru-ary"
+        ],
+        [
+          "foreign",
+          "foriegn",
+          "ei"
+        ],
+        [
+          "government",
+          "goverment",
+          "govern + ment"
+        ],
+        [
+          "grammar",
+          "grammer",
+          "ends in -ar"
+        ],
+        [
+          "harass",
+          "harrass",
+          "one r, two s"
+        ],
+        [
+          "**hyphenated**",
+          "hyphanated",
+          "hyphen + ated (asked 2019)"
+        ],
+        [
+          "immediately",
+          "immediatly",
+          "immediate + ly keeps the e"
+        ],
+        [
+          "independent",
+          "independant",
+          "ends in -ent"
+        ],
+        [
+          "knowledge",
+          "knowlege",
+          "know + ledge"
+        ],
+        [
+          "millennium",
+          "millenium",
+          "ll and nn"
+        ],
+        [
+          "mischievous",
+          "mischievious",
+          "no i before -ous"
+        ],
+        [
+          "misspell",
+          "mispell",
+          "mis + spell"
+        ],
+        [
+          "necessary",
+          "neccessary",
+          "one c, two s"
+        ],
+        [
+          "noticeable",
+          "noticable",
+          "soft c keeps its e"
+        ],
+        [
+          "occasion",
+          "occassion",
+          "cc, single s"
+        ],
+        [
+          "occurrence",
+          "occurence",
+          "cc and rr"
+        ],
+        [
+          "privilege",
+          "priviledge",
+          "no d"
+        ],
+        [
+          "pronunciation",
+          "pronounciation",
+          "no o after the first n"
+        ],
+        [
+          "receive",
+          "recieve",
+          "ei after c"
+        ],
+        [
+          "recommend",
+          "reccommend",
+          "one c, two m"
+        ],
+        [
+          "rhythm",
+          "rythm",
+          "rh- and -thm"
+        ],
+        [
+          "**satellite**",
+          "satelite",
+          "one t, two l (asked 2019)"
+        ],
+        [
+          "separate",
+          "seperate",
+          "a rat in sep-a-rate"
+        ],
+        [
+          "successful",
+          "succesful",
+          "cc, ss, one l at the end"
+        ],
+        [
+          "tomorrow",
+          "tommorow",
+          "one m, two r"
+        ],
+        [
+          "until",
+          "untill",
+          "one l"
+        ],
+        [
+          "Wednesday",
+          "Wensday",
+          "Wed-nes-day"
+        ],
+        [
+          "weird",
+          "wierd",
+          "exception: ei"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Confusable words"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Words",
+        "Meaning",
+        "Example"
+      ],
+      "rows": [
+        [
+          "**accept / except / expect**",
+          "receive, agree to / leaving out / look forward to",
+          "I accept your offer. All except Alok came. I expect rain."
+        ],
+        [
+          "**later / latter**",
+          "afterwards / the second of two",
+          "Come later. The latter half was dull."
+        ],
+        [
+          "**bear / bare**",
+          "endure, carry / uncovered",
+          "I cannot bear the noise. He walked with bare feet."
+        ],
+        [
+          "**dissent / descent / decent**",
+          "disagreement / a going down / proper",
+          "a note of dissent; a steep descent; a decent man"
+        ],
+        [
+          "**eligible / illegible**",
+          "fit to be chosen / not readable",
+          "eligible candidates; illegible handwriting"
+        ],
+        [
+          "**credible / credulous / creditable**",
+          "believable / too ready to believe / deserving praise",
+          "a credible story; a credulous man; a creditable result"
+        ],
+        [
+          "**swap / swipe**",
+          "exchange / steal; pass a card through a reader",
+          "The reports got swapped. Swipe your card."
+        ],
+        [
+          "principal / principle",
+          "main; head of a school / rule, belief",
+          "the principal reason; a man of principle"
+        ],
+        [
+          "stationary / stationery",
+          "not moving / paper, pens",
+          "a stationary bus; a stationery shop"
+        ],
+        [
+          "affect / effect",
+          "to influence (v.) / result (n.)",
+          "Smoking affects health. It has a bad effect."
+        ],
+        [
+          "advice / advise",
+          "suggestion (n.) / to suggest (v.)",
+          "Take my advice. I advise you to rest."
+        ],
+        [
+          "practice / practise",
+          "noun / verb (British)",
+          "Practice makes perfect. Practise every day."
+        ],
+        [
+          "loose / lose",
+          "not tight / fail to keep",
+          "a loose knot; lose a match"
+        ],
+        [
+          "quiet / quite",
+          "silent / completely, fairly",
+          "Keep quiet. You are quite right."
+        ],
+        [
+          "desert / dessert",
+          "sandy region; to abandon / sweet dish",
+          "the Thar Desert; ice-cream for dessert"
+        ],
+        [
+          "compliment / complement",
+          "praise / that which completes",
+          "She paid me a compliment. The scarf complements her dress."
+        ],
+        [
+          "council / counsel",
+          "a body of people / advice; a lawyer",
+          "the town council; counsel for the defence"
+        ],
+        [
+          "weather / whether",
+          "state of the sky / if",
+          "fine weather; I don't know whether he will come."
+        ],
+        [
+          "emigrant / immigrant",
+          "one who leaves his country / one who comes into a country",
+          "Indian emigrants to Canada are immigrants there."
+        ],
+        [
+          "eminent / imminent",
+          "famous / about to happen",
+          "an eminent scientist; imminent danger"
+        ],
+        [
+          "personal / personnel",
+          "private, one's own / staff",
+          "a personal matter; army personnel"
+        ],
+        [
+          "lightning / lightening",
+          "flash in the sky / making lighter",
+          "Lightning struck the tree. lightening the load"
+        ],
+        [
+          "breath / breathe",
+          "noun / verb",
+          "Take a deep breath. Breathe slowly."
+        ],
+        [
+          "cite / site / sight",
+          "quote / place / vision, view",
+          "cite an example; a building site; a lovely sight"
+        ],
+        [
+          "prey / pray",
+          "hunted animal / say a prayer",
+          "The tiger caught its prey. We pray daily."
+        ],
+        [
+          "altar / alter",
+          "holy table / to change",
+          "flowers on the altar; alter the plan"
+        ],
+        [
+          "coarse / course",
+          "rough / route; study programme",
+          "coarse cloth; a course in English"
+        ],
+        [
+          "human / humane",
+          "of people / kind",
+          "human nature; humane treatment"
+        ],
+        [
+          "industrial / industrious",
+          "of industry / hard-working",
+          "an industrial town; an industrious student"
+        ],
+        [
+          "respectable / respectful / respective",
+          "deserving respect / showing respect / each separately",
+          "a respectable family; respectful to elders; went to their respective homes"
+        ],
+        [
+          "continual / continuous",
+          "repeated again and again / without a break",
+          "continual interruptions; continuous rain"
+        ],
+        [
+          "economic / economical",
+          "of the economy / thrifty, not wasteful",
+          "economic growth; an economical car"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Worked examples"
+    },
+    {
+      "t": "example",
+      "q": "Choose the correct spelling from the options below:\n(A) Exaggerate  (B) Exagarate  (C) Exaggarate  (D) Exagerate",
+      "steps": [
+        "Look only where the four differ: 'g or gg', and 'e or a' after it.",
+        "exaggerate has a double g: ex-ag-ger-ate.",
+        "The syllable after gg is -ger- (e), not -gar-.",
+        "B has a single g and an a; C has an a; D has a single g — each breaks one point."
+      ],
+      "answer": "(A) Exaggerate",
+      "source": "Clerkship 2019 · Forenoon, Q93"
+    },
+    {
+      "t": "example",
+      "q": "Identify the correctly spelt word:\n(A) Conotation  (B) Conottation  (C) Connotasion  (D) Connotation",
+      "steps": [
+        "Split it: con + notation (connotation = the idea a word suggests beyond its plain meaning).",
+        "con ends in n and notation begins with n → nn, as in un + necessary.",
+        "notation has a single t in no-ta-tion and ends in -tion.",
+        "A drops an n; B doubles the t; C writes -sion."
+      ],
+      "answer": "(D) Connotation",
+      "source": "Clerkship 2023 · Session IV, Q13"
+    },
+    {
+      "t": "example",
+      "q": "Identify the incorrect spelling.\n(A) Dissent  (B) Decent  (C) Descent  (D) Discent",
+      "steps": [
+        "The question asks for the incorrect one — three options are correct.",
+        "Dissent = disagreement (the opposite of assent) — a real word.",
+        "Decent = proper, respectable — a real word.",
+        "Descent = a going down; it keeps the sc of descend — a real word.",
+        "Discent blends dis- with -cent and means nothing — not an English word."
+      ],
+      "answer": "(D) Discent",
+      "source": "Clerkship 2023 · Session II, Q20"
+    },
+    {
+      "t": "example",
+      "q": "Replace the missing word with the right word from the options below:\nAll ______ Alok were present during the meeting.\n(A) except  (B) expect  (C) exceed  (D) accept",
+      "steps": [
+        "Meaning: everyone was present, Alok was not → we need a word meaning 'leaving out'.",
+        "Grammar: the blank stands before a noun (Alok) → a preposition is needed.",
+        "except = excluding (preposition) — fits.",
+        "expect (anticipate), exceed (go beyond) and accept (receive) are verbs with the wrong meaning.",
+        "Read back: All except Alok were present during the meeting."
+      ],
+      "answer": "(A) except",
+      "source": "Clerkship 2019 · Forenoon, Q92"
+    },
+    {
+      "t": "example",
+      "q": "Fill in the blank:\nHe could not ______ to see his brother in any kind of distress.\n(A) bare  (B) beer  (C) bore  (D) bear",
+      "steps": [
+        "After 'could not' we need the base form of a verb.",
+        "'cannot bear to see' = cannot endure or tolerate seeing — fits the distress.",
+        "bare = uncovered (or to uncover) — wrong meaning; beer is a drink.",
+        "bore is the past tense of bear (no past tense after 'could not'), or 'to make weary' — wrong."
+      ],
+      "answer": "(D) bear",
+      "source": "Clerkship 2023 · Session I, Q5"
+    },
+    {
+      "t": "example",
+      "q": "Fill in the blank:\nThe ______ half of the play was uninteresting.\n(A) later  (B) latter  (C) latest  (D) late",
+      "steps": [
+        "A play is divided into two halves → we need 'the second of two'.",
+        "latter = the second of two (its opposite is former) — fits.",
+        "later = afterwards; latest = most recent; late = after the proper time.",
+        "The same item came again in 2023 Session IV, Q6 ('the ___ half of the eighteenth century') — answer latter again."
+      ],
+      "answer": "(B) latter",
+      "source": "Clerkship 2023 · Session I, Q28"
+    },
+    {
+      "t": "h",
+      "text": "Traps"
+    },
+    {
+      "t": "trap",
+      "text": "**A double letter dropped.** The favourite wrong option: Exagerate, Satelite, Conotation. If the word has a double letter, expect to see it offered single."
+    },
+    {
+      "t": "trap",
+      "text": "**A single letter doubled.** Hyphennated, Hyphannated and Conottation put a double where there is none. Check the root: hyphen has one n; notation has one t."
+    },
+    {
+      "t": "trap",
+      "text": "**The middle vowel changed.** In an unstressed middle syllable you hear only 'uh', so e and a are swapped: Exagarate, Exaggarate, Hyphanated, Hyphannated, Satalite, Satallite. The root decides: hyphen → hyphenated; satellite has an e."
+    },
+    {
+      "t": "trap",
+      "text": "**The ending changed.** Ambicious and Ambiteous for ambitious (ambition → -tious); Connotasion for connotation (it keeps the -tion of notation)."
+    },
+    {
+      "t": "trap",
+      "text": "**Real words, wrong meaning.** In fill-the-blank items every option is a real word (expect, exceed, accept beside except; bare, beer, bore beside bear). Spelling cannot decide here — grammar and meaning must."
+    },
+    {
+      "t": "trap",
+      "text": "**later for latter.** 'The later half' sounds natural, which is why it is the bait. A half is one of two parts → latter."
+    },
+    {
+      "t": "trap",
+      "text": "**bore for bear.** bore is the past tense of bear (or 'make weary'). After could not / cannot the base form is needed: could not bear. Also: people get bored (feeling); the film is boring (cause); board is a plank or a committee."
+    },
+    {
+      "t": "trap",
+      "text": "**Correct or incorrect?** 2019 and 2023 Session IV asked for the correct spelling; 2023 Session II asked for the incorrect one. Underline the word 'incorrect' before you look at the options."
+    },
+    {
+      "t": "trap",
+      "text": "**Look-alikes, not only sound-alikes.** Reports get swapped (exchanged by mistake), a card gets swiped (2023 Session III). Candidates are eligible, bad handwriting is illegible (2019). A gullible man is credulous; a believable story is credible (2019)."
+    },
+    {
+      "t": "trap",
+      "text": "**British spellings are correct.** The papers use British spelling: honourable (2019 Afternoon), quarrelled (2023 Session I), neighbour, travelled, practise (verb), licence (noun). Do not mark them as misspelt."
+    }
+  ]
+}

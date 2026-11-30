@@ -1,0 +1,1110 @@
+{
+  "key": "en-antonyms",
+  "group": "english",
+  "title": "Antonyms",
+  "lang": "en",
+  "minutes": 16,
+  "summary": "About 1 question per paper (6 in the six 2019/2023 papers): pick the opposite of a word — Attack, Dangerous, Magnanimous, Gruelling, Conform — or spot the one true antonym pair (borrow–lend).",
+  "recall": [
+    "Antonym = opposite meaning, same part of speech, same sense; first strike out the synonym option and the sound-alike option.",
+    "Paper answers: Attack ↔ Defend, Dangerous ↔ Safe, Magnanimous ↔ Selfish, Borrow ↔ Lend, Conform ↔ Rebel, Gruelling ↔ Easy.",
+    "in- becomes im- before b, m, p (impossible), il- before l (illegal), ir- before r (irregular); un- never changes (unlucky, unreal, unpopular).",
+    "Adjective takes un-, its noun takes in-: unable/inability, unjust/injustice, unequal/inequality, unstable/instability.",
+    "dis- mostly with verbs (disagree, disobey, disappear); mis- = wrongly (misuse, misunderstand); -ful ↔ -less (careful ↔ careless).",
+    "NOT opposites: inflammable = flammable, invaluable = priceless (very valuable), infamous = notorious, disinterested = impartial; helpful ↔ unhelpful, not helpless.",
+    "legible ↔ illegible, eligible ↔ ineligible; encourage ↔ discourage, but courage ↔ cowardice.",
+    "Pair and (i)–(iv) questions: a negative prefix does not make an antonym (defriend–unfriend are synonyms); strike every option that holds an item you know is wrong."
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "What the exam asks"
+    },
+    {
+      "t": "p",
+      "text": "Antonyms gave **6 questions in the six Clerkship papers** of 2019 and 2023 — one each in 2019 Forenoon, 2019 Afternoon, 2023 Session I and Session II, two in Session IV, none in Session III. So expect **1 mark, sometimes 2**. The word is either an everyday one (attack, dangerous, borrow) or one harder word (magnanimous, gruelling, conform), and the options always include a **synonym** of it — that is the trap. The same papers test the skill from the other side too: synonym questions put the antonym among the options (Equivocal → ‘Clear’, Essential → ‘Unimportant’), fill-in questions use negative-prefix words (illegible, eligible), and 2023 Session IV Q1 asked for the term **Homonym**, with Antonym as a wrong option."
+    },
+    {
+      "t": "list",
+      "ordered": false,
+      "items": [
+        "**Pick the antonym:** ‘An antonym of the word Magnanimous is …’ (2023 Session I Q12), ‘The antonym of the word Gruelling is …’ (2023 Session IV Q16).",
+        "**Pick the opposite:** ‘Find out from the given words the opposite of Attack / Dangerous’ (2019 Forenoon and Afternoon, Q79).",
+        "**Pick the antonym pair:** ‘Choose the correct pair of antonyms’ — three of the four pairs are synonyms (2023 Session II Q2).",
+        "**Combination:** four words (i)–(iv) with options like ‘Both (i) and (iii)’ (2023 Session IV Q9, Conform)."
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Core rules"
+    },
+    {
+      "t": "rule",
+      "title": "Antonym, synonym, homonym",
+      "text": "**Antonym** = a word of opposite meaning (anti = against): hot ↔ cold. **Synonym** = same meaning: begin = commence. **Homonym** = same spelling or sound, different meaning: bank (of a river) / bank (for money)."
+    },
+    {
+      "t": "rule",
+      "title": "Same part of speech, same sense",
+      "text": "The antonym is the same part of speech as the given word: adjective ↔ adjective (dangerous ↔ safe), verb ↔ verb (attack ↔ defend), noun ↔ noun (courage ↔ cowardice). If the word has two meanings, reverse the one in use: a light bag ↔ heavy, a light colour ↔ dark."
+    },
+    {
+      "t": "rule",
+      "title": "The in- family: in-, im-, il-, ir-",
+      "text": "in- (= not) changes to suit the next letter: **im-** before b, m, p (imbalance, immortal, impossible); **il-** before l (illegal); **ir-** before r (irregular); **in-** before other letters (inactive, incomplete, invisible). **un-** never changes: unbeaten, unmarried, unpopular, unlucky, unreal."
+    },
+    {
+      "t": "rule",
+      "title": "un-, dis-, mis-, -ful/-less",
+      "text": "**un-** = not / undo — the commonest; adjectives and verbs (unhappy, unable, untie, unlock). **dis-** = not / the opposite action — mostly verbs (disagree, disobey, disappear, dislike), some adjectives and nouns (dishonest, disorder). **mis-** = wrongly or badly (misunderstand, misuse, misbehave, misfortune). Suffix pair **-ful ↔ -less**: careful ↔ careless, useful ↔ useless."
+    },
+    {
+      "t": "rule",
+      "title": "Prefix + word: nothing is dropped",
+      "text": "Join prefix and word letter for letter, so a letter can double: il + legal = illegal, ir + regular = irregular, im + mortal = immortal, un + necessary = unnecessary, dis + similar = dissimilar, mis + spell = misspell. But dis + appear = disappear (one s)."
+    },
+    {
+      "t": "h",
+      "text": "Shortcuts and memory hooks"
+    },
+    {
+      "t": "trick",
+      "title": "3-cut method (30 seconds)",
+      "text": "1) Strike out the **synonym** — it is always there (Generous for Magnanimous; fight, pounce for Attack; Terrible for Dangerous).\n2) Strike out the **sound-alike** decoy (Ignoramus for Magnanimous; Commend, Comment for Commence; Normal for Enormous; Equal, Vocal for Equivocal).\n3) From what is left, pick the word that reverses the **same sense**."
+    },
+    {
+      "t": "trick",
+      "title": "Sentence swap test",
+      "text": "Put the word in a tiny sentence and swap in each option. ‘The road is dangerous’ → ‘The road is safe’ says the exact reverse = antonym. ‘The road is gentle’ or ‘quiet’ does not reverse it — wrong."
+    },
+    {
+      "t": "trick",
+      "title": "Partner prefixes",
+      "text": "Many antonyms differ only in the prefix — just swap it: in ↔ ex (include/exclude, import/export, inhale/exhale, internal/external, interior/exterior); in ↔ de (increase/decrease); a ↔ de (ascend/descend); super ↔ infer (superior/inferior); maxi ↔ mini (maximum/minimum); major ↔ minor; en ↔ dis (encourage/discourage, enable/disable); over ↔ under (overestimate/underestimate); opti ↔ pessi (optimist/pessimist)."
+    },
+    {
+      "t": "trick",
+      "title": "Pair questions: same or opposite?",
+      "text": "In ‘choose the correct pair of antonyms’, test each pair: same meaning → strike it. Three pairs will be synonyms; the odd pair is the answer. Prefixes do not decide it — defriend and unfriend mean the same."
+    },
+    {
+      "t": "trick",
+      "title": "(i)–(iv) combination questions",
+      "text": "Mark each item right or wrong first. Strike every option that contains a wrong item, then every option that leaves out an item you are sure is right — usually only one option survives."
+    },
+    {
+      "t": "trick",
+      "title": "Learn every paper word both ways",
+      "text": "A synonym question today is an antonym question tomorrow. Learn each word as a triplet — Commence: begin / end; Enormous: huge / tiny; Essential: vital / unimportant; Cautious: careful / careless."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "IMage.BMP",
+      "text": "in- turns into **im-** before **B, M, P** — like a picture file IMage.BMP: im-balance, im-mortal, im-possible."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "iLLegal, iRRegular, iMMortal",
+      "text": "il- and ir- copy the first letter of the word, so the spelling always shows a double letter: iLLegal, iLLiterate, iRRegular, iRRelevant (and iMMortal, iMMature before m)."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "un-Able, in-Ability",
+      "text": "Adjective → un-, its noun → in-: unable / inability, unjust / injustice, unequal / inequality, unstable / instability."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "Lend = Leaves, Borrow = Brings",
+      "text": "When you **L**end, the thing **L**eaves you; when you **B**orrow, you **B**ring it home for a while."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "MAGNA + ANIMUS",
+      "text": "Magna = great (as in Magna Carta), animus = mind, soul → magnanimous = big-hearted, generous. Opposite: selfish, mean, petty."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "gRUELling hides cRUEL",
+      "text": "A gruelling task is cruel on the body — exhausting, very hard. Opposite: easy."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "CON-FORM",
+      "text": "Conform = stay inside the FORM (shape) of the rules; a rebel breaks the form."
+    },
+    {
+      "t": "h",
+      "text": "High-yield antonyms to memorise"
+    },
+    {
+      "t": "p",
+      "text": "Cover the right-hand column and test yourself. First the words the Commission has already used, then the prefix families, then 138 common pairs by part of speech, then the look-alikes that are NOT opposites."
+    },
+    {
+      "t": "table",
+      "head": [
+        "Word",
+        "Meaning",
+        "Antonym",
+        "Paper"
+      ],
+      "rows": [
+        [
+          "Attack",
+          "use force against",
+          "Defend",
+          "2019 Forenoon Q79"
+        ],
+        [
+          "Dangerous",
+          "full of danger",
+          "Safe",
+          "2019 Afternoon Q79"
+        ],
+        [
+          "Magnanimous",
+          "big-hearted, generous",
+          "Selfish, mean",
+          "2023 Session I Q12"
+        ],
+        [
+          "Borrow",
+          "take for a time",
+          "Lend",
+          "2023 Session II Q2"
+        ],
+        [
+          "Conform",
+          "follow rules, fit in",
+          "Rebel",
+          "2023 Session IV Q9"
+        ],
+        [
+          "Gruelling",
+          "exhausting, very hard",
+          "Easy",
+          "2023 Session IV Q16"
+        ],
+        [
+          "Equivocal",
+          "ambiguous, unclear",
+          "Clear, unequivocal",
+          "2023 Session I Q3 (synonym Q)"
+        ],
+        [
+          "Commence",
+          "begin",
+          "End, conclude",
+          "2019 Forenoon Q72 (synonym Q)"
+        ],
+        [
+          "Enormous",
+          "huge",
+          "Tiny",
+          "2019 Forenoon Q80 (synonym Q)"
+        ],
+        [
+          "Essential",
+          "vital",
+          "Unimportant, inessential",
+          "2019 Forenoon Q94 (synonym Q)"
+        ],
+        [
+          "Adequate",
+          "sufficient",
+          "Inadequate, insufficient",
+          "2019 Forenoon Q100 (synonym Q)"
+        ],
+        [
+          "Cautious",
+          "careful",
+          "Careless, reckless",
+          "2019 Afternoon Q90 (synonym Q)"
+        ],
+        [
+          "Esteem",
+          "respect",
+          "Contempt, disrespect",
+          "2019 Afternoon Q91 (synonym Q)"
+        ],
+        [
+          "Languid",
+          "slow, lacking energy",
+          "Energetic, lively",
+          "2023 Session III Q10 (synonym Q)"
+        ],
+        [
+          "Discrepancy",
+          "difference, mismatch",
+          "Agreement, consistency",
+          "2023 Session III Q18 (synonym Q)"
+        ],
+        [
+          "Credulous",
+          "believes too easily",
+          "Sceptical",
+          "2019 Forenoon Q74 (fill-in)"
+        ],
+        [
+          "Legible",
+          "easy to read",
+          "Illegible",
+          "2019 Forenoon Q99 (fill-in)"
+        ],
+        [
+          "Eligible",
+          "qualified",
+          "Ineligible",
+          "2019 Afternoon Q83 (fill-in)"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Prefix",
+        "Used with",
+        "Word → antonym"
+      ],
+      "rows": [
+        [
+          "un-",
+          "the commonest; adjectives, -ed/-ing/-able words, and verbs (= undo)",
+          "happy → unhappy, able → unable, fair → unfair, known → unknown, willing → unwilling, necessary → unnecessary, lock → unlock, tie → untie, pack → unpack"
+        ],
+        [
+          "in-",
+          "words that take in-, before any letter except b, m, p, l, r",
+          "active → inactive, complete → incomplete, correct → incorrect, direct → indirect, visible → invisible, eligible → ineligible, efficient → inefficient, sane → insane, dependent → independent, justice → injustice"
+        ],
+        [
+          "im-",
+          "in- before b, m, p",
+          "balance → imbalance, mortal → immortal, mature → immature, moral → immoral, possible → impossible, patient → impatient, polite → impolite, perfect → imperfect, pure → impure, partial → impartial"
+        ],
+        [
+          "il-",
+          "in- before l",
+          "legal → illegal, literate → illiterate, logical → illogical, legible → illegible, legitimate → illegitimate"
+        ],
+        [
+          "ir-",
+          "in- before r",
+          "regular → irregular, relevant → irrelevant, responsible → irresponsible, rational → irrational, reversible → irreversible, replaceable → irreplaceable"
+        ],
+        [
+          "dis-",
+          "mostly verbs; some adjectives and nouns",
+          "agree → disagree, appear → disappear, like → dislike, obey → disobey, approve → disapprove, connect → disconnect, qualify → disqualify, honest → dishonest, loyal → disloyal, advantage → disadvantage, order → disorder, comfort → discomfort"
+        ],
+        [
+          "mis-",
+          "= wrongly / badly",
+          "understand → misunderstand, use → misuse, behave → misbehave, fortune → misfortune, lead → mislead, guide → misguide, trust → mistrust"
+        ],
+        [
+          "-ful ↔ -less",
+          "suffix pair (adjectives)",
+          "careful ↔ careless, hopeful ↔ hopeless, useful ↔ useless, harmful ↔ harmless, meaningful ↔ meaningless, painful ↔ painless"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Verb",
+        "Antonym"
+      ],
+      "rows": [
+        [
+          "Abolish",
+          "Establish"
+        ],
+        [
+          "Accept",
+          "Reject"
+        ],
+        [
+          "Acquit",
+          "Convict"
+        ],
+        [
+          "Admit",
+          "Deny"
+        ],
+        [
+          "Advance",
+          "Retreat"
+        ],
+        [
+          "Allow",
+          "Forbid"
+        ],
+        [
+          "Arrive",
+          "Depart"
+        ],
+        [
+          "Ascend",
+          "Descend"
+        ],
+        [
+          "Attack",
+          "Defend"
+        ],
+        [
+          "Attract",
+          "Repel"
+        ],
+        [
+          "Borrow",
+          "Lend"
+        ],
+        [
+          "Conceal",
+          "Reveal"
+        ],
+        [
+          "Condemn",
+          "Commend, praise"
+        ],
+        [
+          "Construct",
+          "Demolish"
+        ],
+        [
+          "Create",
+          "Destroy"
+        ],
+        [
+          "Encourage",
+          "Discourage"
+        ],
+        [
+          "Exaggerate",
+          "Understate"
+        ],
+        [
+          "Expand",
+          "Contract"
+        ],
+        [
+          "Export",
+          "Import"
+        ],
+        [
+          "Freeze",
+          "Melt"
+        ],
+        [
+          "Gather",
+          "Scatter"
+        ],
+        [
+          "Hinder",
+          "Help, assist"
+        ],
+        [
+          "Include",
+          "Exclude"
+        ],
+        [
+          "Increase",
+          "Decrease"
+        ],
+        [
+          "Inhale",
+          "Exhale"
+        ],
+        [
+          "Lengthen",
+          "Shorten"
+        ],
+        [
+          "Praise",
+          "Criticise, blame"
+        ],
+        [
+          "Punish",
+          "Reward"
+        ],
+        [
+          "Remember",
+          "Forget"
+        ],
+        [
+          "Rise",
+          "Fall"
+        ],
+        [
+          "Sink",
+          "Float"
+        ],
+        [
+          "Wax",
+          "Wane"
+        ],
+        [
+          "Win",
+          "Lose"
+        ],
+        [
+          "Withdraw",
+          "Deposit"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Adjective",
+        "Antonym"
+      ],
+      "rows": [
+        [
+          "Abundant",
+          "Scarce"
+        ],
+        [
+          "Ancient",
+          "Modern"
+        ],
+        [
+          "Artificial",
+          "Natural"
+        ],
+        [
+          "Barren",
+          "Fertile"
+        ],
+        [
+          "Bold",
+          "Timid"
+        ],
+        [
+          "Brave",
+          "Cowardly"
+        ],
+        [
+          "Captive",
+          "Free"
+        ],
+        [
+          "Cheap",
+          "Costly"
+        ],
+        [
+          "Compulsory",
+          "Optional"
+        ],
+        [
+          "Cruel",
+          "Kind"
+        ],
+        [
+          "Deep",
+          "Shallow"
+        ],
+        [
+          "Dynamic",
+          "Static"
+        ],
+        [
+          "Exterior",
+          "Interior"
+        ],
+        [
+          "External",
+          "Internal"
+        ],
+        [
+          "Famous",
+          "Unknown, obscure"
+        ],
+        [
+          "Feeble",
+          "Strong"
+        ],
+        [
+          "Former",
+          "Latter"
+        ],
+        [
+          "Fragile",
+          "Sturdy"
+        ],
+        [
+          "Fresh",
+          "Stale"
+        ],
+        [
+          "Generous",
+          "Mean, stingy"
+        ],
+        [
+          "Gloomy",
+          "Cheerful"
+        ],
+        [
+          "Guilty",
+          "Innocent"
+        ],
+        [
+          "Heavy",
+          "Light"
+        ],
+        [
+          "Hostile",
+          "Friendly"
+        ],
+        [
+          "Humble",
+          "Proud, arrogant"
+        ],
+        [
+          "Inferior",
+          "Superior"
+        ],
+        [
+          "Lazy",
+          "Industrious, diligent"
+        ],
+        [
+          "Lenient",
+          "Strict"
+        ],
+        [
+          "Major",
+          "Minor"
+        ],
+        [
+          "Maximum",
+          "Minimum"
+        ],
+        [
+          "Narrow",
+          "Wide, broad"
+        ],
+        [
+          "Optimistic",
+          "Pessimistic"
+        ],
+        [
+          "Permanent",
+          "Temporary"
+        ],
+        [
+          "Polite",
+          "Rude"
+        ],
+        [
+          "Rapid",
+          "Slow"
+        ],
+        [
+          "Rigid",
+          "Flexible"
+        ],
+        [
+          "Rough",
+          "Smooth"
+        ],
+        [
+          "Rural",
+          "Urban"
+        ],
+        [
+          "Sacred",
+          "Profane"
+        ],
+        [
+          "Senior",
+          "Junior"
+        ],
+        [
+          "Sharp",
+          "Blunt"
+        ],
+        [
+          "Tame",
+          "Wild"
+        ],
+        [
+          "Thick",
+          "Thin"
+        ],
+        [
+          "Transparent",
+          "Opaque"
+        ],
+        [
+          "Vacant",
+          "Occupied"
+        ],
+        [
+          "Vertical",
+          "Horizontal"
+        ],
+        [
+          "Wise",
+          "Foolish"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Noun",
+        "Antonym"
+      ],
+      "rows": [
+        [
+          "Ally",
+          "Enemy, adversary"
+        ],
+        [
+          "Amateur",
+          "Professional"
+        ],
+        [
+          "Asset",
+          "Liability"
+        ],
+        [
+          "Consent",
+          "Refusal"
+        ],
+        [
+          "Courage",
+          "Cowardice"
+        ],
+        [
+          "Dawn",
+          "Dusk"
+        ],
+        [
+          "Employer",
+          "Employee"
+        ],
+        [
+          "Entrance",
+          "Exit"
+        ],
+        [
+          "Exodus",
+          "Influx"
+        ],
+        [
+          "Fact",
+          "Fiction"
+        ],
+        [
+          "Freedom",
+          "Slavery"
+        ],
+        [
+          "Friend",
+          "Foe"
+        ],
+        [
+          "Gain",
+          "Loss"
+        ],
+        [
+          "Hope",
+          "Despair"
+        ],
+        [
+          "Host",
+          "Guest"
+        ],
+        [
+          "Joy",
+          "Sorrow"
+        ],
+        [
+          "Knowledge",
+          "Ignorance"
+        ],
+        [
+          "Majority",
+          "Minority"
+        ],
+        [
+          "Mercy",
+          "Cruelty"
+        ],
+        [
+          "Merit",
+          "Demerit"
+        ],
+        [
+          "Novice",
+          "Expert, veteran"
+        ],
+        [
+          "Optimist",
+          "Pessimist"
+        ],
+        [
+          "Order",
+          "Chaos, disorder"
+        ],
+        [
+          "Peace",
+          "War"
+        ],
+        [
+          "Prosperity",
+          "Adversity"
+        ],
+        [
+          "Success",
+          "Failure"
+        ],
+        [
+          "Sympathy",
+          "Antipathy"
+        ],
+        [
+          "Vanity",
+          "Modesty"
+        ],
+        [
+          "Victory",
+          "Defeat"
+        ],
+        [
+          "Wealth",
+          "Poverty"
+        ],
+        [
+          "Zenith",
+          "Nadir"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Harder word",
+        "Meaning",
+        "Antonym"
+      ],
+      "rows": [
+        [
+          "Affluent",
+          "very rich",
+          "Poor, needy"
+        ],
+        [
+          "Ambiguous",
+          "having more than one meaning",
+          "Clear, explicit"
+        ],
+        [
+          "Apathy",
+          "lack of interest",
+          "Enthusiasm, interest"
+        ],
+        [
+          "Benevolent",
+          "kind, wishing good to others",
+          "Malevolent"
+        ],
+        [
+          "Concise",
+          "short and to the point",
+          "Lengthy, verbose"
+        ],
+        [
+          "Diligent",
+          "hard-working",
+          "Lazy"
+        ],
+        [
+          "Docile",
+          "obedient, easily controlled",
+          "Unruly, rebellious"
+        ],
+        [
+          "Feasible",
+          "possible, practical",
+          "Impracticable"
+        ],
+        [
+          "Frugal",
+          "spending little",
+          "Extravagant, lavish"
+        ],
+        [
+          "Immense",
+          "very large",
+          "Tiny"
+        ],
+        [
+          "Impartial",
+          "fair, not taking sides",
+          "Biased, partial"
+        ],
+        [
+          "Lethargic",
+          "sluggish, without energy",
+          "Energetic"
+        ],
+        [
+          "Lucid",
+          "clear, easy to understand",
+          "Obscure, confusing"
+        ],
+        [
+          "Meagre",
+          "very little",
+          "Abundant, ample"
+        ],
+        [
+          "Modest",
+          "not boastful",
+          "Boastful"
+        ],
+        [
+          "Obstinate",
+          "stubborn",
+          "Flexible, yielding"
+        ],
+        [
+          "Profuse",
+          "plentiful",
+          "Scanty, sparse"
+        ],
+        [
+          "Prudent",
+          "wise and careful",
+          "Rash, imprudent"
+        ],
+        [
+          "Reluctant",
+          "unwilling",
+          "Willing, eager"
+        ],
+        [
+          "Scanty",
+          "too little",
+          "Plentiful"
+        ],
+        [
+          "Sporadic",
+          "happening now and then",
+          "Regular, constant"
+        ],
+        [
+          "Stagnant",
+          "not flowing",
+          "Flowing"
+        ],
+        [
+          "Tranquil",
+          "calm, peaceful",
+          "Agitated, turbulent"
+        ],
+        [
+          "Transient",
+          "short-lived",
+          "Permanent, lasting"
+        ],
+        [
+          "Vague",
+          "not clear",
+          "Definite, clear"
+        ],
+        [
+          "Zeal",
+          "great eagerness",
+          "Apathy, indifference"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Word",
+        "Wrongly taken as the opposite of",
+        "Actually means",
+        "Correct pair"
+      ],
+      "rows": [
+        [
+          "inflammable",
+          "flammable",
+          "catches fire easily — same as flammable",
+          "flammable ↔ non-flammable"
+        ],
+        [
+          "invaluable, priceless",
+          "valuable",
+          "extremely valuable",
+          "valuable ↔ worthless"
+        ],
+        [
+          "infamous",
+          "famous",
+          "well known for something bad (notorious)",
+          "famous ↔ unknown, obscure"
+        ],
+        [
+          "disinterested",
+          "interested",
+          "impartial, with nothing to gain",
+          "interested ↔ uninterested"
+        ],
+        [
+          "helpless",
+          "helpful",
+          "unable to help oneself",
+          "helpful ↔ unhelpful"
+        ],
+        [
+          "inhabitable",
+          "habitable",
+          "fit to live in — same as habitable",
+          "habitable ↔ uninhabitable"
+        ],
+        [
+          "discourage",
+          "courage",
+          "to take away someone's confidence",
+          "encourage ↔ discourage; courage ↔ cowardice"
+        ],
+        [
+          "illegible",
+          "eligible",
+          "impossible to read",
+          "legible ↔ illegible; eligible ↔ ineligible"
+        ],
+        [
+          "unfriend",
+          "defriend",
+          "same meaning — remove from a friends list",
+          "a synonym pair, not antonyms"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Worked examples"
+    },
+    {
+      "t": "example",
+      "q": "Find out from the given words the opposite of ‘Attack’.\n(A) fight   (B) return   (C) defend   (D) pounce",
+      "steps": [
+        "Attack = to use force against someone (a verb).",
+        "fight and pounce (jump on suddenly) are close in meaning to attack — synonyms, strike them.",
+        "return (come back) has nothing to do with attacking — strike it.",
+        "defend = to protect against an attack — the exact reverse action."
+      ],
+      "answer": "(C) defend",
+      "source": "Clerkship 2019 · Forenoon, Q79"
+    },
+    {
+      "t": "example",
+      "q": "An antonym of the word ‘Magnanimous’ is\n(A) Selfish   (B) Generous   (C) Courageous   (D) Ignoramus",
+      "steps": [
+        "Magnanimous = magna (great) + animus (mind): big-hearted, generous, forgiving.",
+        "Generous is a synonym — strike it.",
+        "Ignoramus (an ignorant person) only sounds like the question word — strike it.",
+        "Courageous means brave; it is about bravery, not about the heart — strike it.",
+        "Selfish = caring only for oneself, the reverse of big-hearted."
+      ],
+      "answer": "(A) Selfish",
+      "source": "Clerkship 2023 · Session I, Q12"
+    },
+    {
+      "t": "example",
+      "q": "Choose the correct pair of antonyms from the pairs given below:\n(A) defriend-unfriend   (B) borrow-lend   (C) help-aid   (D) cajole-coax",
+      "steps": [
+        "Ask of each pair: same meaning or opposite?",
+        "defriend and unfriend both mean to remove someone from a friends list — synonyms, even though both carry negative prefixes.",
+        "help = aid — synonyms.",
+        "cajole = coax (persuade gently or by flattery) — synonyms.",
+        "borrow = take something for a time; lend = give something for a time — opposite actions."
+      ],
+      "answer": "(B) borrow-lend",
+      "source": "Clerkship 2023 · Session II, Q2"
+    },
+    {
+      "t": "example",
+      "q": "The antonym of the word Gruelling is\n(A) Cunning   (B) Easy   (C) Motivating   (D) Dampening",
+      "steps": [
+        "Gruelling = extremely tiring and difficult (a gruelling journey, a gruelling exam).",
+        "So the antonym must mean ‘needing little effort’.",
+        "Cunning (clever, tricky) describes character — strike it.",
+        "Motivating and Dampening are about mood or spirit, not effort — strike them.",
+        "Easy = needing little effort, the reverse of gruelling."
+      ],
+      "answer": "(B) Easy",
+      "source": "Clerkship 2023 · Session IV, Q16"
+    },
+    {
+      "t": "example",
+      "q": "What is the antonym of Conform?\n(i) Rebel   (ii) Hide   (iii) Conflict   (iv) Trust\n(A) Both (i) and (iii)   (B) Only (ii)   (C) Both (i) and (ii)   (D) Only (iii)",
+      "steps": [
+        "Conform = to follow rules or accepted standards; to agree or fit in.",
+        "Rebel = to refuse to obey, to rise against the rules — surely an antonym.",
+        "Hide and Trust have nothing to do with following rules — (ii) and (iv) are wrong.",
+        "Strike every option containing (ii): (B) and (C) go.",
+        "(D) leaves out Rebel, the surest antonym — strike it.",
+        "Only (A) is left: Rebel, and Conflict (to clash with, the reverse of agreeing)."
+      ],
+      "answer": "(A) Both (i) and (iii)",
+      "source": "Clerkship 2023 · Session IV, Q9"
+    },
+    {
+      "t": "example",
+      "q": "Choose the correct pair of antonyms:\n(A) legible – ineligible   (B) moral – immoral   (C) flammable – inflammable   (D) valuable – invaluable",
+      "steps": [
+        "moral begins with m, so in- becomes im-: moral ↔ immoral — a true antonym pair.",
+        "legible (readable) ↔ illegible; ineligible is the opposite of eligible — a look-alike, strike it.",
+        "inflammable means the same as flammable (catches fire easily) — synonyms, strike it.",
+        "invaluable means extremely valuable, not ‘without value’; valuable ↔ worthless — strike it."
+      ],
+      "answer": "(B) moral – immoral",
+      "source": "Practice"
+    },
+    {
+      "t": "h",
+      "text": "Traps"
+    },
+    {
+      "t": "trap",
+      "text": "**The synonym option.** Every antonym question carries a synonym of the word: Generous for Magnanimous (2023 Session I Q12), fight and pounce for Attack (2019 Forenoon Q79), Terrible for Dangerous (2019 Afternoon Q79). Read ‘antonym’ as ‘meaning’ and you pick it."
+    },
+    {
+      "t": "trap",
+      "text": "**The reverse trap in synonym questions.** There the antonym sits among the options: ‘Clear’ for Equivocal (2023 Session I Q3), ‘Unimportant’ for Essential (2019 Forenoon Q94). Underline synonym / antonym / opposite in the question before reading the options."
+    },
+    {
+      "t": "trap",
+      "text": "**Sound-alike decoys.** Ignoramus (Magnanimous), Equal and Vocal (Equivocal), Commend and Comment (Commence), Normal (Enormous), Essence (Essential) — a word that only looks or sounds like the question word is never the answer."
+    },
+    {
+      "t": "trap",
+      "text": "**Related but not opposite.** Gentle and Quiet are not the opposite of Dangerous — the reverse of danger is Safe. Motivating and Dampening are about mood, so they are not the opposite of Gruelling. Reverse the same sense."
+    },
+    {
+      "t": "trap",
+      "text": "**A prefix does not make an antonym.** defriend–unfriend look opposite but mean the same (2023 Session II Q2); inflammable = flammable; invaluable = priceless (very valuable); infamous = notorious, not ‘unknown’."
+    },
+    {
+      "t": "trap",
+      "text": "**Look-alike negatives.** illegible (cannot be read) ≠ ineligible (not qualified): legible ↔ illegible, eligible ↔ ineligible — illegible and eligible were both options in 2019 Afternoon Q83. Likewise encourage ↔ discourage, but courage ↔ cowardice."
+    },
+    {
+      "t": "trap",
+      "text": "**Wrong prefix spelling.** inlegal, irlegal, unpossible, unability are not words — it is illegal, impossible, inability. Watch the doubles: illegal, irregular, immortal, unnecessary, dissimilar, misspell; but disappear (one s)."
+    },
+    {
+      "t": "trap",
+      "text": "**Half-right combinations.** In (i)–(iv) questions an option with one right and one wrong item is wrong: ‘Both (i) and (ii)’ for Conform contains Rebel but also Hide (2023 Session IV Q9)."
+    }
+  ]
+}

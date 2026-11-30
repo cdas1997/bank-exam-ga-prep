@@ -1,0 +1,456 @@
+{
+  "key": "en-parts-of-speech",
+  "group": "english",
+  "title": "Parts of Speech",
+  "lang": "en",
+  "minutes": 12,
+  "summary": "One-mark 'name the part of speech' questions, about 2 per paper in 2023 (8 in the four 2023 sessions, none in 2019): what a word is in a given sentence (like, right, me), the kind of a noun (abstract or collective), the -ing forms (participle, gerund) and the pronoun that agrees with its noun (Birds … their).",
+  "recall": [
+    "A word's part of speech is the job it does in THIS sentence: the same word can be a noun, verb, adjective, adverb or preposition.",
+    "like before a noun = similar → adjective (men of like build); like + object → preposition (runs like a deer); Children like sweets → verb.",
+    "After will, shall, can, must or to → verb: a fault that will right itself (right = verb, means correct).",
+    "Abstract noun = quality, state or action you cannot touch: wisdom, goodness, youth, poverty, honesty, childhood. Collective = a group as one: Parliament, army, team, jury, committee.",
+    "-ing doing a noun's job (subject, object, after a preposition) → gerund: The making of the plan is in hand. -ing describing a noun → participle: Hearing the noise, the boy woke up.",
+    "me, him, her, us, them are pronouns (object form) after a verb or preposition: meet me, between you and me.",
+    "A pronoun agrees with its noun: Birds build their nests; a bird builds its nest. its = of it, it's = it is.",
+    "before, after, since: + noun/pronoun → preposition; + a clause → conjunction; alone → adverb."
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "What the exam asks"
+    },
+    {
+      "t": "p",
+      "text": "Parts of Speech entered the paper in 2023: 8 of the 120 English questions in the four 2023 sessions (Session I 2, II 2, III 1, IV 3) and none in the two 2019 papers. Every one was a one-mark identification item with four parts of speech or four kinds as options — no definitions, only 'what is this word here?'. What was tested:"
+    },
+    {
+      "t": "list",
+      "ordered": false,
+      "items": [
+        "**Same word, different job (2):** 'They are men of like build and stature' — like = **Adjective**; 'That is a fault that will right itself' — right = **Verb**.",
+        "**Name the part of speech (1):** 'Come and meet me in my office' — me = **pronoun**.",
+        "**Kinds of noun (2):** 'Which is not an Abstract Noun? Goodness / Youth / Poverty / Parliament' — **Parliament**; 'Wisdom is always better than strength' (Wisdom underlined) — **Abstract**.",
+        "**-ing forms (2):** 'Hearing the noise, the boy woke up' — the participle is **Hearing**; 'The making of the plan is in hand' — making = **Gerund**.",
+        "**Pronoun agreement (1):** 'Birds build ___ nests in trees' — **their**."
+      ]
+    },
+    {
+      "t": "p",
+      "text": "Close cousins have their own notes: the noun or adjective form of a word (Restrict → Restriction, Glory → Glorious) is in 'Gender, Number, Word Formation', and conjunction or modal fill-ins are in 'Articles, Modals & Vocabulary Fill-ins'."
+    },
+    {
+      "t": "h",
+      "text": "Core rules"
+    },
+    {
+      "t": "rule",
+      "title": "The job decides the part of speech",
+      "text": "A word's part of speech is the job it does in **this** sentence, not the word itself. Find the job first, then name it.\nChildren **like** sweets (verb) · He runs **like** a deer (preposition) · men of **like** build (adjective = similar)"
+    },
+    {
+      "t": "rule",
+      "title": "The eight parts of speech",
+      "text": "**Noun** names: Ravi, Kolkata, team, gold, wisdom\n**Pronoun** stands for a noun: I, me, he, him, they, them, this, who\n**Adjective** describes a noun or pronoun: good, five, this book, like (= similar) build\n**Verb** tells what is done or what is: run, is, will right (= correct)\n**Adverb** modifies a verb, adjective or another adverb: quickly, very, there, well\n**Preposition** + noun/pronoun shows its relation to another word: in, on, under, like a deer, before me\n**Conjunction** joins words or clauses: and, but, or, because, before I left\n**Interjection** shows sudden feeling: Oh! Alas! Hurrah!"
+    },
+    {
+      "t": "rule",
+      "title": "Kinds of noun",
+      "text": "**Proper** — a particular name: Ravi, Kolkata, the Ganga\n**Common** — any one of a class: boy, city, river, book\n**Collective** — a group taken as one whole: Parliament, army, team, committee, jury, crowd, flock\n**Material** — a substance: gold, iron, wood, cotton, milk, rice\n**Abstract** — a quality, state or action that cannot be seen or touched: wisdom, goodness, honesty (quality); youth, childhood, poverty (state); laughter, theft (action)"
+    },
+    {
+      "t": "rule",
+      "title": "Pronoun form and agreement",
+      "text": "Subject form before the verb, object form after a verb or preposition: **I/me, we/us, he/him, she/her, they/them**. Come and meet **me**; between you and **me**.\nA pronoun agrees with its noun in number and gender: **Birds** build **their** nests; **A bird** builds **its** nest; **Each** of the boys did **his** work.\nmy, our, your, his, her, its, their stand before a noun (also called possessive adjectives); mine, ours, yours, hers, theirs stand alone: The book is **mine**."
+    },
+    {
+      "t": "rule",
+      "title": "Infinitive, gerund, participle",
+      "text": "**Infinitive** = to + base verb: I want **to make** a plan.\n**Gerund** = -ing form of a verb doing a **noun's** job (subject, object, after a preposition): **Swimming** is good exercise; He is fond of **reading**; The **making** of the plan is in hand.\n**Participle** = verb form doing an **adjective's** job, describing a noun: **Hearing** the noise, the boy woke up (describes the boy); a **broken** chair; **Having finished** his work, he went home.\n**Finite verb** = the main verb that shows tense: the boy **woke** up."
+    },
+    {
+      "t": "h",
+      "text": "Shortcuts"
+    },
+    {
+      "t": "trick",
+      "title": "Read the neighbours",
+      "text": "The words around it tell the job:\nword + noun, telling what kind → **adjective**: like build, right answer, fast train\nwill / shall / can / must / to + word → **verb**: will right itself, to like\na / the / his + word with no noun after → **noun**: a fast, his like, a right\nword + its own noun/pronoun object, showing relation → **preposition**: like a deer, before me\nword telling how, when or where of a verb → **adverb**: runs fast, came before"
+    },
+    {
+      "t": "trick",
+      "title": "before / after / since: what follows?",
+      "text": "+ noun or pronoun → **preposition**: He came before **me**.\n+ a clause (subject + verb) → **conjunction**: He came before **I left**.\n+ nothing → **adverb**: I have seen him before."
+    },
+    {
+      "t": "trick",
+      "title": "-ing: put 'it' in its place",
+      "text": "Replace the -ing phrase with **it**. Still a sentence → noun job → **gerund**: Swimming is good → It is good.\nThe -ing phrase tells something about a person or thing → adjective job → **participle**: Hearing the noise, the boy woke up = The boy, who heard the noise, woke up.\nAfter is / am / are / was / were it is part of the verb: He **is making** a plan."
+    },
+    {
+      "t": "trick",
+      "title": "Abstract or not: try to touch it",
+      "text": "Can you see, touch or point at it? No → **abstract**. A group of people or things acting as one body → **collective**.\nSuffix hints (hints only): -ness, -hood, -ty, -th, -dom, -ship → goodness, childhood, poverty, youth, wisdom, friendship. But kingdom is a place (common noun)."
+    },
+    {
+      "t": "trick",
+      "title": "Strike out the obvious first",
+      "text": "In 'identify the participle / gerund' questions, cross out the plain nouns (noise, boy) and the main verb with tense (woke). The -ing word left is your answer."
+    },
+    {
+      "t": "h",
+      "text": "Memory hooks"
+    },
+    {
+      "t": "mnemonic",
+      "cue": "One sentence holds all eight",
+      "text": "**Hurrah! Ravi and I quickly ate sweet mangoes under trees.**\nHurrah = interjection · Ravi, mangoes, trees = noun · and = conjunction · I = pronoun · quickly = adverb · ate = verb · sweet = adjective · under = preposition"
+    },
+    {
+      "t": "mnemonic",
+      "cue": "Abstract = Q-S-A",
+      "text": "Abstract nouns name a **Q**uality, a **S**tate or an **A**ction: wisdom (quality), youth (state), laughter (action). If you can't touch it, it's abstract."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "Gerund Names, Participle Paints",
+      "text": "A **gerund names** an action — it is a noun: Swimming is fun.\nA **participle paints** a noun — it is an adjective: **Hearing** the noise, the boy woke up; a **broken** chair."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "Receiving end takes me, him, them",
+      "text": "**I, he, she, we, they** stand in front and do the action. **me, him, her, us, them** sit at the receiving end, after the verb or preposition: meet **me**, with **him**, between you and **me**."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "its is like his",
+      "text": "his has no apostrophe, so **its** (= of it) has none: The dog wagged its tail. **it's** = it is."
+    },
+    {
+      "t": "h",
+      "text": "High-yield tables"
+    },
+    {
+      "t": "p",
+      "text": "★ = asked in an official Clerkship paper. The Commission picks a common word in an unusual job — read each row aloud and name the job before you look at the right column."
+    },
+    {
+      "t": "table",
+      "head": [
+        "Word",
+        "Sentence",
+        "Part of speech"
+      ],
+      "rows": [
+        [
+          "like",
+          "They are men of **like** build and stature. ★",
+          "Adjective (= similar)"
+        ],
+        [
+          "like",
+          "He runs **like** a deer.",
+          "Preposition"
+        ],
+        [
+          "like",
+          "Children **like** sweets.",
+          "Verb"
+        ],
+        [
+          "like",
+          "We shall never see his **like** again.",
+          "Noun"
+        ],
+        [
+          "right",
+          "That is a fault that will **right** itself. ★",
+          "Verb (= correct)"
+        ],
+        [
+          "right",
+          "You gave the **right** answer.",
+          "Adjective"
+        ],
+        [
+          "right",
+          "Education is a **right** of every child.",
+          "Noun"
+        ],
+        [
+          "right",
+          "Turn **right** at the corner.",
+          "Adverb"
+        ],
+        [
+          "fast",
+          "It is a **fast** train.",
+          "Adjective"
+        ],
+        [
+          "fast",
+          "He runs **fast**.",
+          "Adverb"
+        ],
+        [
+          "fast",
+          "Muslims **fast** during Ramadan.",
+          "Verb"
+        ],
+        [
+          "well",
+          "The **well** is dry.",
+          "Noun"
+        ],
+        [
+          "well",
+          "She sings **well**.",
+          "Adverb"
+        ],
+        [
+          "well",
+          "I am quite **well** now.",
+          "Adjective (= in good health)"
+        ],
+        [
+          "before",
+          "He came **before** me.",
+          "Preposition"
+        ],
+        [
+          "before",
+          "He came **before** I left.",
+          "Conjunction"
+        ],
+        [
+          "before",
+          "I have seen him **before**.",
+          "Adverb"
+        ],
+        [
+          "that",
+          "**That** is my house.",
+          "Pronoun"
+        ],
+        [
+          "that",
+          "**That** book is mine.",
+          "Adjective"
+        ],
+        [
+          "that",
+          "He said **that** he was ill.",
+          "Conjunction"
+        ],
+        [
+          "but",
+          "All **but** him came.",
+          "Preposition (= except)"
+        ],
+        [
+          "but",
+          "He is poor **but** honest.",
+          "Conjunction"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Kind of noun",
+        "What it names",
+        "Examples"
+      ],
+      "rows": [
+        [
+          "Proper",
+          "a particular person, place or thing",
+          "Ravi, Kolkata, the Ganga, India"
+        ],
+        [
+          "Common",
+          "any one of a class",
+          "boy, city, river, book, king"
+        ],
+        [
+          "Collective",
+          "a group taken as one whole",
+          "**Parliament** ★, army, team, committee, jury, crowd, family, class; herd, flock, pack ★ (wolves), pride ★ (lions)"
+        ],
+        [
+          "Material",
+          "a substance things are made of",
+          "gold, silver, iron, wood, cotton, milk, rice"
+        ],
+        [
+          "Abstract",
+          "a quality, state or action — cannot be touched",
+          "**wisdom** ★, **goodness** ★, **youth** ★, **poverty** ★, honesty, kindness, strength, childhood, freedom, laughter, theft"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Subject",
+        "Object",
+        "Before a noun",
+        "Standing alone"
+      ],
+      "rows": [
+        [
+          "I",
+          "**me** ★",
+          "my",
+          "mine"
+        ],
+        [
+          "we",
+          "us",
+          "our",
+          "ours"
+        ],
+        [
+          "you",
+          "you",
+          "your",
+          "yours"
+        ],
+        [
+          "he",
+          "him",
+          "his",
+          "his"
+        ],
+        [
+          "she",
+          "her",
+          "her",
+          "hers"
+        ],
+        [
+          "it",
+          "it",
+          "its",
+          "—"
+        ],
+        [
+          "they",
+          "them",
+          "**their** ★",
+          "theirs"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Worked examples"
+    },
+    {
+      "t": "example",
+      "q": "They are men of like build and stature. In this sentence ‘like’ has been used as a/an\n(A) Adjective  (B) Noun  (C) Preposition  (D) Adverb",
+      "steps": [
+        "Look at what follows 'like': the noun 'build' (and 'stature').",
+        "Here 'like' means 'similar': men of similar build. It tells what kind of build.",
+        "A word that describes a noun is an adjective.",
+        "It is not a preposition: that would need an object and show relation, as in 'He runs like a deer'."
+      ],
+      "answer": "(A) Adjective",
+      "source": "Clerkship 2023 · Session I, Q4"
+    },
+    {
+      "t": "example",
+      "q": "That is a fault that will right itself.\nThe underlined word (right) has been used as a/an\n(A) Adverb  (B) Verb  (C) Noun  (D) Adjective",
+      "steps": [
+        "'right' comes straight after the helping verb 'will'.",
+        "will + base form is a verb: will go, will come, will right.",
+        "It also has an object, 'itself'. Meaning: the fault will correct itself.",
+        "So 'right' is doing a verb's job here, though it is usually an adjective or a noun."
+      ],
+      "answer": "(B) Verb",
+      "source": "Clerkship 2023 · Session IV, Q28"
+    },
+    {
+      "t": "example",
+      "q": "Which of the following is not an Abstract Noun?\n(A) Goodness  (B) Youth  (C) Poverty  (D) Parliament",
+      "steps": [
+        "Abstract = a quality, state or action you cannot see or touch.",
+        "Goodness = a quality; youth = a state (being young); poverty = a state (being poor) → all abstract.",
+        "Parliament = a body of members taken as one group → a collective noun."
+      ],
+      "answer": "(D) Parliament",
+      "source": "Clerkship 2023 · Session II, Q15"
+    },
+    {
+      "t": "example",
+      "q": "Identify the participle in the following sentence:\nHearing the noise, the boy woke up.\n(A) Noise  (B) Boy  (C) Hearing  (D) Woke",
+      "steps": [
+        "Noise and boy are plain nouns — strike them out.",
+        "'woke' is the main verb showing past tense (finite verb) — not a participle.",
+        "'Hearing the noise' tells something about the boy: the boy, who heard the noise, woke up.",
+        "An -ing verb form doing an adjective's job = present participle."
+      ],
+      "answer": "(C) Hearing",
+      "source": "Clerkship 2023 · Session II, Q14"
+    },
+    {
+      "t": "example",
+      "q": "The making of the plan is in hand— Here ‘making’ is a/an\n(A) Noun  (B) Infinitive  (C) Adjective  (D) Gerund",
+      "steps": [
+        "'making' is the -ing form of the verb 'make'.",
+        "It is the subject of 'is' and names an action, so it does a noun's job.",
+        "The -ing form of a verb used as a noun = gerund.",
+        "Not an infinitive (that needs 'to make'); not an adjective (it describes no noun)."
+      ],
+      "answer": "(D) Gerund (official key)",
+      "source": "Clerkship 2023 · Session IV, Q18"
+    },
+    {
+      "t": "example",
+      "q": "Choose the correct option to complete the sentence:\nBirds build ________ nests in trees.\n(A) their  (B) his  (C) its  (D) her",
+      "steps": [
+        "The pronoun must agree with its noun, 'Birds'.",
+        "Birds is plural → the plural form 'their'.",
+        "his, its and her are all singular: 'its' fits only 'A bird builds its nest'."
+      ],
+      "answer": "(A) their",
+      "source": "Clerkship 2023 · Session III, Q1"
+    },
+    {
+      "t": "h",
+      "text": "Traps"
+    },
+    {
+      "t": "trap",
+      "text": "**like is not always a preposition.** Before a noun, meaning 'similar' (men of like build), it is an **adjective**. Preposition was the tempting wrong option in 2023 Session I."
+    },
+    {
+      "t": "trap",
+      "text": "**right is not always an adjective.** After will / shall / can / to it is a **verb** (a fault that will right itself). Adjective, Noun and Adverb were the wrong options in 2023 Session IV."
+    },
+    {
+      "t": "trap",
+      "text": "**me is a pronoun, not a noun.** It stands for the speaker's name. 'noun' and 'modal verb' were offered in 2023 Session I."
+    },
+    {
+      "t": "trap",
+      "text": "**Abstract words that look ordinary.** youth, poverty, goodness, strength and wisdom are all **abstract**. Parliament, army, team, jury, committee are **collective**, never abstract. Wisdom is not 'Common' — a common noun is something you can point at (boy, city)."
+    },
+    {
+      "t": "trap",
+      "text": "**Every -ing word is not a gerund.** Describing a noun (Hearing the noise, the boy …) → **participle**; after is / was (is making) → part of the verb. 'woke' is the finite verb, not the participle."
+    },
+    {
+      "t": "trap",
+      "text": "**'The making of the plan': Gerund, not Noun.** Some grammar books call the 'the + -ing + of' pattern a verbal noun, but the official key gave **Gerund**, with 'Noun' as the trap. When Gerund is among the options, mark it."
+    },
+    {
+      "t": "trap",
+      "text": "**its for a plural noun.** Birds build **their** nests, not its. And **its** (of it) has no apostrophe; **it's** = it is."
+    },
+    {
+      "t": "trap",
+      "text": "**Subject form after a preposition.** between you and **me** (not I); Let **him** and **me** go."
+    }
+  ]
+}
