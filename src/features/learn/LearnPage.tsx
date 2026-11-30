@@ -16,8 +16,12 @@ export function LearnPage({ exam, view, profile, now }: LearnPageProps) {
   if (!course) return null;
   const todayKey = dayKey(now);
   const plan = planToday(course.plan, todayKey, (task, day) => taskState(task, planContext(exam, view, profile, day, now)));
-  const ctx = planContext(exam, view, profile, plan.today, now);
-  const todayTasks = plan.today ? plan.today.tasks.map((task) => ({ task, day: plan.today ?? { date: todayKey, title: '', note: '', tasks: [] } })) : [];
+  // Before the routine starts, show its first day so the student can see what is coming.
+  const firstDay = course.plan.days[0];
+  const upcoming = !plan.today && firstDay && firstDay.date > todayKey ? firstDay : null;
+  const shown = plan.today ?? upcoming;
+  const ctx = planContext(exam, view, profile, shown, now);
+  const shownTasks = shown ? shown.tasks.map((task) => ({ task, day: shown })) : [];
 
   return (
     <>
@@ -29,18 +33,18 @@ export function LearnPage({ exam, view, profile, now }: LearnPageProps) {
       <main className="wrap stack">
         <section className="panel today stack-sm" lang="bn">
           <div className="sechead">
-            <h2 className="h2">{plan.today ? `আজকের রুটিন · দিন ${plan.dayNumber}` : 'আজকের রুটিন'}</h2>
+            <h2 className="h2">{plan.today ? `আজকের রুটিন · দিন ${plan.dayNumber}` : upcoming ? `রুটিন শুরু ${upcoming.date.slice(8).replace(/^0/, '')} ডিসেম্বর · দিন 1` : 'আজকের রুটিন'}</h2>
             <a className="small" href="#plan">
               পুরো রুটিন দেখুন →
             </a>
           </div>
-          {plan.today ? (
+          {shown ? (
             <>
               <p className="muted">
-                <strong>{plan.today.title}</strong>
-                {plan.today.note ? ` — ${plan.today.note}` : ''}
+                <strong>{shown.title}</strong>
+                {shown.note ? ` — ${shown.note}` : ''}
               </p>
-              <TaskList tasks={todayTasks} exam={exam} ctx={ctx} />
+              <TaskList tasks={shownTasks} exam={exam} ctx={ctx} />
             </>
           ) : (
             <p className="muted">{course.plan.days.length ? 'আজকের জন্য কোনো কাজ নেই। নিচের নোট থেকে যেকোনো বিষয় পড়ুন।' : 'রুটিন শীঘ্রই যোগ হবে।'}</p>

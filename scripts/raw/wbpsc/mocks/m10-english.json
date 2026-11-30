@@ -1,0 +1,501 @@
+{
+  "mock": 10,
+  "section": "english",
+  "questions": [
+    {
+      "id": "m10e01",
+      "topic": "en-prepositions",
+      "q": "Mr. Paul is very proud ___ his son's success.",
+      "options": [
+        "for",
+        "of",
+        "with",
+        "at"
+      ],
+      "answer": "B",
+      "explanation": "'Proud' takes 'of': one is proud of a person or an achievement. 'Proud for', 'proud with' and 'proud at' are not standard usage.",
+      "difficulty": 1
+    },
+    {
+      "id": "m10e02",
+      "topic": "en-prepositions",
+      "q": "The old farmer refused to part ___ his ancestral land.",
+      "options": [
+        "from",
+        "off",
+        "away",
+        "with"
+      ],
+      "answer": "D",
+      "explanation": "We 'part with' a thing (give up possession of it) but 'part from' a person (separate from him or her). Land is a thing, so 'with' is correct.",
+      "difficulty": 2
+    },
+    {
+      "id": "m10e03",
+      "topic": "en-prepositions",
+      "q": "Every student is expected to participate ___ the annual sports of the school.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "with"
+      ],
+      "answer": "A",
+      "explanation": "'Participate' is followed by 'in' (to take part in something). 'At', 'on' and 'with' do not go with this verb before the activity.",
+      "difficulty": 1
+    },
+    {
+      "id": "m10e04",
+      "topic": "en-prepositions",
+      "q": "After much persuasion, we prevailed ___ our uncle to stay for dinner.",
+      "options": [
+        "over",
+        "against",
+        "upon",
+        "at"
+      ],
+      "answer": "C",
+      "explanation": "'Prevail upon (or on) someone to do something' means to persuade him. 'Prevail over' means to defeat or triumph over, which does not fit 'to stay for dinner'.",
+      "difficulty": 3
+    },
+    {
+      "id": "m10e05",
+      "topic": "en-phrasal-verbs",
+      "q": "I cannot put up with his rude behaviour any longer.\nHere 'put up with' means",
+      "options": [
+        "postpone",
+        "support",
+        "tolerate",
+        "report"
+      ],
+      "answer": "C",
+      "explanation": "'Put up with' means to tolerate or bear something unpleasant. 'Postpone' is the meaning of 'put off', a different phrasal verb.",
+      "difficulty": 1
+    },
+    {
+      "id": "m10e06",
+      "topic": "en-phrasal-verbs",
+      "q": "The patient was critically ill for a week, but he ___ because of the doctors' constant care.",
+      "options": [
+        "pulled up",
+        "pulled down",
+        "pulled out",
+        "pulled through"
+      ],
+      "answer": "D",
+      "explanation": "'Pull through' means to recover from a serious illness. 'Pull down' means to demolish, 'pull up' means to stop (a vehicle) and 'pull out' means to withdraw.",
+      "difficulty": 2
+    },
+    {
+      "id": "m10e07",
+      "topic": "en-idioms",
+      "q": "Having been the captain for years, Pranab was unwilling to play second fiddle in the new team.\nHere 'play second fiddle' means",
+      "options": [
+        "to take a less important position under someone else",
+        "to get a second chance",
+        "to play a musical instrument badly",
+        "to cheat one's own teammates"
+      ],
+      "answer": "A",
+      "explanation": "To 'play second fiddle' is to take a subordinate or less important role under another person. It has nothing to do with music or a second chance.",
+      "difficulty": 2
+    },
+    {
+      "id": "m10e08",
+      "topic": "en-idioms",
+      "q": "Tourists who book hotel rooms at the last minute often have to pay through the ___.",
+      "options": [
+        "mouth",
+        "nose",
+        "teeth",
+        "hand"
+      ],
+      "answer": "B",
+      "explanation": "The idiom is 'pay through the nose', meaning to pay far too high a price for something. The other words do not form this idiom.",
+      "difficulty": 1
+    },
+    {
+      "id": "m10e09",
+      "topic": "en-idioms",
+      "q": "Do not take his words seriously; he is only pulling your leg.\nHere 'pulling your leg' means",
+      "options": [
+        "insulting you",
+        "helping you",
+        "teasing you playfully",
+        "dragging you along"
+      ],
+      "answer": "C",
+      "explanation": "To 'pull someone's leg' is to tease or joke with him in a friendly way by telling him something untrue. 'Dragging you along' is only the literal sense of the words.",
+      "difficulty": 1
+    },
+    {
+      "id": "m10e10",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Prudent' is",
+      "options": [
+        "Rash",
+        "Proud",
+        "Prudish",
+        "Wise"
+      ],
+      "answer": "D",
+      "explanation": "'Prudent' means wise and careful in judgement, avoiding needless risks. 'Rash' is its opposite, and 'Prudish' (easily shocked, over-modest) is only a look-alike.",
+      "difficulty": 2
+    },
+    {
+      "id": "m10e11",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Placid' is",
+      "options": [
+        "Calm",
+        "Restless",
+        "Pallid",
+        "Plain"
+      ],
+      "answer": "A",
+      "explanation": "'Placid' means calm and peaceful, not easily excited. 'Restless' is its opposite, and 'Pallid' means pale.",
+      "difficulty": 1
+    },
+    {
+      "id": "m10e12",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Pensive' is",
+      "options": [
+        "Expensive",
+        "Thoughtful",
+        "Cheerful",
+        "Painful"
+      ],
+      "answer": "B",
+      "explanation": "'Pensive' means deeply or seriously thoughtful. 'Expensive' only shares the ending '-pensive' and has no connection with its meaning.",
+      "difficulty": 2
+    },
+    {
+      "id": "m10e13",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Permanent' is",
+      "options": [
+        "Lasting",
+        "Stable",
+        "Temporary",
+        "Perpetual"
+      ],
+      "answer": "C",
+      "explanation": "'Permanent' means lasting for ever or for a very long time; its opposite is 'Temporary'. 'Lasting', 'Stable' and 'Perpetual' are close in meaning to it.",
+      "difficulty": 1
+    },
+    {
+      "id": "m10e14",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Pacify' is",
+      "options": [
+        "Soothe",
+        "Appease",
+        "Placate",
+        "Provoke"
+      ],
+      "answer": "D",
+      "explanation": "'Pacify' means to calm someone who is angry; 'Provoke' means to make someone angry, so it is the opposite. 'Soothe', 'Appease' and 'Placate' are synonyms of 'pacify'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m10e15",
+      "topic": "en-one-word",
+      "q": "A person who collects postage stamps is called a/an",
+      "options": [
+        "Philatelist",
+        "Numismatist",
+        "Philologist",
+        "Pathologist"
+      ],
+      "answer": "A",
+      "explanation": "A 'philatelist' collects and studies postage stamps. A 'numismatist' collects coins, a 'philologist' studies languages and a 'pathologist' studies diseases.",
+      "difficulty": 1
+    },
+    {
+      "id": "m10e16",
+      "topic": "en-one-word",
+      "q": "A remedy for all diseases or difficulties is called a/an",
+      "options": [
+        "Antidote",
+        "Panacea",
+        "Placebo",
+        "Antiseptic"
+      ],
+      "answer": "B",
+      "explanation": "A 'panacea' is a cure for all diseases or troubles. An 'antidote' counteracts a particular poison, and a 'placebo' is a harmless dummy medicine.",
+      "difficulty": 2
+    },
+    {
+      "id": "m10e17",
+      "topic": "en-spelling",
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Priviledge",
+        "Privelege",
+        "Privilege",
+        "Privilage"
+      ],
+      "answer": "C",
+      "explanation": "The correct spelling is 'Privilege' (p-r-i-v-i-l-e-g-e). There is no 'd' before the 'g', unlike 'knowledge'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m10e18",
+      "topic": "en-spelling",
+      "q": "Our school ___ gave away the prizes on Annual Day.",
+      "options": [
+        "principle",
+        "principled",
+        "principality",
+        "principal"
+      ],
+      "answer": "D",
+      "explanation": "'Principal' (noun) means the head of a school or college. 'Principle' means a rule or moral belief, so it cannot give away prizes.",
+      "difficulty": 1
+    },
+    {
+      "id": "m10e19",
+      "topic": "en-voice",
+      "q": "Change the voice: They elected him captain.",
+      "options": [
+        "He was elected captain by them.",
+        "He is elected captain by them.",
+        "Captain was elected him by them.",
+        "He was being elected captain by them."
+      ],
+      "answer": "A",
+      "explanation": "The object 'him' becomes the subject 'He', the complement 'captain' stays after the verb, and simple past 'elected' becomes 'was elected'. 'Is elected' and 'was being elected' change the tense.",
+      "difficulty": 2
+    },
+    {
+      "id": "m10e20",
+      "topic": "en-voice",
+      "q": "Change the voice: Please help me.",
+      "options": [
+        "You were requested to help me.",
+        "You are requested to help me.",
+        "I am requested to be helped by you.",
+        "You are ordered to help me."
+      ],
+      "answer": "B",
+      "explanation": "An imperative sentence of request with 'please' becomes passive with 'You are requested to ...'. 'Were requested' changes the tense, and 'ordered' wrongly turns a request into a command.",
+      "difficulty": 2
+    },
+    {
+      "id": "m10e21",
+      "topic": "en-narration",
+      "q": "Choose the correct indirect form: Pratik said to me, 'I saw your brother here yesterday.'",
+      "options": [
+        "Pratik told me that he saw my brother here yesterday.",
+        "Pratik told me that I had seen his brother there the day before.",
+        "Pratik told me that he had seen my brother there the day before.",
+        "Pratik said to me that he has seen my brother there the previous day."
+      ],
+      "answer": "C",
+      "explanation": "With a past reporting verb, simple past 'saw' becomes past perfect 'had seen', 'here' becomes 'there' and 'yesterday' becomes 'the day before'. 'I' refers to Pratik (he) and 'your' refers to the listener (my).",
+      "difficulty": 2
+    },
+    {
+      "id": "m10e22",
+      "topic": "en-transformation",
+      "q": "Pradip could not come to school because he was ill. — This is a/an",
+      "options": [
+        "Simple sentence",
+        "Compound sentence",
+        "Exclamatory sentence",
+        "Complex sentence"
+      ],
+      "answer": "D",
+      "explanation": "It has one principal clause ('Pradip could not come to school') and one subordinate adverb clause of reason ('because he was ill'), so it is complex. A compound sentence joins two independent clauses with 'and', 'but', 'or', etc.",
+      "difficulty": 1
+    },
+    {
+      "id": "m10e23",
+      "topic": "en-transformation",
+      "q": "Change into a negative sentence without changing the meaning: Prabir always speaks the truth.",
+      "options": [
+        "Prabir never tells a lie.",
+        "Prabir does not always speak the truth.",
+        "Prabir never speaks the truth.",
+        "Prabir does not tell the truth."
+      ],
+      "answer": "A",
+      "explanation": "'Always' is replaced by 'never' and 'speaks the truth' by its opposite 'tells a lie', so the meaning stays the same. The other options change the meaning.",
+      "difficulty": 1
+    },
+    {
+      "id": "m10e24",
+      "topic": "en-parts-of-speech",
+      "q": "The weather is pretty cold today. — The word 'pretty' in this sentence is a/an",
+      "options": [
+        "Adjective",
+        "Adverb",
+        "Noun",
+        "Verb"
+      ],
+      "answer": "B",
+      "explanation": "Here 'pretty' means 'fairly' or 'quite' and modifies the adjective 'cold', so it is an adverb. It would be an adjective in 'a pretty girl'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m10e25",
+      "topic": "en-tense-agreement",
+      "q": "A pair of shoes ___ lying under the bed.",
+      "options": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "answer": "C",
+      "explanation": "When 'a pair of' is the subject, the verb is singular because 'pair' is the real head word; the plural 'shoes' does not decide the verb. So 'is' is correct.",
+      "difficulty": 2
+    },
+    {
+      "id": "m10e26",
+      "topic": "en-tense-agreement",
+      "q": "Pinki ___ in the kitchen for an hour when the guests arrived.",
+      "options": [
+        "was cooking",
+        "has been cooking",
+        "is cooking",
+        "had been cooking"
+      ],
+      "answer": "D",
+      "explanation": "An action that had continued for a period ('for an hour') up to a point in the past ('when the guests arrived') takes the past perfect continuous. 'Was cooking' shows only an action in progress and cannot express duration up to that past point.",
+      "difficulty": 3
+    },
+    {
+      "id": "m10e27",
+      "topic": "en-fill-in",
+      "q": "The ___ son squandered all his father's wealth on gambling and luxury.",
+      "options": [
+        "prodigal",
+        "pious",
+        "prompt",
+        "punctual"
+      ],
+      "answer": "A",
+      "explanation": "'Prodigal' means recklessly wasteful with money, which fits 'squandered ... on gambling and luxury'. 'Pious' means religious, and 'prompt' and 'punctual' relate to time.",
+      "difficulty": 2
+    },
+    {
+      "id": "m10e28",
+      "topic": "en-fill-in",
+      "q": "When he was young, my grandfather ___ swim across the river.",
+      "options": [
+        "can",
+        "could",
+        "may",
+        "must"
+      ],
+      "answer": "B",
+      "explanation": "'Could' expresses ability in the past, which fits 'When he was young'. 'Can' is for present ability and does not agree with the past time.",
+      "difficulty": 1
+    },
+    {
+      "id": "m10e29",
+      "topic": "en-misc",
+      "q": "The feminine gender of 'Peacock' is",
+      "options": [
+        "Peafowl",
+        "Peachick",
+        "Peahen",
+        "Peacockess"
+      ],
+      "answer": "C",
+      "explanation": "The female of the peacock is the 'peahen'. 'Peafowl' is the common name for both sexes and 'peachick' is the young bird.",
+      "difficulty": 1
+    },
+    {
+      "id": "m10e30",
+      "topic": "en-misc",
+      "q": "My grandfather passed away last winter. — The figure of speech used here is",
+      "options": [
+        "Hyperbole",
+        "Irony",
+        "Metaphor",
+        "Euphemism"
+      ],
+      "answer": "D",
+      "explanation": "A euphemism is a mild or polite expression used in place of a harsh or unpleasant one; 'passed away' is used instead of 'died'. There is no exaggeration or comparison, so it is not hyperbole or metaphor.",
+      "difficulty": 2
+    },
+    {
+      "id": "m10e31",
+      "topic": "en-prepositions",
+      "q": "Low-lying areas of the city are prone ___ flooding during the monsoon.",
+      "options": [
+        "to",
+        "for",
+        "of",
+        "with"
+      ],
+      "answer": "A",
+      "explanation": "'Prone' (likely to suffer from something) is always followed by 'to'. 'Prone for' and 'prone of' are incorrect.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m10e32",
+      "topic": "en-prepositions",
+      "q": "The school provides every student ___ free textbooks.",
+      "options": [
+        "to",
+        "with",
+        "for",
+        "by"
+      ],
+      "answer": "B",
+      "explanation": "We 'provide someone with something'; 'provide something to/for someone' is used only when the thing comes first. Since 'every student' comes directly after 'provides', 'with' is correct.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m10e33",
+      "topic": "en-idioms",
+      "q": "The party won the election, but it was a Pyrrhic victory, for it lost most of its senior leaders in the process.\nHere 'a Pyrrhic victory' means",
+      "options": [
+        "a victory won at too great a cost",
+        "an easy victory",
+        "a victory won by cheating",
+        "a victory celebrated with fireworks"
+      ],
+      "answer": "A",
+      "explanation": "A 'Pyrrhic victory' is one won at such heavy cost that it is hardly better than a defeat, after King Pyrrhus who beat the Romans but lost most of his army. It is not an easy victory.",
+      "difficulty": 3,
+      "spare": true
+    },
+    {
+      "id": "m10e34",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Perilous' is",
+      "options": [
+        "Precious",
+        "Dangerous",
+        "Safe",
+        "Perfect"
+      ],
+      "answer": "B",
+      "explanation": "'Perilous' means full of danger (peril), that is, dangerous. 'Safe' is its opposite, and 'Precious' and 'Perfect' only look similar.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m10e35",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Prolific' is",
+      "options": [
+        "Profitable",
+        "Barren",
+        "Productive",
+        "Proficient"
+      ],
+      "answer": "C",
+      "explanation": "'Prolific' means producing much (as a prolific writer), that is, productive. 'Barren' is its opposite, and 'Proficient' (skilled) and 'Profitable' (yielding profit) are look-alikes.",
+      "difficulty": 2,
+      "spare": true
+    }
+  ]
+}

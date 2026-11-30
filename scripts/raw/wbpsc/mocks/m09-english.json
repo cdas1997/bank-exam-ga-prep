@@ -1,0 +1,501 @@
+{
+  "mock": 9,
+  "section": "english",
+  "questions": [
+    {
+      "id": "m09e01",
+      "topic": "en-prepositions",
+      "q": "This narrow lane is notorious ___ pickpockets after dark.",
+      "options": [
+        "for",
+        "of",
+        "with",
+        "about"
+      ],
+      "answer": "A",
+      "explanation": "**Notorious** (well known for something bad) takes **for**: notorious for crime, notorious for pickpockets. 'Notorious of', 'notorious with' and 'notorious about' are not standard usage.",
+      "difficulty": 1
+    },
+    {
+      "id": "m09e02",
+      "topic": "en-prepositions",
+      "q": "A good student is always obedient ___ his teachers.",
+      "options": [
+        "with",
+        "for",
+        "to",
+        "of"
+      ],
+      "answer": "C",
+      "explanation": "The adjective **obedient** takes **to** before the person obeyed (obedient to his parents, obedient to the law). 'Obedient with', 'for' and 'of' are incorrect.",
+      "difficulty": 1
+    },
+    {
+      "id": "m09e03",
+      "topic": "en-prepositions",
+      "q": "The villagers are strongly opposed ___ the plan to build a chemical factory near the river.",
+      "options": [
+        "against",
+        "to",
+        "with",
+        "from"
+      ],
+      "answer": "B",
+      "explanation": "We say **be opposed to** something. 'Against' is tempting because we can say 'be against the plan', but 'opposed against' is not standard.",
+      "difficulty": 1
+    },
+    {
+      "id": "m09e04",
+      "topic": "en-prepositions",
+      "q": "The surgeon will operate ___ the patient's eye tomorrow morning.",
+      "options": [
+        "with",
+        "at",
+        "over",
+        "on"
+      ],
+      "answer": "D",
+      "explanation": "A surgeon **operates on** (or upon) a patient or a part of the body. 'Operate with' refers to the instrument used, not the patient, so it does not fit here.",
+      "difficulty": 2
+    },
+    {
+      "id": "m09e05",
+      "topic": "en-phrasal-verbs",
+      "q": "When the headmaster asked who had broken the window-pane, Rahul owned up at once.\nHere 'owned up' means",
+      "options": [
+        "ran away",
+        "blamed his friends",
+        "kept quiet",
+        "admitted his fault"
+      ],
+      "answer": "D",
+      "explanation": "To **own up** (to something) means to confess or admit that you have done something wrong. Rahul did not run away or stay silent; he confessed.",
+      "difficulty": 1
+    },
+    {
+      "id": "m09e06",
+      "topic": "en-phrasal-verbs",
+      "q": "Grandfather usually nods off in his armchair after lunch.\nHere 'nods off' means",
+      "options": [
+        "agrees with everyone",
+        "falls asleep for a short time",
+        "reads the newspaper",
+        "shakes his head"
+      ],
+      "answer": "B",
+      "explanation": "To **nod off** means to fall asleep for a short time, usually without meaning to. It has nothing to do with nodding the head to agree, which is the tempting wrong choice.",
+      "difficulty": 1
+    },
+    {
+      "id": "m09e07",
+      "topic": "en-idioms",
+      "q": "With the final examination only a week away, Mitali is burning the midnight ___.",
+      "options": [
+        "oil",
+        "lamp",
+        "candle",
+        "fire"
+      ],
+      "answer": "A",
+      "explanation": "**To burn the midnight oil** means to study or work late into the night. The idiom always uses 'oil'; 'lamp', 'candle' and 'fire' do not form it.",
+      "difficulty": 1
+    },
+    {
+      "id": "m09e08",
+      "topic": "en-idioms",
+      "q": "The young singer's sudden fame proved to be a nine days' wonder.\nHere 'a nine days' wonder' means",
+      "options": [
+        "a miracle that took nine days",
+        "something that remains popular for ever",
+        "something that excites people for a short time only",
+        "a very costly thing"
+      ],
+      "answer": "C",
+      "explanation": "**A nine days' wonder** is something that causes great excitement or interest for a short time and is then forgotten. It has nothing to do with an actual period of nine days.",
+      "difficulty": 3
+    },
+    {
+      "id": "m09e09",
+      "topic": "en-idioms",
+      "q": "During the transport strike, we had to pay through the ___ for a taxi to the airport.",
+      "options": [
+        "teeth",
+        "mouth",
+        "head",
+        "nose"
+      ],
+      "answer": "D",
+      "explanation": "**To pay through the nose** means to pay far too much for something. 'Through the teeth' belongs to a different idiom ('lie through one's teeth'), so it does not fit.",
+      "difficulty": 2
+    },
+    {
+      "id": "m09e10",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Obstinate' is",
+      "options": [
+        "Stubborn",
+        "Obedient",
+        "Obvious",
+        "Gentle"
+      ],
+      "answer": "A",
+      "explanation": "**Obstinate** means refusing to change one's opinion or behaviour, that is, **stubborn**. 'Obedient' is nearly its opposite, and 'Obvious' only looks similar.",
+      "difficulty": 1
+    },
+    {
+      "id": "m09e11",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Novice' is",
+      "options": [
+        "Expert",
+        "Novelist",
+        "Beginner",
+        "Veteran"
+      ],
+      "answer": "C",
+      "explanation": "A **novice** is a person who is new to an activity, a **beginner**. 'Expert' and 'Veteran' mean the opposite, and 'Novelist' merely sounds similar.",
+      "difficulty": 1
+    },
+    {
+      "id": "m09e12",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Ominous' is",
+      "options": [
+        "Promising",
+        "Threatening",
+        "Enormous",
+        "Omnipresent"
+      ],
+      "answer": "B",
+      "explanation": "**Ominous** means suggesting that something bad is going to happen, that is, **threatening** (ominous dark clouds). 'Promising' is its opposite; 'Enormous' and 'Omnipresent' only look similar.",
+      "difficulty": 2
+    },
+    {
+      "id": "m09e13",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Opaque' is",
+      "options": [
+        "Cloudy",
+        "Dense",
+        "Dull",
+        "Transparent"
+      ],
+      "answer": "D",
+      "explanation": "**Opaque** means not allowing light to pass through, so its opposite is **transparent**. 'Cloudy', 'Dense' and 'Dull' are close in meaning to opaque, not opposite.",
+      "difficulty": 1
+    },
+    {
+      "id": "m09e14",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Overt' is",
+      "options": [
+        "Open",
+        "Obvious",
+        "Covert",
+        "Apparent"
+      ],
+      "answer": "C",
+      "explanation": "**Overt** means done openly, not secretly; its opposite is **covert** (hidden, secret). 'Open', 'Obvious' and 'Apparent' are synonyms of overt.",
+      "difficulty": 2
+    },
+    {
+      "id": "m09e15",
+      "topic": "en-one-word",
+      "q": "A person who is between eighty and eighty-nine years old is called a/an",
+      "options": [
+        "Octogenarian",
+        "Septuagenarian",
+        "Nonagenarian",
+        "Centenarian"
+      ],
+      "answer": "A",
+      "explanation": "An **octogenarian** is a person in his or her eighties (from Latin 'octo', eight). A septuagenarian is in the seventies, a nonagenarian in the nineties and a centenarian is 100 or older.",
+      "difficulty": 2
+    },
+    {
+      "id": "m09e16",
+      "topic": "en-one-word",
+      "q": "One who knows everything is called",
+      "options": [
+        "Omnipotent",
+        "Omniscient",
+        "Omnipresent",
+        "Omnivorous"
+      ],
+      "answer": "B",
+      "explanation": "**Omniscient** means all-knowing. 'Omnipotent' means all-powerful, 'omnipresent' means present everywhere and 'omnivorous' means eating all kinds of food.",
+      "difficulty": 2
+    },
+    {
+      "id": "m09e17",
+      "topic": "en-spelling",
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Occurence",
+        "Ocurrence",
+        "Occurrance",
+        "Occurrence"
+      ],
+      "answer": "D",
+      "explanation": "The correct spelling is **Occurrence**: double 'c', double 'r' and the ending '-ence'. Each of the other options drops a letter or uses the wrong ending '-ance'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m09e18",
+      "topic": "en-spelling",
+      "q": "The ___ officers stood on the deck of the warship and saluted the flag.",
+      "options": [
+        "navel",
+        "naval",
+        "novel",
+        "nasal"
+      ],
+      "answer": "B",
+      "explanation": "**Naval** means relating to the navy, which suits officers on a warship. 'Navel' (the belly button) sounds the same but has a different meaning.",
+      "difficulty": 1
+    },
+    {
+      "id": "m09e19",
+      "topic": "en-voice",
+      "q": "Change the voice: Can you solve this sum?",
+      "options": [
+        "Could this sum be solved by you?",
+        "Can this sum be solve by you?",
+        "Can this sum be solved by you?",
+        "Can this sum solved by you?"
+      ],
+      "answer": "C",
+      "explanation": "A question with 'can' becomes **Can + object + be + past participle + by + agent?**, so 'Can this sum be solved by you?'. 'Could' changes the modal, and the other options miss 'be' or use 'solve' instead of 'solved'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m09e20",
+      "topic": "en-voice",
+      "q": "Change the voice: My mother cooks our meals.",
+      "options": [
+        "Our meals are cooked by my mother.",
+        "Our meals were cooked by my mother.",
+        "Our meals are being cooked by my mother.",
+        "Our meals is cooked by my mother."
+      ],
+      "answer": "A",
+      "explanation": "Simple present active becomes **is/are + past participle** in the passive; the plural subject 'Our meals' takes 'are'. 'Were cooked' changes the tense, 'are being cooked' is present continuous and 'is' does not agree with 'meals'.",
+      "difficulty": 1
+    },
+    {
+      "id": "m09e21",
+      "topic": "en-narration",
+      "q": "Choose the correct indirect form: Ravi said to me, 'I met your brother yesterday.'",
+      "options": [
+        "Ravi told me that he met your brother yesterday.",
+        "Ravi told me that I had met his brother the previous day.",
+        "Ravi said to me that he has met my brother the previous day.",
+        "Ravi told me that he had met my brother the previous day."
+      ],
+      "answer": "D",
+      "explanation": "With a past reporting verb, 'said to' becomes **told**, the simple past 'met' becomes **had met**, 'I' becomes 'he', 'your' becomes 'my' and **yesterday** becomes **the previous day**. The other options keep 'yesterday' or 'your', use the wrong pronoun, or use 'has met'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m09e22",
+      "topic": "en-transformation",
+      "q": "Change into an interrogative sentence without changing the meaning: Nobody can trust a liar.",
+      "options": [
+        "Can nobody trust a liar?",
+        "Who cannot trust a liar?",
+        "Who can trust a liar?",
+        "Can anybody not trust a liar?"
+      ],
+      "answer": "C",
+      "explanation": "A negative assertive sentence with 'nobody' becomes a rhetorical question with **Who** in the affirmative: 'Who can trust a liar?' (expected answer: nobody). 'Who cannot trust a liar?' would mean that everyone can trust a liar.",
+      "difficulty": 2
+    },
+    {
+      "id": "m09e23",
+      "topic": "en-transformation",
+      "q": "Change into the comparative degree: Very few metals are as useful as iron.",
+      "options": [
+        "Iron is more useful than any other metal.",
+        "Iron is more useful than most other metals.",
+        "Iron is not so useful as most other metals.",
+        "Iron is one of the most useful metals."
+      ],
+      "answer": "B",
+      "explanation": "'Very few ... as useful as iron' becomes **more useful than most other metals** in the comparative degree. 'More useful than any other metal' would make iron the most useful of all, and 'one of the most useful metals' is the superlative form.",
+      "difficulty": 3
+    },
+    {
+      "id": "m09e24",
+      "topic": "en-parts-of-speech",
+      "q": "The old man sat near the window and read the newspaper.\nThe word 'near' in this sentence is a/an",
+      "options": [
+        "Adverb",
+        "Preposition",
+        "Adjective",
+        "Conjunction"
+      ],
+      "answer": "B",
+      "explanation": "Here **near** is a **preposition** because it is followed by its object 'the window' and shows position. Without an object ('Do not come near') it would be an adverb.",
+      "difficulty": 2
+    },
+    {
+      "id": "m09e25",
+      "topic": "en-tense-agreement",
+      "q": "Not only the students but also their teacher ___ invited to the function.",
+      "options": [
+        "were",
+        "are",
+        "was",
+        "have been"
+      ],
+      "answer": "C",
+      "explanation": "When two subjects are joined by **not only ... but also**, the verb agrees with the nearer subject. The nearer subject 'their teacher' is singular, so **was** is correct; 'were' would agree with 'students', which is farther away.",
+      "difficulty": 3
+    },
+    {
+      "id": "m09e26",
+      "topic": "en-tense-agreement",
+      "q": "Listen! Somebody ___ at the door.",
+      "options": [
+        "is knocking",
+        "knocks",
+        "knocked",
+        "has knocked"
+      ],
+      "answer": "A",
+      "explanation": "'Listen!' shows that the action is going on at the moment of speaking, so the **present continuous** 'is knocking' is needed. The simple present 'knocks' is used for habits, not for an action happening now.",
+      "difficulty": 1
+    },
+    {
+      "id": "m09e27",
+      "topic": "en-fill-in",
+      "q": "___ one-eyed beggar was helped by ___ honest shopkeeper.",
+      "options": [
+        "A, an",
+        "An, an",
+        "An, a",
+        "A, a"
+      ],
+      "answer": "A",
+      "explanation": "The choice between 'a' and 'an' depends on the first sound: **one** begins with a 'w' sound, so 'a one-eyed', while **honest** has a silent 'h' and begins with a vowel sound, so 'an honest'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m09e28",
+      "topic": "en-fill-in",
+      "q": "In this age of computers, the typewriter has become ___.",
+      "options": [
+        "obvious",
+        "oblivious",
+        "obedient",
+        "obsolete"
+      ],
+      "answer": "D",
+      "explanation": "**Obsolete** means no longer in use because something newer has replaced it, which suits the typewriter. 'Oblivious' means unaware and 'obvious' means clear, so neither makes sense here.",
+      "difficulty": 2
+    },
+    {
+      "id": "m09e29",
+      "topic": "en-misc",
+      "q": "The feminine gender of 'Nephew' is",
+      "options": [
+        "Niece",
+        "Nephewess",
+        "Aunt",
+        "Nun"
+      ],
+      "answer": "A",
+      "explanation": "The feminine of **nephew** (a brother's or sister's son) is **niece**. 'Aunt' is the feminine of 'uncle', and 'Nephewess' is not a word.",
+      "difficulty": 1
+    },
+    {
+      "id": "m09e30",
+      "topic": "en-misc",
+      "q": "The kettle hissed on the stove.— The figure of speech used here is",
+      "options": [
+        "Personification",
+        "Simile",
+        "Onomatopoeia",
+        "Metaphor"
+      ],
+      "answer": "C",
+      "explanation": "**Onomatopoeia** is the use of a word whose sound imitates its meaning, like 'hissed', 'buzz' or 'splash'. A kettle really does make this sound, so it is not personification, and there is no comparison, so it is neither simile nor metaphor.",
+      "difficulty": 2
+    },
+    {
+      "id": "m09e31",
+      "topic": "en-prepositions",
+      "q": "Our new science teacher is a native ___ Bankura.",
+      "options": [
+        "from",
+        "of",
+        "at",
+        "in"
+      ],
+      "answer": "B",
+      "explanation": "The noun **native** takes **of** before the place of birth (a native of Bankura). 'Native from' is a common mistake; we say 'comes from' but 'is a native of'.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m09e32",
+      "topic": "en-prepositions",
+      "q": "I am much obliged ___ you for your kind help.",
+      "options": [
+        "with",
+        "at",
+        "to",
+        "from"
+      ],
+      "answer": "C",
+      "explanation": "We are **obliged to** a person **for** a favour. 'Obliged with', 'at' and 'from' are not used in this sense.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m09e33",
+      "topic": "en-idioms",
+      "q": "The two runners were neck and neck till the very last lap.\nHere 'neck and neck' means",
+      "options": [
+        "far apart from each other",
+        "badly injured",
+        "holding hands",
+        "exactly level with each other"
+      ],
+      "answer": "D",
+      "explanation": "**Neck and neck** means exactly level in a race or competition, so that neither is ahead. It has nothing to do with injury or holding hands.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m09e34",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Nimble' is",
+      "options": [
+        "Agile",
+        "Clumsy",
+        "Noble",
+        "Lazy"
+      ],
+      "answer": "A",
+      "explanation": "**Nimble** means quick and light in movement, that is, **agile** (nimble fingers). 'Clumsy' is its opposite, and 'Noble' only looks similar.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m09e35",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Opulent' is",
+      "options": [
+        "Poor",
+        "Wealthy",
+        "Open",
+        "Optimistic"
+      ],
+      "answer": "B",
+      "explanation": "**Opulent** means very rich or luxurious, so **wealthy** is its synonym (an opulent merchant). 'Poor' is its opposite; 'Open' and 'Optimistic' only look similar.",
+      "difficulty": 2,
+      "spare": true
+    }
+  ]
+}

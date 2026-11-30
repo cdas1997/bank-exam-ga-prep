@@ -1,0 +1,931 @@
+{
+  "key": "en-idioms",
+  "group": "english",
+  "title": "Idioms & Phrases",
+  "lang": "en",
+  "minutes": 20,
+  "summary": "1-5 questions a paper (16 in the six 2019/2023 papers): complete the idiom with its missing word, replace an underlined word or portion with an idiom, or give the meaning of an expression.",
+  "recall": [
+    "An idiom is frozen: never swap a word for its synonym — make up one's **mind** (not decision), move heaven and **earth** (not hell), in cold **blood** (not water), tooth and **nail** (not hand).",
+    "Only the tense and the pronoun change: burn one's fingers → he **burnt his fingers**; put one's foot down → he **put his foot down**; be all ears → he **was all ears**.",
+    "Replace-the-underlined: pick a real idiom with the same meaning — 'heard carefully' is a plain phrase and 'paid his ears' is not English; the answer was **was all ears**.",
+    "Take to one's **heels** = run away; take to **heart** = be deeply hurt; put one's **foot down** = refuse to yield; burn one's **fingers** = suffer for meddling.",
+    "In **view** of = considering; in **lieu** of = instead of; off and on = occasionally; off the cuff = without preparation; off the record = unofficially.",
+    "Set the Thames on fire = do something remarkable (used with never/not); heap coals of fire on someone's head = return good for evil.",
+    "Myth names carry their story: **Janus**-headed = two-faced, hypocritical; **Achilles'** heel = weak point; **Herculean** = huge effort; **Pandora's** box = many troubles.",
+    "Proverb endings: birds of a feather **flock** together; make **hay** while the sun shines; a **bull** in a china shop; stood him in good **stead**."
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "What the exam asks"
+    },
+    {
+      "t": "p",
+      "text": "In the six official papers (2019 Forenoon and Afternoon, 2023 Sessions I-IV) idioms gave **16 questions — 1 to 5 per paper, about 3 on average**, always in the English section. The idioms are the standard school-level ones; the skill tested is knowing the exact fixed words and the exact meaning. Three formats appear (in the examples below, the underlined part is shown in bold):"
+    },
+    {
+      "t": "list",
+      "ordered": false,
+      "items": [
+        "**Complete the idiom (one word missing):** moved heaven and ___ (earth), fought tooth and ___ (nail), make up her ___ (mind), murdered in cold ___ (blood), stood him in good ___ (stead) — 2019; A ___ in a China shop (bull), Make ___ while the sun shines (hay), Birds of the same feather ___ together (flock) — 2023.",
+        "**Replace the underlined word or portion with an idiom:** refused to yield → put his foot down, listened → was all ears, got himself into trouble → burnt his fingers (2023 Session I); do anything remarkable → set the Thames on fire (Session II); considering → in view of, occasionally → off and on (Session III).",
+        "**Meaning of an expression:** 'Janus headed' → hypocritical (2023 Session III); 'keep in mind' → think about (2019 Afternoon).",
+        "A question that says 'idiom' may really test a phrasal verb (give ___ → up, 2019 Forenoon; incurred debt → run into, 2023 Session II) — revise the Phrasal Verbs note with this one."
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Core rules"
+    },
+    {
+      "t": "rule",
+      "title": "An idiom is frozen",
+      "text": "Its words and their order are fixed, and its meaning is figurative, not the literal sum of the words.\nNo word may be replaced by a synonym: make up one's mind, never 'make up one's decision'."
+    },
+    {
+      "t": "rule",
+      "title": "What is allowed to change",
+      "text": "Only the verb's tense or person, and 'one's / someone' → my, his, her, their, him.\nburn one's fingers → He burnt his fingers.\nstand someone in good stead → His shoes have stood him in good stead."
+    },
+    {
+      "t": "rule",
+      "title": "Replace-the-underlined: three checks",
+      "text": "The answer must (1) be a real English idiom, (2) mean the same as the underlined part, and (3) fit the tense and grammar of the sentence.\nAn option failing any one check is wrong."
+    },
+    {
+      "t": "rule",
+      "title": "Negative-only idioms",
+      "text": "Some idioms live in negative sentences: never set the Thames on fire (never do anything remarkable); life is not a bed of roses; do not let the grass grow under your feet (do not waste time).\nA 'never / not' sentence about lack of achievement points to the Thames."
+    },
+    {
+      "t": "h",
+      "text": "Shortcuts"
+    },
+    {
+      "t": "trick",
+      "title": "Say the underlined part in your own words first",
+      "text": "Before reading the options, put the underlined part into plain words: 'refused to yield' = stood firm; 'got himself into trouble by interfering' = got hurt by meddling.\nThen pick the only idiom that says the same thing."
+    },
+    {
+      "t": "trick",
+      "title": "Strike out the non-idioms",
+      "text": "Cross out plain phrases ('heard carefully') and made-up idioms ('paid his ears', 'gave his ears').\nUsually one real idiom with the right meaning is left."
+    },
+    {
+      "t": "trick",
+      "title": "Literal option = wrong option",
+      "text": "In meaning questions the option that simply repeats the literal picture is almost always wrong: an axe to grind ≠ a weapon to sharpen; French leave ≠ leave to visit France; a white elephant ≠ a white animal.\nChoose the figurative meaning."
+    },
+    {
+      "t": "trick",
+      "title": "Say the whole phrase aloud",
+      "text": "Complete-the-idiom items are pairs (X and Y) or proverbs. Say the full phrase; the familiar ring picks the word: heaven and earth, tooth and nail, by hook or by crook, null and void, kith and kin, through thick and thin, spick and span, few and far between."
+    },
+    {
+      "t": "trick",
+      "title": "Look-alike options: decide by the key word",
+      "text": "When all four options share a word (took to his heels / took to heart; in fact / in lieu of / in view of / in course of; off the cuff / off the record / on the go), the meaning sits in the other word — heels = running, heart = feelings, lieu = place, view = consideration."
+    },
+    {
+      "t": "h",
+      "text": "Memory hooks"
+    },
+    {
+      "t": "mnemonic",
+      "cue": "Take to: HEELS run, HEART hurts",
+      "text": "took to his heels = ran away; took to heart = was deeply hurt. Both were wrong options beside 'put his foot down' in 2023 Session I."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "Foot DOWN = won't budge",
+      "text": "Picture a man planting his foot firmly on the ground — he will not move: put one's foot down = refuse to yield, take a firm stand."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "Lieu = place (the lieu-tenant holds the captain's place)",
+      "text": "In lieu of = in place of = instead of. In view of = keeping in view = considering."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "Stead = place, as in in-STEAD",
+      "text": "Stand someone in good stead = stand in a good place for someone = be very useful to him later."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "Myth names carry their story",
+      "text": "Janus — Roman god with two faces → two-faced, hypocritical\nAchilles — only his heel could be wounded → weak point\nHercules — twelve huge labours → Herculean task = enormous effort\nPandora — opened the box and troubles flew out → source of many troubles\nMidas — everything he touched became gold → Midas touch\nDamocles — sword hung over him by a single hair → constant danger"
+    },
+    {
+      "t": "mnemonic",
+      "cue": "Colours: red is special, white is useless or scared, blue is rare",
+      "text": "red-letter day = memorable day; red tape = official delay\nwhite elephant = costly but useless; show the white feather = show cowardice\nonce in a blue moon = very rarely; a bolt from the blue = sudden shock; blue blood = noble birth\nin black and white = in writing; in cold blood = without pity"
+    },
+    {
+      "t": "h",
+      "text": "Asked in the official papers"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Expression (missing word in bold)",
+        "Meaning",
+        "Clerkship paper"
+      ],
+      "rows": [
+        [
+          "move heaven and **earth**",
+          "make every possible effort",
+          "2019 Afternoon, Q72"
+        ],
+        [
+          "fight tooth and **nail**",
+          "fight fiercely with all one's strength",
+          "2019 Afternoon, Q77"
+        ],
+        [
+          "make up one's **mind**",
+          "decide",
+          "2019 Afternoon, Q81"
+        ],
+        [
+          "keep in mind",
+          "think about, remember",
+          "2019 Afternoon, Q100"
+        ],
+        [
+          "in cold **blood**",
+          "deliberately and without pity",
+          "2019 Forenoon, Q95"
+        ],
+        [
+          "stand someone in good **stead**",
+          "be very useful to someone",
+          "2019 Forenoon, Q98"
+        ],
+        [
+          "put one's foot down",
+          "refuse to yield; take a firm stand",
+          "2023 Session I, Q10"
+        ],
+        [
+          "be all ears",
+          "listen with full attention",
+          "2023 Session I, Q18"
+        ],
+        [
+          "burn one's fingers",
+          "get into trouble by meddling",
+          "2023 Session I, Q21"
+        ],
+        [
+          "set the Thames on fire",
+          "do something remarkable (with never / not)",
+          "2023 Session II, Q19"
+        ],
+        [
+          "off and on",
+          "occasionally (printed 'off an on'; question cancelled)",
+          "2023 Session III, Q7"
+        ],
+        [
+          "a **bull** in a china shop",
+          "a clumsy person where care is needed",
+          "2023 Session III, Q13"
+        ],
+        [
+          "make **hay** while the sun shines",
+          "use an opportunity while it lasts",
+          "2023 Session III, Q21"
+        ],
+        [
+          "Janus headed (Janus-faced)",
+          "two-faced, hypocritical",
+          "2023 Session III, Q22"
+        ],
+        [
+          "in view of",
+          "considering",
+          "2023 Session III, Q29"
+        ],
+        [
+          "birds of a feather **flock** together",
+          "people of the same kind keep company",
+          "2023 Session IV, Q24"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "High-yield idioms to memorise"
+    },
+    {
+      "t": "p",
+      "text": "The standard list that repeats across Indian exams, in alphabetical order (a, an, the ignored). **Bold** = already asked in a Clerkship paper. Learn 20 a day and revise the bold ones twice."
+    },
+    {
+      "t": "table",
+      "head": [
+        "Idiom / phrase",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "Above board",
+          "honest and open"
+        ],
+        [
+          "Achilles' heel",
+          "a weak point"
+        ],
+        [
+          "**All ears (be all ears)**",
+          "listening with full attention"
+        ],
+        [
+          "An apple of discord",
+          "a cause of quarrel"
+        ],
+        [
+          "The apple of one's eye",
+          "a dearly loved person"
+        ],
+        [
+          "At arm's length",
+          "at a distance; avoiding close contact"
+        ],
+        [
+          "At daggers drawn",
+          "bitterly hostile"
+        ],
+        [
+          "At one's wits' end",
+          "completely puzzled; not knowing what to do"
+        ],
+        [
+          "At sixes and sevens",
+          "in confusion and disorder"
+        ],
+        [
+          "At the eleventh hour",
+          "at the last moment"
+        ],
+        [
+          "An axe to grind",
+          "a selfish motive"
+        ],
+        [
+          "Bad blood",
+          "ill feeling, enmity"
+        ],
+        [
+          "Beat about the bush",
+          "avoid coming to the main point"
+        ],
+        [
+          "A bed of roses",
+          "an easy, comfortable life (mostly used in the negative)"
+        ],
+        [
+          "Bell the cat",
+          "take on a dangerous task for the good of others"
+        ],
+        [
+          "A bird's-eye view",
+          "a general view from above; an overview"
+        ],
+        [
+          "**Birds of a feather flock together**",
+          "people of the same kind keep company"
+        ],
+        [
+          "A blessing in disguise",
+          "something that seems bad at first but brings good"
+        ],
+        [
+          "Blow one's own trumpet",
+          "praise oneself"
+        ],
+        [
+          "Blue blood",
+          "noble or aristocratic birth"
+        ],
+        [
+          "A bolt from the blue",
+          "a sudden, unexpected event (usually bad)"
+        ],
+        [
+          "A bone of contention",
+          "a subject of dispute"
+        ],
+        [
+          "Break the ice",
+          "start a conversation; end the first shyness"
+        ],
+        [
+          "Bring to book",
+          "make someone answer for wrongdoing; punish"
+        ],
+        [
+          "**A bull in a china shop**",
+          "a clumsy person in a place where care is needed"
+        ],
+        [
+          "**Burn one's fingers**",
+          "get into trouble by meddling or by a rash act"
+        ],
+        [
+          "Burn the midnight oil",
+          "work or study late into the night"
+        ],
+        [
+          "Bury the hatchet",
+          "make peace"
+        ],
+        [
+          "By hook or by crook",
+          "by any means, fair or foul"
+        ],
+        [
+          "By leaps and bounds",
+          "very rapidly"
+        ],
+        [
+          "Call a spade a spade",
+          "speak plainly and frankly"
+        ],
+        [
+          "Carry coals to Newcastle",
+          "do something unnecessary (take a thing where it is already plentiful)"
+        ],
+        [
+          "A cat's paw",
+          "a person used as a tool by another"
+        ],
+        [
+          "Chicken-hearted",
+          "cowardly"
+        ],
+        [
+          "A cock-and-bull story",
+          "an absurd, unbelievable story"
+        ],
+        [
+          "Cool one's heels",
+          "be kept waiting"
+        ],
+        [
+          "Crocodile tears",
+          "false sorrow"
+        ],
+        [
+          "Cry over spilt milk",
+          "regret what cannot be undone"
+        ],
+        [
+          "Cut a sorry figure",
+          "make a poor impression"
+        ],
+        [
+          "Cut and dried",
+          "settled in advance; fixed"
+        ],
+        [
+          "Cut the Gordian knot",
+          "solve a difficult problem by one bold action"
+        ],
+        [
+          "A dark horse",
+          "a little-known competitor who wins unexpectedly"
+        ],
+        [
+          "A dog in the manger",
+          "one who stops others from using what he cannot use himself"
+        ],
+        [
+          "A drop in the ocean",
+          "a very small amount compared with what is needed"
+        ],
+        [
+          "Eat humble pie",
+          "admit one's mistake and apologise humbly"
+        ],
+        [
+          "Face the music",
+          "face the consequences of one's actions"
+        ],
+        [
+          "A fair-weather friend",
+          "a friend only in good times"
+        ],
+        [
+          "A feather in one's cap",
+          "an achievement to be proud of"
+        ],
+        [
+          "Feather one's nest",
+          "enrich oneself, often dishonestly"
+        ],
+        [
+          "Few and far between",
+          "rare; not frequent"
+        ],
+        [
+          "**Fight tooth and nail**",
+          "fight fiercely with all one's strength"
+        ],
+        [
+          "Fish in troubled waters",
+          "gain an advantage from a confused or disturbed situation"
+        ],
+        [
+          "Fly off the handle",
+          "lose one's temper suddenly"
+        ],
+        [
+          "French leave",
+          "absence without permission"
+        ],
+        [
+          "From hand to mouth",
+          "with barely enough for daily needs"
+        ],
+        [
+          "Get cold feet",
+          "lose courage at the last moment"
+        ],
+        [
+          "Get into hot water",
+          "get into trouble"
+        ],
+        [
+          "Get the sack",
+          "be dismissed from a job"
+        ],
+        [
+          "The gift of the gab",
+          "a talent for speaking fluently"
+        ],
+        [
+          "Give the devil his due",
+          "give fair credit even to someone one dislikes"
+        ],
+        [
+          "Hand in glove",
+          "working closely together, often in something dishonest"
+        ],
+        [
+          "Hang by a thread",
+          "be in a very risky, uncertain state"
+        ],
+        [
+          "A hard nut to crack",
+          "a difficult problem or person to deal with"
+        ],
+        [
+          "Heap coals of fire on someone's head",
+          "make someone ashamed by returning good for evil"
+        ],
+        [
+          "A Herculean task",
+          "a task needing enormous effort"
+        ],
+        [
+          "Hit the nail on the head",
+          "say or do exactly the right thing"
+        ],
+        [
+          "Hobson's choice",
+          "no real choice (take what is offered or nothing)"
+        ],
+        [
+          "Hold water",
+          "(of an argument) be sound and acceptable"
+        ],
+        [
+          "Hush money",
+          "money paid to keep someone silent"
+        ],
+        [
+          "In a nutshell",
+          "in brief"
+        ],
+        [
+          "In black and white",
+          "in writing"
+        ],
+        [
+          "**In cold blood**",
+          "deliberately and without pity"
+        ],
+        [
+          "In lieu of",
+          "instead of"
+        ],
+        [
+          "**In view of**",
+          "considering; because of"
+        ],
+        [
+          "Ins and outs",
+          "all the details"
+        ],
+        [
+          "Jack of all trades",
+          "a person who can do many kinds of work"
+        ],
+        [
+          "**Janus-faced / Janus-headed**",
+          "two-faced, hypocritical"
+        ],
+        [
+          "**Keep in mind**",
+          "remember; think about"
+        ],
+        [
+          "Kill two birds with one stone",
+          "achieve two aims with one action"
+        ],
+        [
+          "A king's ransom",
+          "a very large sum of money"
+        ],
+        [
+          "Kith and kin",
+          "friends and relatives"
+        ],
+        [
+          "A leap in the dark",
+          "a risky step whose result cannot be foreseen"
+        ],
+        [
+          "Leave no stone unturned",
+          "try every possible means"
+        ],
+        [
+          "Let the cat out of the bag",
+          "reveal a secret carelessly"
+        ],
+        [
+          "Let the grass grow under one's feet",
+          "delay; waste time (usually 'do not let …')"
+        ],
+        [
+          "The lion's share",
+          "the largest part"
+        ],
+        [
+          "A maiden speech",
+          "a member's first speech in a public body"
+        ],
+        [
+          "Make a clean breast of",
+          "confess fully"
+        ],
+        [
+          "Make a mountain out of a molehill",
+          "make a small problem seem very big"
+        ],
+        [
+          "Make both ends meet",
+          "live within one's income"
+        ],
+        [
+          "**Make hay while the sun shines**",
+          "make good use of an opportunity while it lasts"
+        ],
+        [
+          "**Make up one's mind**",
+          "decide"
+        ],
+        [
+          "A man of letters",
+          "a scholar or writer"
+        ],
+        [
+          "The Midas touch",
+          "the ability to make money or succeed in everything"
+        ],
+        [
+          "**Move heaven and earth**",
+          "make every possible effort"
+        ],
+        [
+          "Nip in the bud",
+          "stop something at its very beginning"
+        ],
+        [
+          "Null and void",
+          "legally invalid; having no force"
+        ],
+        [
+          "**Off and on (on and off)**",
+          "occasionally, from time to time"
+        ],
+        [
+          "Off the cuff",
+          "without preparation"
+        ],
+        [
+          "Off the record",
+          "unofficial; not to be published"
+        ],
+        [
+          "On the go",
+          "very busy and active"
+        ],
+        [
+          "Once in a blue moon",
+          "very rarely"
+        ],
+        [
+          "Out of spirits",
+          "sad, depressed"
+        ],
+        [
+          "Pandora's box",
+          "a source of many unexpected troubles"
+        ],
+        [
+          "Pay through the nose",
+          "pay far too high a price"
+        ],
+        [
+          "Play second fiddle",
+          "take a less important role under someone"
+        ],
+        [
+          "Pour cold water on",
+          "discourage (a plan or idea)"
+        ],
+        [
+          "Pour oil on troubled waters",
+          "calm a quarrel"
+        ],
+        [
+          "**Put one's foot down**",
+          "take a firm stand; refuse to yield"
+        ],
+        [
+          "Put the cart before the horse",
+          "do things in the wrong order"
+        ],
+        [
+          "Put the screw on",
+          "put pressure on someone"
+        ],
+        [
+          "Rain cats and dogs",
+          "rain very heavily"
+        ],
+        [
+          "Read between the lines",
+          "find the hidden meaning"
+        ],
+        [
+          "Red tape",
+          "too much official formality and delay"
+        ],
+        [
+          "A red-letter day",
+          "a memorable, happy day"
+        ],
+        [
+          "Rule the roost",
+          "be the master; dominate"
+        ],
+        [
+          "**Set the Thames on fire**",
+          "do something remarkable (used with never / not)"
+        ],
+        [
+          "Show the white feather",
+          "show cowardice"
+        ],
+        [
+          "Smell a rat",
+          "suspect something wrong"
+        ],
+        [
+          "A snake in the grass",
+          "a hidden enemy"
+        ],
+        [
+          "Sour grapes",
+          "pretending to dislike what one cannot get"
+        ],
+        [
+          "Spick and span",
+          "neat and clean"
+        ],
+        [
+          "Spill the beans",
+          "reveal a secret"
+        ],
+        [
+          "**Stand someone in good stead**",
+          "be very useful to someone, especially later"
+        ],
+        [
+          "Steal a march on",
+          "gain an advantage over someone by acting first"
+        ],
+        [
+          "A stone's throw",
+          "a very short distance"
+        ],
+        [
+          "Strain every nerve",
+          "make the greatest possible effort"
+        ],
+        [
+          "The sword of Damocles",
+          "a danger that may strike at any moment"
+        ],
+        [
+          "Take the bull by the horns",
+          "face a difficulty boldly"
+        ],
+        [
+          "Take to heart",
+          "be deeply affected or hurt by something"
+        ],
+        [
+          "Take to one's heels",
+          "run away"
+        ],
+        [
+          "Through thick and thin",
+          "in all conditions, good and bad"
+        ],
+        [
+          "To the backbone",
+          "thoroughly, completely"
+        ],
+        [
+          "Turn a deaf ear to",
+          "refuse to listen to"
+        ],
+        [
+          "Turn over a new leaf",
+          "change one's behaviour for the better"
+        ],
+        [
+          "Turn the tables",
+          "reverse the situation and gain the upper hand"
+        ],
+        [
+          "Under a cloud",
+          "under suspicion"
+        ],
+        [
+          "Up in arms",
+          "very angry and protesting"
+        ],
+        [
+          "Wash one's dirty linen in public",
+          "discuss private quarrels in public"
+        ],
+        [
+          "Wear one's heart on one's sleeve",
+          "show one's feelings openly"
+        ],
+        [
+          "A white elephant",
+          "a costly possession that is of little use"
+        ],
+        [
+          "A wild-goose chase",
+          "a useless, hopeless search"
+        ],
+        [
+          "With an iron hand",
+          "very strictly"
+        ],
+        [
+          "With kid gloves",
+          "very gently and tactfully"
+        ],
+        [
+          "A wolf in sheep's clothing",
+          "an enemy who pretends to be a friend"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Worked examples"
+    },
+    {
+      "t": "example",
+      "q": "Complete the idiom by choosing the right word from the options given below:\nShe could not make up her ________ about what to buy.\n(A) decision  (B) logic  (C) mind  (D) heart",
+      "steps": [
+        "The fixed idiom is 'make up one's mind' = to decide.",
+        "'decision' has the same sense, but an idiom's word cannot be swapped for a synonym.",
+        "'logic' and 'heart' do not form this idiom ('take to heart' is a different idiom).",
+        "Read back: She could not make up her mind about what to buy."
+      ],
+      "answer": "(C) mind",
+      "source": "Clerkship 2019 · Afternoon, Q81"
+    },
+    {
+      "t": "example",
+      "q": "Replace the underlined portion with an idiom from the list provided below:\nI begged him to reconsider his decision but he **refused to yield**.\n(A) took to his heels  (B) put his foot down  (C) turned his head  (D) took to heart",
+      "steps": [
+        "Underlined part in plain words: he stood firm and would not change his decision.",
+        "took to his heels = ran away — wrong meaning.",
+        "turned his head = only looked round — no idea of refusing.",
+        "took to heart = was deeply hurt — wrong meaning.",
+        "put his foot down = took a firm stand, refused to give way — fits, and the past tense matches 'begged'."
+      ],
+      "answer": "(B) put his foot down",
+      "source": "Clerkship 2023 · Session I, Q10"
+    },
+    {
+      "t": "example",
+      "q": "Replace the underlined word with the appropriate idiom from those given below:\nHe **listened** when his boss spoke.\n(A) heard carefully  (B) paid his ears  (C) gave his ears  (D) was all ears",
+      "steps": [
+        "The question wants an idiom meaning 'listened'.",
+        "heard carefully — right sense, but a plain phrase, not an idiom.",
+        "paid his ears / gave his ears — not English idioms (we pay attention, not ears).",
+        "be all ears = listen with full attention; past tense 'was all ears' matches 'spoke'."
+      ],
+      "answer": "(D) was all ears",
+      "source": "Clerkship 2023 · Session I, Q18"
+    },
+    {
+      "t": "example",
+      "q": "Replace the underlined portion with an idiom from the list below:\nHe will never be able to **do anything remarkable**.\n(A) Heap coals of fire upon his head  (B) Set the Thames on fire  (C) Let the grass grow under his feet  (D) Put the screw on",
+      "steps": [
+        "Meaning needed: achieve something remarkable — and the sentence is negative ('never').",
+        "Heap coals of fire upon his head = make him ashamed by returning good for evil — wrong.",
+        "Let the grass grow under his feet = waste time, delay — wrong.",
+        "Put the screw on = put pressure on someone — wrong.",
+        "Set the Thames on fire = do something remarkable, used mostly with never / not — exactly this sentence."
+      ],
+      "answer": "(B) Set the Thames on fire",
+      "source": "Clerkship 2023 · Session II, Q19"
+    },
+    {
+      "t": "example",
+      "q": "What does the expression 'Janus headed' mean?\n(A) Talkative  (B) Hypocritical  (C) Critical  (D) Argumentative",
+      "steps": [
+        "Janus is the Roman god with two faces looking in opposite directions.",
+        "Two faces → two-faced → showing one face and hiding another.",
+        "Talkative, critical and argumentative have nothing to do with two faces.",
+        "Janus-headed (Janus-faced) = two-faced, hypocritical."
+      ],
+      "answer": "(B) Hypocritical",
+      "source": "Clerkship 2023 · Session III, Q22"
+    },
+    {
+      "t": "example",
+      "q": "Replace the underlined word with the appropriate idiom from those given below:\n**Considering** the urgency of the case, we must act quickly.\n(A) In fact  (B) In lieu of  (C) In view of  (D) In course of",
+      "steps": [
+        "'Considering' here = taking into account, because of.",
+        "In fact = actually — does not fit before 'the urgency of the case'.",
+        "In lieu of = instead of — changes the meaning.",
+        "In (the) course of = during — wrong meaning.",
+        "In view of = considering: 'In view of the urgency of the case, we must act quickly.'"
+      ],
+      "answer": "(C) In view of",
+      "source": "Clerkship 2023 · Session III, Q29"
+    },
+    {
+      "t": "h",
+      "text": "Traps"
+    },
+    {
+      "t": "trap",
+      "text": "**The synonym or the usual partner word.** The Commission plants a word of similar meaning or a common pairing: 'decision' for mind (make up her mind), 'hell' and 'sky' for earth (heaven and earth), 'tongue' and 'hand' for nail (tooth and nail), 'water' and 'ice' for blood (in cold blood). The idiom takes only its own word."
+    },
+    {
+      "t": "trap",
+      "text": "**Right meaning, but not an idiom.** 'heard carefully' means 'listened', yet the question asked for an idiom — the answer was 'was all ears'. Made-up phrases like 'paid his ears' and 'gave his ears' are distractors too."
+    },
+    {
+      "t": "trap",
+      "text": "**Same verb, different idiom.** took to his heels (ran away), took to heart (was hurt) and put his foot down (stood firm) sat together in one question; strained every nerve (tried hard), took to heart and out of spirits (sad) sat beside burnt his fingers in another. Know each meaning exactly."
+    },
+    {
+      "t": "trap",
+      "text": "**in lieu of ≠ in view of.** They look alike, but in lieu of = instead of and in view of = considering. In fact (actually) and in course of (during) were the other decoys."
+    },
+    {
+      "t": "trap",
+      "text": "**Sounds harsh, means kind.** 'Heap coals of fire on someone's head' is not punishment — it means making a wrongdoer ashamed by being kind to him. It was a wrong option for 'do anything remarkable'."
+    },
+    {
+      "t": "trap",
+      "text": "**Same-first-letter options.** Make ___ while the sun shines had hurrah, hay, haste and hatrick. 'Haste' belongs to another proverb (Haste makes waste); only 'hay' completes this one."
+    },
+    {
+      "t": "trap",
+      "text": "**Odd printing in the question.** The papers printed 'Birds of the same feather ___ together', 'A ___ in a China shop' and 'off an on'. Do not let it shake you: the answers are still flock and bull (china here means crockery, not the country). The 'off an on' question was cancelled because of the misprint."
+    },
+    {
+      "t": "trap",
+      "text": "**Literal-picture options.** For 'Janus headed' the options were talkative, critical and argumentative — none connected with two faces. In every meaning question, reject the option built on the literal words and choose the figurative sense."
+    }
+  ]
+}
