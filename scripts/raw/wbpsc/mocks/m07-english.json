@@ -1,0 +1,501 @@
+{
+  "mock": 7,
+  "section": "english",
+  "questions": [
+    {
+      "id": "m07e01",
+      "topic": "en-prepositions",
+      "q": "My sister is very keen ___ learning to swim.",
+      "options": [
+        "at",
+        "with",
+        "on",
+        "in"
+      ],
+      "answer": "C",
+      "explanation": "The adjective **keen** takes **on** (keen on music, keen on swimming). 'Keen at', 'keen with' and 'keen in' are not standard usage.",
+      "difficulty": 1
+    },
+    {
+      "id": "m07e02",
+      "topic": "en-prepositions",
+      "q": "My younger brother has a deep interest ___ old coins.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "for"
+      ],
+      "answer": "A",
+      "explanation": "We say **interest in** a subject or hobby. 'Interest on' is used only for money paid on a loan or deposit, which is the tempting wrong choice.",
+      "difficulty": 1
+    },
+    {
+      "id": "m07e03",
+      "topic": "en-prepositions",
+      "q": "He is quite ignorant ___ the rules of chess.",
+      "options": [
+        "from",
+        "with",
+        "at",
+        "of"
+      ],
+      "answer": "D",
+      "explanation": "The adjective **ignorant** takes **of** (ignorant of the facts, ignorant of the rules). 'Ignorant from', 'ignorant with' and 'ignorant at' are incorrect.",
+      "difficulty": 1
+    },
+    {
+      "id": "m07e04",
+      "topic": "en-prepositions",
+      "q": "The government has set up a committee to inquire ___ the causes of the fire.",
+      "options": [
+        "after",
+        "into",
+        "of",
+        "at"
+      ],
+      "answer": "B",
+      "explanation": "**Inquire into** means to investigate or examine officially. 'Inquire after' means to ask about someone's health and 'inquire of' means to ask a person, so neither fits 'the causes of the fire'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m07e05",
+      "topic": "en-phrasal-verbs",
+      "q": "Rina jumped at the offer of a teaching job in her own village.\nHere 'jumped at' means",
+      "options": [
+        "accepted eagerly",
+        "refused politely",
+        "thought over carefully",
+        "made fun of"
+      ],
+      "answer": "A",
+      "explanation": "To **jump at** an offer or a chance means to accept it eagerly. It does not mean to refuse, delay or mock it.",
+      "difficulty": 1
+    },
+    {
+      "id": "m07e06",
+      "topic": "en-phrasal-verbs",
+      "q": "Please walk a little slower; my younger brother cannot ___ us.",
+      "options": [
+        "keep off",
+        "keep back",
+        "keep up with",
+        "keep out"
+      ],
+      "answer": "C",
+      "explanation": "**Keep up with** means to move or progress at the same speed as someone. 'Keep off' means to stay away from and 'keep back' means to hold back, so neither fits.",
+      "difficulty": 1
+    },
+    {
+      "id": "m07e07",
+      "topic": "en-idioms",
+      "q": "He can repair a fan, paint a wall and cook a meal; he is a ___ of all trades.",
+      "options": [
+        "King",
+        "Jack",
+        "Lord",
+        "Prince"
+      ],
+      "answer": "B",
+      "explanation": "**A Jack of all trades** is a person who can do many different kinds of work (often followed by 'but master of none'). The other words do not form this idiom.",
+      "difficulty": 1
+    },
+    {
+      "id": "m07e08",
+      "topic": "en-idioms",
+      "q": "The new headmaster runs the school with an iron hand.\nHere 'with an iron hand' means",
+      "options": [
+        "very kindly",
+        "very quickly",
+        "very cleverly",
+        "very strictly"
+      ],
+      "answer": "D",
+      "explanation": "To rule or run something **with an iron hand** means to control it very strictly and firmly. It has nothing to do with speed or cleverness.",
+      "difficulty": 2
+    },
+    {
+      "id": "m07e09",
+      "topic": "en-idioms",
+      "q": "The new student is very sensitive, so the class teacher handles him with kid gloves.\nHere 'handles him with kid gloves' means",
+      "options": [
+        "punishes him severely",
+        "ignores him completely",
+        "treats him very gently and tactfully",
+        "treats him like a small child"
+      ],
+      "answer": "C",
+      "explanation": "**To handle someone with kid gloves** means to treat him very gently and tactfully. 'Kid' here is soft leather made from a young goat's skin, not a child, so 'like a small child' is the trap.",
+      "difficulty": 3
+    },
+    {
+      "id": "m07e10",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Jovial' is",
+      "options": [
+        "Juvenile",
+        "Gloomy",
+        "Jealous",
+        "Cheerful"
+      ],
+      "answer": "D",
+      "explanation": "**Jovial** means cheerful and good-humoured. 'Juvenile' (young) and 'Jealous' only look similar, and 'Gloomy' is its opposite.",
+      "difficulty": 1
+    },
+    {
+      "id": "m07e11",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Indolent' is",
+      "options": [
+        "Lazy",
+        "Insolent",
+        "Industrious",
+        "Indifferent"
+      ],
+      "answer": "A",
+      "explanation": "**Indolent** means lazy and unwilling to work. Do not confuse it with 'Insolent' (rude); 'Industrious' is its opposite.",
+      "difficulty": 2
+    },
+    {
+      "id": "m07e12",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Intrepid' is",
+      "options": [
+        "Timid",
+        "Fearless",
+        "Intricate",
+        "Cautious"
+      ],
+      "answer": "B",
+      "explanation": "**Intrepid** means fearless and bold. 'Timid' is its opposite, and 'Intricate' (complicated) only looks similar.",
+      "difficulty": 3
+    },
+    {
+      "id": "m07e13",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Impartial' is",
+      "options": [
+        "Fair",
+        "Neutral",
+        "Biased",
+        "Just"
+      ],
+      "answer": "C",
+      "explanation": "**Impartial** means fair and not favouring any side, so its opposite is **Biased**. 'Fair', 'Neutral' and 'Just' are its synonyms.",
+      "difficulty": 1
+    },
+    {
+      "id": "m07e14",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Jubilant' is",
+      "options": [
+        "Joyful",
+        "Triumphant",
+        "Excited",
+        "Dejected"
+      ],
+      "answer": "D",
+      "explanation": "**Jubilant** means extremely joyful, especially because of a success, so its opposite is **Dejected** (sad and low in spirits). 'Joyful', 'Triumphant' and 'Excited' are close to it in meaning.",
+      "difficulty": 2
+    },
+    {
+      "id": "m07e15",
+      "topic": "en-one-word",
+      "q": "The condition of being habitually unable to sleep is called",
+      "options": [
+        "Amnesia",
+        "Insomnia",
+        "Anaemia",
+        "Hysteria"
+      ],
+      "answer": "B",
+      "explanation": "**Insomnia** is the habitual inability to sleep. 'Amnesia' is loss of memory, 'Anaemia' is a shortage of red blood cells and 'Hysteria' is uncontrolled emotional excitement.",
+      "difficulty": 1
+    },
+    {
+      "id": "m07e16",
+      "topic": "en-one-word",
+      "q": "A person who has an uncontrollable urge to steal things, even when he does not need them, is called a/an",
+      "options": [
+        "Kleptomaniac",
+        "Pyromaniac",
+        "Megalomaniac",
+        "Hypochondriac"
+      ],
+      "answer": "A",
+      "explanation": "A **Kleptomaniac** has an uncontrollable urge to steal. A 'Pyromaniac' has an urge to set things on fire, a 'Megalomaniac' is obsessed with his own power and a 'Hypochondriac' constantly fears being ill.",
+      "difficulty": 2
+    },
+    {
+      "id": "m07e17",
+      "topic": "en-spelling",
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Irresistable",
+        "Irrisistible",
+        "Irresistible",
+        "Iresistible"
+      ],
+      "answer": "C",
+      "explanation": "The correct spelling is **Irresistible**: double 'r' after the first 'I' and '-ible' at the end. 'Irresistable' (with '-able') is the most common mistake.",
+      "difficulty": 2
+    },
+    {
+      "id": "m07e18",
+      "topic": "en-spelling",
+      "q": "Ruma is so ___ that she can make a working toy car out of waste materials.",
+      "options": [
+        "ingenuous",
+        "indigenous",
+        "indignant",
+        "ingenious"
+      ],
+      "answer": "D",
+      "explanation": "**Ingenious** means clever and inventive, which suits making a toy car out of waste. 'Ingenuous' means innocent and frank, 'indigenous' means native to a place and 'indignant' means angry at injustice.",
+      "difficulty": 3
+    },
+    {
+      "id": "m07e19",
+      "topic": "en-voice",
+      "q": "Change the voice: The judge will hear the case tomorrow.",
+      "options": [
+        "The case would be heard by the judge tomorrow.",
+        "The case will be heard by the judge tomorrow.",
+        "The case will be hearing by the judge tomorrow.",
+        "The case will have been heard by the judge tomorrow."
+      ],
+      "answer": "B",
+      "explanation": "In the passive, simple future 'will hear' becomes **will be heard**. 'Would be heard' changes the tense and 'will have been heard' is the future perfect.",
+      "difficulty": 1
+    },
+    {
+      "id": "m07e20",
+      "topic": "en-voice",
+      "q": "Change the voice: Keep the door shut.",
+      "options": [
+        "Let the door be kept shut.",
+        "Let the door is kept shut.",
+        "The door be kept shut.",
+        "Let the door kept shut."
+      ],
+      "answer": "A",
+      "explanation": "An imperative (command) is made passive with **Let + object + be + past participle**: 'Let the door be kept shut.' 'Let' must be followed by the bare infinitive 'be', so 'Let the door is kept shut' is wrong.",
+      "difficulty": 2
+    },
+    {
+      "id": "m07e21",
+      "topic": "en-narration",
+      "q": "Choose the correct indirect form: He said to me, 'I will join the new office tomorrow.'",
+      "options": [
+        "He told me that he will join the new office tomorrow.",
+        "He told me that I would join the new office the next day.",
+        "He said to me that he would join the new office tomorrow.",
+        "He told me that he would join the new office the next day."
+      ],
+      "answer": "D",
+      "explanation": "For a statement, 'said to me' becomes **told me that**; 'I' becomes 'he', 'will' becomes **would** and 'tomorrow' becomes **the next day**. Keeping 'will' or 'tomorrow' after a past reporting verb is wrong.",
+      "difficulty": 2
+    },
+    {
+      "id": "m07e22",
+      "topic": "en-transformation",
+      "q": "In spite of the heavy rain, the match was completed on time. — This is a/an",
+      "options": [
+        "Simple sentence",
+        "Compound sentence",
+        "Complex sentence",
+        "Exclamatory sentence"
+      ],
+      "answer": "A",
+      "explanation": "The sentence has only one finite verb ('was completed'); 'in spite of the heavy rain' is a phrase, not a clause. So it is a **Simple sentence**; it would be complex only if written as 'Though it rained heavily, the match was completed on time.'",
+      "difficulty": 2
+    },
+    {
+      "id": "m07e23",
+      "topic": "en-transformation",
+      "q": "Choose the sentence that has the same meaning: Unless you hurry, you will miss the train.",
+      "options": [
+        "If you hurry, you will miss the train.",
+        "Unless you do not hurry, you will miss the train.",
+        "If you do not hurry, you will miss the train.",
+        "If you do not hurry, you will not miss the train."
+      ],
+      "answer": "C",
+      "explanation": "**Unless** means 'if ... not', so 'Unless you hurry' = **If you do not hurry**. 'Unless you do not hurry' wrongly uses a double negative and reverses the meaning.",
+      "difficulty": 1
+    },
+    {
+      "id": "m07e24",
+      "topic": "en-parts-of-speech",
+      "q": "What kind of music do you like?\nThe word 'kind' in this sentence is a/an",
+      "options": [
+        "Adjective",
+        "Adverb",
+        "Noun",
+        "Verb"
+      ],
+      "answer": "C",
+      "explanation": "In 'What kind of music', **kind** means 'sort' or 'type' and is a **Noun** (it is followed by 'of'). It is an adjective only when it means 'gentle and generous', as in 'a kind man'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m07e25",
+      "topic": "en-tense-agreement",
+      "q": "Mathematics ___ my favourite subject.",
+      "options": [
+        "are",
+        "is",
+        "were",
+        "have been"
+      ],
+      "answer": "B",
+      "explanation": "Names of subjects ending in **-ics**, such as Mathematics, Physics and Economics, take a **singular** verb when they name the subject. Hence 'Mathematics is'.",
+      "difficulty": 1
+    },
+    {
+      "id": "m07e26",
+      "topic": "en-tense-agreement",
+      "q": "If I ___ a king, I would build a school in every village.",
+      "options": [
+        "am",
+        "will be",
+        "have been",
+        "were"
+      ],
+      "answer": "D",
+      "explanation": "For an imaginary or impossible condition in the present, **If + subject + were** is used with 'would' in the main clause, even with 'I'. 'Am', 'will be' and 'have been' do not agree with 'would build'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m07e27",
+      "topic": "en-fill-in",
+      "q": "My father always carries a ___ of keys in his pocket.",
+      "options": [
+        "bunch",
+        "herd",
+        "flock",
+        "swarm"
+      ],
+      "answer": "A",
+      "explanation": "The collective noun for keys is **a bunch of keys**. 'Herd' is used for cattle, 'flock' for sheep or birds and 'swarm' for bees.",
+      "difficulty": 1
+    },
+    {
+      "id": "m07e28",
+      "topic": "en-fill-in",
+      "q": "He left Durgapur four hours ago, so he ___ have reached Kolkata by now.",
+      "options": [
+        "ought",
+        "must",
+        "need",
+        "dare"
+      ],
+      "answer": "B",
+      "explanation": "**Must have + past participle** expresses a strong logical conclusion about the past: since he left four hours ago, he must have reached by now. 'Ought' needs 'to', and 'need' and 'dare' are not used like this in a positive sentence.",
+      "difficulty": 2
+    },
+    {
+      "id": "m07e29",
+      "topic": "en-misc",
+      "q": "The feminine gender of 'Monk' is",
+      "options": [
+        "Monkess",
+        "Mistress",
+        "Priestess",
+        "Nun"
+      ],
+      "answer": "D",
+      "explanation": "The feminine of **monk** is **nun**. 'Priestess' is the feminine of 'priest' and 'mistress' of 'master'; 'monkess' is not a word.",
+      "difficulty": 1
+    },
+    {
+      "id": "m07e30",
+      "topic": "en-misc",
+      "q": "It is an open secret that the minister will resign next week. — The figure of speech used here is",
+      "options": [
+        "Simile",
+        "Oxymoron",
+        "Personification",
+        "Alliteration"
+      ],
+      "answer": "B",
+      "explanation": "An **Oxymoron** places two contradictory words side by side; 'open' and 'secret' are opposite in sense. There is no comparison (simile), no human quality given to a thing (personification) and no repeated initial sound (alliteration).",
+      "difficulty": 2
+    },
+    {
+      "id": "m07e31",
+      "topic": "en-prepositions",
+      "q": "A wise man does not indulge ___ idle gossip.",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "to"
+      ],
+      "answer": "B",
+      "explanation": "**Indulge in** means to allow oneself to enjoy or take part in something (indulge in gossip, indulge in luxury). 'On', 'at' and 'to' are not used after 'indulge'.",
+      "difficulty": 2,
+      "spare": true
+    },
+    {
+      "id": "m07e32",
+      "topic": "en-prepositions",
+      "q": "A good ruler is never indifferent ___ the sufferings of his people.",
+      "options": [
+        "for",
+        "with",
+        "from",
+        "to"
+      ],
+      "answer": "D",
+      "explanation": "The adjective **indifferent** takes **to** (indifferent to suffering, indifferent to praise). 'Indifferent for', 'indifferent with' and 'indifferent from' are incorrect.",
+      "difficulty": 2,
+      "spare": true
+    },
+    {
+      "id": "m07e33",
+      "topic": "en-idioms",
+      "q": "The rich merchant paid a king's ransom for that old painting.\nHere 'a king's ransom' means",
+      "options": [
+        "a bribe",
+        "a fair price",
+        "a very large sum of money",
+        "a small advance"
+      ],
+      "answer": "C",
+      "explanation": "**A king's ransom** means a very large sum of money (originally the huge amount paid to free a captured king). It does not mean a fair price, a bribe or an advance.",
+      "difficulty": 2,
+      "spare": true
+    },
+    {
+      "id": "m07e34",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Inquisitive' is",
+      "options": [
+        "Curious",
+        "Indifferent",
+        "Anxious",
+        "Ignorant"
+      ],
+      "answer": "A",
+      "explanation": "**Inquisitive** means curious and eager to know about things. 'Indifferent' (not interested) is nearly its opposite, and 'Ignorant' means lacking knowledge.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m07e35",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Judicious' is",
+      "options": [
+        "Judicial",
+        "Reckless",
+        "Wise",
+        "Jealous"
+      ],
+      "answer": "C",
+      "explanation": "**Judicious** means having or showing good judgement, that is, **wise**. Do not confuse it with 'Judicial' (relating to courts or judges); 'Reckless' is its opposite.",
+      "difficulty": 2,
+      "spare": true
+    }
+  ]
+}

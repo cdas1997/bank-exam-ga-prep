@@ -1,30 +1,34 @@
 import { useSyncExternalStore } from 'react';
-import { examByKey } from '@/data';
-import { accrueTime, createLiveMock, finishLiveMock, goToQuestion } from '@/lib/mock';
-import { emptyProfile } from '@/lib/profile';
-import { MockType, type Exam, type ExamKey, type LiveMock, type MockRecord, type Profile, type StudyMode } from '@/lib/types';
+import { examByKey, examInfoByKey, loadExam } from '@/data';
+import { accrueTime, createLiveMock, finishLiveMock, goToQuestion, trimMocks } from '@/lib/mock';
+import { attemptedSets, unlockedBank } from '@/lib/bank';
+import { emptyProfile, rescore } from '@/lib/profile';
+import { MockType, type Exam, type ExamKey, type LiveMock, type MockRecord, type Profile, type StudyMode, type TopicGroup } from '@/lib/types';
 import { getCurrentExam, getCurrentUser, loadProfile, saveProfile, setCurrentExam, setCurrentUser } from '@/services/storage';
 
 /** Enough for every paper set to be taken several times without the oldest attempts dropping out. */
 const MAX_MOCKS_KEPT = 80;
 
-export type ProfileState = { user: string | null; examKey: ExamKey | null; profile: Profile; storageOk: boolean };
+export type ProfileState = {
+  user: string | null;
+  examKey: ExamKey | null;
+  profile: Profile;
+  storageOk: boolean;
+  /** the chosen course's questions are still downloading: nothing is saved until they arrive */
+  loading: boolean;
+  loadError: string | null;
+};
 
 function readProfile(user: string | null, exam: Exam | null): Profile {
-  return user && exam ? loadProfile({ name: user, examKey: exam.key }, exam.knownIds) : emptyProfile();
+  if (!user || !exam) return emptyProfile();
+  return rescore(loadProfile({ name: user, examKey: exam.key }, exam.knownIds), exam);
 }
 
-function initialState(): ProfileState {
-  const user = getCurrentUser();
-  const exam = user ? examByKey(getCurrentExam()) : null;
-  return { user, examKey: exam?.key ?? null, profile: readProfile(user, exam), storageOk: true };
-}
-
-let state: ProfileState = initialState();
+let state: ProfileState = { user: null, examKey: null, profile: emptyProfile(), storageOk: true, loading: false, loadError: null };
 const listeners = new Set<() => void>();
 
 function activeExam(): Exam | null {
-  return examByKey(state.examKey);
+  return state.loading ? null : examByKey(state.examKey);
 }
 
 function emit(next: ProfileState): void {
@@ -33,6 +37,7 @@ function emit(next: ProfileState): void {
 }
 
 function commit(profile: Profile): void {
+  if (state.loading || state.loadError) return;
   const storageOk = state.user && state.examKey ? saveProfile({ name: state.user, examKey: state.examKey }, profile) : true;
   emit({ ...state, profile, storageOk });
 }
@@ -40,6 +45,35 @@ function commit(profile: Profile): void {
 function update(fn: (p: Profile) => Profile): void {
   commit(fn(state.profile));
 }
+
+/** Opens a course: at once when its questions are in memory, otherwise after they download. */
+function enterExam(user: string, examKey: ExamKey): void {
+  const ready = examByKey(examKey);
+  if (ready) {
+    emit({ ...state, user, examKey, profile: readProfile(user, ready), storageOk: true, loading: false, loadError: null });
+    return;
+  }
+  emit({ ...state, user, examKey, profile: emptyProfile(), storageOk: true, loading: true, loadError: null });
+  loadExam(examKey).then(
+    (exam) => {
+      if (state.user !== user || state.examKey !== examKey) return;
+      emit({ ...state, profile: readProfile(user, exam), loading: false, loadError: null });
+    },
+    () => {
+      if (state.user !== user || state.examKey !== examKey) return;
+      emit({ ...state, loading: false, loadError: 'The course could not be downloaded. Check your connection and try again.' });
+    },
+  );
+}
+
+function init(): void {
+  const user = getCurrentUser();
+  const examKey = user ? (examInfoByKey(getCurrentExam())?.key ?? null) : null;
+  state = { ...state, user };
+  if (user && examKey) enterExam(user, examKey);
+}
+
+init();
 
 export const profileStore = {
   subscribe(listener: () => void): () => void {
@@ -53,23 +87,23 @@ export const profileStore = {
   login(name: string): void {
     setCurrentUser(name);
     setCurrentExam(null);
-    emit({ user: name, examKey: null, profile: emptyProfile(), storageOk: true });
+    emit({ user: name, examKey: null, profile: emptyProfile(), storageOk: true, loading: false, loadError: null });
   },
   logout(): void {
     setCurrentUser(null);
     setCurrentExam(null);
-    emit({ user: null, examKey: null, profile: emptyProfile(), storageOk: true });
+    emit({ user: null, examKey: null, profile: emptyProfile(), storageOk: true, loading: false, loadError: null });
   },
   selectExam(examKey: ExamKey): void {
-    const exam = examByKey(examKey);
-    if (!state.user || !exam) return;
-    setCurrentExam(exam.key);
-    emit({ ...state, examKey: exam.key, profile: readProfile(state.user, exam), storageOk: true });
+    const info = examInfoByKey(examKey);
+    if (!state.user || !info) return;
+    setCurrentExam(info.key);
+    enterExam(state.user, info.key);
   },
   /** Back to the exam choice; the course's progress stays saved. */
   leaveExam(): void {
     setCurrentExam(null);
-    emit({ ...state, examKey: null, profile: emptyProfile(), storageOk: true });
+    emit({ ...state, examKey: null, profile: emptyProfile(), storageOk: true, loading: false, loadError: null });
   },
   answer(questionId: string, choice: number): void {
     const now = Date.now();
@@ -82,13 +116,22 @@ export const profileStore = {
   setMode(mode: StudyMode): void {
     update((p) => ({ ...p, mode }));
   },
-  /** Starts a timed mock. `setNo` names the paper for MockType.Set. Returns false when there is nothing to start. */
-  startMock(type: MockType, setNo: number | null = null): boolean {
+  /**
+   * Starts a timed mock. `setNo` names the paper for MockType.Set, `section` the subject for MockType.Section.
+   * Returns false when there is nothing to start.
+   */
+  startMock(type: MockType, setNo: number | null = null, section?: TopicGroup): boolean {
     const exam = activeExam();
     if (!exam) return false;
-    if (type === MockType.Set && !exam.bank.sets.some((s) => s.n === setNo)) return false;
+    if (type === MockType.Set && !exam.bank.setByN.has(setNo ?? -1)) return false;
+    if (type === MockType.Section && !exam.paper.sections.some((s) => s.group === section)) return false;
     const now = Date.now();
-    update((p) => ({ ...p, live: createLiveMock({ type, setNo, bank: exam.bank, answers: p.answers, random: Math.random, now }) }));
+    const p = state.profile;
+    // A paper set is drawn whole from the full bank; every other mock only from questions practice may already show.
+    const bank = type === MockType.Set ? exam.bank : unlockedBank(exam.bank, attemptedSets(p.mocks));
+    const live = createLiveMock({ type, setNo, section, bank, answers: p.answers, random: Math.random, now, paper: exam.paper });
+    if (!live.questionIds.length) return false;
+    update((prev) => ({ ...prev, live }));
     return true;
   },
   updateLive(fn: (live: LiveMock) => LiveMock): void {
@@ -107,7 +150,7 @@ export const profileStore = {
     const exam = activeExam();
     if (!live || !exam) return null;
     const record = finishLiveMock(live, exam, Date.now());
-    update((p) => ({ ...p, live: null, mocks: [record, ...p.mocks].slice(0, MAX_MOCKS_KEPT) }));
+    update((p) => ({ ...p, live: null, mocks: trimMocks([record, ...p.mocks], MAX_MOCKS_KEPT) }));
     return record;
   },
   quitLive(): void {

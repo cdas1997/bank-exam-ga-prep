@@ -6,12 +6,12 @@ describe('scoring', () => {
   it('deducts a quarter of 1.2 marks for each wrong IBPS answer', () => {
     expect(netMarks(40, 10, IBPS_MARKING)).toBeCloseTo(45);
     expect(formatMarks(netMarks(0, 3, IBPS_MARKING))).toBe('-0.90');
-    expect(describeMarking(IBPS_MARKING)).toEqual({ right: '1.2', wrong: '0.30' });
+    expect(describeMarking(IBPS_MARKING)).toEqual({ right: '1.2', wrong: '0.30', penalty: 'a quarter' });
   });
 
   it('deducts a quarter mark for each wrong SBI answer', () => {
     expect(formatMarks(netMarks(40, 10, SBI_MARKING))).toBe('37.50');
-    expect(describeMarking(SBI_MARKING)).toEqual({ right: '1', wrong: '0.25' });
+    expect(describeMarking(SBI_MARKING)).toEqual({ right: '1', wrong: '0.25', penalty: 'a quarter' });
   });
 
   it('counts right, wrong and unanswered questions', () => {

@@ -1,0 +1,326 @@
+{
+  "mock": 4,
+  "section": "english",
+  "questions": [
+    {
+      "id": "m04e01",
+      "topic": "en-prepositions",
+      "q": "The flood victims were deprived ___ even the basic necessities of life.",
+      "options": ["from", "with", "off", "of"],
+      "answer": "D",
+      "explanation": "'Deprive' takes 'of': one is deprived of something. 'Deprived from' is a common error.",
+      "difficulty": 1
+    },
+    {
+      "id": "m04e02",
+      "topic": "en-prepositions",
+      "q": "Ratna's elder sister is married ___ a doctor.",
+      "options": ["to", "with", "by", "for"],
+      "answer": "A",
+      "explanation": "A person is married to another person. 'Married with' is wrong here; it is used only in phrases like 'married with two children'.",
+      "difficulty": 1
+    },
+    {
+      "id": "m04e03",
+      "topic": "en-prepositions",
+      "q": "The annual meeting of the club was presided ___ by the District Magistrate.",
+      "options": ["on", "over", "for", "with"],
+      "answer": "B",
+      "explanation": "The verb 'preside' takes 'over' when it means to be in charge of a meeting or gathering. 'Presided on', 'for' and 'with' are not standard usage.",
+      "difficulty": 2
+    },
+    {
+      "id": "m04e04",
+      "topic": "en-prepositions",
+      "q": "I prefer reading books ___ watching television.",
+      "options": ["than", "from", "to", "with"],
+      "answer": "C",
+      "explanation": "'Prefer' takes 'to' before the second thing: one prefers one thing to another. 'Than' is used with 'would rather' (I would rather read than watch television), not with 'prefer'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m04e05",
+      "topic": "en-phrasal-verbs",
+      "q": "The government has decided to do away with the old tax on salt.\nHere 'do away with' means",
+      "options": ["increase", "postpone", "collect", "abolish"],
+      "answer": "D",
+      "explanation": "'Do away with' means to abolish or get rid of something. It does not mean to put off (postpone) or to raise (increase).",
+      "difficulty": 1
+    },
+    {
+      "id": "m04e06",
+      "topic": "en-phrasal-verbs",
+      "q": "This chapter ___ the causes of the First World War.",
+      "options": ["deals with", "deals in", "deals out", "deals at"],
+      "answer": "A",
+      "explanation": "'Deal with' means to treat or discuss a subject. 'Deal in' means to trade in goods (He deals in rice), and 'deal out' means to distribute.",
+      "difficulty": 1
+    },
+    {
+      "id": "m04e07",
+      "topic": "en-idioms",
+      "q": "Nobody expected Ramen to win the election, but he proved to be a dark horse.\nHere 'a dark horse' means",
+      "options": ["a person of bad character", "a little-known competitor who wins unexpectedly", "a very hard-working person", "a secret enemy"],
+      "answer": "B",
+      "explanation": "A 'dark horse' is a little-known competitor who unexpectedly wins or does well. The idiom says nothing about bad character or enmity.",
+      "difficulty": 1
+    },
+    {
+      "id": "m04e08",
+      "topic": "en-idioms",
+      "q": "The two brothers have been at ___ drawn over the division of their father's land.",
+      "options": ["swords", "knives", "daggers", "arrows"],
+      "answer": "C",
+      "explanation": "The fixed idiom is 'at daggers drawn', meaning bitterly hostile towards each other. No other weapon is used in this idiom.",
+      "difficulty": 2
+    },
+    {
+      "id": "m04e09",
+      "topic": "en-idioms",
+      "q": "The money collected so far is only a drop in the ocean compared with the cost of rebuilding the school.\nHere 'a drop in the ocean' means",
+      "options": ["a huge waste", "a lucky gain", "a sudden loss", "a very small amount"],
+      "answer": "D",
+      "explanation": "'A drop in the ocean' means an amount far too small compared with what is needed. It does not suggest waste or loss.",
+      "difficulty": 1
+    },
+    {
+      "id": "m04e10",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Diligent' is",
+      "options": ["Hardworking", "Lazy", "Delicate", "Dishonest"],
+      "answer": "A",
+      "explanation": "'Diligent' means showing steady care and effort in one's work, that is, hardworking. 'Lazy' is its opposite.",
+      "difficulty": 1
+    },
+    {
+      "id": "m04e11",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Dearth' is",
+      "options": ["Abundance", "Scarcity", "Death", "Delay"],
+      "answer": "B",
+      "explanation": "'Dearth' means a lack or scarcity of something (a dearth of good teachers). 'Abundance' is its opposite, and 'Death' only looks similar.",
+      "difficulty": 2
+    },
+    {
+      "id": "m04e12",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Diffident' is",
+      "options": ["Confident", "Defiant", "Shy", "Different"],
+      "answer": "C",
+      "explanation": "'Diffident' means shy or lacking in self-confidence. 'Confident' is its opposite, while 'Defiant' (openly disobedient) and 'Different' only sound similar.",
+      "difficulty": 3
+    },
+    {
+      "id": "m04e13",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Divulge' is",
+      "options": ["Reveal", "Disclose", "Expose", "Conceal"],
+      "answer": "D",
+      "explanation": "'Divulge' means to make a secret known. Its opposite is 'conceal' (to hide); 'reveal', 'disclose' and 'expose' are its synonyms.",
+      "difficulty": 2
+    },
+    {
+      "id": "m04e14",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Deliberate' is",
+      "options": ["Accidental", "Intentional", "Planned", "Careful"],
+      "answer": "A",
+      "explanation": "'Deliberate' means done on purpose, so its opposite is 'accidental'. 'Intentional' and 'planned' are synonyms, and 'careful' is close to its other sense (slow and careful).",
+      "difficulty": 2
+    },
+    {
+      "id": "m04e15",
+      "topic": "en-one-word",
+      "q": "A doctor who specialises in the diseases of the skin is called a/an",
+      "options": ["Cardiologist", "Dermatologist", "Neurologist", "Ophthalmologist"],
+      "answer": "B",
+      "explanation": "A dermatologist treats diseases of the skin. A cardiologist treats the heart, a neurologist the nervous system and an ophthalmologist the eyes.",
+      "difficulty": 1
+    },
+    {
+      "id": "m04e16",
+      "topic": "en-one-word",
+      "q": "Trees that shed their leaves every year in a particular season are called",
+      "options": ["Evergreen", "Coniferous", "Deciduous", "Ornamental"],
+      "answer": "C",
+      "explanation": "Deciduous trees shed all their leaves every year in a particular season. Evergreen trees keep their leaves throughout the year, and coniferous trees are cone-bearing trees.",
+      "difficulty": 2
+    },
+    {
+      "id": "m04e17",
+      "topic": "en-spelling",
+      "q": "Choose the correctly spelt word.",
+      "options": ["Dilemna", "Dillema", "Dilema", "Dilemma"],
+      "answer": "D",
+      "explanation": "The correct spelling is 'Dilemma' (one l, double m), meaning a situation in which one must choose between two difficult options. 'Dilemna' is a very common misspelling.",
+      "difficulty": 2
+    },
+    {
+      "id": "m04e18",
+      "topic": "en-spelling",
+      "q": "We had ice-cream for ___ after dinner.",
+      "options": ["desert", "dessert", "decent", "deserve"],
+      "answer": "B",
+      "explanation": "'Dessert' (double s) is the sweet dish served at the end of a meal. 'Desert' (single s) is a dry sandy region or a verb meaning to abandon.",
+      "difficulty": 1
+    },
+    {
+      "id": "m04e19",
+      "topic": "en-voice",
+      "q": "Change the voice: He made me laugh.",
+      "options": ["I was made laugh by him.", "I was made to laugh by him.", "I was being made to laugh by him.", "I am made to laugh by him."],
+      "answer": "B",
+      "explanation": "After 'make' the infinitive has no 'to' in the active voice, but 'to' reappears in the passive: 'I was made to laugh'. The tense stays simple past, so 'am made' and 'was being made' are wrong.",
+      "difficulty": 3
+    },
+    {
+      "id": "m04e20",
+      "topic": "en-voice",
+      "q": "Change the voice: The workers will have completed the bridge by next month.",
+      "options": ["The bridge will be completed by the workers by next month.", "The bridge would have been completed by the workers by next month.", "The bridge will have been completed by the workers by next month.", "The bridge will have completed by the workers by next month."],
+      "answer": "C",
+      "explanation": "The future perfect passive is 'will have been' + past participle. 'Will be completed' changes the tense to simple future, and 'will have completed' lacks 'been'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m04e21",
+      "topic": "en-narration",
+      "q": "Choose the correct indirect form: He said to me, 'Let us go to the cinema.'",
+      "options": ["He proposed to me that we should go to the cinema.", "He told me that let us go to the cinema.", "He proposed to me that let us go to the cinema.", "He said to me that we will go to the cinema."],
+      "answer": "A",
+      "explanation": "When 'Let us' expresses a proposal, the reporting verb becomes 'proposed' (or 'suggested') and the reported speech takes 'that we should'. 'Let us' cannot be kept after 'that'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m04e22",
+      "topic": "en-transformation",
+      "q": "Though he is poor, he is honest. — This is a/an",
+      "options": ["Simple sentence", "Compound sentence", "Complex sentence", "Exclamatory sentence"],
+      "answer": "C",
+      "explanation": "It has one main clause (he is honest) and one subordinate clause introduced by 'though', so it is a complex sentence. A compound sentence would join two main clauses, as in 'He is poor but he is honest.'",
+      "difficulty": 1
+    },
+    {
+      "id": "m04e23",
+      "topic": "en-transformation",
+      "q": "Choose the correct transformation without changing the meaning: No other boy in the class is as tall as Ram.",
+      "options": ["Ram is the tallest boy in the class.", "Ram is not the tallest boy in the class.", "Ram is as tall as the other boys in the class.", "Ram is the taller boy in the class."],
+      "answer": "A",
+      "explanation": "'No other ... as tall as Ram' (positive degree) becomes 'Ram is the tallest' (superlative degree). The comparative 'taller' is used only between two.",
+      "difficulty": 1
+    },
+    {
+      "id": "m04e24",
+      "topic": "en-parts-of-speech",
+      "q": "My father reads an English daily every morning.\nThe word 'daily' in this sentence is a/an",
+      "options": ["Adjective", "Adverb", "Noun", "Verb"],
+      "answer": "C",
+      "explanation": "Here 'daily' means a newspaper published every day and is preceded by the article 'an', so it is a noun. In 'a daily paper' it would be an adjective, and in 'He comes daily' an adverb.",
+      "difficulty": 2
+    },
+    {
+      "id": "m04e25",
+      "topic": "en-tense-agreement",
+      "q": "The cattle ___ grazing in the field.",
+      "options": ["are", "is", "was", "has been"],
+      "answer": "A",
+      "explanation": "'Cattle' is always plural in form and use, so it takes a plural verb: 'The cattle are grazing.' 'Is' and 'was' are singular.",
+      "difficulty": 2
+    },
+    {
+      "id": "m04e26",
+      "topic": "en-tense-agreement",
+      "q": "The Principal, along with the teachers, ___ gone on an excursion.",
+      "options": ["have", "has", "are", "were"],
+      "answer": "B",
+      "explanation": "When a subject is followed by 'along with', 'with' or 'as well as', the verb agrees with the first subject. 'The Principal' is singular, so 'has gone' is correct.",
+      "difficulty": 2
+    },
+    {
+      "id": "m04e27",
+      "topic": "en-fill-in",
+      "q": "___ you live long!",
+      "options": ["Can", "Shall", "Might", "May"],
+      "answer": "D",
+      "explanation": "'May' is used to express a wish or blessing: 'May you live long!' 'Can' expresses ability and 'Shall' futurity, not a wish.",
+      "difficulty": 1
+    },
+    {
+      "id": "m04e28",
+      "topic": "en-fill-in",
+      "q": "The house had not been repaired for years; it was in a ___ condition.",
+      "options": ["decorated", "dedicated", "dilapidated", "devoted"],
+      "answer": "C",
+      "explanation": "'Dilapidated' means in a state of ruin because of age or neglect, which fits a house not repaired for years. 'Decorated', 'dedicated' and 'devoted' do not fit the meaning.",
+      "difficulty": 2
+    },
+    {
+      "id": "m04e29",
+      "topic": "en-misc",
+      "q": "Death lays his icy hand on kings. — The figure of speech used here is",
+      "options": ["Simile", "Hyperbole", "Alliteration", "Personification"],
+      "answer": "D",
+      "explanation": "Death, a lifeless idea, is spoken of as a person with a hand, so it is personification. There is no comparison with 'like' or 'as', so it is not a simile.",
+      "difficulty": 2
+    },
+    {
+      "id": "m04e30",
+      "topic": "en-misc",
+      "q": "The feminine gender of 'Drake' is",
+      "options": ["Duck", "Doe", "Goose", "Dame"],
+      "answer": "A",
+      "explanation": "Drake (male) – Duck (female). 'Goose' is the feminine of 'gander', and 'doe' is the feminine of 'buck' or 'stag'.",
+      "difficulty": 1
+    },
+    {
+      "id": "m04e31",
+      "topic": "en-prepositions",
+      "q": "Mother Teresa devoted her whole life ___ the service of the poor.",
+      "options": ["for", "in", "to", "at"],
+      "answer": "C",
+      "explanation": "'Devote' takes 'to': one devotes one's time or life to something. 'Devoted for' is a common error.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m04e32",
+      "topic": "en-prepositions",
+      "q": "This book consists ___ twelve chapters.",
+      "options": ["in", "with", "from", "of"],
+      "answer": "D",
+      "explanation": "'Consist of' means to be made up of parts. 'Consist in' means to have something as its essence (Happiness consists in contentment), which does not fit a list of chapters.",
+      "difficulty": 2,
+      "spare": true
+    },
+    {
+      "id": "m04e33",
+      "topic": "en-idioms",
+      "q": "Do not be a dog in the manger.\nThe phrase 'a dog in the manger' refers to a person who",
+      "options": ["guards his master's house faithfully", "prevents others from using what he cannot use himself", "lives a lazy and idle life", "shares everything with others"],
+      "answer": "B",
+      "explanation": "'A dog in the manger' is a selfish person who will neither use a thing himself nor let others use it. It does not refer to faithfulness or idleness.",
+      "difficulty": 2,
+      "spare": true
+    },
+    {
+      "id": "m04e34",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Dormant' is",
+      "options": ["Inactive", "Active", "Dangerous", "Dominant"],
+      "answer": "A",
+      "explanation": "'Dormant' means temporarily inactive or asleep, as in 'a dormant volcano'. 'Active' is its opposite, and 'Dominant' only sounds similar.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m04e35",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Diminish' is",
+      "options": ["Lessen", "Reduce", "Decrease", "Increase"],
+      "answer": "D",
+      "explanation": "'Diminish' means to become or make smaller, so its opposite is 'increase'. 'Lessen', 'reduce' and 'decrease' are its synonyms.",
+      "difficulty": 1,
+      "spare": true
+    }
+  ]
+}

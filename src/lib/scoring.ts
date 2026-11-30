@@ -1,7 +1,9 @@
-import type { Answers, Marking, Question } from './types';
+import type { Answers, Marking, PaperSpec, Question } from './types';
 
-/** 35 minutes for 50 questions, in both exams. */
-export const EXAM_PACE_SECS = 42;
+/** Seconds per question in the real paper: 42 for the 35-minute GA section, 54 for a 100-question 90-minute paper. */
+export function paperPace(paper: Pick<PaperSpec, 'questions' | 'seconds'>): number {
+  return paper.seconds / paper.questions;
+}
 
 export type SetStats = { right: number; wrong: number; done: number; total: number };
 
@@ -31,8 +33,18 @@ export function netMarks(right: number, wrong: number, marking: Marking): number
 }
 
 /** "+1.2 for a right answer, −0.30 for a wrong one" style figures: marks without padding, the penalty to two places. */
-export function describeMarking(marking: Marking): { right: string; wrong: string } {
-  return { right: formatPlain(marking.right), wrong: marking.wrong.toFixed(2) };
+export function describeMarking(marking: Marking): { right: string; wrong: string; penalty: string } {
+  return { right: formatPlain(marking.right), wrong: marking.wrong.toFixed(2), penalty: penaltyPhrase(marking) };
+}
+
+/** The penalty as a share of a right answer: "a quarter", "a third", or nothing for papers without negative marking. */
+function penaltyPhrase({ right, wrong }: Marking): string {
+  if (!wrong) return 'nothing';
+  const share = wrong / right;
+  if (Math.abs(share - 0.25) < 1e-9) return 'a quarter';
+  if (Math.abs(share - 1 / 3) < 1e-6) return 'a third';
+  if (Math.abs(share - 0.5) < 1e-9) return 'half';
+  return `${formatPlain(share * 100)}%`;
 }
 
 /** A whole-paper figure without padding: 50, 60, 1.2. */

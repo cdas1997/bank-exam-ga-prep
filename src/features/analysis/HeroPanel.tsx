@@ -13,13 +13,17 @@ type HeroPanelProps = {
   /** marks of the real section, which the estimate is scaled to */
   maxMarks: number;
   examDayTip: string;
+  /** e.g. "GA" */
+  paperShort: string;
+  /** e.g. "50-question GA section" */
+  paperName: string;
 };
 
-export function HeroPanel({ estimate, practiceAccuracy, practiceDone, target, examLabel, isExamDay, maxMarks, examDayTip }: HeroPanelProps) {
+export function HeroPanel({ estimate, practiceAccuracy, practiceDone, target, examLabel, isExamDay, maxMarks, examDayTip, paperShort, paperName }: HeroPanelProps) {
   return (
     <section className="panel hero">
       <div>
-        <span className="label">Estimated GA score</span>
+        <span className="label">Estimated {paperShort} score</span>
         {estimate ? (
           <>
             <span className="hero-num">
@@ -27,8 +31,8 @@ export function HeroPanel({ estimate, practiceAccuracy, practiceDone, target, ex
               <small>/ {maxMarks}</small>
             </span>
             <p className="small muted">
-              Average of your last {estimate.basedOn} {estimate.fullMocksOnly ? 'full ' : ''}mock{estimate.basedOn === 1 ? '' : 's'}, scaled to the
-              50-question section.
+              Average of your last {estimate.basedOn} {estimate.fullMocksOnly ? 'full ' : ''}mock{estimate.basedOn === 1 ? '' : 's'}, scaled to the{' '}
+              {paperName}.
             </p>
           </>
         ) : (

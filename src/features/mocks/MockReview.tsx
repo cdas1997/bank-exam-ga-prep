@@ -5,12 +5,13 @@ import { Chip } from '@/components/ui/Chip';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { QuestionCard } from '@/features/bank';
 import { navigate } from '@/hooks/useHashRoute';
-import { accuracyOf, mockTopicBreakdown } from '@/lib/analysis';
+import { accuracyOf, mockSectionBreakdown, mockTopicBreakdown } from '@/lib/analysis';
 import { formatClock } from '@/lib/dates';
 import { mockLabel } from '@/lib/mock';
-import { EXAM_PACE_SECS, formatMarks } from '@/lib/scoring';
+import { formatMarks, paperPace } from '@/lib/scoring';
 import { MockType, type Exam, type MockRecord } from '@/lib/types';
 import { profileStore } from '@/store/profileStore';
+import { SectionTable } from './SectionTable';
 
 type ReviewFilter = 'all' | 'wrong' | 'skipped' | 'right';
 
@@ -24,9 +25,10 @@ type MockReviewProps = {
 
 export function MockReview({ exam, mock, attempt, canStartNew }: MockReviewProps) {
   const { bank, marking } = exam;
-  const label = mockLabel(mock);
+  const label = mockLabel(mock, exam);
   const [filter, setFilter] = useState<ReviewFilter>('all');
   const attempted = mock.right + mock.wrong;
+  const sections = mockSectionBreakdown(mock, bank, marking, exam.paper.sections);
   const answeredIds = mock.questionIds.filter((id) => mock.responses[id] !== undefined);
   const pace = answeredIds.length ? answeredIds.reduce((sum, id) => sum + (mock.seconds[id] ?? 0), 0) / answeredIds.length : null;
   const rows = mock.questionIds
@@ -40,7 +42,7 @@ export function MockReview({ exam, mock, attempt, canStartNew }: MockReviewProps
     });
 
   function handleNew(): void {
-    if (profileStore.startMock(mock.type, mock.setNo)) navigate({ name: 'mock' });
+    if (profileStore.startMock(mock.type, mock.setNo, mock.section)) navigate({ name: 'mock' });
   }
 
   return (
@@ -73,7 +75,7 @@ export function MockReview({ exam, mock, attempt, canStartNew }: MockReviewProps
             </span>
             {pace !== null ? (
               <span>
-                {Math.round(pace)}s per answered question (exam pace {EXAM_PACE_SECS}s)
+                {Math.round(pace)}s per answered question (exam pace {Math.round(paperPace(exam.paper))}s)
               </span>
             ) : null}
           </div>
@@ -117,6 +119,12 @@ export function MockReview({ exam, mock, attempt, canStartNew }: MockReviewProps
             </tbody>
           </table>
         </div>
+        {sections.length ? (
+          <section className="stack-sm">
+            <h2 className="h2">By subject</h2>
+            <SectionTable rows={sections} />
+          </section>
+        ) : null}
         <section className="stack-sm">
           <h2 className="h2">By topic in this mock</h2>
           <div className="panel tablewrap">
@@ -134,7 +142,9 @@ export function MockReview({ exam, mock, attempt, canStartNew }: MockReviewProps
                 {mockTopicBreakdown(mock, bank, marking).map((r) => (
                   <tr key={r.topic.key}>
                     <td>
-                      <a href={`#set-${r.topic.key}`}>{r.topic.name}</a>
+                      <a href={`#set-${r.topic.key}`} lang={r.topic.lang || undefined}>
+                        {r.topic.name}
+                      </a>
                     </td>
                     <td className="n">{r.right}</td>
                     <td className="n">{r.wrong}</td>

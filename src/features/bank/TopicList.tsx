@@ -14,7 +14,9 @@ export function TopicList({ topics, answers }: TopicListProps) {
         return (
           <li key={t.key}>
             <a className="trow" href={`#set-${t.key}`}>
-              <span className="tname">{t.name}</span>
+              <span className="tname" lang={t.lang || undefined}>
+                {t.name}
+              </span>
               <span className="tmeta">
                 {s.total} questions{s.done ? ` · ${s.done} done · ${percent(s.right, s.done)}% right` : ''}
               </span>

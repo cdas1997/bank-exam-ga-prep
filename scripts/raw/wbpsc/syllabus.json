@@ -1,0 +1,70 @@
+{
+  "note": "Per-mock topic quotas for WBPSC Clerkship Part-I. Initial weights come from the 2023 Session I and 2019 Forenoon official papers; they are re-checked against all six official papers before Mock 2.",
+  "sections": [
+    {
+      "group": "english",
+      "name": "English",
+      "lang": "en",
+      "questions": 30,
+      "topics": [
+        { "key": "en-prepositions", "name": "Prepositions", "per_mock": 4 },
+        { "key": "en-phrasal-verbs", "name": "Phrasal Verbs", "per_mock": 2 },
+        { "key": "en-idioms", "name": "Idioms & Phrases", "per_mock": 3 },
+        { "key": "en-synonyms", "name": "Synonyms", "per_mock": 3 },
+        { "key": "en-antonyms", "name": "Antonyms", "per_mock": 2 },
+        { "key": "en-one-word", "name": "One-Word Substitution", "per_mock": 2 },
+        { "key": "en-spelling", "name": "Spelling & Confusable Words", "per_mock": 2 },
+        { "key": "en-voice", "name": "Active & Passive Voice", "per_mock": 2 },
+        { "key": "en-narration", "name": "Direct & Indirect Speech", "per_mock": 1 },
+        { "key": "en-transformation", "name": "Sentence Types & Transformation", "per_mock": 2 },
+        { "key": "en-parts-of-speech", "name": "Parts of Speech", "per_mock": 1 },
+        { "key": "en-tense-agreement", "name": "Tense & Subject-Verb Agreement", "per_mock": 2 },
+        { "key": "en-fill-in", "name": "Articles, Modals & Vocabulary Fill-ins", "per_mock": 2 },
+        { "key": "en-misc", "name": "Gender, Number, Word Formation, Figures of Speech & Responses", "per_mock": 2 }
+      ]
+    },
+    {
+      "group": "gs",
+      "name": "সাধারণ জ্ঞান",
+      "lang": "bn",
+      "questions": 40,
+      "topics": [
+        { "key": "gs-current", "name": "সাম্প্রতিক ঘটনাবলি", "per_mock": 7 },
+        { "key": "gs-sports", "name": "খেলাধুলা", "per_mock": 4 },
+        { "key": "gs-awards", "name": "পুরস্কার, বই ও ব্যক্তিত্ব", "per_mock": 4 },
+        { "key": "gs-static", "name": "বিশ্ব ও স্থির সাধারণ জ্ঞান", "per_mock": 6 },
+        { "key": "gs-history-ancient", "name": "প্রাচীন ও মধ্যযুগের ভারত", "per_mock": 2 },
+        { "key": "gs-history-modern", "name": "আধুনিক ভারত ও স্বাধীনতা সংগ্রাম", "per_mock": 3 },
+        { "key": "gs-geography", "name": "ভারতের ভূগোল", "per_mock": 4 },
+        { "key": "gs-west-bengal", "name": "পশ্চিমবঙ্গ", "per_mock": 4 },
+        { "key": "gs-polity", "name": "ভারতের সংবিধান ও শাসনব্যবস্থা", "per_mock": 3 },
+        { "key": "gs-economy", "name": "অর্থনীতি", "per_mock": 1 },
+        { "key": "gs-science", "name": "দৈনন্দিন বিজ্ঞান", "per_mock": 2 }
+      ]
+    },
+    {
+      "group": "arithmetic",
+      "name": "পাটিগণিত",
+      "lang": "bn",
+      "questions": 30,
+      "topics": [
+        { "key": "ar-number", "name": "বিভাজ্যতা ও সংখ্যা", "per_mock": 2 },
+        { "key": "ar-fractions", "name": "ভগ্নাংশ", "per_mock": 1 },
+        { "key": "ar-decimals", "name": "দশমিক ও পৌনঃপুনিক দশমিক", "per_mock": 1 },
+        { "key": "ar-simplification", "name": "সরলীকরণ ও বর্গমূল", "per_mock": 2 },
+        { "key": "ar-hcf-lcm", "name": "গ.সা.গু. ও ল.সা.গু.", "per_mock": 3 },
+        { "key": "ar-partnership", "name": "অংশীদারি কারবার", "per_mock": 1 },
+        { "key": "ar-average", "name": "গড়", "per_mock": 2 },
+        { "key": "ar-ratio", "name": "অনুপাত ও সমানুপাত", "per_mock": 2 },
+        { "key": "ar-percentage", "name": "শতকরা ও মিশ্রণ", "per_mock": 3 },
+        { "key": "ar-simple-interest", "name": "সরল সুদ", "per_mock": 2 },
+        { "key": "ar-compound-interest", "name": "চক্রবৃদ্ধি সুদ", "per_mock": 1 },
+        { "key": "ar-profit-loss", "name": "লাভ-ক্ষতি ও বাট্টা", "per_mock": 3 },
+        { "key": "ar-time-distance", "name": "সময় ও দূরত্ব (ট্রেন, নৌকা)", "per_mock": 3 },
+        { "key": "ar-time-work", "name": "সময় ও কার্য (নল ও চৌবাচ্চা)", "per_mock": 2 },
+        { "key": "ar-area", "name": "আয়তক্ষেত্র ও বর্গক্ষেত্রের ক্ষেত্রফল", "per_mock": 1 },
+        { "key": "ar-clock-calendar", "name": "ঘড়ি ও ক্যালেন্ডার", "per_mock": 1 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1125 @@
+{
+  "file": "m02-english.json",
+  "checks": [
+    {
+      "id": "m02e01",
+      "q": "He is junior ___ me by two years.",
+      "options": [
+        "than",
+        "to",
+        "from",
+        "with"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e01",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Latin comparatives (junior, senior, superior, inferior) take 'to', not 'than'."
+        },
+        {
+          "id": "m02e01",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Latin comparatives (junior, senior, superior, inferior) take 'to', not 'than'."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e02",
+      "q": "You must abstain ___ smoking if you wish to stay healthy.",
+      "options": [
+        "of",
+        "for",
+        "against",
+        "from"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e02",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The fixed preposition is 'abstain from'."
+        },
+        {
+          "id": "m02e02",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Abstain from: fixed preposition."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e03",
+      "q": "The court acquitted him ___ the charge of murder.",
+      "options": [
+        "of",
+        "from",
+        "with",
+        "for"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e03",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Acquit someone of a charge' is the standard collocation."
+        },
+        {
+          "id": "m02e03",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Acquit someone of a charge."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e04",
+      "q": "He insisted ___ paying the bill himself.",
+      "options": [
+        "for",
+        "at",
+        "on",
+        "to"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e04",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The fixed preposition is 'insist on'."
+        },
+        {
+          "id": "m02e04",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Insist on + gerund."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e05",
+      "q": "The Second World War ___ in 1939.",
+      "options": [
+        "broke out",
+        "broke up",
+        "broke down",
+        "broke off"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e05",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Break out' means to start suddenly, as a war does."
+        },
+        {
+          "id": "m02e05",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "A war 'breaks out', meaning it starts suddenly."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e06",
+      "q": "The new evidence ___ the witness's statement; he had told the truth after all.",
+      "options": [
+        "bore with",
+        "bore up",
+        "bore out",
+        "bore down"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e06",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Bear out' means to confirm or corroborate, which fits 'he had told the truth after all'."
+        },
+        {
+          "id": "m02e06",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Bear out = confirm or support; fits 'he had told the truth'."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e07",
+      "q": "The ancestral house became a bone of contention between the two brothers.— The idiom 'a bone of contention' means",
+      "options": [
+        "a serious illness",
+        "a hidden treasure",
+        "a difficult task",
+        "a subject of dispute"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e07",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'A bone of contention' is a subject of dispute."
+        },
+        {
+          "id": "m02e07",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Bone of contention = a subject of dispute."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e08",
+      "q": "Stop beating about the bush and tell me plainly what you want.— 'Beating about the bush' means",
+      "options": [
+        "speaking rudely",
+        "avoiding the main point",
+        "working very hard",
+        "hiding from danger"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e08",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Beat about the bush' means to avoid the main point."
+        },
+        {
+          "id": "m02e08",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Beat about the bush = avoid the main point."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e09",
+      "q": "The accused made a clean breast of his crime before the judge.— 'Made a clean breast of' means",
+      "options": [
+        "denied it firmly",
+        "tried to justify it",
+        "confessed it fully",
+        "felt sorry for it"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e09",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Make a clean breast of' means to confess fully."
+        },
+        {
+          "id": "m02e09",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Make a clean breast of = confess fully."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e10",
+      "q": "A synonym of the word 'Benevolent' is",
+      "options": [
+        "Kind",
+        "Cruel",
+        "Wealthy",
+        "Brave"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e10",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Benevolent' means well-meaning and kind."
+        },
+        {
+          "id": "m02e10",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Benevolent = kind, well-meaning."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e11",
+      "q": "A synonym of the word 'Brittle' is",
+      "options": [
+        "Flexible",
+        "Bright",
+        "Bitter",
+        "Fragile"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e11",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Brittle' means easily broken, that is, fragile."
+        },
+        {
+          "id": "m02e11",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Brittle = easily broken = fragile."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e12",
+      "q": "A synonym of the word 'Banal' is",
+      "options": [
+        "Forbidden",
+        "Commonplace",
+        "Original",
+        "Ruinous"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e12",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Banal' means trite or commonplace."
+        },
+        {
+          "id": "m02e12",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Banal = trite, commonplace."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e13",
+      "q": "An antonym of the word 'Barren' is",
+      "options": [
+        "Dry",
+        "Desolate",
+        "Fertile",
+        "Empty"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e13",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The opposite of 'barren' is 'fertile'."
+        },
+        {
+          "id": "m02e13",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Barren is the opposite of fertile; the other options are near-synonyms."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e14",
+      "q": "An antonym of the word 'Benign' is",
+      "options": [
+        "Malignant",
+        "Harmless",
+        "Gentle",
+        "Kindly"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e14",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Benign' is the opposite of 'malignant'; the other three options are synonyms."
+        },
+        {
+          "id": "m02e14",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Benign is the opposite of malignant; the others are synonyms."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e15",
+      "q": "A person who loves and collects books is called a/an",
+      "options": [
+        "Bibliographer",
+        "Biographer",
+        "Philanthropist",
+        "Bibliophile"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e15",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "A bibliophile loves and collects books. A bibliographer compiles book lists."
+        },
+        {
+          "id": "m02e15",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Bibliophile = a lover and collector of books."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e16",
+      "q": "An event that takes place once in every two years is called",
+      "options": [
+        "Triennial",
+        "Biennial",
+        "Perennial",
+        "Bicentennial"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e16",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Biennial' means once every two years. 'Triennial' is three years and 'bicentennial' is 200 years."
+        },
+        {
+          "id": "m02e16",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Biennial = every two years; triennial = every three years; bicentennial = 200 years."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e17",
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Beaurocracy",
+        "Bureaucrasy",
+        "Bureaucracy",
+        "Burocracy"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e17",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The correct spelling is 'bureaucracy'."
+        },
+        {
+          "id": "m02e17",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Correct spelling is 'bureaucracy'."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e18",
+      "q": "Please reserve a lower ___ for my mother on the night train.",
+      "options": [
+        "berth",
+        "birth",
+        "breath",
+        "booth"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e18",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "A 'berth' is a sleeping place on a train."
+        },
+        {
+          "id": "m02e18",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "A sleeping place on a train is a 'berth'."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e19",
+      "q": "Change the voice: The boy is flying a kite.",
+      "options": [
+        "A kite is flown by the boy.",
+        "A kite was being flown by the boy.",
+        "A kite has been flown by the boy.",
+        "A kite is being flown by the boy."
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e19",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Present continuous active becomes 'is being + past participle' in the passive."
+        },
+        {
+          "id": "m02e19",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Present continuous passive: is being + past participle."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e20",
+      "q": "Change the voice: Who taught you French?",
+      "options": [
+        "By whom are you taught French?",
+        "By whom were you taught French?",
+        "By whom you were taught French?",
+        "By whom was you taught French?"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e20",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Simple past question: 'By whom were you taught French?' with subject-auxiliary inversion and 'were' agreeing with 'you'."
+        },
+        {
+          "id": "m02e20",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Past simple: 'Who taught' becomes 'By whom were you taught', with interrogative word order."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e21",
+      "q": "Choose the correct indirect form: He said to me, \"Please lend me your pen.\"",
+      "options": [
+        "He requested me to lend him my pen.",
+        "He requested me to lend me his pen.",
+        "He requested to me to lend him your pen.",
+        "He told me that please lend him my pen."
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e21",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "A request becomes 'requested + object + to-infinitive', with pronouns shifted: me becomes him and your becomes my."
+        },
+        {
+          "id": "m02e21",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "A request becomes 'requested + object + to-infinitive', with the pronouns changed (me->him, your->my)."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e22",
+      "q": "Being tired, he went to bed early.— This is a/an",
+      "options": [
+        "Complex sentence",
+        "Compound sentence",
+        "Simple sentence",
+        "Exclamatory sentence"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e22",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "There is one finite verb ('went') plus a participial phrase, so it is a simple sentence."
+        },
+        {
+          "id": "m02e22",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Participial phrase plus one finite verb, so it is a simple sentence."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e23",
+      "q": "Choose the correct transformation: As soon as the thief saw the police, he ran away.",
+      "options": [
+        "No sooner did the thief see the police when he ran away.",
+        "No sooner the thief saw the police than he ran away.",
+        "Hardly did the thief see the police than he ran away.",
+        "No sooner did the thief see the police than he ran away."
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e23",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'No sooner' needs inversion ('did ... see') and pairs with 'than'. A uses 'when', B lacks inversion and C pairs 'hardly' with 'than'."
+        },
+        {
+          "id": "m02e23",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The correct pattern is 'No sooner did ... than'. 'Hardly' takes 'when', and B lacks the inversion."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e24",
+      "q": "I am quite well now.— The word 'well' in this sentence is a/an",
+      "options": [
+        "Adjective",
+        "Adverb",
+        "Noun",
+        "Verb"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e24",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Here 'well' means 'in good health' and is a predicative adjective after 'am' (Wren & Martin)."
+        },
+        {
+          "id": "m02e24",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "Some learners may think 'well' is an adverb, but after the linking verb 'am' meaning 'in good health' it is an adjective (Wren & Martin).",
+          "working": "'Well' here means in good health and is a predicative adjective after 'be'."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "One checker (confidence 4) noted learners may read 'well' as an adverb; both checkers keyed A. Meaning 'in good health' after the linking verb 'am', 'well' is a predicative adjective (Wren & Martin; Oxford and Merriam-Webster list this sense under the adjective). Adverb is not defensible here. Key A kept; wording unchanged."
+    },
+    {
+      "id": "m02e25",
+      "q": "The number of students in our class ___ fifty.",
+      "options": [
+        "are",
+        "is",
+        "were",
+        "have been"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e25",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'The number of' takes a singular verb, so 'is' is correct."
+        },
+        {
+          "id": "m02e25",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'The number of' takes a singular verb."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e26",
+      "q": "My uncle ___ in this town since 2015.",
+      "options": [
+        "is living",
+        "lived",
+        "has been living",
+        "was living"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e26",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Since 2015' calls for the present perfect continuous, 'has been living'."
+        },
+        {
+          "id": "m02e26",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Since + point in time' requires the present perfect continuous."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e27",
+      "q": "___ Himalayas are the highest mountains in the world.",
+      "options": [
+        "A",
+        "An",
+        "The",
+        "No article"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e27",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Mountain ranges take 'the', as in 'The Himalayas'."
+        },
+        {
+          "id": "m02e27",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Mountain ranges take the definite article 'the'."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e28",
+      "q": "The ___ child hid behind her mother and would not speak to the guests.",
+      "options": [
+        "boastful",
+        "blissful",
+        "baleful",
+        "bashful"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e28",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "A shy child who hides and will not speak is 'bashful'."
+        },
+        {
+          "id": "m02e28",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Bashful = shy, which fits hiding and not speaking."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e29",
+      "q": "The plural of 'brother-in-law' is",
+      "options": [
+        "brother-in-laws",
+        "brothers-in-law",
+        "brothers-in-laws",
+        "brother-ins-law"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e29",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "In compound nouns the main word takes the plural, so 'brothers-in-law'."
+        },
+        {
+          "id": "m02e29",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "In compound nouns the main word is pluralised: brothers-in-law."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e30",
+      "q": "Betty Botter bought some butter.— The figure of speech used in the sentence is",
+      "options": [
+        "Alliteration",
+        "Simile",
+        "Metaphor",
+        "Personification"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02e30",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The repeated initial 'b' sound is alliteration."
+        },
+        {
+          "id": "m02e30",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Repetition of the initial 'b' sound is alliteration."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m02e31",
+      "q": "Beware ___ pickpockets in a crowded bus.",
+      "options": [
+        "from",
+        "with",
+        "at",
+        "of"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m02e31",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The fixed preposition is 'beware of'."
+        },
+        {
+          "id": "m02e31",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Beware of: fixed preposition."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags. Unused spare; stays in the file."
+    },
+    {
+      "id": "m02e32",
+      "q": "I have no objection ___ your proposal.",
+      "options": [
+        "for",
+        "to",
+        "with",
+        "on"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m02e32",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The fixed preposition is 'objection to'."
+        },
+        {
+          "id": "m02e32",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Objection to: fixed preposition."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags. Unused spare; stays in the file."
+    },
+    {
+      "id": "m02e33",
+      "q": "We must nip this evil practice in the ___.",
+      "options": [
+        "root",
+        "seed",
+        "bud",
+        "stem"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m02e33",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The idiom is 'nip in the bud'."
+        },
+        {
+          "id": "m02e33",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The idiom is 'nip in the bud'."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags. Unused spare; stays in the file."
+    },
+    {
+      "id": "m02e34",
+      "q": "A synonym of the word 'Bizarre' is",
+      "options": [
+        "Busy",
+        "Strange",
+        "Brave",
+        "Beautiful"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m02e34",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Bizarre' means strange or odd."
+        },
+        {
+          "id": "m02e34",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Bizarre = strange, odd."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags. Unused spare; stays in the file."
+    },
+    {
+      "id": "m02e35",
+      "q": "A synonym of the word 'Boisterous' is",
+      "options": [
+        "Boastful",
+        "Silent",
+        "Obedient",
+        "Noisy"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m02e35",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Boisterous' means noisy and energetic."
+        },
+        {
+          "id": "m02e35",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Boisterous = noisy, rowdy."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags. Unused spare; stays in the file."
+    }
+  ]
+}

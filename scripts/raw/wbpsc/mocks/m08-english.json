@@ -1,0 +1,501 @@
+{
+  "mock": 8,
+  "section": "english",
+  "questions": [
+    {
+      "id": "m08e01",
+      "topic": "en-prepositions",
+      "q": "The mango trees in our orchard are laden ___ fruit this summer.",
+      "options": [
+        "by",
+        "of",
+        "with",
+        "in"
+      ],
+      "answer": "C",
+      "explanation": "'Laden with' (heavily loaded with) is the fixed collocation: a tree is laden with fruit. 'Laden of' and 'laden by' are not used in standard English.",
+      "difficulty": 1
+    },
+    {
+      "id": "m08e02",
+      "topic": "en-prepositions",
+      "q": "Every soldier must remain loyal ___ the country.",
+      "options": [
+        "to",
+        "for",
+        "with",
+        "at"
+      ],
+      "answer": "A",
+      "explanation": "'Loyal' takes 'to' before the person, country or cause one is faithful to. 'Loyal for' and 'loyal with' are not standard.",
+      "difficulty": 1
+    },
+    {
+      "id": "m08e03",
+      "topic": "en-prepositions",
+      "q": "In the dim light, I mistook the stranger ___ my cousin.",
+      "options": [
+        "as",
+        "with",
+        "to",
+        "for"
+      ],
+      "answer": "D",
+      "explanation": "'Mistake A for B' means to wrongly think that A is B. 'Mistook him as' is a common error; the correct preposition is 'for'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m08e04",
+      "topic": "en-prepositions",
+      "q": "The villagers marvelled ___ the skill of the young juggler.",
+      "options": [
+        "on",
+        "at",
+        "with",
+        "for"
+      ],
+      "answer": "B",
+      "explanation": "'Marvel at' means to be filled with wonder at something. 'Marvel on' and 'marvel for' are not used.",
+      "difficulty": 2
+    },
+    {
+      "id": "m08e05",
+      "topic": "en-phrasal-verbs",
+      "q": "The police officer promised to ___ the complaint of theft without delay.",
+      "options": [
+        "look after",
+        "look up to",
+        "look into",
+        "look down upon"
+      ],
+      "answer": "C",
+      "explanation": "'Look into' means to investigate or examine. 'Look after' means take care of, 'look up to' means respect and 'look down upon' means despise, none of which fits a complaint.",
+      "difficulty": 1
+    },
+    {
+      "id": "m08e06",
+      "topic": "en-phrasal-verbs",
+      "q": "The writing on the old signboard was so faded that I could not make out a single word.\nHere 'make out' means",
+      "options": [
+        "write down",
+        "rub off",
+        "copy",
+        "read or understand"
+      ],
+      "answer": "D",
+      "explanation": "'Make out' means to manage to see, read, hear or understand something with difficulty. The faded words could not be read, so 'read or understand' fits; 'make out' does not mean write down, rub off or copy here.",
+      "difficulty": 2
+    },
+    {
+      "id": "m08e07",
+      "topic": "en-idioms",
+      "q": "The eldest son took the lion's share of his father's property.\nHere 'the lion's share' means",
+      "options": [
+        "the largest part",
+        "an equal part",
+        "a very small part",
+        "a part given in charity"
+      ],
+      "answer": "A",
+      "explanation": "'The lion's share' means the largest part of something. It does not mean an equal or a small share.",
+      "difficulty": 1
+    },
+    {
+      "id": "m08e08",
+      "topic": "en-idioms",
+      "q": "Starting a business with borrowed money and no experience was a leap in the dark for him.\nHere 'a leap in the dark' means",
+      "options": [
+        "a sudden fall",
+        "a secret plan",
+        "a risky step whose result cannot be foreseen",
+        "a journey at night"
+      ],
+      "answer": "C",
+      "explanation": "'A leap in the dark' is an action taken without knowing what its consequences will be. It has nothing to do with travelling at night or a secret plan.",
+      "difficulty": 2
+    },
+    {
+      "id": "m08e09",
+      "topic": "en-idioms",
+      "q": "Do not make a mountain out of a ___; the mistake is very small.",
+      "options": [
+        "mole",
+        "molehill",
+        "hill",
+        "mound"
+      ],
+      "answer": "B",
+      "explanation": "'To make a mountain out of a molehill' means to treat a small problem as if it were a very serious one. The fixed word is 'molehill'; the other words do not complete the idiom.",
+      "difficulty": 1
+    },
+    {
+      "id": "m08e10",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Lucid' is",
+      "options": [
+        "Lucky",
+        "Clear",
+        "Dull",
+        "Lazy"
+      ],
+      "answer": "B",
+      "explanation": "'Lucid' means clear and easy to understand, as in 'a lucid explanation'. 'Dull' is nearly its opposite, and 'Lucky' only looks similar.",
+      "difficulty": 1
+    },
+    {
+      "id": "m08e11",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Meagre' is",
+      "options": [
+        "Scanty",
+        "Ample",
+        "Meek",
+        "Eager"
+      ],
+      "answer": "A",
+      "explanation": "'Meagre' means scanty or insufficient in amount, as in 'a meagre income'. 'Ample' is its opposite; 'Meek' and 'Eager' only look or sound alike.",
+      "difficulty": 1
+    },
+    {
+      "id": "m08e12",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Mitigate' is",
+      "options": [
+        "Aggravate",
+        "Migrate",
+        "Alleviate",
+        "Imitate"
+      ],
+      "answer": "C",
+      "explanation": "'Mitigate' means to make something less severe or painful, which is what 'alleviate' means. 'Aggravate' (make worse) is its opposite; 'Migrate' and 'Imitate' only look alike.",
+      "difficulty": 2
+    },
+    {
+      "id": "m08e13",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Lenient' is",
+      "options": [
+        "Merciful",
+        "Tolerant",
+        "Gentle",
+        "Strict"
+      ],
+      "answer": "D",
+      "explanation": "'Lenient' means mild and merciful in judging or punishing; its opposite is 'strict'. 'Merciful', 'tolerant' and 'gentle' are close to it in meaning.",
+      "difficulty": 1
+    },
+    {
+      "id": "m08e14",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Malign' is",
+      "options": [
+        "Slander",
+        "Praise",
+        "Defame",
+        "Abuse"
+      ],
+      "answer": "B",
+      "explanation": "As a verb, 'malign' means to speak ill of someone unjustly; its opposite is 'praise'. 'Slander', 'defame' and 'abuse' are its synonyms.",
+      "difficulty": 2
+    },
+    {
+      "id": "m08e15",
+      "topic": "en-one-word",
+      "q": "A person who hates mankind is called a/an",
+      "options": [
+        "Misanthrope",
+        "Philanthropist",
+        "Misogynist",
+        "Pessimist"
+      ],
+      "answer": "A",
+      "explanation": "A misanthrope hates or distrusts mankind in general. A philanthropist loves mankind, a misogynist hates women and a pessimist always expects the worst.",
+      "difficulty": 2
+    },
+    {
+      "id": "m08e16",
+      "topic": "en-one-word",
+      "q": "Belief in the existence of only one God is called",
+      "options": [
+        "Polytheism",
+        "Atheism",
+        "Pantheism",
+        "Monotheism"
+      ],
+      "answer": "D",
+      "explanation": "'Monotheism' (mono = one, theos = god) is belief in one God. Polytheism is belief in many gods, atheism is disbelief in God and pantheism identifies God with the universe.",
+      "difficulty": 1
+    },
+    {
+      "id": "m08e17",
+      "topic": "en-spelling",
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Maintainance",
+        "Maintenance",
+        "Maintenence",
+        "Maintanance"
+      ],
+      "answer": "B",
+      "explanation": "The correct spelling is 'maintenance' (main-ten-ance). Although it comes from 'maintain', the noun does not keep the 'ai' of the verb.",
+      "difficulty": 2
+    },
+    {
+      "id": "m08e18",
+      "topic": "en-spelling",
+      "q": "Repeated defeats had lowered the ___ of the soldiers.",
+      "options": [
+        "morale",
+        "moral",
+        "mortal",
+        "mural"
+      ],
+      "answer": "A",
+      "explanation": "'Morale' means the confidence and spirit of a person or group. 'Moral' means a lesson or relating to right conduct, so it does not fit here.",
+      "difficulty": 2
+    },
+    {
+      "id": "m08e19",
+      "topic": "en-voice",
+      "q": "Change the voice: The mother was feeding the baby.",
+      "options": [
+        "The baby was fed by the mother.",
+        "The baby is being fed by the mother.",
+        "The baby was being fed by the mother.",
+        "The baby had been fed by the mother."
+      ],
+      "answer": "C",
+      "explanation": "The past continuous active (was feeding) becomes 'was/were being + past participle' in the passive. 'Was fed' wrongly changes the tense to the simple past.",
+      "difficulty": 1
+    },
+    {
+      "id": "m08e20",
+      "topic": "en-voice",
+      "q": "Change the voice: We must obey the laws of the land.",
+      "options": [
+        "The laws of the land must obeyed by us.",
+        "The laws of the land must be obey by us.",
+        "The laws of the land must have been obeyed by us.",
+        "The laws of the land must be obeyed by us."
+      ],
+      "answer": "D",
+      "explanation": "With a modal, the passive is 'modal + be + past participle': 'must be obeyed'. 'Must have been obeyed' wrongly changes the time to the past.",
+      "difficulty": 1
+    },
+    {
+      "id": "m08e21",
+      "topic": "en-narration",
+      "q": "Choose the correct indirect form: The teacher said to the boys, 'Do not make a noise.'",
+      "options": [
+        "The teacher told the boys that do not make a noise.",
+        "The teacher ordered the boys not to make a noise.",
+        "The teacher forbade the boys not to make a noise.",
+        "The teacher said the boys not to make a noise."
+      ],
+      "answer": "B",
+      "explanation": "A negative command is reported with a verb like 'ordered/told' + 'not to' + verb. 'Forbade ... not to' is a double negative, and 'said the boys' is wrong because 'said' cannot take a personal object.",
+      "difficulty": 2
+    },
+    {
+      "id": "m08e22",
+      "topic": "en-transformation",
+      "q": "Everybody knows that honesty is the best policy.— This is a/an",
+      "options": [
+        "Complex sentence",
+        "Simple sentence",
+        "Compound sentence",
+        "Exclamatory sentence"
+      ],
+      "answer": "A",
+      "explanation": "'That honesty is the best policy' is a noun clause, the object of the main clause 'Everybody knows'. One main clause with a subordinate clause makes a complex sentence.",
+      "difficulty": 1
+    },
+    {
+      "id": "m08e23",
+      "topic": "en-transformation",
+      "q": "Change into a negative sentence without changing the meaning: Only a fool would say such a thing.",
+      "options": [
+        "No fool would say such a thing.",
+        "A fool would not say such a thing.",
+        "None but a fool would say such a thing.",
+        "Not only a fool would say such a thing."
+      ],
+      "answer": "C",
+      "explanation": "'Only' is replaced by 'none but' to make the sentence negative without changing its meaning. 'No fool would say such a thing' reverses the meaning.",
+      "difficulty": 3
+    },
+    {
+      "id": "m08e24",
+      "topic": "en-parts-of-speech",
+      "q": "I met him last year, but I have not seen him since.— The word 'since' in this sentence is a/an",
+      "options": [
+        "Preposition",
+        "Conjunction",
+        "Adjective",
+        "Adverb"
+      ],
+      "answer": "D",
+      "explanation": "Here 'since' has no object and introduces no clause; it modifies the verb 'have not seen' (meaning 'after that time'), so it is an adverb. It would be a preposition in 'since Monday' and a conjunction in 'since he left'.",
+      "difficulty": 3
+    },
+    {
+      "id": "m08e25",
+      "topic": "en-tense-agreement",
+      "q": "The news ___ too good to be true.",
+      "options": [
+        "are",
+        "is",
+        "were",
+        "have been"
+      ],
+      "answer": "B",
+      "explanation": "'News' looks plural but is an uncountable noun that always takes a singular verb. Hence 'is', not 'are'.",
+      "difficulty": 1
+    },
+    {
+      "id": "m08e26",
+      "topic": "en-tense-agreement",
+      "q": "The police ___ arrested the thief.",
+      "options": [
+        "have",
+        "has",
+        "is",
+        "was"
+      ],
+      "answer": "A",
+      "explanation": "'Police' is a collective noun that always takes a plural verb, so 'have arrested' is correct. 'The police has' is a common error.",
+      "difficulty": 2
+    },
+    {
+      "id": "m08e27",
+      "topic": "en-fill-in",
+      "q": "When I was a child, I ___ go to school on foot.",
+      "options": [
+        "use to",
+        "am used to",
+        "used to",
+        "was used to"
+      ],
+      "answer": "C",
+      "explanation": "'Used to + verb' describes a past habit that no longer continues. 'Am/was used to' means 'accustomed to' and must be followed by an -ing form ('was used to going'), and 'use to' is wrong in an affirmative sentence.",
+      "difficulty": 2
+    },
+    {
+      "id": "m08e28",
+      "topic": "en-fill-in",
+      "q": "The bite of the cobra proved ___; the man died within an hour.",
+      "options": [
+        "legal",
+        "loyal",
+        "literal",
+        "lethal"
+      ],
+      "answer": "D",
+      "explanation": "'Lethal' means deadly or causing death, which fits a bite that killed the man. 'Legal', 'loyal' and 'literal' look similar but make no sense here.",
+      "difficulty": 1
+    },
+    {
+      "id": "m08e29",
+      "topic": "en-misc",
+      "q": "The plural of 'Man-servant' is",
+      "options": [
+        "Man-servants",
+        "Men-servants",
+        "Men-servant",
+        "Mens-servants"
+      ],
+      "answer": "B",
+      "explanation": "In compounds beginning with 'man' or 'woman', both parts are made plural: man-servant becomes men-servants. 'Man-servants' changes only the second part.",
+      "difficulty": 2
+    },
+    {
+      "id": "m08e30",
+      "topic": "en-misc",
+      "q": "O Death, where is thy sting?— The figure of speech used here is",
+      "options": [
+        "Simile",
+        "Alliteration",
+        "Apostrophe",
+        "Hyperbole"
+      ],
+      "answer": "C",
+      "explanation": "Apostrophe is a direct address to an absent person, a dead person or an abstract idea, here 'Death'. Nothing is compared, so it is not a simile.",
+      "difficulty": 2
+    },
+    {
+      "id": "m08e31",
+      "topic": "en-prepositions",
+      "q": "A good citizen is always mindful ___ his duties.",
+      "options": [
+        "to",
+        "of",
+        "for",
+        "with"
+      ],
+      "answer": "B",
+      "explanation": "'Mindful of' means conscious of or careful about something. 'Mindful to' and 'mindful for' are not used before a noun like 'duties'.",
+      "difficulty": 2,
+      "spare": true
+    },
+    {
+      "id": "m08e32",
+      "topic": "en-prepositions",
+      "q": "After ten years in prison, he longed ___ freedom.",
+      "options": [
+        "to",
+        "at",
+        "for",
+        "of"
+      ],
+      "answer": "C",
+      "explanation": "'Long for' means to want something very much. 'Long to' is followed by a verb ('longed to be free'), not by a noun like 'freedom'.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m08e33",
+      "topic": "en-idioms",
+      "q": "The young member's maiden speech in the Assembly was widely praised.\nHere 'maiden speech' means",
+      "options": [
+        "a speech made by a woman",
+        "a very short speech",
+        "a farewell speech",
+        "a member's first speech in a public body"
+      ],
+      "answer": "D",
+      "explanation": "'Maiden' as an adjective means first, so a maiden speech is a member's first speech in Parliament or an assembly. It has nothing to do with the speaker being a woman.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m08e34",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Morose' is",
+      "options": [
+        "Gloomy",
+        "Cheerful",
+        "Moral",
+        "Modest"
+      ],
+      "answer": "A",
+      "explanation": "'Morose' means sullen and gloomy in temper. 'Cheerful' is its opposite; 'Moral' and 'Modest' only look similar.",
+      "difficulty": 2,
+      "spare": true
+    },
+    {
+      "id": "m08e35",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Meticulous' is",
+      "options": [
+        "Careless",
+        "Hasty",
+        "Painstaking",
+        "Ridiculous"
+      ],
+      "answer": "C",
+      "explanation": "'Meticulous' means showing great care and attention to detail, that is, painstaking. 'Careless' and 'hasty' are nearly its opposites, and 'Ridiculous' only rhymes with it.",
+      "difficulty": 2,
+      "spare": true
+    }
+  ]
+}

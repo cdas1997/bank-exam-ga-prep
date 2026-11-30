@@ -1,0 +1,501 @@
+{
+  "mock": 1,
+  "section": "english",
+  "questions": [
+    {
+      "id": "m01e01",
+      "topic": "en-prepositions",
+      "q": "The doctor advised him to abstain ___ smoking.",
+      "options": [
+        "from",
+        "of",
+        "with",
+        "against"
+      ],
+      "answer": "A",
+      "explanation": "'Abstain' is always followed by 'from' (abstain from something). 'Abstain of' and 'abstain against' are not used in English.",
+      "difficulty": 1
+    },
+    {
+      "id": "m01e02",
+      "topic": "en-prepositions",
+      "q": "She has been ill ___ last Monday.",
+      "options": [
+        "for",
+        "from",
+        "since",
+        "by"
+      ],
+      "answer": "C",
+      "explanation": "With a perfect tense, 'since' is used before a point of time (last Monday) and 'for' before a period of time (three days). 'From last Monday' is a common error with the perfect tense.",
+      "difficulty": 1
+    },
+    {
+      "id": "m01e03",
+      "topic": "en-prepositions",
+      "q": "In this office, Mr. Sen is senior ___ Mr. Roy by five years.",
+      "options": [
+        "than",
+        "to",
+        "from",
+        "over"
+      ],
+      "answer": "B",
+      "explanation": "Latin comparatives such as senior, junior, superior, inferior and prior take 'to', not 'than'. So the correct form is 'senior to Mr. Roy'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m01e04",
+      "topic": "en-prepositions",
+      "q": "Every member of the club must abide ___ its rules.",
+      "options": [
+        "with",
+        "to",
+        "on",
+        "by"
+      ],
+      "answer": "D",
+      "explanation": "'Abide by' means to obey or follow a rule or decision. 'Abide with' means to stay with someone, which does not fit rules.",
+      "difficulty": 1
+    },
+    {
+      "id": "m01e05",
+      "topic": "en-phrasal-verbs",
+      "q": "The cashier could not account for the shortage of cash.\nHere 'account for' means",
+      "options": [
+        "make up for",
+        "give a reason for",
+        "hide",
+        "pay for"
+      ],
+      "answer": "B",
+      "explanation": "'Account for' means to explain or give a reason for something. 'Make up for' means to compensate, which is a different phrasal verb.",
+      "difficulty": 1
+    },
+    {
+      "id": "m01e06",
+      "topic": "en-phrasal-verbs",
+      "q": "Whenever we meet, Mr. Das asks after my father.\nHere 'asks after' means",
+      "options": [
+        "enquires about the health of",
+        "looks for",
+        "asks for money from",
+        "follows"
+      ],
+      "answer": "A",
+      "explanation": "'Ask after' someone means to enquire about that person's health or well-being. It does not mean 'ask for' (request) or 'follow'.",
+      "difficulty": 3
+    },
+    {
+      "id": "m01e07",
+      "topic": "en-idioms",
+      "q": "The ancestral house became an apple of discord between the two brothers.\nHere 'an apple of discord' means",
+      "options": [
+        "an object of affection",
+        "a source of income",
+        "a symbol of unity",
+        "a cause of quarrel"
+      ],
+      "answer": "D",
+      "explanation": "'An apple of discord' is a cause of quarrel or dispute. Do not confuse it with 'the apple of one's eye', which means a person who is dearly loved.",
+      "difficulty": 1
+    },
+    {
+      "id": "m01e08",
+      "topic": "en-idioms",
+      "q": "He praises the minister only because he has an axe to grind.\nHere 'an axe to grind' means",
+      "options": [
+        "an old enmity",
+        "a heavy task to finish",
+        "a selfish motive",
+        "a weapon to sharpen"
+      ],
+      "answer": "C",
+      "explanation": "To have an axe to grind is to have a private or selfish motive behind one's actions. The idiom has nothing to do with real tools or work.",
+      "difficulty": 2
+    },
+    {
+      "id": "m01e09",
+      "topic": "en-idioms",
+      "q": "Lack of confidence is the Achilles' heel of this talented batsman.\nHere 'Achilles' heel' means",
+      "options": [
+        "weak point",
+        "greatest strength",
+        "painful injury",
+        "lucky charm"
+      ],
+      "answer": "A",
+      "explanation": "An Achilles' heel is a weak or vulnerable point in someone who is otherwise strong. It comes from the Greek hero Achilles, whose only vulnerable spot was his heel; it does not mean a real injury.",
+      "difficulty": 2
+    },
+    {
+      "id": "m01e10",
+      "topic": "en-synonyms",
+      "q": "Choose the word nearest in meaning to 'Abundant'.",
+      "options": [
+        "Scarce",
+        "Plentiful",
+        "Absent",
+        "Abandoned"
+      ],
+      "answer": "B",
+      "explanation": "'Abundant' means existing in large quantities, i.e. plentiful. 'Scarce' is its opposite.",
+      "difficulty": 1
+    },
+    {
+      "id": "m01e11",
+      "topic": "en-synonyms",
+      "q": "Choose the word nearest in meaning to 'Arduous'.",
+      "options": [
+        "Ardent",
+        "Simple",
+        "Doubtful",
+        "Laborious"
+      ],
+      "answer": "D",
+      "explanation": "'Arduous' means needing great effort, i.e. laborious or difficult. 'Ardent' only looks similar; it means passionate or eager.",
+      "difficulty": 2
+    },
+    {
+      "id": "m01e12",
+      "topic": "en-synonyms",
+      "q": "Choose the word nearest in meaning to 'Alacrity'.",
+      "options": [
+        "Lethargy",
+        "Alarm",
+        "Eagerness",
+        "Arrogance"
+      ],
+      "answer": "C",
+      "explanation": "'Alacrity' means cheerful eagerness or readiness to do something. 'Lethargy' (sluggishness) is nearly its opposite, and 'Alarm' only sounds similar.",
+      "difficulty": 3
+    },
+    {
+      "id": "m01e13",
+      "topic": "en-antonyms",
+      "q": "Choose the word opposite in meaning to 'Arrogant'.",
+      "options": [
+        "Proud",
+        "Humble",
+        "Haughty",
+        "Insolent"
+      ],
+      "answer": "B",
+      "explanation": "'Arrogant' means proud and self-important, so its opposite is 'Humble'. 'Proud', 'Haughty' and 'Insolent' are close in meaning to 'arrogant', not opposite.",
+      "difficulty": 1
+    },
+    {
+      "id": "m01e14",
+      "topic": "en-antonyms",
+      "q": "Choose the word opposite in meaning to 'Adversity'.",
+      "options": [
+        "Prosperity",
+        "Misfortune",
+        "Hardship",
+        "Calamity"
+      ],
+      "answer": "A",
+      "explanation": "'Adversity' means a state of misfortune or difficulty; its opposite is 'Prosperity'. The other three options are synonyms of 'adversity'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m01e15",
+      "topic": "en-one-word",
+      "q": "One word for: the life story of a person written by himself or herself",
+      "options": [
+        "Biography",
+        "Anthology",
+        "Autobiography",
+        "Autograph"
+      ],
+      "answer": "C",
+      "explanation": "An 'autobiography' is a life story written by the person himself. A 'biography' is written by someone else, and an 'autograph' is a person's own signature.",
+      "difficulty": 1
+    },
+    {
+      "id": "m01e16",
+      "topic": "en-one-word",
+      "q": "One word for: a place where bees are kept",
+      "options": [
+        "Aviary",
+        "Aquarium",
+        "Arsenal",
+        "Apiary"
+      ],
+      "answer": "D",
+      "explanation": "An 'apiary' is a place where bees are kept. An 'aviary' is a large cage for birds, and an 'arsenal' is a store of weapons.",
+      "difficulty": 3
+    },
+    {
+      "id": "m01e17",
+      "topic": "en-spelling",
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Accommodate",
+        "Accomodate",
+        "Acommodate",
+        "Acomodate"
+      ],
+      "answer": "A",
+      "explanation": "'Accommodate' has a double 'c' and a double 'm'. 'Accomodate', with a single 'm', is the most common misspelling.",
+      "difficulty": 2
+    },
+    {
+      "id": "m01e18",
+      "topic": "en-spelling",
+      "q": "The Governor gave his ___ to the Bill.",
+      "options": [
+        "ascent",
+        "assent",
+        "accent",
+        "absent"
+      ],
+      "answer": "B",
+      "explanation": "'Assent' means formal approval or agreement. 'Ascent' means a climb or upward movement, and 'accent' is a way of pronouncing words.",
+      "difficulty": 2
+    },
+    {
+      "id": "m01e19",
+      "topic": "en-voice",
+      "q": "Change the voice: The peon is ringing the bell.",
+      "options": [
+        "The bell is rung by the peon.",
+        "The bell was being rung by the peon.",
+        "The bell is being rang by the peon.",
+        "The bell is being rung by the peon."
+      ],
+      "answer": "D",
+      "explanation": "The present continuous passive is 'is/are + being + past participle'. The past participle of 'ring' is 'rung' ('rang' is the past tense), and the tense must stay present continuous.",
+      "difficulty": 1
+    },
+    {
+      "id": "m01e20",
+      "topic": "en-voice",
+      "q": "Change the voice: Let him do the work.",
+      "options": [
+        "Let the work is done by him.",
+        "The work is let to be done by him.",
+        "Let the work be done by him.",
+        "Let the work be did by him."
+      ],
+      "answer": "C",
+      "explanation": "A 'Let + object + verb' sentence becomes 'Let + new subject + be + past participle + by + agent'. 'Let' is followed by the base form 'be', not 'is', and 'done' is the past participle of 'do'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m01e21",
+      "topic": "en-narration",
+      "q": "Choose the correct indirect form: He said to me, 'Where are you going?'",
+      "options": [
+        "He asked me where was I going.",
+        "He asked me where I was going.",
+        "He said to me where I was going.",
+        "He asked me that where I was going."
+      ],
+      "answer": "B",
+      "explanation": "A question is reported with 'asked', and its question form changes to statement order (subject before verb): 'where I was going'. 'That' is not used before a wh-word in a reported question.",
+      "difficulty": 1
+    },
+    {
+      "id": "m01e22",
+      "topic": "en-transformation",
+      "q": "The man who came yesterday is my uncle. — This is a/an",
+      "options": [
+        "Complex sentence",
+        "Simple sentence",
+        "Compound sentence",
+        "Exclamatory sentence"
+      ],
+      "answer": "A",
+      "explanation": "The sentence has a main clause ('The man is my uncle') and a subordinate adjective clause ('who came yesterday'), so it is complex. A compound sentence joins two main clauses with 'and', 'but', 'or' etc.",
+      "difficulty": 1
+    },
+    {
+      "id": "m01e23",
+      "topic": "en-transformation",
+      "q": "Choose the correct transformation without changing the meaning: He is too weak to walk.",
+      "options": [
+        "He is so weak that he can walk.",
+        "He is very weak that he cannot walk.",
+        "He is so weak that he cannot walk.",
+        "He is weak so that he cannot walk."
+      ],
+      "answer": "C",
+      "explanation": "'Too ... to' has a negative meaning, so it changes to 'so ... that ... cannot'. 'Very ... that' is wrong, because 'that' must follow 'so'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m01e24",
+      "topic": "en-parts-of-speech",
+      "q": "He works hard to support his family.\nThe word 'hard' in this sentence is a/an",
+      "options": [
+        "Adjective",
+        "Adverb",
+        "Noun",
+        "Verb"
+      ],
+      "answer": "B",
+      "explanation": "Here 'hard' modifies the verb 'works' (works how?), so it is an adverb. In 'a hard task' it would be an adjective, because there it describes a noun.",
+      "difficulty": 2
+    },
+    {
+      "id": "m01e25",
+      "topic": "en-tense-agreement",
+      "q": "Each of the boys ___ given a prize.",
+      "options": [
+        "were",
+        "have been",
+        "are",
+        "was"
+      ],
+      "answer": "D",
+      "explanation": "'Each' is singular, so it takes a singular verb even when it is followed by 'of + plural noun'. The verb agrees with 'Each', not with 'boys'.",
+      "difficulty": 1
+    },
+    {
+      "id": "m01e26",
+      "topic": "en-tense-agreement",
+      "q": "We ___ in this town since 2015.",
+      "options": [
+        "have been living",
+        "are living",
+        "were living",
+        "live"
+      ],
+      "answer": "A",
+      "explanation": "An action that started in the past and is still going on, with 'since + point of time', needs the present perfect continuous tense. 'We are living ... since 2015' is a common error.",
+      "difficulty": 1
+    },
+    {
+      "id": "m01e27",
+      "topic": "en-fill-in",
+      "q": "Rina bought ___ umbrella and ___ uniform for school.",
+      "options": [
+        "a, an",
+        "an, a",
+        "an, an",
+        "a, a"
+      ],
+      "answer": "B",
+      "explanation": "The article depends on the first sound, not the first letter. 'Umbrella' begins with a vowel sound, so it takes 'an'; 'uniform' begins with a 'yu' (consonant) sound, so it takes 'a'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m01e28",
+      "topic": "en-fill-in",
+      "q": "You ___ not buy a ticket; entry to the fair is free.",
+      "options": [
+        "ought",
+        "used",
+        "need",
+        "dare"
+      ],
+      "answer": "C",
+      "explanation": "'Need not' shows that something is not necessary, which fits 'entry is free'. 'Dare not' shows a lack of courage, and 'ought' and 'used' must be followed by 'to'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m01e29",
+      "topic": "en-misc",
+      "q": "The plural of 'Analysis' is",
+      "options": [
+        "Analysises",
+        "Analysis",
+        "Analysies",
+        "Analyses"
+      ],
+      "answer": "D",
+      "explanation": "Nouns of Greek origin ending in '-is' form their plural by changing '-is' to '-es', so 'analysis' becomes 'analyses' (like 'crisis' becomes 'crises').",
+      "difficulty": 2
+    },
+    {
+      "id": "m01e30",
+      "topic": "en-misc",
+      "q": "The camel is the ship of the desert. — The figure of speech used here is",
+      "options": [
+        "Metaphor",
+        "Simile",
+        "Personification",
+        "Hyperbole"
+      ],
+      "answer": "A",
+      "explanation": "A metaphor is a direct comparison that does not use 'like' or 'as': the camel is called a ship. It would be a simile only if it said 'like a ship'.",
+      "difficulty": 1
+    },
+    {
+      "id": "m01e31",
+      "topic": "en-prepositions",
+      "q": "Are you acquainted ___ the new headmaster?",
+      "options": [
+        "to",
+        "by",
+        "with",
+        "about"
+      ],
+      "answer": "C",
+      "explanation": "'Acquainted' is followed by 'with' (acquainted with a person or a fact). 'Acquainted to' is a common error.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m01e32",
+      "topic": "en-prepositions",
+      "q": "The boy was so absorbed ___ the novel that he forgot his lunch.",
+      "options": [
+        "at",
+        "on",
+        "over",
+        "in"
+      ],
+      "answer": "D",
+      "explanation": "'Absorbed in' means fully occupied with or engrossed in something. 'Absorbed at' and 'absorbed on' are not used in English.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m01e33",
+      "topic": "en-idioms",
+      "q": "Rina keeps her quarrelsome neighbours at arm's length.\nHere 'keeps ... at arm's length' means",
+      "options": [
+        "avoids close contact with",
+        "helps whenever she can",
+        "fights daily with",
+        "lives very close to"
+      ],
+      "answer": "A",
+      "explanation": "To keep someone at arm's length is to avoid becoming friendly or close with that person. It does not mean fighting with them or living near them.",
+      "difficulty": 2,
+      "spare": true
+    },
+    {
+      "id": "m01e34",
+      "topic": "en-synonyms",
+      "q": "Choose the word nearest in meaning to 'Adroit'.",
+      "options": [
+        "Clumsy",
+        "Skilful",
+        "Upright",
+        "Proud"
+      ],
+      "answer": "B",
+      "explanation": "'Adroit' means clever or skilful, especially with the hands or in handling situations. 'Clumsy' is its opposite.",
+      "difficulty": 2,
+      "spare": true
+    },
+    {
+      "id": "m01e35",
+      "topic": "en-synonyms",
+      "q": "Choose the word nearest in meaning to 'Amicable'.",
+      "options": [
+        "Hostile",
+        "Comical",
+        "Careless",
+        "Friendly"
+      ],
+      "answer": "D",
+      "explanation": "'Amicable' means friendly and peaceful (for example, an amicable settlement). 'Hostile' is its opposite.",
+      "difficulty": 1,
+      "spare": true
+    }
+  ]
+}

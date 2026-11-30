@@ -1,7 +1,9 @@
 import { memo } from 'react';
+import { RichText } from '@/components/ui/RichText';
 import { isHot } from '@/lib/bank';
 import type { PdfNames, Topic } from '@/lib/types';
 import { ExportPdf } from './ExportPdf';
+import { pdfKeyFor } from './pdf';
 import type { SaveTarget } from './useSaveTarget';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
@@ -11,15 +13,15 @@ type QaCategoryProps = { topic: Topic; pdf: PdfNames; saveTarget: SaveTarget | n
 function QaCategoryBase({ topic, pdf, saveTarget }: QaCategoryProps) {
   const hot = topic.questions.filter(isHot).length;
   return (
-    <section className="qa-cat" id={`qa-cat-${topic.key}`} aria-label={topic.name} tabIndex={-1}>
+    <section className="qa-cat" id={`qa-cat-${topic.key}`} aria-label={topic.name} tabIndex={-1} lang={topic.lang || undefined}>
       <div className="qa-cathead">
           <div>
             <h2 className="h2">{topic.name}</h2>
             <p className="sub">
-              {topic.questions.length} questions · {hot} high-chance
+              {topic.questions.length} questions{hot ? ` · ${hot} high-chance` : ''}
             </p>
           </div>
-          {saveTarget ? <ExportPdf pdf={pdf} categoryKey={topic.key} categoryName={topic.name} appearance="link" target={saveTarget} /> : null}
+          {saveTarget && !pdf.per ? <ExportPdf pdf={pdf} categoryKey={pdfKeyFor(pdf, topic)} categoryName={topic.name} appearance="link" target={saveTarget} /> : null}
       </div>
       <ol className="qa-list" role="list">
         {topic.questions.map((q, i) => (
@@ -27,14 +29,18 @@ function QaCategoryBase({ topic, pdf, saveTarget }: QaCategoryProps) {
             <span className="qa-n">{i + 1}.</span>
             <div>
               <p className="qa-q">
-                {q.text}
+                <RichText text={q.text} />
                 {isHot(q) ? <span className="hot hot-inline">High chance</span> : null}
               </p>
               <p className="qa-a">
                 <span className="qa-letter">{LETTERS[q.answer]}</span>
-                <span>{q.options[q.answer]}</span>
+                <span>
+                  <RichText text={q.options[q.answer] ?? ''} />
+                </span>
               </p>
-              <p className="qa-ex">{q.explanation}</p>
+              <p className="qa-ex">
+                <RichText text={q.explanation} />
+              </p>
             </div>
           </li>
         ))}

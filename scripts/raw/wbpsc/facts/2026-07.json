@@ -1,0 +1,760 @@
+{
+  "facts": [
+    {
+      "id": "f-2026-07-fifa-world-cup-spain",
+      "category": "sports",
+      "month": "2026-07",
+      "date": "2026-07-19",
+      "statement_en": "Spain won the 2026 FIFA World Cup, beating Argentina 1-0 after extra time in the final at New York New Jersey Stadium (MetLife Stadium), East Rutherford, on 19 July 2026; Ferran Torres scored in the 106th minute.",
+      "statement_bn": "2026 সালের 19 জুলাই ইস্ট রাদারফোর্ডের নিউ ইয়র্ক নিউ জার্সি স্টেডিয়ামে (মেটলাইফ স্টেডিয়াম) ফাইনালে অতিরিক্ত সময়ে আর্জেন্টিনাকে 1-0 গোলে হারিয়ে স্পেন 2026 ফিফা বিশ্বকাপ জিতেছে; 106 মিনিটে জয়সূচক গোল করেন ফেরান তোরেস।",
+      "related": "It is Spain's second FIFA World Cup title; the first came in 2010.",
+      "related_bn": "এটি স্পেনের দ্বিতীয় বিশ্বকাপ খেতাব; প্রথমটি এসেছিল 2010 সালে।",
+      "sources": [
+        {"url": "https://inside.fifa.com/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey", "publisher": "FIFA", "official": true},
+        {"url": "https://www.espn.com/soccer/story/_/id/49402253/", "publisher": "ESPN", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-fifa-golden-ball-rodri",
+      "category": "sports",
+      "month": "2026-07",
+      "date": "2026-07-19",
+      "statement_en": "At the 2026 FIFA World Cup, Spain's Rodri won the Golden Ball for the best player and Spain's goalkeeper Unai Simón won the Golden Glove.",
+      "statement_bn": "2026 ফিফা বিশ্বকাপে সেরা খেলোয়াড়ের ‘গোল্ডেন বল’ পেয়েছেন স্পেনের রদ্রি এবং সেরা গোলরক্ষকের ‘গোল্ডেন গ্লাভস’ পেয়েছেন স্পেনের গোলরক্ষক উনাই সিমোন।",
+      "related": "Unai Simón kept seven clean sheets, the most by a goalkeeper at a single FIFA World Cup.",
+      "related_bn": "উনাই সিমোন সাতটি ম্যাচে কোনও গোল হজম করেননি (ক্লিন শিট), যা একটি বিশ্বকাপে কোনও গোলরক্ষকের সর্বাধিক।",
+      "sources": [
+        {"url": "https://inside.fifa.com/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey", "publisher": "FIFA", "official": true},
+        {"url": "https://inside.fifa.com/organisation/news/spain-unprecedented-global-double-new-milestones-historic-world-cup-2026", "publisher": "FIFA", "official": true}
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-wimbledon-men-sinner",
+      "category": "sports",
+      "month": "2026-07",
+      "date": "2026-07-12",
+      "statement_en": "Jannik Sinner of Italy won the 2026 Wimbledon men's singles title on 12 July 2026, beating Alexander Zverev of Germany 6-7(7), 7-6(2), 6-3, 6-4.",
+      "statement_bn": "2026 সালের 12 জুলাই ইতালির ইয়ানিক সিনার জার্মানির আলেকজান্ডার জভেরেভকে 6-7(7), 7-6(2), 6-3, 6-4 সেটে হারিয়ে উইম্বলডন 2026 পুরুষ সিঙ্গলস খেতাব জিতেছেন।",
+      "related": "It was Sinner's second consecutive Wimbledon title and his fifth Grand Slam singles title.",
+      "related_bn": "এটি সিনারের পরপর দ্বিতীয় উইম্বলডন খেতাব এবং পঞ্চম গ্র্যান্ড স্ল্যাম সিঙ্গলস খেতাব।",
+      "sources": [
+        {"url": "https://www.atptour.com/en/news/sinner-zverev-wimbledon-2026-final-sunday", "publisher": "ATP Tour", "official": true},
+        {"url": "https://newsonair.gov.in/jannik-sinner-retains-wimbledon-crown-guo-and-mladenovic-win-womens-doubles-title/", "publisher": "All India Radio News (Prasar Bharati)", "official": true}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-wimbledon-women-noskova",
+      "category": "sports",
+      "month": "2026-07",
+      "date": "2026-07-11",
+      "statement_en": "Linda Noskova of the Czech Republic won the 2026 Wimbledon women's singles title on 11 July 2026, beating fellow Czech Karolina Muchova in the final for her first Grand Slam title.",
+      "statement_bn": "2026 সালের 11 জুলাই চেক প্রজাতন্ত্রের লিন্ডা নোসকোভা ফাইনালে স্বদেশি ক্যারোলিনা মুচোভাকে হারিয়ে উইম্বলডন 2026 মহিলা সিঙ্গলস খেতাব জিতেছেন; এটি তাঁর প্রথম গ্র্যান্ড স্ল্যাম খেতাব।",
+      "related": "At 21, Noskova is the youngest Wimbledon women's singles champion since her compatriot Petra Kvitova in 2011.",
+      "related_bn": "21 বছর বয়সি নোসকোভা 2011 সালে স্বদেশি পেত্রা কভিতোভার পর উইম্বলডনের সর্বকনিষ্ঠ মহিলা সিঙ্গলস চ্যাম্পিয়ন।",
+      "sources": [
+        {"url": "https://www.wtatennis.com/news/4534444/best-of-wimbledon-2026-the-moments-that-defined-the-championships", "publisher": "WTA", "official": true},
+        {"url": "https://www.aljazeera.com/amp/sports/2026/7/11/noskova-defeats-muchova-in-wimbledon-final-to-record-first-grand-slam-title", "publisher": "Al Jazeera", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-womens-t20-world-cup-australia",
+      "category": "sports",
+      "month": "2026-07",
+      "date": "2026-07-05",
+      "statement_en": "Australia won the ICC Women's T20 World Cup 2026, beating hosts England by seven wickets in the final at Lord's, London, on 5 July 2026.",
+      "statement_bn": "2026 সালের 5 জুলাই লন্ডনের লর্ডসে ফাইনালে আয়োজক ইংল্যান্ডকে 7 উইকেটে হারিয়ে অস্ট্রেলিয়া আইসিসি মহিলা টি-টোয়েন্টি বিশ্বকাপ 2026 জিতেছে।",
+      "related": "It was Australia's seventh Women's T20 World Cup title; Beth Mooney (Australia) was Player of the Tournament. The tournament was held in England from 12 June to 5 July 2026.",
+      "related_bn": "এটি অস্ট্রেলিয়ার সপ্তম মহিলা টি-টোয়েন্টি বিশ্বকাপ খেতাব; প্রতিযোগিতার সেরা খেলোয়াড় অস্ট্রেলিয়ার বেথ মুনি। প্রতিযোগিতাটি 12 জুন থেকে 5 জুলাই 2026 ইংল্যান্ডে অনুষ্ঠিত হয়।",
+      "sources": [
+        {"url": "https://icc-cricket.com/tournaments/womens-t20-worldcup-2026/news/england-australia-final-womens-t20-world-cup-2026", "publisher": "International Cricket Council (ICC)", "official": true},
+        {"url": "https://en.wikipedia.org/wiki/2026_ICC_Women%27s_T20_World_Cup", "publisher": "Wikipedia", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-cwg-glasgow-opening",
+      "category": "sports",
+      "month": "2026-07",
+      "date": "2026-07-23",
+      "statement_en": "The 23rd Commonwealth Games were declared open by King Charles III at the OVO Hydro in Glasgow, Scotland, on 23 July 2026; weightlifter Mirabai Chanu was India's flag-bearer at the opening ceremony.",
+      "statement_bn": "2026 সালের 23 জুলাই স্কটল্যান্ডের গ্লাসগোর ওভিও হাইড্রোতে রাজা তৃতীয় চার্লস 23তম কমনওয়েলথ গেমসের উদ্বোধন করেন; উদ্বোধনী অনুষ্ঠানে ভারতের পতাকাবাহক ছিলেন ভারোত্তোলক মীরাবাই চানু।",
+      "related": "Glasgow 2026 featured 10 sports and 74 nations and territories; its mascot was Finnie, a unicorn, Scotland's national animal.",
+      "related_bn": "গ্লাসগো 2026-এ 10টি খেলা এবং 74টি দেশ ও অঞ্চল অংশ নেয়; গেমসের মাসকট ছিল স্কটল্যান্ডের জাতীয় প্রাণী ইউনিকর্ন ‘ফিনি’।",
+      "sources": [
+        {"url": "https://newsonair.gov.in/23rd-commonwealth-games-begin-in-glasgow-with-colourful-opening-ceremony/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
+        {"url": "https://www.glasgow2026.com/about/finnie", "publisher": "Glasgow 2026 Commonwealth Games (organiser)", "official": true}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-mirabai-chanu-cwg-gold",
+      "category": "sports",
+      "month": "2026-07",
+      "date": "2026-07-26",
+      "statement_en": "Mirabai Chanu won India's first gold medal at the Glasgow 2026 Commonwealth Games on 26 July 2026 in women's 48 kg weightlifting, lifting a total of 190 kg (85 kg in snatch).",
+      "statement_bn": "2026 সালের 26 জুলাই গ্লাসগো কমনওয়েলথ গেমসে মহিলাদের 48 কেজি ভারোত্তোলনে মোট 190 কেজি (স্ন্যাচে 85 কেজি) তুলে মীরাবাই চানু ভারতের প্রথম সোনা জেতেন।",
+      "related": "It was her third consecutive Commonwealth Games gold (Gold Coast 2018, Birmingham 2022, Glasgow 2026); she set Commonwealth records in snatch, clean and jerk and total.",
+      "related_bn": "এটি তাঁর পরপর তৃতীয় কমনওয়েলথ সোনা (গোল্ড কোস্ট 2018, বার্মিংহাম 2022, গ্লাসগো 2026); স্ন্যাচ, ক্লিন অ্যান্ড জার্ক ও মোট ওজন—তিনটিতেই তিনি কমনওয়েলথ রেকর্ড গড়েন।",
+      "sources": [
+        {"url": "https://www.glasgow2026.com/news/4547570/indias-mirabai-chanu-saikhom-dominates-womens-48kg-weightlifting-competition-breaking-three-commonwealth-games-records", "publisher": "Glasgow 2026 Commonwealth Games (organiser)", "official": true},
+        {"url": "https://www.businesstoday.in/india/story/mirabai-chanu-wins-third-successive-cwg-gold-with-190kg-total-breaks-snatch-record-in-glasgow-545304-2026-07-27", "publisher": "Business Today", "official": false},
+        {"url": "https://newsonair.gov.in/mirabai-chanu-wins-indias-first-gold-at-commonwealth-games-2026-in-weightlifting/", "publisher": "All India Radio News (Prasar Bharati)", "official": true}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-neeraj-chopra-cwg-silver",
+      "category": "sports",
+      "month": "2026-07",
+      "date": "2026-07-31",
+      "statement_en": "Neeraj Chopra won silver in men's javelin at the Glasgow 2026 Commonwealth Games on 31 July 2026; Sri Lanka's Rumesh Tharanga Pathirage won gold with a Games record of 89.75 m and India's Yashvir Singh won bronze.",
+      "statement_bn": "2026 সালের 31 জুলাই গ্লাসগো কমনওয়েলথ গেমসে পুরুষদের জ্যাভেলিন থ্রোতে নীরজ চোপড়া রুপো জেতেন; 89.75 মিটারের গেমস রেকর্ড ছুড়ে সোনা জেতেন শ্রীলঙ্কার রুমেশ থারাঙ্গা পাথিরাগে এবং ব্রোঞ্জ পান ভারতের যশবীর সিং।",
+      "related": "Neeraj Chopra's silver-winning throw was a season-best 85.83 m.",
+      "related_bn": "নীরজের রুপোজয়ী থ্রো ছিল মরসুমের সেরা 85.83 মিটার।",
+      "sources": [
+        {"url": "https://www.pmindia.gov.in/en/news_updates/pm-congratulates-neeraj-chopra-on-winning-silver-in-mens-javelin-at-commonwealth-games-2026/", "publisher": "Prime Minister's Office (PMIndia)", "official": true},
+        {"url": "https://deccanherald.com/sports/other-sports/commonwealth-games-2026-neeraj-chopra-wins-javelin-throw-silver-bronze-for-yashvir-singh-4095212", "publisher": "Deccan Herald", "official": false},
+        {"url": "https://morungexpress.com/cwg-2026-neeraj-chopra-settles-for-silver-as-sri-lankas-pathirage-stuns-field-with-games-record-yashvir-singh-wins-bronze", "publisher": "Morung Express (IANS)", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-pv-sindhu-japan-open",
+      "category": "sports",
+      "month": "2026-07",
+      "date": "2026-07-19",
+      "statement_en": "P.V. Sindhu won the Japan Open 2026 (BWF Super 750) women's singles title in Tokyo on 19 July 2026, beating Japan's Akane Yamaguchi 21-17, 21-17, and became the first Indian to win the Japan Open.",
+      "statement_bn": "2026 সালের 19 জুলাই টোকিওতে জাপানের আকানে ইয়ামাগুচিকে 21-17, 21-17 গেমে হারিয়ে পি ভি সিন্ধু জাপান ওপেন 2026 (বিডব্লিউএফ সুপার 750) মহিলা সিঙ্গলস খেতাব জেতেন; তিনিই জাপান ওপেনজয়ী প্রথম ভারতীয়।",
+      "related": "Sindhu reached the final after China's Chen Yufei retired injured in the semi-final; her previous Super 500-level title was the Singapore Open in 2022.",
+      "related_bn": "সেমিফাইনালে চিনের চেন ইউফেই চোট পেয়ে সরে দাঁড়ালে সিন্ধু ফাইনালে ওঠেন; এর আগে তাঁর শেষ সুপার 500 স্তরের খেতাব ছিল 2022 সালের সিঙ্গাপুর ওপেন।",
+      "sources": [
+        {"url": "https://bwfworldtour.bwfbadminton.com/news-single/2026/07/19/japan-open-pusarla-breaks-title-drought/", "publisher": "Badminton World Federation (BWF World Tour)", "official": true},
+        {"url": "https://www.khaleejtimes.com/sports/india-pv-sindhu-wins-japan-open-beat-akane-yamaguchi", "publisher": "Khaleej Times", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-india-women-lords-test",
+      "category": "sports",
+      "month": "2026-07",
+      "date": "2026-07",
+      "statement_en": "India's women's cricket team won the first-ever women's Test match played at Lord's, London, beating England by 270 runs in the Test that began on 10 July 2026.",
+      "statement_bn": "2026 সালের 10 জুলাই শুরু হওয়া লন্ডনের লর্ডসে প্রথমবার আয়োজিত মহিলা টেস্ট ম্যাচে ভারতের মহিলা ক্রিকেট দল ইংল্যান্ডকে 270 রানে হারায়।",
+      "related": "India thus became the first team to win a women's Test at Lord's; the first men's Test at Lord's was played on 21-23 July 1884.",
+      "related_bn": "এর ফলে লর্ডসে মহিলা টেস্ট জেতা প্রথম দল ভারত; লর্ডসে প্রথম পুরুষ টেস্ট খেলা হয়েছিল 1884 সালের 21-23 জুলাই।",
+      "sources": [
+        {"url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/1st/English/files/basic-html/page44.html", "publisher": "New India Samachar (PIB, Government of India)", "official": true},
+        {"url": "https://en.wikipedia.org/wiki/Lord%27s", "publisher": "Wikipedia", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-aswath-98th-grandmaster",
+      "category": "sports",
+      "month": "2026-07",
+      "date": "2026-07-08",
+      "statement_en": "Aswath S, a 17-year-old from Tamil Nadu, became India's 98th chess Grandmaster on 8 July 2026 by completing his final GM norm at the Pune International GM Round Robin.",
+      "statement_bn": "তামিলনাড়ুর 17 বছরের অশ্বথ এস 2026 সালের 8 জুলাই পুনে ইন্টারন্যাশনাল জিএম রাউন্ড রবিন প্রতিযোগিতায় শেষ জিএম নর্ম অর্জন করে ভারতের 98তম দাবা গ্র্যান্ডমাস্টার হন।",
+      "related": "He finished second in the Pune event with 7 points from 9 rounds; Abhijeet Gupta won it. Ethan Vaz and Harshavardhan G.B. were India's 96th and 97th Grandmasters.",
+      "related_bn": "পুনের প্রতিযোগিতায় 9 রাউন্ডে 7 পয়েন্ট পেয়ে তিনি দ্বিতীয় হন; জেতেন অভিজিৎ গুপ্ত। ভারতের 96তম ও 97তম গ্র্যান্ডমাস্টার ইথান ভাজ ও হর্ষবর্ধন জি বি।",
+      "sources": [
+        {"url": "https://newsonair.gov.in/indias-aswath-s-becomes-countrys-98th-chess-grandmaster/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
+        {"url": "https://affairscloud.com/?p=335017", "publisher": "AffairsCloud (Current Affairs 10 July 2026)", "official": false},
+        {"url": "https://thebridge.in/chess/aswath-s-india-98th-gm-56871", "publisher": "The Bridge", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-anand-interim-fide-president",
+      "category": "sports",
+      "month": "2026-07",
+      "date": "2026-07-24",
+      "statement_en": "Five-time world chess champion Viswanathan Anand took charge as interim President of FIDE, the International Chess Federation, on 24 July 2026 after President Arkady Dvorkovich suspended his duties following EU sanctions.",
+      "statement_bn": "ইউরোপীয় ইউনিয়নের নিষেধাজ্ঞার পর সভাপতি আরকাদি দ্বোরকোভিচ দায়িত্ব স্থগিত রাখায় 2026 সালের 24 জুলাই পাঁচবারের বিশ্ব দাবা চ্যাম্পিয়ন বিশ্বনাথন আনন্দ আন্তর্জাতিক দাবা ফেডারেশন ফিডে-র অন্তর্বর্তী সভাপতির দায়িত্ব নেন।",
+      "related": "Anand was FIDE Deputy President and took over under Article 19.2 of the FIDE Charter; FIDE presidential elections were due in Samarkand in September 2026.",
+      "related_bn": "আনন্দ ছিলেন ফিডে-র ডেপুটি প্রেসিডেন্ট এবং ফিডে চার্টারের 19.2 ধারা অনুযায়ী দায়িত্ব নেন; ফিডে-র সভাপতি নির্বাচন 2026 সালের সেপ্টেম্বরে সমরকন্দে হওয়ার কথা ছিল।",
+      "sources": [
+        {"url": "https://newsonair.gov.in/viswanathan-anand-takes-charge-as-fide-interim-president/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
+        {"url": "https://www.chess.com/news/view/arkady-dvorkovich-sanctioned-by-eu-ukrainian-sports-minister", "publisher": "Chess.com", "official": false},
+        {"url": "https://affairscloud.com/current-affairs-26-27-july-2026/", "publisher": "AffairsCloud (Current Affairs 26-27 July 2026)", "official": false}
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-modi-bintang-adipurna",
+      "category": "awards",
+      "month": "2026-07",
+      "date": "2026-07-07",
+      "statement_en": "Indonesian President Prabowo Subianto conferred the Bintang Republik Indonesia Adipurna, Indonesia's highest civilian honour, on Prime Minister Narendra Modi at Istana Merdeka, Jakarta, on 7 July 2026.",
+      "statement_bn": "2026 সালের 7 জুলাই জাকার্তার ইস্তানা মারদেকায় ইন্দোনেশিয়ার রাষ্ট্রপতি প্রাবোও সুবিয়ান্তো প্রধানমন্ত্রী নরেন্দ্র মোদীকে ইন্দোনেশিয়ার সর্বোচ্চ বেসামরিক সম্মান ‘বিনতাং রিপাবলিক ইন্দোনেশিয়া আদিপূর্ণা’ প্রদান করেন।",
+      "related": "Modi is the second Indian Prime Minister, after Jawaharlal Nehru, to receive the Bintang Adipurna.",
+      "related_bn": "জওহরলাল নেহরুর পর মোদী দ্বিতীয় ভারতীয় প্রধানমন্ত্রী যিনি ‘বিনতাং আদিপূর্ণা’ সম্মান পেলেন।",
+      "sources": [
+        {"url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/1st/English/files/basic-html/page41.html", "publisher": "New India Samachar (PIB, Government of India)", "official": true},
+        {"url": "https://theprint.in/diplomacy/modi-conferred-with-bintang-adipurna-indonesias-highest-award-2nd-indian-pm-after-nehru-to-get-honour/2979556/", "publisher": "ThePrint", "official": false},
+        {"url": "https://affairscloud.com/?p=335017", "publisher": "AffairsCloud (Current Affairs 10 July 2026)", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-national-film-awards-article-370",
+      "category": "awards",
+      "month": "2026-07",
+      "date": "2026-07-18",
+      "statement_en": "The 72nd National Film Awards, for films of 2024, were announced on 18 July 2026: 'Article 370' won Best Feature Film, 'Bhangar' Best Non-Feature Film and 'Ram-Nami' Best Documentary.",
+      "statement_bn": "2026 সালের 18 জুলাই 2024 সালের ছবির জন্য 72তম জাতীয় চলচ্চিত্র পুরস্কার ঘোষিত হয়: সেরা কাহিনিচিত্র ‘আর্টিকেল 370’, সেরা নন-ফিচার ছবি ‘ভাঙ্গার’ এবং সেরা তথ্যচিত্র ‘রাম-নামী’।",
+      "related": "Best Bengali Film was 'Chalchitra Ekhon'; the awards are run by the Union Ministry of Information and Broadcasting, and the feature film jury was chaired by Jayaraj.",
+      "related_bn": "সেরা বাংলা ছবি ‘চালচিত্র এখন’; পুরস্কারের আয়োজক কেন্দ্রীয় তথ্য ও সম্প্রচার মন্ত্রক এবং কাহিনিচিত্র বিভাগের জুরি প্রধান ছিলেন জয়রাজ।",
+      "sources": [
+        {"url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/2nd/English/files/basic-html/page38.html", "publisher": "New India Samachar (PIB, Government of India)", "official": true},
+        {"url": "https://www.hollywoodreporterindia.com/features/insight/72nd-national-film-awards-full-winners-list-article-370-mammootty-kartik-aaryan-and-yami-gautam-win-honours", "publisher": "The Hollywood Reporter India", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-national-film-awards-best-actor",
+      "category": "awards",
+      "month": "2026-07",
+      "date": "2026-07-18",
+      "statement_en": "At the 72nd National Film Awards announced on 18 July 2026, Best Actor was shared by Kartik Aaryan ('Chandu Champion') and Mammootty ('Bramayugam'), and Yami Gautam won Best Actress for 'Article 370'.",
+      "statement_bn": "2026 সালের 18 জুলাই ঘোষিত 72তম জাতীয় চলচ্চিত্র পুরস্কারে সেরা অভিনেতার সম্মান যৌথভাবে পেয়েছেন কার্তিক আরিয়ান (‘চন্দু চ্যাম্পিয়ন’) ও মামুট্টি (‘ভ্রমযুগম’), আর ‘আর্টিকেল 370’-এর জন্য সেরা অভিনেত্রী হয়েছেন ইয়ামি গৌতম।",
+      "related": "Randeep Hooda won Best Debut Director for 'Swatantrya Veer Savarkar' and Rajkumar Periasamy won Best Direction for 'Amaran'.",
+      "related_bn": "‘স্বতন্ত্র্য বীর সাভারকর’-এর জন্য সেরা নবাগত পরিচালক রণদীপ হুডা এবং ‘অমরন’-এর জন্য সেরা পরিচালক রাজকুমার পেরিয়াসামি।",
+      "sources": [
+        {"url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/2nd/English/files/basic-html/page39.html", "publisher": "New India Samachar (PIB, Government of India)", "official": true},
+        {"url": "https://www.hollywoodreporterindia.com/features/insight/72nd-national-film-awards-full-winners-list-article-370-mammootty-kartik-aaryan-and-yami-gautam-win-honours", "publisher": "The Hollywood Reporter India", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-fields-medal-2026",
+      "category": "awards",
+      "month": "2026-07",
+      "date": "2026-07-23",
+      "statement_en": "The 2026 Fields Medals were awarded to Yu Deng, John Pardon, Jacob Tsimerman and Hong Wang on 23 July 2026 at the opening of the International Congress of Mathematicians (ICM) in Philadelphia, USA.",
+      "statement_bn": "2026 সালের 23 জুলাই আমেরিকার ফিলাডেলফিয়ায় আন্তর্জাতিক গণিতবিদ কংগ্রেসের (আইসিএম) উদ্বোধনে ইউ দেং, জন পার্ডন, জেকব সিমারম্যান ও হং ওয়াং-কে 2026 সালের ফিল্ডস পদক দেওয়া হয়।",
+      "related": "The Fields Medal is given by the International Mathematical Union (IMU); Hong Wang is only the third woman to win it, after Maryam Mirzakhani (2014) and Maryna Viazovska (2022). The 2026 Leelavati Prize went to Hannah Fry.",
+      "related_bn": "ফিল্ডস পদক দেয় আন্তর্জাতিক গাণিতিক ইউনিয়ন (আইএমইউ); মরিয়ম মির্জাখানি (2014) ও মারিনা ভিয়াজোভস্কা (2022)-র পর হং ওয়াং তৃতীয় মহিলা যিনি এই পদক পেলেন। 2026 সালের লীলাবতী পুরস্কার পেয়েছেন হান্না ফ্রাই।",
+      "sources": [
+        {"url": "https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2026", "publisher": "International Mathematical Union", "official": true},
+        {"url": "https://euromathsoc.org/news/2026-fields-medallists-and-imu-prize-winners-announced-222", "publisher": "European Mathematical Society", "official": false},
+        {"url": "https://affairscloud.com/?p=335361", "publisher": "AffairsCloud (Current Affairs 31 July 2026)", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-ipho-india-five-golds",
+      "category": "awards",
+      "month": "2026-07",
+      "date": "2026-07",
+      "statement_en": "All five members of India's team - Kanishk Jain, Riddhesh Anant Bendale, Rishit Garg, Shreshth Suraiya and Swarit Joshi - won gold medals at the 56th International Physics Olympiad (IPhO) 2026, held in Bucaramanga, Colombia, on 4-12 July 2026.",
+      "statement_bn": "2026 সালের 4-12 জুলাই কলম্বিয়ার বুকারামাঙ্গায় আয়োজিত 56তম আন্তর্জাতিক পদার্থবিদ্যা অলিম্পিয়াডে (আইপিএইচও) ভারতীয় দলের পাঁচ সদস্য—কণিষ্ক জৈন, ঋদ্ধেশ অনন্ত বেন্ডালে, ঋষিত গর্গ, শ্রেষ্ঠ সুরাইয়া ও স্বরিত যোশী—সকলেই সোনা জিতেছে।",
+      "related": "Five golds is India's best-ever result at the IPhO; India shared first place in the medal tally with Russia, China, Kazakhstan, South Korea and Taiwan.",
+      "related_bn": "পাঁচটি সোনা আইপিএইচও-তে ভারতের সর্বকালের সেরা ফল; পদক তালিকায় ভারত রাশিয়া, চিন, কাজাখস্তান, দক্ষিণ কোরিয়া ও তাইওয়ানের সঙ্গে যৌথভাবে প্রথম।",
+      "sources": [
+        {"url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/1st/English/files/basic-html/page44.html", "publisher": "New India Samachar (PIB, Government of India)", "official": true},
+        {"url": "https://affairscloud.com/?p=335093", "publisher": "AffairsCloud (Current Affairs 16 July 2026)", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-vikram-1-skyroot",
+      "category": "science-defence",
+      "month": "2026-07",
+      "date": "2026-07-18",
+      "statement_en": "Skyroot Aerospace's Vikram-1 rocket lifted off from the Satish Dhawan Space Centre, Sriharikota, on 18 July 2026 and placed satellites in low Earth orbit - the first orbital launch by a private Indian company.",
+      "statement_bn": "2026 সালের 18 জুলাই শ্রীহরিকোটার সতীশ ধাওয়ান মহাকাশ কেন্দ্র থেকে স্কাইরুট এরোস্পেসের ‘বিক্রম-1’ রকেট উৎক্ষেপিত হয়ে উপগ্রহগুলিকে নিম্ন পৃথিবী কক্ষপথে স্থাপন করে—এটিই কোনও ভারতীয় বেসরকারি সংস্থার প্রথম কক্ষপথ-উৎক্ষেপণ।",
+      "related": "Skyroot is based in Hyderabad and the mission was named 'Aagaman'; India became the third country, after the USA and China, with private orbital launch capability.",
+      "related_bn": "স্কাইরুট হায়দরাবাদের সংস্থা, অভিযানের নাম ‘আগমন’; আমেরিকা ও চিনের পর ভারত তৃতীয় দেশ যার বেসরকারি কক্ষপথ-উৎক্ষেপণ ক্ষমতা রয়েছে।",
+      "sources": [
+        {"url": "https://www.isro.gov.in/First_private_orbital_launch_lifts_from_Sriharikota.html", "publisher": "Indian Space Research Organisation (ISRO)", "official": true},
+        {"url": "https://affairscloud.com/current-affairs-19-20-july-2026/", "publisher": "AffairsCloud (Current Affairs 19-20 July 2026)", "official": false},
+        {"url": "https://space.com/space-exploration/launches-spacecraft/skyroot-aerospace-india-first-private-orbital-launch-vikram-1", "publisher": "Space.com", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-ins-mahendragiri",
+      "category": "science-defence",
+      "month": "2026-07",
+      "date": "2026-07-11",
+      "statement_en": "INS Mahendragiri, the sixth Project 17A (Nilgiri-class) stealth frigate, was commissioned into the Indian Navy at Visakhapatnam on 11 July 2026 in the presence of Defence Minister Rajnath Singh.",
+      "statement_bn": "2026 সালের 11 জুলাই প্রতিরক্ষামন্ত্রী রাজনাথ সিংয়ের উপস্থিতিতে বিশাখাপত্তনমে প্রজেক্ট 17A (নীলগিরি শ্রেণি)-র ষষ্ঠ স্টেলথ ফ্রিগেট আইএনএস মহেন্দ্রগিরি ভারতীয় নৌবাহিনীতে কমিশন করা হয়।",
+      "related": "It was built by Mazagon Dock Shipbuilders, Mumbai, with over 75% indigenous content and joined the Eastern Fleet; the seventh and last ship of the class, Vindhyagiri, is being built by GRSE, Kolkata.",
+      "related_bn": "জাহাজটি মুম্বইয়ের মাজাগাঁও ডক শিপবিল্ডার্সে তৈরি, এতে 75 শতাংশের বেশি দেশীয় উপাদান রয়েছে এবং এটি পূর্ব নৌবহরে যুক্ত হয়েছে; এই শ্রেণির সপ্তম ও শেষ জাহাজ ‘বিন্ধ্যগিরি’ তৈরি হচ্ছে কলকাতার জিআরএসই-তে।",
+      "sources": [
+        {"url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2283586&reg=48&a=&lang=2", "publisher": "Press Information Bureau (Ministry of Defence)", "official": true},
+        {"url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/1st/English/files/basic-html/page7.html", "publisher": "New India Samachar (PIB, Government of India)", "official": true},
+        {"url": "https://www.marineinsight.com/indian-navy-commissions-sixth-indigenous-project-17a-stealth-guided-missile-frigate-ins-mahendragiri/", "publisher": "Marine Insight", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-kusha-lrsam-test",
+      "category": "science-defence",
+      "month": "2026-07",
+      "date": "2026-07-23",
+      "statement_en": "DRDO conducted the maiden flight test of 'Kusha', an indigenous long-range surface-to-air missile, from Dr APJ Abdul Kalam Island off Odisha on 23 July 2026, intercepting an electronic target that simulated a high-speed, high-altitude threat.",
+      "statement_bn": "2026 সালের 23 জুলাই ওড়িশা উপকূলের ড. এ পি জে আবদুল কালাম দ্বীপ থেকে ডিআরডিও দেশীয় দূরপাল্লার ভূমি-থেকে-আকাশ ক্ষেপণাস্ত্র ‘কুশ’-এর প্রথম পরীক্ষামূলক উৎক্ষেপণ করে; ক্ষেপণাস্ত্রটি উচ্চগতি ও উচ্চতার হুমকির অনুকরণে তৈরি একটি ইলেকট্রনিক লক্ষ্যবস্তু ধ্বংস করে।",
+      "related": "Kusha (earlier called XRSAM) is planned in three interceptor variants, M1, M2 and M3, with ranges of about 150 km, 250 km and 350-400 km.",
+      "related_bn": "‘কুশ’ (আগের নাম এক্সআরএসএএম)-এর তিনটি ইন্টারসেপ্টর সংস্করণ M1, M2 ও M3 পরিকল্পিত, যাদের পাল্লা যথাক্রমে প্রায় 150 কিমি, 250 কিমি ও 350-400 কিমি।",
+      "sources": [
+        {"url": "https://newsonair.gov.in/drdo-successfully-conducts-maiden-flight-test-of-surface-to-air-missile-kusha/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
+        {"url": "https://www.businesstoday.in/india/story/giant-leap-in-air-defence-india-successfully-tests-kusha-missile-for-first-time-544888-2026-07-23", "publisher": "Business Today", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-sarnath-world-heritage",
+      "category": "national",
+      "month": "2026-07",
+      "date": "2026-07-25",
+      "statement_en": "The Ancient Buddhist Site of Sarnath (Varanasi, Uttar Pradesh) was inscribed on the UNESCO World Heritage List on 25 July 2026 at the 48th session of the World Heritage Committee in Busan, South Korea, becoming India's 45th World Heritage Site.",
+      "statement_bn": "2026 সালের 25 জুলাই দক্ষিণ কোরিয়ার বুসানে বিশ্ব ঐতিহ্য কমিটির 48তম অধিবেশনে উত্তরপ্রদেশের বারাণসীর ‘প্রাচীন বৌদ্ধ স্থান সারনাথ’ ইউনেস্কোর বিশ্ব ঐতিহ্য তালিকায় স্থান পায়; এটি ভারতের 45তম বিশ্ব ঐতিহ্য স্থান।",
+      "related": "It is Uttar Pradesh's fourth World Heritage Site; the property includes the Chaukhandi Stupa and the archaeological remains of Sarnath and was inscribed under criteria (iii) and (vi).",
+      "related_bn": "এটি উত্তরপ্রদেশের চতুর্থ বিশ্ব ঐতিহ্য স্থান; এর মধ্যে রয়েছে চৌখণ্ডী স্তূপ ও সারনাথের প্রত্নতাত্ত্বিক ধ্বংসাবশেষ এবং মানদণ্ড (iii) ও (vi)-এর ভিত্তিতে এটি তালিকাভুক্ত হয়।",
+      "sources": [
+        {"url": "https://whc.unesco.org/en/decisions/9171", "publisher": "UNESCO World Heritage Centre", "official": true},
+        {"url": "https://www.outlooktraveller.com/News/sarnath-becomes-indias-45th-unesco-world-heritage-site", "publisher": "Outlook Traveller", "official": false},
+        {"url": "https://en.wikipedia.org/wiki/2026_in_India", "publisher": "Wikipedia", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-pm-kisan-continuation",
+      "category": "national",
+      "month": "2026-07",
+      "date": "2026-07",
+      "statement_en": "In July 2026 the Union Cabinet approved continuation of PM-KISAN from 2026-27 to 2030-31 with an outlay of Rs 3.15 lakh crore; eligible farmer families get Rs 6,000 a year in three equal instalments.",
+      "statement_bn": "2026 সালের জুলাইয়ে কেন্দ্রীয় মন্ত্রিসভা 3.15 লক্ষ কোটি টাকা বরাদ্দে 2026-27 থেকে 2030-31 পর্যন্ত পিএম-কিষান প্রকল্প চালু রাখার অনুমোদন দেয়; যোগ্য কৃষক পরিবার বছরে তিনটি সমান কিস্তিতে 6,000 টাকা পায়।",
+      "related": "Over Rs 4.47 lakh crore has been paid in 23 instalments; PM Modi released the 23rd instalment at Tarakeswar, Hooghly (West Bengal), during the Paschimbanga Divas celebration.",
+      "related_bn": "23টি কিস্তিতে এ পর্যন্ত 4.47 লক্ষ কোটি টাকার বেশি দেওয়া হয়েছে; 23তম কিস্তি প্রধানমন্ত্রী মোদী পশ্চিমবঙ্গের হুগলির তারকেশ্বরে পশ্চিমবঙ্গ দিবসের অনুষ্ঠানে প্রকাশ করেন।",
+      "sources": [
+        {"url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/2nd/English/files/basic-html/page8.html", "publisher": "New India Samachar (PIB, Government of India)", "official": true},
+        {"url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Jul/2nd/English/files/basic-html/page28.html", "publisher": "New India Samachar (PIB, Government of India)", "official": true},
+        {"url": "https://prsindia.org/policy/monthly-policy-review/july-2026", "publisher": "PRS Legislative Research", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-bhavya-rasayan-scheme",
+      "category": "national",
+      "month": "2026-07",
+      "date": "2026-07",
+      "statement_en": "In July 2026 the Union Cabinet approved the BHAVYA-Rasayan scheme (Bharat Audyogik Vikas Yojana - Rasayan) with Rs 3,030 crore to set up three dedicated chemical parks over 2026-27 to 2030-31.",
+      "statement_bn": "2026 সালের জুলাইয়ে কেন্দ্রীয় মন্ত্রিসভা 3,030 কোটি টাকায় 2026-27 থেকে 2030-31 সালের মধ্যে দেশে তিনটি রাসায়নিক পার্ক গড়তে ‘ভব্য-রসায়ন’ (ভারত ঔদ্যোগিক বিকাশ যোজনা – রসায়ন) প্রকল্প অনুমোদন করে।",
+      "related": "The scheme was announced in the Union Budget 2026-27; states will be chosen through a challenge process and each park needs at least 2,000 acres of contiguous land.",
+      "related_bn": "প্রকল্পটি 2026-27 কেন্দ্রীয় বাজেটে ঘোষিত হয়েছিল; চ্যালেঞ্জ পদ্ধতিতে রাজ্য বাছাই হবে এবং প্রতিটি পার্কের জন্য অন্তত 2,000 একর একটানা জমি লাগবে।",
+      "sources": [
+        {"url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/2nd/English/files/basic-html/page8.html", "publisher": "New India Samachar (PIB, Government of India)", "official": true},
+        {"url": "https://affairscloud.com/current-affairs-26-27-july-2026/", "publisher": "AffairsCloud (Current Affairs 26-27 July 2026)", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-semicon-india-2",
+      "category": "national",
+      "month": "2026-07",
+      "date": "2026-07",
+      "statement_en": "In July 2026 the Union Cabinet approved Semicon India Programme 2.0 with an outlay of Rs 1,27,500 crore, built on six pillars: chip design, equipment and materials, fabs, assembly and packaging, R&D, and workforce.",
+      "statement_bn": "2026 সালের জুলাইয়ে কেন্দ্রীয় মন্ত্রিসভা 1,27,500 কোটি টাকা বরাদ্দে ‘সেমিকন ইন্ডিয়া প্রোগ্রাম 2.0’ অনুমোদন করে; এর ছয়টি স্তম্ভ—চিপ ডিজাইন, যন্ত্রপাতি ও উপকরণ, ফ্যাব, অ্যাসেম্বলি ও প্যাকেজিং, গবেষণা ও উন্নয়ন এবং দক্ষ কর্মীবাহিনী।",
+      "related": "In the same round of decisions the Cabinet approved the National Investment Policy for Urea-2026 (NIPU-2026) to attract investment in gas-based urea plants.",
+      "related_bn": "একই দফার সিদ্ধান্তে মন্ত্রিসভা গ্যাস-ভিত্তিক ইউরিয়া কারখানায় বিনিয়োগ টানতে ‘ন্যাশনাল ইনভেস্টমেন্ট পলিসি ফর ইউরিয়া-2026’ (এনআইপিইউ-2026) অনুমোদন করে।",
+      "sources": [
+        {"url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/1st/English/files/basic-html/page33.html", "publisher": "New India Samachar (PIB, Government of India)", "official": true},
+        {"url": "https://prsindia.org/policy/monthly-policy-review/july-2026", "publisher": "PRS Legislative Research", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-modi-indonesia-parliament",
+      "category": "national",
+      "month": "2026-07",
+      "date": "2026-07",
+      "statement_en": "During his visit to Indonesia (6-8 July 2026), Narendra Modi became the first Indian Prime Minister to address the Indonesian Parliament, where he proposed a 'Ganga-Mahakam Vision' for bilateral ties.",
+      "statement_bn": "2026 সালের 6-8 জুলাই ইন্দোনেশিয়া সফরে নরেন্দ্র মোদী প্রথম ভারতীয় প্রধানমন্ত্রী হিসেবে ইন্দোনেশিয়ার সংসদে ভাষণ দেন এবং দ্বিপাক্ষিক সম্পর্কের জন্য ‘গঙ্গা-মহাকাম ভিশন’ প্রস্তাব করেন।",
+      "related": "During the visit an Archaeological Survey of India project to conserve the 9th-century Prambanan temple complex in Yogyakarta was launched, and an IIM Bangalore campus was agreed for the Singhasari SEZ.",
+      "related_bn": "এই সফরে যোগ্যকার্তার নবম শতাব্দীর প্রাম্বানান মন্দির চত্বর সংরক্ষণে ভারতীয় পুরাতত্ত্ব সর্বেক্ষণের (এএসআই) প্রকল্প শুরু হয় এবং সিংহসারি এসইজেড-এ আইআইএম ব্যাঙ্গালোরের ক্যাম্পাস গড়ার সিদ্ধান্ত হয়।",
+      "sources": [
+        {"url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/1st/English/files/basic-html/page41.html", "publisher": "New India Samachar (PIB, Government of India)", "official": true},
+        {"url": "https://affairscloud.com/?p=335017", "publisher": "AffairsCloud (Current Affairs 10 July 2026)", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-wb-pension-hike",
+      "category": "west-bengal",
+      "month": "2026-07",
+      "date": "2026-07-20",
+      "statement_en": "In July 2026 the West Bengal government raised the monthly old-age, widow and disability pensions (state schemes and the central NSAP schemes) from Rs 1,000 to Rs 1,500, with the higher amount payable from 1 August 2026.",
+      "statement_bn": "2026 সালের জুলাইয়ে পশ্চিমবঙ্গ সরকার বার্ধক্য, বিধবা ও প্রতিবন্ধী ভাতা (রাজ্যের প্রকল্প এবং কেন্দ্রের এনএসএপি প্রকল্প) মাসে 1,000 টাকা থেকে বাড়িয়ে 1,500 টাকা করে; বর্ধিত ভাতা 1 আগস্ট 2026 থেকে দেওয়ার কথা ঘোষণা করা হয়।",
+      "related": "The central schemes covered are the Indira Gandhi National Old Age, Widow and Disability Pension Schemes under the National Social Assistance Programme (NSAP); payment is by direct benefit transfer.",
+      "related_bn": "কেন্দ্রীয় প্রকল্পগুলি হল জাতীয় সামাজিক সহায়তা কর্মসূচির (এনএসএপি) অধীনে ইন্দিরা গান্ধী জাতীয় বার্ধক্য, বিধবা ও প্রতিবন্ধী পেনশন প্রকল্প; টাকা সরাসরি ব্যাঙ্ক অ্যাকাউন্টে (ডিবিটি) পাঠানো হয়।",
+      "sources": [
+        {"url": "https://newsonair.gov.in/west-bengal-govt-raises-monthly-financial-assistance-under-social-welfare-pension-schemes/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
+        {"url": "https://www.newkerala.com/news/a/bengal-roll-out-higher-old-age-widow-disability-allowances-460.htm", "publisher": "NewKerala (IANS)", "official": false}
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-wb-annapurna-second-instalment",
+      "category": "west-bengal",
+      "month": "2026-07",
+      "date": "2026-07-01",
+      "statement_en": "On 1 July 2026 West Bengal Chief Minister Suvendu Adhikari released the second instalment of the Annapurna Yojana in Kolkata, under which eligible women aged 25 to 60 receive Rs 3,000 a month by direct benefit transfer.",
+      "statement_bn": "2026 সালের 1 জুলাই কলকাতায় পশ্চিমবঙ্গের মুখ্যমন্ত্রী শুভেন্দু অধিকারী ‘অন্নপূর্ণা যোজনা’র দ্বিতীয় কিস্তি প্রদান করেন; এই প্রকল্পে 25 থেকে 60 বছর বয়সি যোগ্য মহিলারা সরাসরি ব্যাঙ্ক অ্যাকাউন্টে মাসে 3,000 টাকা পান।",
+      "related": "The scheme, run by the state's Women and Child Development and Social Welfare Department, was launched at Nabanna on 3 June 2026.",
+      "related_bn": "রাজ্যের নারী ও শিশু উন্নয়ন এবং সমাজকল্যাণ দপ্তরের এই প্রকল্পটি 2026 সালের 3 জুন নবান্ন থেকে চালু হয়।",
+      "sources": [
+        {"url": "https://newsonair.gov.in/west-bengal-second-instalment-of-annapurna-yojana-distributed/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
+        {"url": "https://newsonair.gov.in/west-bengal-launches-annapurna-yojana-beneficiaries-to-receive-%e2%82%b93000-directly-in-bank-accounts/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
+        {"url": "https://www.newkerala.com/news/a/rs-3000-transferred-110-crore-women-via-dbt-527.htm", "publisher": "NewKerala (IANS)", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-balagarh-boat-gi",
+      "category": "west-bengal",
+      "month": "2026-07",
+      "date": "2026-07",
+      "statement_en": "Balagarh Boat, the traditional wooden boat made at Balagarh in Hooghly district, is a registered Geographical Indication (GI application no. 1107, Balagarh Boat Industrial Cooperative Society); its GI was reported in July 2026 together with Chandannagar's Jalbhara Sandesh and Janai's Manohara, also from Hooghly.",
+      "statement_bn": "হুগলি জেলার বলাগড়ের ঐতিহ্যবাহী কাঠের নৌকা ‘বলাগড় বোট’ ভৌগোলিক নির্দেশক (জিআই) হিসেবে নথিভুক্ত (জিআই আবেদন নম্বর 1107, আবেদনকারী বলাগড় বোট ইন্ডাস্ট্রিয়াল কো-অপারেটিভ সোসাইটি); 2026 সালের জুলাইয়ে হুগলিরই চন্দননগরের জলভরা সন্দেশ ও জনাইয়ের মনোহরার সঙ্গে এর জিআই পাওয়ার খবর প্রকাশিত হয়।",
+      "related": "West Bengal then had 59 GI-tagged products, third in India after Uttar Pradesh (83) and Tamil Nadu (76), and the most food-related GIs (13).",
+      "related_bn": "তখন পশ্চিমবঙ্গের জিআই পণ্য 59টি—উত্তরপ্রদেশ (83) ও তামিলনাড়ুর (76) পরে দেশে তৃতীয়; খাদ্যপণ্যের জিআই-তে (13টি) পশ্চিমবঙ্গ শীর্ষে।",
+      "sources": [
+        {"url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/1107", "publisher": "Geographical Indications Registry (IP India, DPIIT)", "official": true},
+        {"url": "https://currentaffairs.adda247.com/west-bengals-jalbhara-sandesh-janais-manohara-and-balagarhs-traditional-boats-receive-gi-tags/amp/", "publisher": "Adda247 Current Affairs", "official": false},
+        {"url": "https://www.drishtiias.com/state-pcs-current-affairs/west-bengal-ranks-third-in-india-in-gi-registrations", "publisher": "Drishti IAS (9 July 2026)", "official": false}
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-syama-prasad-125th-kolkata",
+      "category": "west-bengal",
+      "month": "2026-07",
+      "date": "2026-07-06",
+      "statement_en": "Dr Syama Prasad Mookerjee's 125th birth anniversary fell on 6 July 2026; at a commemorative programme in Kolkata held by the Union Ministry of Culture with the West Bengal government, Amit Shah was chief guest and a bhoomi pujan was held at Eco Park for a proposed 125-foot statue of Mookerjee.",
+      "statement_bn": "2026 সালের 6 জুলাই ড. শ্যামাপ্রসাদ মুখোপাধ্যায়ের 125তম জন্মবার্ষিকী; কেন্দ্রীয় সংস্কৃতি মন্ত্রক ও পশ্চিমবঙ্গ সরকারের যৌথ উদ্যোগে কলকাতায় আয়োজিত স্মরণ অনুষ্ঠানে প্রধান অতিথি ছিলেন অমিত শাহ এবং ইকো পার্কে শ্যামাপ্রসাদের প্রস্তাবিত 125 ফুট উঁচু মূর্তির ভূমিপুজো হয়।",
+      "related": "Mookerjee, born on 6 July 1901 in Calcutta, became the youngest Vice-Chancellor of Calcutta University at 33 (1934-38) and founded the Bharatiya Jana Sangh in 1951; the Centre is marking his 125th anniversary from 6 July 2025 to 6 July 2027.",
+      "related_bn": "1901 সালের 6 জুলাই কলকাতায় জন্ম শ্যামাপ্রসাদ 33 বছর বয়সে কলকাতা বিশ্ববিদ্যালয়ের সর্বকনিষ্ঠ উপাচার্য (1934-38) হন এবং 1951 সালে ভারতীয় জনসংঘ প্রতিষ্ঠা করেন; কেন্দ্র 6 জুলাই 2025 থেকে 6 জুলাই 2027 পর্যন্ত তাঁর 125তম জন্মবার্ষিকী পালন করছে।",
+      "sources": [
+        {"url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/1st/English/files/basic-html/page8.html", "publisher": "New India Samachar (PIB, Government of India)", "official": true},
+        {"url": "https://www.drishtiias.com/statepcs/10-07-2026/west-bengal", "publisher": "Drishti IAS (10 July 2026)", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-nato-summit-ankara",
+      "category": "international",
+      "month": "2026-07",
+      "date": "2026-07-07",
+      "statement_en": "The 2026 NATO Summit was held on 7-8 July 2026 at the Beştepe Presidential Complex in Ankara, Türkiye, and adopted the Ankara Summit Declaration; Allies pledged EUR 70 billion in military support for Ukraine for 2026.",
+      "statement_bn": "2026 সালের 7-8 জুলাই তুরস্কের আঙ্কারার বেশতেপে প্রেসিডেন্সিয়াল কমপ্লেক্সে ন্যাটো শীর্ষ সম্মেলন হয় এবং ‘আঙ্কারা শীর্ষ সম্মেলন ঘোষণাপত্র’ গৃহীত হয়; সদস্য দেশগুলি 2026 সালের জন্য ইউক্রেনকে 70 বিলিয়ন ইউরোর সামরিক সহায়তার প্রতিশ্রুতি দেয়।",
+      "related": "NATO's Secretary General is Mark Rutte; the 2025 Hague summit set the target of spending 5% of GDP on defence by 2035.",
+      "related_bn": "ন্যাটোর মহাসচিব মার্ক রুটে; 2025 সালের হেগ শীর্ষ সম্মেলনে 2035 সালের মধ্যে জিডিপির 5 শতাংশ প্রতিরক্ষায় খরচের লক্ষ্য স্থির হয়।",
+      "sources": [
+        {"url": "https://www.nato.int/en/news-and-events/events/2026/07/overview---2026-nato-summit-in-ankara-", "publisher": "NATO", "official": true},
+        {"url": "https://www.aljazeera.com/amp/news/2026/7/8/five-key-takeaways-from-the-nato-summit-in-ankara", "publisher": "Al Jazeera", "official": false}
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-uk-pm-andy-burnham",
+      "category": "international",
+      "month": "2026-07",
+      "date": "2026-07-20",
+      "statement_en": "Andy Burnham became Prime Minister of the United Kingdom on 20 July 2026, succeeding Keir Starmer, after being elected leader of the Labour Party.",
+      "statement_bn": "লেবার পার্টির নেতা নির্বাচিত হওয়ার পর 2026 সালের 20 জুলাই কিয়ার স্টারমারের স্থলাভিষিক্ত হয়ে অ্যান্ডি বার্নহাম যুক্তরাজ্যের প্রধানমন্ত্রী হন।",
+      "related": "Burnham was earlier Mayor of Greater Manchester; he was appointed by King Charles III after Starmer resigned.",
+      "related_bn": "বার্নহাম আগে গ্রেটার ম্যাঞ্চেস্টারের মেয়র ছিলেন; স্টারমারের ইস্তফার পর রাজা তৃতীয় চার্লস তাঁকে প্রধানমন্ত্রী নিয়োগ করেন।",
+      "sources": [
+        {"url": "https://www.gov.uk/government/ministers/prime-minister", "publisher": "GOV.UK (UK Government)", "official": true},
+        {"url": "https://aljazeera.com/news/2026/7/20/andy-burnham-pledges-end-to-political-instability-as-he-becomes-uk-pm", "publisher": "Al Jazeera", "official": false},
+        {"url": "https://affairscloud.com/?p=335180", "publisher": "AffairsCloud (Current Affairs 22 July 2026)", "official": false}
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-peru-keiko-fujimori",
+      "category": "international",
+      "month": "2026-07",
+      "date": "2026-07-03",
+      "statement_en": "Peru's National Jury of Elections (JNE) proclaimed Keiko Fujimori of Fuerza Popular President-elect of Peru for 2026-2031 on 3 July 2026, after she narrowly won the 7 June 2026 runoff against Roberto Sánchez of Juntos por el Perú.",
+      "statement_bn": "2026 সালের 3 জুলাই পেরুর জাতীয় নির্বাচন পর্ষদ (জেএনই) ফুয়ের্সা পপুলার দলের কেইকো ফুজিমোরিকে 2026-2031 মেয়াদের জন্য পেরুর নির্বাচিত রাষ্ট্রপতি ঘোষণা করে; 7 জুন 2026-এর দ্বিতীয় দফার ভোটে তিনি জুন্তোস পোর এল পেরু দলের রবার্তো সানচেজকে সামান্য ব্যবধানে হারান।",
+      "related": "Fujimori received 9,223,396 votes against 9,173,755, a margin of 49,641 votes.",
+      "related_bn": "ফুজিমোরি পান 9,223,396 ভোট, প্রতিপক্ষ 9,173,755 ভোট—ব্যবধান 49,641 ভোট।",
+      "sources": [
+        {"url": "https://elperuano.pe/noticia/299452-jne-proclama-a-keiko-fujimori-presidenta-electa", "publisher": "El Peruano (official gazette of Peru)", "official": true},
+        {"url": "https://www.aljazeera.com/news/2026/7/3/keiko-fujimori-officially-declared-winner-of-peru-presidential-race", "publisher": "Al Jazeera", "official": false}
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-wto-fisheries-subsidies-india",
+      "category": "international",
+      "month": "2026-07",
+      "date": "2026-07-20",
+      "statement_en": "India deposited its instrument of acceptance of the WTO Agreement on Fisheries Subsidies on 20 July 2026, becoming the 123rd WTO member to accept it; Commerce Secretary Rajesh Agrawal handed it to WTO Director-General Ngozi Okonjo-Iweala.",
+      "statement_bn": "2026 সালের 20 জুলাই ভারত বিশ্ব বাণিজ্য সংস্থার (ডব্লিউটিও) মৎস্য ভর্তুকি চুক্তির স্বীকৃতিপত্র জমা দিয়ে চুক্তিটি গ্রহণকারী 123তম সদস্য হয়; বাণিজ্যসচিব রাজেশ আগরওয়াল ডব্লিউটিও-র মহাপরিচালক এনগোজি ওকোনজো-ইওয়েলার হাতে তা তুলে দেন।",
+      "related": "The agreement entered into force on 15 September 2025; it bans subsidies for illegal, unreported and unregulated (IUU) fishing and for fishing of overexploited stocks.",
+      "related_bn": "চুক্তিটি 2025 সালের 15 সেপ্টেম্বর কার্যকর হয়; এটি বেআইনি, অঘোষিত ও অনিয়ন্ত্রিত (আইইউইউ) মাছ ধরা এবং অতিরিক্ত আহরিত মাছের মজুত ধরায় ভর্তুকি নিষিদ্ধ করে।",
+      "sources": [
+        {"url": "https://www.wto.org/english/tratop_e/rulesneg_e/fish_e/fish_acceptances_e.htm", "publisher": "World Trade Organization", "official": true},
+        {"url": "https://affairscloud.com/?p=335180", "publisher": "AffairsCloud (Current Affairs 22 July 2026)", "official": false},
+        {"url": "https://www.outlookbusiness.com/news/india-joins-wto-fisheries-subsidies-pact-becomes-123rd-member-to-ratify", "publisher": "Outlook Business", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-japan-pm-takaichi-visit",
+      "category": "international",
+      "month": "2026-07",
+      "date": "2026-07",
+      "statement_en": "Japan's first woman Prime Minister, Sanae Takaichi, visited India on 1-3 July 2026 for the 16th India-Japan Annual Summit, her first official visit to India.",
+      "statement_bn": "জাপানের প্রথম মহিলা প্রধানমন্ত্রী সানায়ে তাকাইচি 16তম ভারত-জাপান বার্ষিক শীর্ষ সম্মেলনের জন্য 2026 সালের 1-3 জুলাই ভারত সফর করেন; এটি তাঁর প্রথম সরকারি ভারত সফর।",
+      "related": "The two sides signed agreements and a joint declaration on economic security and agreed to cooperate in defence, technology and a human-centric AI ecosystem.",
+      "related_bn": "দুই দেশ অর্থনৈতিক নিরাপত্তা বিষয়ে যৌথ ঘোষণাপত্র ও বিভিন্ন চুক্তি স্বাক্ষর করে এবং প্রতিরক্ষা, প্রযুক্তি ও মানবকেন্দ্রিক কৃত্রিম বুদ্ধিমত্তা ক্ষেত্রে সহযোগিতায় সম্মত হয়।",
+      "sources": [
+        {"url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/1st/English/files/basic-html/page38.html", "publisher": "New India Samachar (PIB, Government of India)", "official": true},
+        {"url": "https://prsindia.org/policy/monthly-policy-review/july-2026", "publisher": "PRS Legislative Research", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-india-nz-strategic-partnership",
+      "category": "international",
+      "month": "2026-07",
+      "date": "2026-07-11",
+      "statement_en": "On 11 July 2026 in Auckland, Prime Minister Narendra Modi and New Zealand Prime Minister Christopher Luxon elevated India-New Zealand ties to a Strategic Partnership and endorsed the 'Strategic Partnership: Roadmap to 2030'.",
+      "statement_bn": "2026 সালের 11 জুলাই অকল্যান্ডে প্রধানমন্ত্রী নরেন্দ্র মোদী ও নিউজিল্যান্ডের প্রধানমন্ত্রী ক্রিস্টোফার লাক্সন ভারত-নিউজিল্যান্ড সম্পর্ককে ‘কৌশলগত অংশীদারিত্ব’-এ উন্নীত করেন এবং ‘রোডম্যাপ টু 2030’ অনুমোদন করেন।",
+      "related": "The two countries aim to double bilateral trade in goods and services by 2030.",
+      "related_bn": "দুই দেশ 2030 সালের মধ্যে পণ্য ও পরিষেবার দ্বিপাক্ষিক বাণিজ্য দ্বিগুণ করার লক্ষ্য নিয়েছে।",
+      "sources": [
+        {"url": "https://www.pmindia.gov.in/en/news_updates/india-new-zealand-strategic-partnership-roadmap-to-2030/", "publisher": "Prime Minister's Office (PMIndia)", "official": true},
+        {"url": "https://www.tribuneindia.com/news/top-headlines/india-new-zealand-elevate-ties-to-strategic-partnership-aim-to-double-trade-by-2030/", "publisher": "The Tribune", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-india-australia-annual-summit",
+      "category": "international",
+      "month": "2026-07",
+      "date": "2026-07-09",
+      "statement_en": "The 3rd India-Australia Annual Summit between Narendra Modi and Anthony Albanese was held in Melbourne on 9 July 2026, producing 18 outcomes, including the start of Australian uranium supply to India.",
+      "statement_bn": "2026 সালের 9 জুলাই মেলবোর্নে নরেন্দ্র মোদী ও অ্যান্টনি অ্যালবানিজের মধ্যে তৃতীয় ভারত-অস্ট্রেলিয়া বার্ষিক শীর্ষ সম্মেলন হয়; অস্ট্রেলিয়া থেকে ভারতে ইউরেনিয়াম সরবরাহ শুরু-সহ 18টি ফলাফল ঘোষিত হয়।",
+      "related": "The two sides agreed on a Critical Minerals Corridor and a Defence Innovation Corridor.",
+      "related_bn": "দুই দেশ ‘ক্রিটিক্যাল মিনারেলস করিডর’ ও ‘ডিফেন্স ইনোভেশন করিডর’ গড়তে সম্মত হয়।",
+      "sources": [
+        {"url": "https://www.pmindia.gov.in/en/news_updates/pm-meets-with-the-prime-minister-of-australia-at-the-3rd-india-australia-annual-summit/", "publisher": "Prime Minister's Office (PMIndia)", "official": true},
+        {"url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/1st/English/files/basic-html/page42.html", "publisher": "New India Samachar (PIB, Government of India)", "official": true},
+        {"url": "https://newsable.asianetnews.com/world/india-australia-expand-csp-with-18-outcomes-after-modi-albanese-talks-articleshow-um3yw3r", "publisher": "Asianet Newsable", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-murmu-moldova-macedonia-romania",
+      "category": "international",
+      "month": "2026-07",
+      "date": "2026-07-19",
+      "statement_en": "President Droupadi Murmu made state visits to Moldova, North Macedonia and Romania on 19-25 July 2026, becoming the first Indian President to visit Moldova and North Macedonia.",
+      "statement_bn": "রাষ্ট্রপতি দ্রৌপদী মুর্মু 2026 সালের 19-25 জুলাই মলডোভা, উত্তর ম্যাসিডোনিয়া ও রোমানিয়া সফর করেন; তিনিই প্রথম ভারতীয় রাষ্ট্রপতি যিনি মলডোভা ও উত্তর ম্যাসিডোনিয়া সফর করলেন।",
+      "related": "The previous visit by an Indian President to Romania was in 1994; in North Macedonia she was hosted by President Gordana Siljanovska-Davkova.",
+      "related_bn": "এর আগে কোনও ভারতীয় রাষ্ট্রপতি রোমানিয়া সফর করেছিলেন 1994 সালে; উত্তর ম্যাসিডোনিয়ায় তাঁকে আমন্ত্রণ জানান সে দেশের রাষ্ট্রপতি গর্দানা সিলিয়ানোভস্কা-দাভকোভা।",
+      "sources": [
+        {"url": "https://presidentofindia.nic.in/press_releases/president-india-moldova-holds-bilateral-meeting-president-moldova-and-leads", "publisher": "President of India (Rashtrapati Bhavan)", "official": true},
+        {"url": "https://www.indembsofia.gov.in/section/press-releases/state-visits-of-the-president-of-india-to-the-republic-of-moldova-republic-of-north-macedonia-and-romania-july-19-25-2026/", "publisher": "Embassy of India, Sofia (MEA)", "official": true},
+        {"url": "https://newsonair.gov.in/president-murmu-to-embark-on-three-nation-tour-first-to-visit-moldova-and-north-macedonia/", "publisher": "All India Radio News (Prasar Bharati)", "official": true}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-world-population-day",
+      "category": "days",
+      "month": "2026-07",
+      "date": "2026-07-11",
+      "statement_en": "World Population Day was observed on 11 July 2026 with the theme 'Realizing the hopes and aspirations of young people - today and for the future'.",
+      "statement_bn": "2026 সালের 11 জুলাই বিশ্ব জনসংখ্যা দিবস পালিত হয়; এ বছরের থিম ‘তরুণদের আশা ও আকাঙ্ক্ষা পূরণ – আজ এবং ভবিষ্যতের জন্য’ (Realizing the hopes and aspirations of young people – today and for the future)।",
+      "related": "The observance is led by UNFPA, the United Nations Population Fund, whose Executive Director Diene Keita issued the 2026 message.",
+      "related_bn": "দিবসটির নেতৃত্বে থাকে রাষ্ট্রসংঘের জনসংখ্যা তহবিল (ইউএনএফপিএ); 2026 সালের বার্তা দেন এর নির্বাহী অধিকর্তা দিয়েনে কেইতা।",
+      "sources": [
+        {"url": "https://www.unfpa.org/events/world-population-day", "publisher": "UNFPA", "official": true},
+        {"url": "https://newsonair.gov.in/today-is-world-population-day-3/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
+        {"url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/world-population-day-5/print_manually", "publisher": "Drishti IAS", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-world-hepatitis-day",
+      "category": "days",
+      "month": "2026-07",
+      "date": "2026-07-28",
+      "statement_en": "World Hepatitis Day was observed on 28 July 2026 with the WHO theme 'Hepatitis: Let's break it down'.",
+      "statement_bn": "2026 সালের 28 জুলাই বিশ্ব হেপাটাইটিস দিবস পালিত হয়; বিশ্ব স্বাস্থ্য সংস্থার (হু) থিম ‘হেপাটাইটিস: লেটস ব্রেক ইট ডাউন’ (Hepatitis: Let's break it down)।",
+      "related": "WHO aims to eliminate viral hepatitis as a public health threat by 2030; it estimates that 287 million people were living with chronic hepatitis B or C in 2024.",
+      "related_bn": "হু-র লক্ষ্য 2030 সালের মধ্যে ভাইরাল হেপাটাইটিসকে জনস্বাস্থ্যের হুমকি হিসেবে নির্মূল করা; তাদের হিসেবে 2024 সালে 28.7 কোটি মানুষ দীর্ঘস্থায়ী হেপাটাইটিস বি বা সি-তে আক্রান্ত ছিলেন।",
+      "sources": [
+        {"url": "https://www.who.int/campaigns/world-hepatitis-day/2026", "publisher": "World Health Organization", "official": true},
+        {"url": "https://www.hpsc.ie/news/title-25436-en.html", "publisher": "Health Protection Surveillance Centre, Ireland", "official": true},
+        {"url": "https://www.eatg.org/hiv-news/world-hepatitis-day-2026-latest-publications-and-insights-from-who-ecdc-and-partners/", "publisher": "European AIDS Treatment Group", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-national-doctors-day",
+      "category": "days",
+      "month": "2026-07",
+      "date": "2026-07-01",
+      "statement_en": "National Doctors' Day was observed on 1 July 2026, the birth and death anniversary of Dr Bidhan Chandra Roy, with the theme 'Behind the Mask: Who Heals the Healers?'.",
+      "statement_bn": "2026 সালের 1 জুলাই ড. বিধানচন্দ্র রায়ের জন্ম ও মৃত্যুবার্ষিকীতে জাতীয় চিকিৎসক দিবস পালিত হয়; এ বছরের থিম ‘বিহাইন্ড দ্য মাস্ক: হু হিলস দ্য হিলার্স?’ (মুখোশের আড়ালে: চিকিৎসকদের সুস্থ রাখবে কে?)।",
+      "related": "Dr Bidhan Chandra Roy (born 1 July 1882, died 1 July 1962) was a physician and Chief Minister of West Bengal.",
+      "related_bn": "ড. বিধানচন্দ্র রায় (জন্ম 1 জুলাই 1882, মৃত্যু 1 জুলাই 1962) ছিলেন চিকিৎসক ও পশ্চিমবঙ্গের মুখ্যমন্ত্রী।",
+      "sources": [
+        {"url": "https://newsonair.gov.in/national-doctors-day-being-celebrated-across-country-today/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
+        {"url": "https://currentaffairs.adda247.com/national-doctors-day-2026-theme-history-significance-and-why-india-celebrates-it-on-july-1/", "publisher": "Adda247 Current Affairs", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-s-janaki-dies",
+      "category": "books-persons",
+      "month": "2026-07",
+      "date": "2026-07-11",
+      "statement_en": "Veteran playback singer S. Janaki, known as the 'Nightingale of South India', died in Mysuru, Karnataka, on 11 July 2026 at the age of 88.",
+      "statement_bn": "‘দক্ষিণ ভারতের নাইটিঙ্গেল’ নামে পরিচিত প্রবীণ নেপথ্য সংগীতশিল্পী এস জানকী 2026 সালের 11 জুলাই কর্ণাটকের মাইসুরুতে 88 বছর বয়সে প্রয়াত হন।",
+      "related": "She won the National Film Award for Best Female Playback Singer for 'Senthoora Poove' (film '16 Vayathinile') and declined the Padma Bhushan in 2013.",
+      "related_bn": "‘16 বয়থিনিলে’ ছবির ‘সেন্থুরা পূভে’ গানের জন্য তিনি সেরা মহিলা নেপথ্য গায়িকার জাতীয় পুরস্কার পান এবং 2013 সালে পদ্মভূষণ প্রত্যাখ্যান করেন।",
+      "sources": [
+        {"url": "https://www.pmindia.gov.in/en/news_updates/pm-condoles-the-passing-of-legendary-playback-singer-s-janaki-amma/", "publisher": "Prime Minister's Office (PMIndia)", "official": true},
+        {"url": "https://newsonair.gov.in/legendary-playback-singer-s-janaki-passes-away-at-88/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
+        {"url": "https://www.onmanorama.com/entertainment/music/2026/07/11/legendary-playback-singer-s-janaki-passes-away-at-88.html", "publisher": "Onmanorama", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-teejan-bai-dies",
+      "category": "books-persons",
+      "month": "2026-07",
+      "date": "2026-07-05",
+      "statement_en": "Teejan Bai, the Pandavani folk singer of Chhattisgarh and a Padma Vibhushan awardee, died in Raipur on 5 July 2026.",
+      "statement_bn": "ছত্তীসগঢ়ের পাণ্ডবানী লোকগায়িকা ও পদ্মবিভূষণ প্রাপক তিজন বাঈ 2026 সালের 5 জুলাই রায়পুরে প্রয়াত হন।",
+      "related": "Pandavani is a storytelling form based on the Mahabharata; she received the Padma Shri (1987), Padma Bhushan (2003) and Padma Vibhushan (2019).",
+      "related_bn": "পাণ্ডবানী হল মহাভারতের কাহিনি-নির্ভর লোকগাথা পরিবেশনা; তিনি পদ্মশ্রী (1987), পদ্মভূষণ (2003) ও পদ্মবিভূষণ (2019) পেয়েছিলেন।",
+      "sources": [
+        {"url": "https://newsonair.gov.in/renowned-pandavani-singer-of-chhattisgarh-and-padma-vibhushan-awardee-teejan-bai-passes-away/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
+        {"url": "https://www.deccanherald.com/india/chhattisgarh/pandavani-legend-teejan-bai-dies-at-70-4062628", "publisher": "Deccan Herald", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-garfield-sobers-dies",
+      "category": "books-persons",
+      "month": "2026-07",
+      "date": "2026-07-17",
+      "statement_en": "West Indies cricket great Sir Garfield Sobers died in Barbados on 17 July 2026, aged 89.",
+      "statement_bn": "ওয়েস্ট ইন্ডিজের কিংবদন্তি ক্রিকেটার স্যার গারফিল্ড সোবার্স 2026 সালের 17 জুলাই বার্বাডোজে 89 বছর বয়সে প্রয়াত হন।",
+      "related": "He played 93 Tests (1954-1974), scoring 8,032 runs and taking 235 wickets; his 365 against Pakistan in 1958 was then a Test record, and he was knighted in 1975.",
+      "related_bn": "তিনি 93টি টেস্টে (1954-1974) 8,032 রান করেন ও 235 উইকেট নেন; 1958 সালে পাকিস্তানের বিরুদ্ধে তাঁর 365 রান তখন টেস্টে রেকর্ড ছিল এবং 1975 সালে তিনি নাইট উপাধি পান।",
+      "sources": [
+        {"url": "https://www.cricket.com.au/news/4538101/sir-garfield-sobers-obituary-west-indies-barbados-age-89", "publisher": "cricket.com.au (Cricket Australia)", "official": true},
+        {"url": "https://www.aljazeera.com/sports/2026/7/17/all-time-west-indies-cricket-great-garfield-sobers-dies-aged-89", "publisher": "Al Jazeera", "official": false},
+        {"url": "https://affairscloud.com/current-affairs-19-20-july-2026/", "publisher": "AffairsCloud (Current Affairs 19-20 July 2026)", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-rbi-integrated-ombudsman-2026",
+      "category": "economy",
+      "month": "2026-07",
+      "date": "2026-07-01",
+      "statement_en": "The Reserve Bank - Integrated Ombudsman Scheme, 2026 came into effect on 1 July 2026, replacing the 2021 scheme; the Ombudsman can award up to Rs 30 lakh for consequential loss plus up to Rs 3 lakh for loss of time, expenses, harassment and mental anguish.",
+      "statement_bn": "2026 সালের 1 জুলাই 2021 সালের প্রকল্পের বদলে ‘রিজার্ভ ব্যাঙ্ক – ইন্টিগ্রেটেড অম্বুডসম্যান স্কিম, 2026’ কার্যকর হয়; এতে অম্বুডসম্যান আর্থিক ক্ষতির জন্য সর্বোচ্চ 30 লক্ষ টাকা এবং সময়, খরচ, হয়রানি ও মানসিক যন্ত্রণার জন্য আরও সর্বোচ্চ 3 লক্ষ টাকা ক্ষতিপূরণ দিতে পারেন।",
+      "related": "Under the 2021 scheme the limits were Rs 20 lakh and Rs 1 lakh; RBI issued the 2026 scheme on 16 January 2026.",
+      "related_bn": "2021 সালের প্রকল্পে এই সীমা ছিল যথাক্রমে 20 লক্ষ ও 1 লক্ষ টাকা; আরবিআই 2026 সালের প্রকল্পটি জারি করে 16 জানুয়ারি 2026।",
+      "sources": [
+        {"url": "https://website.rbi.org.in/documents/d/rbi/reserve-bank-integrated-ombudsman-scheme-2026-160126", "publisher": "Reserve Bank of India", "official": true},
+        {"url": "https://www.businesstoday.in/personal-finance/banking/story/rbi-revamps-customer-grievance-redressal-heres-what-changes-for-bank-nbfc-customers-541259-2026-07-06", "publisher": "Business Today", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-india-uk-ceta-in-force",
+      "category": "economy",
+      "month": "2026-07",
+      "date": "2026-07-15",
+      "statement_en": "The India-UK Comprehensive Economic and Trade Agreement (CETA) came into force on 15 July 2026, together with the India-UK Double Contribution Convention on social security.",
+      "statement_bn": "2026 সালের 15 জুলাই ভারত-যুক্তরাজ্য ‘সর্বাত্মক অর্থনৈতিক ও বাণিজ্য চুক্তি’ (সিইটিএ) কার্যকর হয়; একই দিনে সামাজিক সুরক্ষা সংক্রান্ত ‘ডাবল কন্ট্রিবিউশন কনভেনশন’-ও কার্যকর হয়।",
+      "related": "CETA gives zero-duty access to nearly 99% of India's exports to the UK; under the convention, the social-security exemption for temporary workers rises from 3 to 5 years.",
+      "related_bn": "সিইটিএ-র ফলে ভারতের প্রায় 99 শতাংশ রপ্তানি শুল্কমুক্তভাবে যুক্তরাজ্যে ঢুকতে পারবে; কনভেনশন অনুযায়ী অস্থায়ী কর্মীদের সামাজিক সুরক্ষা ছাড়ের মেয়াদ 3 থেকে বেড়ে 5 বছর হয়েছে।",
+      "sources": [
+        {"url": "https://newsonair.gov.in/india-uk-comprehensive-economic-and-trade-agreement-comes-into-force-today/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
+        {"url": "https://theprint.in/economy/india-uk-trade-pact-to-come-into-force-from-july-15/2962807/", "publisher": "ThePrint", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2026-07-mobile-phone-manufacturing-scheme",
+      "category": "economy",
+      "month": "2026-07",
+      "date": "2026-07",
+      "statement_en": "In July 2026 the Union Cabinet approved a Mobile Phone Manufacturing Scheme (MPMS) with an outlay of Rs 62,500 crore for 2026-27 to 2030-31.",
+      "statement_bn": "2026 সালের জুলাইয়ে কেন্দ্রীয় মন্ত্রিসভা 2026-27 থেকে 2030-31 সালের জন্য 62,500 কোটি টাকার ‘মোবাইল ফোন উৎপাদন প্রকল্প’ (এমপিএমএস) অনুমোদন করে।",
+      "related": "The scheme offers incentives of 2.25-5% on eligible sales and is expected to create about 60,000 direct jobs.",
+      "related_bn": "প্রকল্পে যোগ্য বিক্রির উপর 2.25-5 শতাংশ উৎসাহভাতা দেওয়া হবে এবং প্রায় 60,000 প্রত্যক্ষ কর্মসংস্থান হবে বলে আশা করা হচ্ছে।",
+      "sources": [
+        {"url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/1st/English/files/basic-html/page33.html", "publisher": "New India Samachar (PIB, Government of India)", "official": true},
+        {"url": "https://prsindia.org/policy/monthly-policy-review/july-2026", "publisher": "PRS Legislative Research", "official": false}
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    }
+  ]
+}

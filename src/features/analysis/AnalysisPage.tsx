@@ -12,7 +12,7 @@ import {
 } from '@/lib/analysis';
 import { examCountdown, formatShortDate } from '@/lib/dates';
 import { mockLabel } from '@/lib/mock';
-import { EXAM_PACE_SECS, describeMarking, formatMarks, netMarks, percent, setStats } from '@/lib/scoring';
+import { describeMarking, formatMarks, netMarks, paperPace, percent, setStats } from '@/lib/scoring';
 import type { Exam, Profile } from '@/lib/types';
 import { ChartsSection } from './ChartsSection';
 import { DataPanel } from './DataPanel';
@@ -30,6 +30,7 @@ function buildKpis(exam: Exam, profile: Profile): Kpi[] {
   const s = setStats(bank.all, profile.answers);
   const top = setStats(bank.top, profile.answers);
   const pace = mockPace(profile.mocks);
+  const examPace = Math.round(paperPace(exam.paper));
   const lost = marksLostToNegative(profile.mocks, marking);
   const mockRight = profile.mocks.reduce((n, m) => n + m.right, 0);
   const mockWrong = profile.mocks.reduce((n, m) => n + m.wrong, 0);
@@ -43,7 +44,7 @@ function buildKpis(exam: Exam, profile: Profile): Kpi[] {
           <small> / {s.total}</small>
         </>
       ),
-      note: s.done ? `${s.wrong} wrong so far` : bank.sets.length ? 'Start with Set 1' : 'Start with the Top 100',
+      note: s.done ? `${s.wrong} wrong so far` : exam.course ? 'Start with today’s routine in Learn' : bank.sets.length ? 'Start with Set 1' : 'Start with the Top 100',
     },
     {
       label: 'Practice accuracy',
@@ -53,7 +54,7 @@ function buildKpis(exam: Exam, profile: Profile): Kpi[] {
     {
       label: 'Time per question',
       value: pace === null ? '–' : `${Math.round(pace)}s`,
-      note: pace === null ? 'Measured in mocks' : `${pace <= EXAM_PACE_SECS ? 'Within' : 'Slower than'} the ${EXAM_PACE_SECS}s exam pace`,
+      note: pace === null ? 'Measured in mocks' : `${pace <= examPace ? 'Within' : 'Slower than'} the ${examPace}s exam pace`,
     },
     {
       label: 'Lost to negative marks',
@@ -87,7 +88,7 @@ export function AnalysisPage({ exam, user, profile, storageOk, now }: AnalysisPa
     .map((m, i) => ({
       label: `M${i + 1}`,
       value: scaledToExam(m, exam.maxMarks),
-      detail: `${mockLabel(m)}, ${formatShortDate(m.startedAt)}`,
+      detail: `${mockLabel(m, exam)}, ${formatShortDate(m.startedAt)}`,
       accuracy: accuracyOf(m.right, m.wrong),
     }));
 
@@ -103,6 +104,8 @@ export function AnalysisPage({ exam, user, profile, storageOk, now }: AnalysisPa
           estimate={estimateScore(profile.mocks, exam.maxMarks)}
           maxMarks={exam.maxMarks}
           examDayTip={exam.examDayTip}
+          paperShort={exam.paper.short}
+          paperName={`${exam.paper.questions}-question ${exam.paper.noun}`}
           practiceAccuracy={s.done ? percent(s.right, s.done) : null}
           practiceDone={s.done}
           target={dailyTarget(bank, profile.answers, now)}
@@ -110,7 +113,7 @@ export function AnalysisPage({ exam, user, profile, storageOk, now }: AnalysisPa
           isExamDay={countdown?.daysLeft === 0}
         />
         {fresh ? (
-          <Onboarding daysLeft={countdown?.daysLeft ?? null} steps={exam.guide} startHref={bank.sets.length ? '#mocks' : bank.top.length ? '#set-top' : '#bank'} />
+          <Onboarding daysLeft={countdown?.daysLeft ?? null} steps={exam.guide} startHref={exam.course ? '#learn' : bank.sets.length ? '#mocks' : bank.top.length ? '#set-top' : '#bank'} />
         ) : (
           <>
             <KpiRow items={buildKpis(exam, profile)} />
@@ -120,7 +123,7 @@ export function AnalysisPage({ exam, user, profile, storageOk, now }: AnalysisPa
         <ChartsSection trend={trend} maxMarks={exam.maxMarks} activity={activityByDay({ answers: profile.answers, mocks: profile.mocks, now, days: 7 })} />
         {fresh ? null : <TopicTable topics={bank.topics} answers={profile.answers} />}
         <DataPanel exam={exam} profile={profile} storageOk={storageOk} />
-        <Footer checked={bank.checked} />
+        <Footer checked={bank.checked} note={exam.sourceNote} />
       </main>
     </>
   );

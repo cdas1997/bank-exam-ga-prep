@@ -1,0 +1,845 @@
+{
+  "file": "m03-arithmetic.json",
+  "checks": [
+    {
+      "id": "m03a01",
+      "q": "4 অঙ্কের বৃহত্তম কোন সংখ্যাটি 88 দ্বারা বিভাজ্য?",
+      "options": [
+        "9944",
+        "9988",
+        "9966",
+        "9900"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a01",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "floor(9999/88)*88 = 113*88 = 9944; of the options, only 9944 is divisible by 88"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a02",
+      "q": "একটি সংখ্যাকে 56 দিয়ে ভাগ করলে ভাগশেষ 29 থাকে। ওই সংখ্যাকে 8 দিয়ে ভাগ করলে ভাগশেষ কত থাকবে?",
+      "options": [
+        "3",
+        "1",
+        "5",
+        "7"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a02",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "56 is a multiple of 8, so remainder = 29 mod 8 = 5"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a03",
+      "q": "কোনো সংখ্যার {{frac:3/5}} অংশ থেকে ওই সংখ্যারই {{frac:2/7}} অংশ বিয়োগ করলে 66 পাওয়া যায়। সংখ্যাটি কত?",
+      "options": [
+        "175",
+        "210",
+        "245",
+        "140"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a03",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "(3/5-2/7)x = 11x/35 = 66, so x = 210"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a04",
+      "q": "0.4{{bar:23}}-কে সামান্য ভগ্নাংশে প্রকাশ করলে হয়",
+      "options": [
+        "{{frac:423/999}}",
+        "{{frac:419/999}}",
+        "{{frac:423/990}}",
+        "{{frac:419/990}}"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a04",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "0.4(23 recurring) = (423-4)/990 = 419/990"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a05",
+      "q": "√5329 = 73 হলে (√53.29 + √0.5329 + √0.005329)-এর মান কত?",
+      "options": [
+        "8.103",
+        "8.013",
+        "81.03",
+        "8.1003"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a05",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "7.3 + 0.73 + 0.073 = 8.103"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a06",
+      "q": "সরল করো: 96 ÷ 8 × 2 − 5 × 3 + 7",
+      "options": [
+        "−2",
+        "46",
+        "16",
+        "12"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a06",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Left to right: 96/8 = 12, 12*2 = 24, 24-15+7 = 16. Option A (-2) only comes from wrongly doing 8*2 first"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a07",
+      "q": "দুটি সংখ্যার গ.সা.গু. 12 এবং ল.সা.গু. 360। একটি সংখ্যা 72 হলে অপর সংখ্যাটি কত?",
+      "options": [
+        "48",
+        "84",
+        "90",
+        "60"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a07",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "12*360/72 = 60"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a08",
+      "q": "চারটি ঘণ্টা যথাক্রমে 6, 8, 12 ও 18 সেকেন্ড অন্তর বাজে। চারটি ঘণ্টা একসঙ্গে বাজার পর 12 মিনিটের মধ্যে তারা আর কতবার একসঙ্গে বাজবে?",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a08",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "",
+          "working": "LCM(6,8,12,18) = 72 s; 720/72 = 10 more times (the word 'আর' means the starting ring is not counted)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 4 (no flags). Independently confirmed: LCM(6,8,12,18) = 72 s, 12 min = 720 s, 720/72 = 10 further joint rings after the first; 'আর' excludes the starting ring and the standard convention counts the ring at exactly 12 min, so 10 is the single defensible answer."
+    },
+    {
+      "id": "m03a09",
+      "q": "তিনটি দড়ির দৈর্ঘ্য 84 মিটার, 140 মিটার ও 196 মিটার। প্রতিটি দড়িকে একই দৈর্ঘ্যের যথাসম্ভব বড়ো টুকরোয় কাটা হল। মোট কতগুলি টুকরো পাওয়া যাবে?",
+      "options": [
+        "15",
+        "12",
+        "28",
+        "18"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a09",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "HCF(84,140,196) = 28; (84+140+196)/28 = 3+5+7 = 15 pieces"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a10",
+      "q": "রহিম 24000 টাকা নিয়ে একটি ব্যবসা শুরু করেন। 4 মাস পরে সুমিত 32000 টাকা নিয়ে ওই ব্যবসায় যোগ দেন। বছরের শেষে মোট লাভ 13600 টাকা হলে সুমিতের লাভের অংশ কত?",
+      "options": [
+        "7200 টাকা",
+        "6800 টাকা",
+        "6400 টাকা",
+        "5600 টাকা"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a10",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "24000*12 : 32000*8 = 9:8; Sumit's share = 8/17*13600 = 6400"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a11",
+      "q": "একটি শ্রেণির 30 জন ছাত্রের গড় বয়স 14 বছর। শ্রেণিশিক্ষকের বয়স যোগ করলে গড় বয়স 1 বছর বেড়ে যায়। শিক্ষকের বয়স কত?",
+      "options": [
+        "44 বছর",
+        "46 বছর",
+        "40 বছর",
+        "45 বছর"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a11",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "31*15 - 30*14 = 465 - 420 = 45"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a12",
+      "q": "5টি সংখ্যার গড় 27। প্রথম 3টি সংখ্যার গড় 24 এবং শেষ 3টি সংখ্যার গড় 31। তৃতীয় সংখ্যাটি কত?",
+      "options": [
+        "28",
+        "30",
+        "32",
+        "27"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a12",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "72 + 93 - 135 = 30"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a13",
+      "q": "ক : খ = 3 : 4 এবং খ : গ = 6 : 7 হলে ক : খ : গ কত?",
+      "options": [
+        "9 : 12 : 14",
+        "3 : 4 : 7",
+        "18 : 24 : 21",
+        "9 : 12 : 7"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a13",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "3:4 and 6:7 combine to 18:24:28 = 9:12:14"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a14",
+      "q": "দুটি সংখ্যার অনুপাত 5 : 7। প্রতিটি সংখ্যা থেকে 6 বিয়োগ করলে অনুপাত হয় 3 : 5। সংখ্যা দুটির যোগফল কত?",
+      "options": [
+        "48",
+        "24",
+        "36",
+        "60"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a14",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "(5k-6)/(7k-6) = 3/5 gives k = 3; numbers 15 and 21, sum 36"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a15",
+      "q": "কোনো সংখ্যার 35% হল 84। ওই সংখ্যার 60% কত?",
+      "options": [
+        "156",
+        "132",
+        "168",
+        "144"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a15",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "84/0.35 = 240; 60% of 240 = 144"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a16",
+      "q": "একটি শহরের জনসংখ্যা প্রতি বছর 10% হারে বৃদ্ধি পায়। শহরটির বর্তমান জনসংখ্যা 72600 হলে 2 বছর আগে জনসংখ্যা কত ছিল?",
+      "options": [
+        "58080",
+        "60000",
+        "59400",
+        "61000"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a16",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "72600/1.21 = 60000"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a17",
+      "q": "40 লিটার দুধ ও জলের মিশ্রণে জলের পরিমাণ 15%। ওই মিশ্রণে আর কত লিটার জল মেশালে নতুন মিশ্রণে জলের পরিমাণ 20% হবে?",
+      "options": [
+        "2.5 লিটার",
+        "2 লিটার",
+        "3 লিটার",
+        "4 লিটার"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a17",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Milk = 34 L; 34/(40+x) = 0.8 gives x = 2.5 L"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a18",
+      "q": "বার্ষিক 8% সরল সুদের হারে 6250 টাকার 3 বছরের সুদ কত?",
+      "options": [
+        "1200 টাকা",
+        "1800 টাকা",
+        "1500 টাকা",
+        "1650 টাকা"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a18",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "6250*8*3/100 = 1500"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a19",
+      "q": "কিছু টাকা সরল সুদে 3 বছরে সুদে-আসলে 7440 টাকা এবং 5 বছরে সুদে-আসলে 8400 টাকা হয়। আসল কত?",
+      "options": [
+        "6480 টাকা",
+        "6400 টাকা",
+        "5520 টাকা",
+        "6000 টাকা"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a19",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Interest per year = (8400-7440)/2 = 480; principal = 7440 - 1440 = 6000"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a20",
+      "q": "বার্ষিক 10% হারে 8000 টাকার 3 বছরের চক্রবৃদ্ধি সুদ ও সরল সুদের পার্থক্য কত?",
+      "options": [
+        "240 টাকা",
+        "248 টাকা",
+        "264 টাকা",
+        "80 টাকা"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a20",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "CI = 2648, SI = 2400, difference 248 (also P*r^2*(3+r) = 8000*0.01*3.1 = 248)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a21",
+      "q": "একটি জিনিস 1150 টাকায় বিক্রি করায় 15% লাভ হল। জিনিসটির ক্রয়মূল্য কত?",
+      "options": [
+        "1000 টাকা",
+        "977.50 টাকা",
+        "1035 টাকা",
+        "1100 টাকা"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a21",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "1150/1.15 = 1000"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a22",
+      "q": "একটি জিনিসের ধার্যমূল্যের উপর পরপর 20% ও 10% বাট্টা দেওয়ার পর জিনিসটি 1080 টাকায় বিক্রি হল। জিনিসটির ধার্যমূল্য কত?",
+      "options": [
+        "1440 টাকা",
+        "1350 টাকা",
+        "1500 টাকা",
+        "1600 টাকা"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a22",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "1080/(0.8*0.9) = 1500"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a23",
+      "q": "একজন ব্যবসায়ী ক্রয়মূল্যের চেয়ে 10% বেশি দামে জিনিস বিক্রি করেন এবং 1 কিলোগ্রামের বাটখারার বদলে 880 গ্রামের বাটখারা ব্যবহার করেন। তাঁর মোট লাভ শতকরা কত?",
+      "options": [
+        "22%",
+        "20%",
+        "12%",
+        "25%"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a23",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Charges 1.1C for goods costing 0.88C; 1.1/0.88 = 1.25, so 25% gain"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a24",
+      "q": "180 মিটার লম্বা একটি ট্রেন একটি ল্যাম্পপোস্টকে 12 সেকেন্ডে অতিক্রম করে। ট্রেনটির গতিবেগ ঘণ্টায় কত কিমি.?",
+      "options": [
+        "48 কিমি./ঘণ্টা",
+        "54 কিমি./ঘণ্টা",
+        "60 কিমি./ঘণ্টা",
+        "45 কিমি./ঘণ্টা"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a24",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "180/12 = 15 m/s = 54 km/h"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a25",
+      "q": "একটি নৌকা স্রোতের অনুকূলে 3 ঘণ্টায় 36 কিমি. এবং স্রোতের প্রতিকূলে 4 ঘণ্টায় 32 কিমি. যায়। স্রোতের বেগ ঘণ্টায় কত কিমি.?",
+      "options": [
+        "2 কিমি./ঘণ্টা",
+        "4 কিমি./ঘণ্টা",
+        "10 কিমি./ঘণ্টা",
+        "1 কিমি./ঘণ্টা"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a25",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Downstream 12, upstream 8; stream speed = (12-8)/2 = 2 km/h"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a26",
+      "q": "150 মিটার ও 200 মিটার দৈর্ঘ্যের দুটি ট্রেন যথাক্রমে ঘণ্টায় 50 কিমি. ও 76 কিমি. বেগে সমান্তরাল লাইনে পরস্পরের বিপরীত দিকে চলছে। ট্রেন দুটি একে অপরকে সম্পূর্ণ অতিক্রম করতে কত সময় নেবে?",
+      "options": [
+        "12 সেকেন্ড",
+        "8 সেকেন্ড",
+        "10 সেকেন্ড",
+        "14 সেকেন্ড"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a26",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Relative speed 126 km/h = 35 m/s; 350/35 = 10 s"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a27",
+      "q": "দুটি নল ক ও খ একটি খালি চৌবাচ্চা যথাক্রমে 12 ঘণ্টা ও 15 ঘণ্টায় ভর্তি করতে পারে। আর একটি নল গ ভর্তি চৌবাচ্চাটিকে 20 ঘণ্টায় খালি করতে পারে। তিনটি নল একসঙ্গে খুলে দিলে খালি চৌবাচ্চাটি কত ঘণ্টায় ভর্তি হবে?",
+      "options": [
+        "12 ঘণ্টা",
+        "8 ঘণ্টা",
+        "6 ঘণ্টা",
+        "10 ঘণ্টা"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a27",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "1/12 + 1/15 - 1/20 = 1/10, so 10 hours"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a28",
+      "q": "ক একা একটি কাজ 18 দিনে করতে পারে। খ প্রতিদিন ক-এর দেড়গুণ কাজ করে। দুজনে একসঙ্গে কাজ শুরু করার 4 দিন পরে খ চলে যায়। বাকি কাজ ক একা কতদিনে শেষ করবে?",
+      "options": [
+        "6 দিনে",
+        "8 দিনে",
+        "9 দিনে",
+        "10 দিনে"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a28",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "B takes 12 days; 4*(1/18+1/12) = 5/9 done; remaining 4/9 * 18 = 8 days"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a29",
+      "q": "48 মিটার দৈর্ঘ্য ও 30 মিটার প্রস্থের একটি আয়তক্ষেত্রাকার মাঠের চারদিকে বাইরের দিকে 2 মিটার চওড়া একটি রাস্তা আছে। রাস্তাটির ক্ষেত্রফল কত?",
+      "options": [
+        "328 বর্গমিটার",
+        "312 বর্গমিটার",
+        "296 বর্গমিটার",
+        "344 বর্গমিটার"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a29",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "52*34 - 48*30 = 1768 - 1440 = 328"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a30",
+      "q": "ঘড়িতে যখন 4টা বেজে 20 মিনিট, তখন ঘণ্টার কাঁটা ও মিনিটের কাঁটার মধ্যবর্তী কোণ কত?",
+      "options": [
+        "0°",
+        "20°",
+        "10°",
+        "5°"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03a30",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "|30*4 - 5.5*20| = |120-110| = 10 degrees"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a31",
+      "q": "দুটি সংখ্যার অনুপাত 3 : 4 এবং তাদের ল.সা.গু. 180। সংখ্যা দুটির গ.সা.গু. কত?",
+      "options": [
+        "12",
+        "15",
+        "20",
+        "5"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m03a31",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Numbers 3k and 4k, LCM 12k = 180, so k = 15 = HCF"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a32",
+      "q": "একটি নির্বাচনে দুজন প্রার্থী প্রতিদ্বন্দ্বিতা করেন। বিজয়ী প্রার্থী মোট বৈধ ভোটের 58% পেয়ে 2880 ভোটে জয়ী হন। মোট বৈধ ভোটের সংখ্যা কত?",
+      "options": [
+        "16000",
+        "20000",
+        "24000",
+        "18000"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m03a32",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Margin = 58% - 42% = 16%; 2880/0.16 = 18000"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a33",
+      "q": "একটি ঘড়ি 10% ক্ষতিতে বিক্রি করা হল। আরও 270 টাকা বেশি দামে বিক্রি করলে 5% লাভ হত। ঘড়িটির ক্রয়মূল্য কত?",
+      "options": [
+        "1800 টাকা",
+        "2700 টাকা",
+        "1500 টাকা",
+        "5400 টাকা"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m03a33",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "15% of CP = 270, so CP = 1800"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a34",
+      "q": "একজন ব্যক্তি ঘণ্টায় 5 কিমি. বেগে হাঁটলে স্টেশনে 7 মিনিট দেরিতে পৌঁছান, আর ঘণ্টায় 6 কিমি. বেগে হাঁটলে 5 মিনিট আগে পৌঁছান। স্টেশনটি কত দূরে?",
+      "options": [
+        "5 কিমি.",
+        "7 কিমি.",
+        "6 কিমি.",
+        "12 কিমি."
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m03a34",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "d/5 - d/6 = 12/60 gives d/30 = 1/5, so d = 6 km"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    },
+    {
+      "id": "m03a35",
+      "q": "ক ও খ একসঙ্গে একটি কাজ 12 দিনে শেষ করে। ক একা কাজটি 20 দিনে শেষ করতে পারে। খ একা কাজটি কতদিনে শেষ করবে?",
+      "options": [
+        "8 দিনে",
+        "30 দিনে",
+        "32 দিনে",
+        "24 দিনে"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m03a35",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "1/12 - 1/20 = 1/30, so 30 days"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker matched the key at confidence 5 with no second answer or issue; calc re-verified in python3."
+    }
+  ]
+}

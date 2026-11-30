@@ -1,0 +1,1926 @@
+{
+  "paper": {
+    "key": "2023-s4",
+    "n": 104,
+    "label": "Clerkship 2023 · Session IV",
+    "cycle": "Clerkship Examination 2023 (Advt. 13/2023)",
+    "date": "2024-11-17",
+    "session": "Session IV",
+    "series": "A",
+    "key_source": "official-final",
+    "key_ref": "No. 728-PSC/CON(Q), 16.05.2025",
+    "layout": "Q1-30 English (English only); Q31-100 General Studies and Arithmetic interleaved, printed bilingually (English left column, Bengali right column)"
+  },
+  "questions": [
+    {
+      "id": "py23s4-001",
+      "pn": 1,
+      "section": "english",
+      "topic": "en-one-word",
+      "q": "A word that is spelt or pronounced like another word but have completely different meaning is known as a/an",
+      "options": [
+        "Homonym",
+        "Synonym",
+        "Antonym",
+        "Paronym"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "A homonym is a word spelt or pronounced like another word but with a different meaning (e.g. bank of a river / bank for money). A paronym is a word derived from the same root as another (e.g. wise / wisdom), so it does not fit the definition.",
+      "note": ""
+    },
+    {
+      "id": "py23s4-002",
+      "pn": 2,
+      "section": "english",
+      "topic": "en-one-word",
+      "q": "An animal that feeds on plants is called",
+      "options": [
+        "Carnivorous",
+        "Herbivorous",
+        "Insectivorous",
+        "Omnivorous"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "An animal that feeds on plants is herbivorous (Latin herba = plant). Omnivorous animals eat both plants and animals, so D is too broad.",
+      "note": ""
+    },
+    {
+      "id": "py23s4-003",
+      "pn": 3,
+      "section": "english",
+      "topic": "en-misc",
+      "q": "What is the noun form of ‘Restrict’?",
+      "options": [
+        "Restricted",
+        "Restricting",
+        "Restriction",
+        "Restrictive"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "The noun formed from the verb 'restrict' is 'restriction'. 'Restrictive' is an adjective, and 'restricted'/'restricting' are participle forms of the verb.",
+      "note": ""
+    },
+    {
+      "id": "py23s4-004",
+      "pn": 4,
+      "section": "english",
+      "topic": "en-prepositions",
+      "q": "Fill in the blank with the correct preposition:\nWe’ve been working ________ this morning.",
+      "options": [
+        "in",
+        "at",
+        "since",
+        "on"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "With the present perfect continuous ('have been working'), 'since' marks the point of time when the action began: 'since this morning'. 'In' and 'on' name a period or a day, not a starting point.",
+      "note": ""
+    },
+    {
+      "id": "py23s4-005",
+      "pn": 5,
+      "section": "english",
+      "topic": "en-fill-in",
+      "q": "Fill in the blank:\nA ________ of lions.",
+      "options": [
+        "herd",
+        "group",
+        "pride",
+        "pack"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "The collective noun for lions is 'pride'. 'Herd' is used for cattle or elephants and 'pack' for wolves or dogs.",
+      "note": ""
+    },
+    {
+      "id": "py23s4-006",
+      "pn": 6,
+      "section": "english",
+      "topic": "en-spelling",
+      "q": "Choose the correct word to complete the following sentence:\nMy research focuses on the ________ half of the eighteenth century.",
+      "options": [
+        "later",
+        "latter",
+        "late",
+        "lateness"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "'Latter' means the second of two parts, so 'the latter half of the eighteenth century' is correct. 'Later' refers to time (afterwards) and is the commonly confused word.",
+      "note": ""
+    },
+    {
+      "id": "py23s4-007",
+      "pn": 7,
+      "section": "english",
+      "topic": "en-transformation",
+      "q": "Identify the clause in the following sentence:\nNeha played when evening came.",
+      "options": [
+        "Neha played",
+        "Played when evening",
+        "When evening came",
+        "Evening came"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "'When evening came' has its own subject (evening) and finite verb (came) and is introduced by the subordinating conjunction 'when', so it is the subordinate adverb clause of time that the question is after; 'Played when evening' and 'Evening came' cut across the clause boundary. Strictly, 'Neha played' (A) is also a clause (the main clause), so A is arguable, but in this question type 'the clause' means the dependent clause attached to the main clause.",
+      "note": ""
+    },
+    {
+      "id": "py23s4-008",
+      "pn": 8,
+      "section": "english",
+      "topic": "en-misc",
+      "q": "Choose the correct plural form:",
+      "options": [
+        "Daughter-in-law",
+        "Daughters-in-law",
+        "Daughter-in-laws",
+        "Daughters-in-laws"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "In hyphenated compound nouns the plural is formed on the principal word: daughter → daughters-in-law. Adding -s to 'law' (C, D) is wrong.",
+      "note": ""
+    },
+    {
+      "id": "py23s4-009",
+      "pn": 9,
+      "section": "english",
+      "topic": "en-antonyms",
+      "q": "What is the antonym of Conform?\n(i) Rebel\n(ii) Hide\n(iii) Conflict\n(iv) Trust",
+      "options": [
+        "Both (i) and (iii)",
+        "Only (ii)",
+        "Both (i) and (ii)",
+        "Only (iii)"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "To conform is to comply with rules or accepted standards; its opposites are 'rebel' and, as keyed, 'conflict' (to clash or disagree). 'Hide' and 'trust' have no opposite relation to 'conform', so any option containing (ii) is wrong.",
+      "note": "Key A treats 'conflict' as an antonym of 'conform'; 'rebel' is the clear antonym."
+    },
+    {
+      "id": "py23s4-010",
+      "pn": 10,
+      "section": "english",
+      "topic": "en-parts-of-speech",
+      "q": "Identify the type of the underlined noun:\nWisdom is always better than strength. (underlined word: Wisdom)",
+      "options": [
+        "Collective",
+        "Common",
+        "Material",
+        "Abstract"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "'Wisdom' names a quality that cannot be seen or touched, so it is an abstract noun. A common noun names an ordinary concrete person, place or thing.",
+      "note": "Underlining shown as '(underlined word: ...)'."
+    },
+    {
+      "id": "py23s4-011",
+      "pn": 11,
+      "section": "english",
+      "topic": "en-narration",
+      "q": "Convert the following direct speech to indirect speech:\nHe said, “I have passed the examination.”",
+      "options": [
+        "He said I am passed the examination.",
+        "He said that he had passed the examination.",
+        "He said that I passed the examination.",
+        "He has passed."
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "With a past reporting verb, 'that' is added, 'I' becomes 'he', and the present perfect 'have passed' moves back to the past perfect 'had passed'. Option C keeps 'I' and uses the wrong tense.",
+      "note": ""
+    },
+    {
+      "id": "py23s4-012",
+      "pn": 12,
+      "section": "english",
+      "topic": "en-misc",
+      "q": "‘Red-hot’ is a compound word that is formed by",
+      "options": [
+        "Noun and Noun",
+        "Adjective and Adjective",
+        "Noun and Gerund",
+        "Adjective and Verb"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "'Red-hot' joins two adjectives, 'red' and 'hot', to make a compound adjective. Neither part is a noun or a verb.",
+      "note": ""
+    },
+    {
+      "id": "py23s4-013",
+      "pn": 13,
+      "section": "english",
+      "topic": "en-spelling",
+      "q": "Identify the correctly spelt word:",
+      "options": [
+        "Conotation",
+        "Conottation",
+        "Connotasion",
+        "Connotation"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "'Connotation' (an implied or associated meaning) has a double 'n' and ends in '-tation'. The other options drop the double 'n', double the 't' or misspell the suffix.",
+      "note": ""
+    },
+    {
+      "id": "py23s4-014",
+      "pn": 14,
+      "section": "english",
+      "topic": "en-fill-in",
+      "q": "The army ________ the troubled places as curfew remained in force.\nChoose the correct option:",
+      "options": [
+        "moved",
+        "walked",
+        "patrolled",
+        "ran"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "To 'patrol' is to move around an area to guard or keep watch, which is what an army does during a curfew. 'Moved', 'walked' and 'ran' do not convey guarding.",
+      "note": ""
+    },
+    {
+      "id": "py23s4-015",
+      "pn": 15,
+      "section": "english",
+      "topic": "en-transformation",
+      "q": "Select the correct form of the simple sentence for the compound sentence mentioned below:\nHe was not confident, but he appeared for the interview.",
+      "options": [
+        "In spite of not being confident he appeared for the interview.",
+        "In spite of lacking in confidence he appeared for the interview.",
+        "Both (A) and (B)",
+        "He appeared for the interview though he was not confident."
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "A simple sentence has only one finite verb. In both A and B the clause 'he was not confident' is reduced to a phrase after 'in spite of' ('not being confident' / 'lacking in confidence', where 'lacking in' is the standard idiom for 'deficient in'), leaving 'appeared' as the only finite verb, so both are correct simple sentences. Option D still has two finite verbs (appeared, was) joined by the subordinator 'though', so it is complex.",
+      "note": ""
+    },
+    {
+      "id": "py23s4-016",
+      "pn": 16,
+      "section": "english",
+      "topic": "en-antonyms",
+      "q": "The antonym of the word Gruelling is",
+      "options": [
+        "Cunning",
+        "Easy",
+        "Motivating",
+        "Dampening"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "'Gruelling' means extremely tiring and demanding, so its antonym is 'easy'. 'Dampening' and 'motivating' relate to mood, not to difficulty.",
+      "note": ""
+    },
+    {
+      "id": "py23s4-017",
+      "pn": 17,
+      "section": "english",
+      "topic": "en-transformation",
+      "q": "Form a correct and meaningful sentence by rearranging the following:\n(a) To sell\n(b) A gentleman\n(c) Who wishes to go abroad\n(d) Has a dog",
+      "options": [
+        "(b), (d), (c), (a)",
+        "(a), (b), (d), (c)",
+        "(b), (c), (d), (a)",
+        "(b), (a), (d), (c)"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "The sentence is 'A gentleman who wishes to go abroad has a dog to sell': subject (b), relative clause (c), verb (d), infinitive (a). In option A the relative clause wrongly follows 'has'.",
+      "note": ""
+    },
+    {
+      "id": "py23s4-018",
+      "pn": 18,
+      "section": "english",
+      "topic": "en-parts-of-speech",
+      "q": "The making of the plan is in hand— Here ‘making’ is a/an",
+      "options": [
+        "Noun",
+        "Infinitive",
+        "Adjective",
+        "Gerund"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "'Making' is the -ing form of the verb 'make' used as the subject of the sentence to name an action, so the key classes it as a gerund; it is not an infinitive (to make) or an adjective. Strictly, because it takes 'the' before it and an 'of' phrase instead of a direct object, traditional grammar calls this pattern a verbal noun, which behaves as a pure noun, so option A (Noun) is also defensible and the key is debatable.",
+      "note": ""
+    },
+    {
+      "id": "py23s4-019",
+      "pn": 19,
+      "section": "english",
+      "topic": "en-synonyms",
+      "q": "What does the word Verisimilitude mean?",
+      "options": [
+        "Truth",
+        "Similar",
+        "Verified",
+        "Familiar"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "'Verisimilitude' means the appearance of being true or real, so 'truth' is the closest meaning. 'Similar' is a trap based on the '-simil-' part of the word.",
+      "note": ""
+    },
+    {
+      "id": "py23s4-020",
+      "pn": 20,
+      "section": "english",
+      "topic": "en-phrasal-verbs",
+      "q": "Select the correct phrasal verb for the underlined word in the sentence:\nShe did not appear for the interview on time. (underlined word: appear)",
+      "options": [
+        "turn out",
+        "turn up",
+        "turn upon",
+        "turn in"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "'Turn up' means to appear or arrive. 'Turn out' means to prove to be or to produce, and 'turn in' means to submit or go to bed.",
+      "note": "Underlining shown as '(underlined word: ...)'."
+    },
+    {
+      "id": "py23s4-021",
+      "pn": 21,
+      "section": "english",
+      "topic": "en-misc",
+      "q": "The plural form of ‘hypothesis’ is",
+      "options": [
+        "Hypotheses",
+        "Hypothysis",
+        "Hypothises",
+        "Hypothesis"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "Nouns ending in '-is' form the plural with '-es': hypothesis → hypotheses (like crisis → crises, basis → bases). 'Hypothises' is a misspelling.",
+      "note": ""
+    },
+    {
+      "id": "py23s4-022",
+      "pn": 22,
+      "section": "english",
+      "topic": "en-one-word",
+      "q": "Who is an atheist?",
+      "options": [
+        "One who belives in the existence of God.",
+        "One who is confused about the existence of God.",
+        "One who does not believe in the existence of God.",
+        "One who is a follower of aesthetic principles."
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "An atheist is one who does not believe in the existence of God. One who is unsure whether God exists is an agnostic (option B).",
+      "note": "Option A is printed 'belives' in the official paper."
+    },
+    {
+      "id": "py23s4-023",
+      "pn": 23,
+      "section": "english",
+      "topic": "en-tense-agreement",
+      "q": "One of my friends ________ visiting me this summer. Choose the correct option:",
+      "options": [
+        "are",
+        "will be",
+        "are being",
+        "will"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "The subject 'One of my friends' is singular (one), and 'this summer' needs a future form, so 'will be visiting' is correct. 'Are' and 'are being' are plural, and 'will visiting' is ungrammatical.",
+      "note": ""
+    },
+    {
+      "id": "py23s4-024",
+      "pn": 24,
+      "section": "english",
+      "topic": "en-idioms",
+      "q": "Complete the idiomatic expression.\nBirds of the same feather ________ together.",
+      "options": [
+        "fly",
+        "chirp",
+        "flock",
+        "sing"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "The proverb is 'Birds of a feather flock together', meaning people of similar character keep company. 'Fly' is plausible for birds but is not part of the fixed expression.",
+      "note": "Printed as 'Birds of the same feather'; the standard proverb is 'Birds of a feather flock together'."
+    },
+    {
+      "id": "py23s4-025",
+      "pn": 25,
+      "section": "english",
+      "topic": "en-prepositions",
+      "q": "Our Sir teaches Mathematics ________ English.\nChoose the correct option:",
+      "options": [
+        "across",
+        "beside",
+        "besides",
+        "over"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "'Besides' means 'in addition to', so he teaches both subjects. 'Beside' means 'next to' and is the commonly confused word.",
+      "note": ""
+    },
+    {
+      "id": "py23s4-026",
+      "pn": 26,
+      "section": "english",
+      "topic": "en-transformation",
+      "q": "What is the negative form of the following sentence?\nAlfred was the best king that ever reigned in England.",
+      "options": [
+        "No other king as good as Alfred ever reigned in England.",
+        "Alfred remains peerless as a king in England.",
+        "Alfred was not the best king that ever reigned in England.",
+        "None of the above"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "A superlative statement is turned into a negative sentence with 'No other ... as good as ...' without changing the meaning. Option C simply negates the sentence and reverses its meaning.",
+      "note": ""
+    },
+    {
+      "id": "py23s4-027",
+      "pn": 27,
+      "section": "english",
+      "topic": "en-synonyms",
+      "q": "What is the synonym of Lurk?",
+      "options": [
+        "Lean",
+        "Hide",
+        "Play",
+        "Guide"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "To 'lurk' is to stay hidden, usually waiting to do something wrong, so its synonym is 'hide'. 'Lean' only looks similar.",
+      "note": ""
+    },
+    {
+      "id": "py23s4-028",
+      "pn": 28,
+      "section": "english",
+      "topic": "en-parts-of-speech",
+      "q": "That is a fault that will right itself.\nThe underlined word has been used as a/an (underlined word: right)",
+      "options": [
+        "Adverb",
+        "Verb",
+        "Noun",
+        "Adjective"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "'Right' follows the auxiliary 'will' and takes the object 'itself', so it is a verb meaning 'to correct'. It is usually an adjective or noun, which is the trap.",
+      "note": "Underlining shown as '(underlined word: ...)'."
+    },
+    {
+      "id": "py23s4-029",
+      "pn": 29,
+      "section": "english",
+      "topic": "en-transformation",
+      "q": "Identify the complex sentence from the options below:",
+      "options": [
+        "He went to his father’s native place.",
+        "He succeeded although his success was not expected.",
+        "He was a mere boy but he offered to fight the giant.",
+        "He must have done his duty for he is a conscientious man."
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "A complex sentence has a main clause and a subordinate clause; 'although' introduces a subordinate clause in B. C and D join two main clauses with 'but' and 'for', so they are compound, and A is simple.",
+      "note": ""
+    },
+    {
+      "id": "py23s4-030",
+      "pn": 30,
+      "section": "english",
+      "topic": "en-one-word",
+      "q": "Cartography is the study of",
+      "options": [
+        "Carts",
+        "Maps",
+        "Graphic Art",
+        "Cartoons"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "Cartography is the art and science of making and studying maps. 'Carts' and 'cartoons' are distractors based on the spelling.",
+      "note": ""
+    },
+    {
+      "id": "py23s4-031",
+      "pn": 31,
+      "section": "arithmetic",
+      "topic": "ar-number",
+      "q": "ক্রমটি সম্পূর্ণ করুন ঃ\n7, 11, 19, 35, 67, ?",
+      "options": [
+        "99",
+        "134",
+        "98",
+        "131"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "পরপর পদের পার্থক্য: 4, 8, 16, 32 — প্রতিবার দ্বিগুণ হচ্ছে\nতাই পরের পার্থক্য = 64\nশর্টকাট: প্রতিটি পদ = আগের পদ × 2 − 3 (7 × 2 − 3 = 11, 11 × 2 − 3 = 19 …)\nপরের পদ = 67 + 64 = 131\nউত্তর: 131",
+      "calc": "67 + 2*(67 - 35)",
+      "values": [
+        "99",
+        "134",
+        "98",
+        "131"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-032",
+      "pn": 32,
+      "section": "gs",
+      "topic": "gs-polity",
+      "q": "ভারতীয় সংবিধানের কোন ধারায় রাষ্ট্রপতির শাসন ভারতের যে কোনো রাজ্যে জারি করা যায়?",
+      "options": [
+        "326",
+        "370",
+        "352",
+        "356"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "কোনো রাজ্যে সাংবিধানিক ব্যবস্থা ভেঙে পড়লে সংবিধানের **356 নং ধারা** অনুযায়ী রাষ্ট্রপতি শাসন জারি হয়। সম্পর্কিত তথ্য: 352 নং ধারায় জাতীয় জরুরি অবস্থা এবং 360 নং ধারায় আর্থিক জরুরি অবস্থা ঘোষণা করা হয়।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-033",
+      "pn": 33,
+      "section": "gs",
+      "topic": "gs-static",
+      "q": "কোন বছর ন্যাটো গঠিত হয়েছিল?",
+      "options": [
+        "1947 সালে",
+        "1949 সালে",
+        "1952 সালে",
+        "1960 সালে"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "ন্যাটো গঠিত হয় **1949 সালের 4 এপ্রিল** ওয়াশিংটন চুক্তির মাধ্যমে। সম্পর্কিত তথ্য: ন্যাটোর সদর দপ্তর বেলজিয়ামের ব্রাসেলসে; এর বিপরীতে সোভিয়েত নেতৃত্বাধীন ওয়ারশ চুক্তি গঠিত হয় 1955 সালে।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-034",
+      "pn": 34,
+      "section": "arithmetic",
+      "topic": "ar-number",
+      "q": "কোন ক্ষুদ্রতম সংখ্যা দিয়ে 5808-কে গুণ করলে গুণফল একটি পূর্ণবর্গ সংখ্যা হবে?",
+      "options": [
+        "2",
+        "3",
+        "7",
+        "11"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "5808 = 2 × 2 × 2 × 2 × 3 × 11 × 11 = 2⁴ × 3 × 11²\nপূর্ণবর্গ হতে হলে প্রতিটি মৌলিক উৎপাদকের ঘাত জোড় হতে হবে\nএখানে কেবল 3-এর ঘাত বিজোড়\nতাই 3 দিয়ে গুণ করলে 5808 × 3 = 17424 = 132²\nউত্তর: 3",
+      "calc": "min(k for k in range(1, 100) if isqrt(5808*k)**2 == 5808*k)",
+      "values": [
+        "2",
+        "3",
+        "7",
+        "11"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-035",
+      "pn": 35,
+      "section": "arithmetic",
+      "topic": "ar-partnership",
+      "q": "X, Y এবং Z একটি ব্যাবসার অংশীদার। ব্যাবসাটিতে X-এর মূলধনের দ্বিগুণ Y-এর মূলধনের 3 গুণের সমান এবং Y-এর মূলধন Z-এর মূলধনের 4 গুণের সমান। যদি লাভের পরিমাণ 2,97,000 টাকা হয়, তাহলে Y-এর ভাগ কত?",
+      "options": [
+        "1,18,000 টাকা",
+        "1,08,000 টাকা",
+        "1,28,000 টাকা",
+        "1,38,000 টাকা"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "2X = 3Y ⇒ X : Y = 3 : 2 = 6 : 4\nY = 4Z ⇒ Y : Z = 4 : 1\nতাই X : Y : Z = 6 : 4 : 1, অনুপাতের যোগফল = 11\nY-এর ভাগ = 2,97,000 × {{frac:4/11}} = 1,08,000 টাকা\nউত্তর: 1,08,000 টাকা",
+      "calc": "F(297000*4, 6 + 4 + 1)",
+      "values": [
+        "118000",
+        "108000",
+        "128000",
+        "138000"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-036",
+      "pn": 36,
+      "section": "arithmetic",
+      "topic": "ar-ratio",
+      "q": "সিমন এবং অনিক তাদের আয়ের যথাক্রমে 25% ও 40% সঞ্চয় করে। যদি তাদের খরচ সমান থাকে, তবে সিমন ও অনিকের আয়ের অনুপাত কত তা নির্ণয় করুন।",
+      "options": [
+        "4 : 5",
+        "3 : 4",
+        "5 : 6",
+        "6 : 5"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "সিমনের খরচ = আয়ের 75%, অনিকের খরচ = আয়ের 60%\nখরচ সমান ⇒ সিমনের আয় × 75 = অনিকের আয় × 60\nসিমনের আয় : অনিকের আয় = 60 : 75 = 4 : 5\nশর্টকাট: আয়ের অনুপাত = খরচের শতাংশের বিপরীত অনুপাত\nউত্তর: 4 : 5",
+      "calc": "(60 // gcd(60, 75), 75 // gcd(60, 75))",
+      "values": [
+        "(4, 5)",
+        "(3, 4)",
+        "(5, 6)",
+        "(6, 5)"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-037",
+      "pn": 37,
+      "section": "gs",
+      "topic": "gs-awards",
+      "q": "এরিক. জে. হবস্‌বমের লেখা বইটি হল",
+      "options": [
+        "প্রাইড অ্যান্ড প্রেজুডিস",
+        "গ্রেট এক্সপেক্টেশানস্",
+        "দ্য এজ অব রেভলিউশনস্ (1789-1848 খ্রিঃ)",
+        "ক্রাইম অ্যান্ড পানিশমেন্ট"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "‘দ্য এজ অব রেভলিউশন: ইউরোপ 1789-1848’ (1962) ব্রিটিশ ঐতিহাসিক **এরিক হবস্‌বম**-এর লেখা; এটি তাঁর ‘এজ’ গ্রন্থমালার প্রথম বই। সম্পর্কিত তথ্য: প্রাইড অ্যান্ড প্রেজুডিস জেন অস্টেনের, গ্রেট এক্সপেক্টেশানস চার্লস ডিকেন্সের এবং ক্রাইম অ্যান্ড পানিশমেন্ট ফিওদর দস্তয়েভস্কির লেখা।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-038",
+      "pn": 38,
+      "section": "gs",
+      "topic": "gs-awards",
+      "q": "“An Era of Darkness : The British Empire in India” বইটি কে লিখেছিলেন?",
+      "options": [
+        "অমলেশ ত্রিপাঠী",
+        "শশী থারুর",
+        "হামিদ আনসারি",
+        "বিপানচন্দ্র"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "‘অ্যান এরা অব ডার্কনেস’ (2016) বইটির লেখক **শশী থারুর**; এই বইয়ের জন্য তিনি 2019 সালে ইংরেজি ভাষায় সাহিত্য অকাদেমি পুরস্কার পান। সম্পর্কিত তথ্য: ব্রিটেনে বইটি ‘ইনগ্লোরিয়াস এম্পায়ার’ নামে প্রকাশিত হয়।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-039",
+      "pn": 39,
+      "section": "arithmetic",
+      "topic": "ar-clock-calendar",
+      "q": "আগামীকালের পরের দিন যদি শনিবার হয়, তবে গতকালের 3 দিন আগে কী বার ছিল?",
+      "options": [
+        "সোমবার",
+        "রবিবার",
+        "মঙ্গলবার",
+        "বুধবার"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "আগামীকালের পরের দিন (পরশু) শনিবার ⇒ আজ বৃহস্পতিবার\nগতকাল = বুধবার\nবুধবারের 3 দিন আগে = রবিবার\nশর্টকাট: পরশু থেকে মোট 2 + 1 + 3 = 6 দিন পিছোতে হবে; 6 দিন পিছোনো = 1 দিন এগোনো, শনিবার + 1 = রবিবার\nউত্তর: রবিবার",
+      "calc": "['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'][(5 - 2 - 1 - 3) % 7]",
+      "values": [
+        "'Monday'",
+        "'Sunday'",
+        "'Tuesday'",
+        "'Wednesday'"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-040",
+      "pn": 40,
+      "section": "gs",
+      "topic": "gs-geography",
+      "q": "ব্রহ্মপুত্র নদের একটি উপনদী হল",
+      "options": [
+        "ঘগ্গর বা ঘাগর নদী",
+        "মাহী নদী",
+        "কোশি নদী",
+        "মানস নদী"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "**মানস** নদী ভুটান থেকে এসে অসমে ব্রহ্মপুত্রে মিশেছে, তাই এটি ব্রহ্মপুত্রের উপনদী। সম্পর্কিত তথ্য: এর তীরে মানস জাতীয় উদ্যান (ইউনেস্কো বিশ্ব ঐতিহ্য স্থল); কোশি গঙ্গার উপনদী এবং মাহী নদী খাম্বাত উপসাগরে পড়েছে।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-041",
+      "pn": 41,
+      "section": "arithmetic",
+      "topic": "ar-ratio",
+      "q": "যদি P-এর 40% = Q-এর 0.75 = R-এর {{frac:1/4}} হয়, তবে P : Q : R-এর মান নির্ণয় করুন।",
+      "options": [
+        "15 : 7 : 25",
+        "3 : 26 : 28",
+        "16 : 8 : 5",
+        "15 : 8 : 24"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "ধরি P-এর 40% = Q-এর 0.75 = R-এর {{frac:1/4}} = k\nP = k ÷ 0.4 = {{frac:5/2}}k, Q = k ÷ 0.75 = {{frac:4/3}}k, R = 4k\nP : Q : R = {{frac:5/2}} : {{frac:4/3}} : 4\nহরগুলির ল.সা.গু. 6 দিয়ে গুণ করে পাই 15 : 8 : 24\nউত্তর: 15 : 8 : 24",
+      "calc": "tuple(int(x*6) for x in (F(5, 2), F(4, 3), F(4)))",
+      "values": [
+        "(15, 7, 25)",
+        "(3, 26, 28)",
+        "(16, 8, 5)",
+        "(15, 8, 24)"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-042",
+      "pn": 42,
+      "section": "gs",
+      "topic": "gs-sports",
+      "q": "এশিয়ান সার্ফিং চ্যাম্পিয়নশিপ 2023 কোন দেশ আয়োজন করেছিল?",
+      "options": [
+        "ভারত",
+        "মালদ্বীপ",
+        "মরিশাস",
+        "বাংলাদেশ"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "এশিয়ান সার্ফিং চ্যাম্পিয়নশিপ 2023 আয়োজন করেছিল **মালদ্বীপ**। সম্পর্কিত তথ্য: সার্ফিং প্রথমবার অলিম্পিকে অন্তর্ভুক্ত হয় 2020 টোকিও অলিম্পিকে।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-043",
+      "pn": 43,
+      "section": "arithmetic",
+      "topic": "ar-profit-loss",
+      "q": "একটি বইয়ের তাকের বিক্রয়মূল্য 2,000 টাকা কমে যাওয়ায় 10% লাভের বদলে 10% ক্ষতি হয়। বইয়ের তাকটির প্রকৃত বিক্রয়মূল্য কত?",
+      "options": [
+        "10,000 টাকা",
+        "11,000 টাকা",
+        "12,000 টাকা",
+        "9,000 টাকা"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "ধরি ক্রয়মূল্য C\n10% লাভে বিক্রয়মূল্য = 1.1C, 10% ক্ষতিতে বিক্রয়মূল্য = 0.9C\nপার্থক্য 0.2C = 2,000 ⇒ C = 10,000 টাকা\nপ্রকৃত বিক্রয়মূল্য = 1.1 × 10,000 = 11,000 টাকা\nশর্টকাট: 20% = 2,000 ⇒ 110% = 11,000\nউত্তর: 11,000 টাকা",
+      "calc": "2000 / F(20, 100) * F(110, 100)",
+      "values": [
+        "10000",
+        "11000",
+        "12000",
+        "9000"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-044",
+      "pn": 44,
+      "section": "gs",
+      "topic": "gs-current",
+      "q": "‘আয়ুর্বেদ দিবস 2023’-এর থিম কী?",
+      "options": [
+        "এক স্বাস্থ্যের জন্য আয়ুর্বেদ",
+        "সমন্বিত ঔষধ",
+        "বাসুদৈব কুটুম্বকম",
+        "আয়ুর্বেদ অমৃত কাল"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "অষ্টম আয়ুর্বেদ দিবসের (10 নভেম্বর 2023) থিম ছিল **‘এক স্বাস্থ্যের জন্য আয়ুর্বেদ’** (Ayurveda for One Health)। সম্পর্কিত তথ্য: 2016 থেকে ধন্বন্তরি জয়ন্তীতে আয়ুর্বেদ দিবস পালিত হত; 2025 থেকে এটি প্রতি বছর 23 সেপ্টেম্বর পালিত হয়।",
+      "note": "Bengali option C is printed 'বাসুদৈব কুটুম্বকম'."
+    },
+    {
+      "id": "py23s4-045",
+      "pn": 45,
+      "section": "gs",
+      "topic": "gs-science",
+      "q": "যখন একটি বাস এক জায়গায় প্রতীক্ষারত অবস্থা থেকে হঠাৎ চলতে শুরু করে, তখন সেই বাসের যাত্রীরা মুহূর্তের জন্য পিছন দিকে হেলে যায়। এটি কোন বৈজ্ঞানিক সূত্রের উদাহরণ?",
+      "options": [
+        "নিউটনের প্রথম সূত্র",
+        "নিউটনের দ্বিতীয় সূত্র",
+        "নিউটনের তৃতীয় সূত্র",
+        "B এবং C উভয়ই"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "বাস হঠাৎ চললে যাত্রীর পা বাসের সাথে এগোয়, কিন্তু শরীরের ওপরের অংশ স্থিতিজাড্যের জন্য স্থির থাকতে চায়, তাই পিছনে হেলে পড়ে — এটি **নিউটনের প্রথম সূত্র** (জাড্যের সূত্র)। সম্পর্কিত তথ্য: চলন্ত বাস হঠাৎ থামলে যাত্রীরা সামনে ঝুঁকে পড়ে — এটি গতিজাড্যের উদাহরণ।",
+      "note": "Option D is printed '(B) এবং (C) উভয়ই'; parentheses dropped because the checker rejects a leading '(B) '."
+    },
+    {
+      "id": "py23s4-046",
+      "pn": 46,
+      "section": "gs",
+      "topic": "gs-current",
+      "q": "কোন দেশ লিম্ফ্যাটিক ফাইলেরিয়াসিসের জন্য দেশব্যাপী মাস ড্রাগ অ্যাডমিনিস্ট্রেশন (এমডিএ) উদ্যোগ চালু করেছে?",
+      "options": [
+        "শ্রীলঙ্কা",
+        "নেপাল",
+        "ভারত",
+        "চীন"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "লিম্ফ্যাটিক ফাইলেরিয়াসিস (গোদ রোগ) নির্মূলের জন্য **ভারত** 2024 সালে দেশব্যাপী মাস ড্রাগ অ্যাডমিনিস্ট্রেশন অভিযান চালু করেছে। সম্পর্কিত তথ্য: রোগটি কিউলেক্স মশার মাধ্যমে ছড়ায়; ভারত বিশ্বব্যাপী লক্ষ্য 2030-এর আগেই 2027-এর মধ্যে এটি নির্মূলের লক্ষ্য নিয়েছে।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-047",
+      "pn": 47,
+      "section": "gs",
+      "topic": "gs-west-bengal",
+      "q": "বরাকর কোন নদীর উপনদী?",
+      "options": [
+        "অজয়",
+        "ময়ূরাক্ষী",
+        "দামোদর",
+        "কংসাবতী"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "বরাকর **দামোদরের** প্রধান উপনদী; ঝাড়খণ্ড থেকে এসে পশ্চিমবঙ্গ-ঝাড়খণ্ড সীমানায় দামোদরে মিশেছে। সম্পর্কিত তথ্য: বরাকরের উপর মাইথন বাঁধ এবং দামোদরের উপর পাঞ্চেত বাঁধ দামোদর উপত্যকা নিগমের অংশ।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-048",
+      "pn": 48,
+      "section": "arithmetic",
+      "topic": "ar-number",
+      "q": "5 জন ছাত্র একটি সারিতে দাঁড়িয়ে আছে। প্রত্যেক ছাত্রের কাছে তার সামনের ছাত্রটির থেকে 2 টি করে বই বেশি আছে। তাহলে সমস্ত বইয়ের সংখ্যা",
+      "options": [
+        "সবসময়ই জোড়।",
+        "সবসময়ই বিজোড়।",
+        "জোড়ও হতে পারে, বিজোড়ও হতে পারে।",
+        "জোড় এবং বিজোড় কোনোটিই নয়।"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "প্রথম ছাত্রের বই a ধরলে বইগুলি a, a + 2, a + 4, a + 6, a + 8\nমোট = 5a + 20\n20 জোড়, তাই মোটের জোড়-বিজোড় নির্ভর করে a-এর উপর\na = 1 হলে মোট 25 (বিজোড়), a = 2 হলে মোট 30 (জোড়)\nউত্তর: জোড়ও হতে পারে, বিজোড়ও হতে পারে",
+      "calc": "'either' if len(set((5*a + 20) % 2 for a in range(1, 10))) == 2 else 'fixed'",
+      "values": [
+        "'even'",
+        "'odd'",
+        "'either'",
+        "'neither'"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-049",
+      "pn": 49,
+      "section": "arithmetic",
+      "topic": "ar-simple-interest",
+      "q": "একটি অর্থমূল্য সমপরিমাণ সরল সুদের হারে 5 বছরে 9,800 টাকা এবং 8 বছরে 12,005 টাকা হয়। বাৎসরিক সুদের হার হল",
+      "options": [
+        "5%",
+        "12%",
+        "8%",
+        "15%"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "3 বছরের সুদ = 12,005 − 9,800 = 2,205 টাকা\n1 বছরের সুদ = 2,205 ÷ 3 = 735 টাকা\nআসল = 9,800 − 5 × 735 = 9,800 − 3,675 = 6,125 টাকা\nহার = (735 × 100) ÷ 6,125 = 12%\nউত্তর: 12%",
+      "calc": "100 * F(12005 - 9800, 3) / (9800 - 5 * F(12005 - 9800, 3))",
+      "values": [
+        "5",
+        "12",
+        "8",
+        "15"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-050",
+      "pn": 50,
+      "section": "arithmetic",
+      "topic": "ar-number",
+      "q": "তিনটি ধনাত্মক পূর্ণসংখ্যা x, y এবং z এমন যে x+y+z একটি জোড় সংখ্যা। তাহলে নিম্নলিখিত কোনটি সঠিক নয়?",
+      "options": [
+        "সবকটি সংখ্যাই বিজোড় হতে পারে।",
+        "সবকটি সংখ্যাই জোড় হতে পারে।",
+        "x এবং y বিজোড় হতে পারে এবং z জোড় সংখ্যা।",
+        "y এবং z বিজোড় হতে পারে এবং x জোড় সংখ্যা।"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "তিনটি বিজোড় সংখ্যার যোগফল সবসময় বিজোড় (যেমন 1 + 1 + 1 = 3)\nতাই x + y + z জোড় হলে তিনটিই বিজোড় হতে পারে না\nতিনটি জোড় (2 + 2 + 2 = 6) বা দুটি বিজোড় ও একটি জোড় (1 + 1 + 2 = 4) হলে যোগফল জোড় হয়, তাই B, C, D সম্ভব\nউত্তর: ‘সবকটি সংখ্যাই বিজোড় হতে পারে’ — এই বিবৃতিটি সঠিক নয়",
+      "calc": "False",
+      "values": [
+        "(1 + 1 + 1) % 2 == 0",
+        "(2 + 2 + 2) % 2 == 0",
+        "(1 + 1 + 2) % 2 == 0",
+        "(2 + 1 + 1) % 2 == 0"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-051",
+      "pn": 51,
+      "section": "gs",
+      "topic": "gs-current",
+      "q": "গান্ধীসাগর বন্যপ্রাণী অভয়ারণ্য যে কারণে বিখ্যাত—",
+      "options": [
+        "এখানে আছে চিতা সংরক্ষণ তথা পুনঃপ্রবর্তন প্রকল্প।",
+        "এখানে আছে সিংহ সংরক্ষণ তথা পুনঃপ্রবর্তন প্রকল্প।",
+        "এখানে আছে লাল পান্ডা সংরক্ষণ তথা পুনঃপ্রবর্তন প্রকল্প।",
+        "এখানে আছে কালো চিতা বা ব্ল্যাক প্যান্থার সংরক্ষণ তথা পুনঃপ্রবর্তন প্রকল্প।"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "মধ্যপ্রদেশের গান্ধীসাগর বন্যপ্রাণী অভয়ারণ্য প্রজেক্ট চিতার অধীনে **চিতা পুনঃপ্রবর্তনের** দ্বিতীয় আবাসস্থল হিসেবে খ্যাত। সম্পর্কিত তথ্য: প্রজেক্ট চিতার প্রথম আবাস কুনো জাতীয় উদ্যান, যেখানে 17 সেপ্টেম্বর 2022 নামিবিয়া থেকে আনা চিতা ছাড়া হয়।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-052",
+      "pn": 52,
+      "section": "gs",
+      "topic": "gs-static",
+      "q": "ফার্সি শব্দ শাহ মাত / চেকমেট-এর অর্থ কী?",
+      "options": [
+        "রাজা একা।",
+        "রাজা আশাহীন।",
+        "রাজার সাহায্য দরকার।",
+        "রাজা মারা গেছেন।"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "ফার্সি ‘শাহ মাত’ কথাটির প্রচলিত অর্থ **‘রাজা মারা গেছেন’** (রাজা পরাজিত); এখান থেকেই ইংরেজি ‘চেকমেট’ শব্দ এসেছে। তবে বার্নহার্ট ব্যুৎপত্তি অভিধান অনুযায়ী ফার্সি ‘মাত’ মানে ‘অসহায়, হতবুদ্ধি, পরাজিত’, অর্থাৎ ‘শাহ মাত’ = ‘রাজা অসহায়’; ‘মারা গেছেন’ অর্থটি আরবি ‘মাতা’ (মারা গেছে) শব্দের সঙ্গে মিলিয়ে করা ব্যাখ্যা, তাই বিকল্প B-ও যুক্তিসংগত এবং সরকারি উত্তরটি বিতর্কিত। সম্পর্কিত তথ্য: দাবার উৎপত্তি ভারতের ‘চতুরঙ্গ’ খেলা থেকে, যা পারস্যে গিয়ে ‘শতরঞ্জ’ নামে পরিচিত হয়।",
+      "note": "Key D follows the popular gloss 'the king is dead'; etymologically Persian 'mat' means 'helpless/defeated', which is close to option B."
+    },
+    {
+      "id": "py23s4-053",
+      "pn": 53,
+      "section": "gs",
+      "topic": "gs-science",
+      "q": "নীচের কোন উপাদানটি মানবদেহে দেখা যায় না?",
+      "options": [
+        "তামা",
+        "জিঙ্ক",
+        "আয়োডিন",
+        "সীসা"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "**সীসা** মানবদেহের স্বাভাবিক বা প্রয়োজনীয় উপাদান নয়, বরং একটি বিষাক্ত ভারী ধাতু; তামা, জিঙ্ক ও আয়োডিন অত্যাবশ্যক ক্ষুদ্র মৌল। সম্পর্কিত তথ্য: আয়োডিনের অভাবে গলগণ্ড (গয়টার) রোগ হয়।",
+      "note": "Lead can occur in the body as a toxic contaminant; the key intends that it is not a natural or essential element."
+    },
+    {
+      "id": "py23s4-054",
+      "pn": 54,
+      "section": "gs",
+      "topic": "gs-awards",
+      "q": "যেটি সমগোত্রীয় নয় (তিনটির থেকে পৃথক) সেটি কোনটি, চিহ্নিত করুন ঃ",
+      "options": [
+        "নীল আর্মস্ট্রং",
+        "এডমন্ড হিলারী",
+        "ইউরি গ্যাগারিন",
+        "সুনিতা উইলিয়ামস"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "**এডমন্ড হিলারী** একজন পর্বতারোহী (1953 সালে তেনজিং নোরগের সাথে প্রথম এভারেস্ট জয়), বাকি তিনজন মহাকাশচারী। সম্পর্কিত তথ্য: ইউরি গ্যাগারিন প্রথম মানুষ হিসেবে মহাকাশে যান (12 এপ্রিল 1961) এবং নীল আর্মস্ট্রং প্রথম চাঁদে পা রাখেন (20 জুলাই 1969)।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-055",
+      "pn": 55,
+      "section": "arithmetic",
+      "topic": "ar-number",
+      "q": "একটি পুকুরে পদ্মফুলের সংখ্যা পরের দিন দ্বিগুণ হয়ে যায়। যদি 15 দিনে পুকুরটি অর্ধেক ভর্তি হয়, তাহলে কতদিনে সম্পূর্ণ পুকুরটি পদ্মফুলের দ্বারা ভর্তি হবে?",
+      "options": [
+        "16 দিন",
+        "30 দিন",
+        "29 দিন",
+        "উপরের কোনোটিই নয়"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "পদ্মফুল প্রতিদিন দ্বিগুণ হয়\n15তম দিনে পুকুর অর্ধেক ভর্তি\nপরের দিন অর্থাৎ 16তম দিনে তা দ্বিগুণ হয়ে পুরো পুকুর ভর্তি হবে\nফাঁদ: অর্ধেক 15 দিনে হলেও পুরোটা 30 দিনে নয়, কারণ বৃদ্ধি দ্বিগুণ হারে\nউত্তর: 16 দিন",
+      "calc": "15 + 1",
+      "values": [
+        "16",
+        "30",
+        "29",
+        null
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-056",
+      "pn": 56,
+      "section": "arithmetic",
+      "topic": "ar-time-distance",
+      "q": "দুটি স্টেশন X এবং Y-এর দূরত্ব 465 কিমি। একটি ট্রেন সকাল 10টায় X থেকে Y অভিমুখে 65 কিমি/ঘণ্টা বেগে যাত্রা শুরু করল। আরেকটি ট্রেন সকাল 11 টায় Y থেকে X অভিমুখে 35 কিমি/ঘণ্টা বেগে যাত্রা শুরু করল। ক-টার সময় দুটি ট্রেন মিলিত হবে?",
+      "options": [
+        "2 pm",
+        "5 pm",
+        "4 pm",
+        "3 pm"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "সকাল 10টা থেকে 11টার মধ্যে প্রথম ট্রেন যায় 65 কিমি\nবাকি দূরত্ব = 465 − 65 = 400 কিমি\n11টা থেকে আপেক্ষিক বেগ = 65 + 35 = 100 কিমি/ঘণ্টা\nমিলিত হতে সময় = 400 ÷ 100 = 4 ঘণ্টা\nমিলনের সময় = 11টা + 4 ঘণ্টা = বিকেল 3টা\nউত্তর: 3 pm",
+      "calc": "10 + 1 + F(465 - 65, 65 + 35)",
+      "values": [
+        "14",
+        "17",
+        "16",
+        "15"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-057",
+      "pn": 57,
+      "section": "arithmetic",
+      "topic": "ar-time-distance",
+      "q": "একটি ছাত্র 10 কিমি/ঘণ্টা বেগে সাইকেল চালিয়ে স্কুলে গেছে এবং 15 কিমি/ঘণ্টা বেগে ফিরে এসেছে। সম্পূর্ণ যাত্রাটির গড় গতিবেগ কত?",
+      "options": [
+        "12.5 কিমি/ঘণ্টা",
+        "14 কিমি/ঘণ্টা",
+        "12 কিমি/ঘণ্টা",
+        "13.5 কিমি/ঘণ্টা"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "যাওয়া ও আসার দূরত্ব সমান হলে গড় গতিবেগ = 2xy ÷ (x + y)\n= (2 × 10 × 15) ÷ (10 + 15)\n= 300 ÷ 25 = 12 কিমি/ঘণ্টা\nফাঁদ: সাধারণ গড় (10 + 15) ÷ 2 = 12.5 নয়\nউত্তর: 12 কিমি/ঘণ্টা",
+      "calc": "F(2*10*15, 10 + 15)",
+      "values": [
+        "F(25, 2)",
+        "14",
+        "12",
+        "F(27, 2)"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-058",
+      "pn": 58,
+      "section": "arithmetic",
+      "topic": "ar-simplification",
+      "q": "9 − {{frac:3 3/11}}-এর {{frac:1 2/9}} ÷ {{frac:7/9}}-এর {{frac:5 1/7}} = ?",
+      "options": [
+        "11",
+        "8",
+        "9",
+        "7"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "নিয়ম: আগে ‘-এর’ (of), তারপর ভাগ, তারপর বিয়োগ\n{{frac:3 3/11}}-এর {{frac:1 2/9}} = {{frac:36/11}} × {{frac:11/9}} = 4\n{{frac:7/9}}-এর {{frac:5 1/7}} = {{frac:7/9}} × {{frac:36/7}} = 4\n4 ÷ 4 = 1\n9 − 1 = 8\nউত্তর: 8",
+      "calc": "9 - (F(36, 11) * F(11, 9)) / (F(7, 9) * F(36, 7))",
+      "values": [
+        "11",
+        "8",
+        "9",
+        "7"
+      ],
+      "note": "The Bengali column writes 'Y of X' as 'X-এর Y'."
+    },
+    {
+      "id": "py23s4-059",
+      "pn": 59,
+      "section": "gs",
+      "topic": "gs-awards",
+      "q": "2018 সালে মুক্তি প্রাপ্ত হিন্দি ছবি ‘প্যাডম্যান’ কার প্রকৃত জীবন কাহিনী দ্বারা অনুপ্রাণিত হয়েছিল?",
+      "options": [
+        "অরুণাচলম মুরুগানান্থম",
+        "আর. বাল্কি",
+        "অক্ষয় কুমার",
+        "বিন্দেশ্বর পাঠক"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "‘প্যাডম্যান’ ছবিটি তামিলনাড়ুর সমাজকর্মী **অরুণাচলম মুরুগানান্থম**-এর জীবনের উপর তৈরি, যিনি কম খরচে স্যানিটারি প্যাড তৈরির যন্ত্র উদ্ভাবন করেন। সম্পর্কিত তথ্য: ছবিটির পরিচালক আর. বাল্কি, মুখ্য ভূমিকায় অক্ষয় কুমার; মুরুগানান্থম 2016 সালে পদ্মশ্রী পান।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-060",
+      "pn": 60,
+      "section": "arithmetic",
+      "topic": "ar-percentage",
+      "q": "একটি শহরের বর্তমান জনসংখ্যা 2,00,000। জনসংখ্যা বৃদ্ধির হার প্রথম বছরে 10% এবং দ্বিতীয় বছরে 15% হলে দুই বছর পরে ওই শহরের জনসংখ্যা হবে—",
+      "options": [
+        "2,53,000",
+        "3,50,000",
+        "3,00,000",
+        "2,35,000"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "প্রথম বছর শেষে = 2,00,000 × {{frac:110/100}} = 2,20,000\nদ্বিতীয় বছর শেষে = 2,20,000 × {{frac:115/100}} = 2,53,000\nশর্টকাট: মোট বৃদ্ধি = 10 + 15 + (10 × 15) ÷ 100 = 26.5%; 2,00,000-এর 126.5% = 2,53,000\nউত্তর: 2,53,000",
+      "calc": "200000 * F(110, 100) * F(115, 100)",
+      "values": [
+        "253000",
+        "350000",
+        "300000",
+        "235000"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-061",
+      "pn": 61,
+      "section": "gs",
+      "topic": "gs-geography",
+      "q": "ভানসদা জাতীয় উদ্যানটি কোথায় অবস্থিত?",
+      "options": [
+        "উত্তরপ্রদেশ",
+        "গুজরাট",
+        "রাজস্থান",
+        "মধ্যপ্রদেশ"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "ভানসদা জাতীয় উদ্যান **গুজরাটের** নবসারি জেলায়, অম্বিকা নদীর তীরে অবস্থিত। সম্পর্কিত তথ্য: গুজরাটের গির জাতীয় উদ্যান এশিয়াটিক সিংহের একমাত্র প্রাকৃতিক আবাসস্থল।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-062",
+      "pn": 62,
+      "section": "arithmetic",
+      "topic": "ar-simplification",
+      "q": "নিম্নলিখিত সংখ্যাগুলির মধ্যে বৃহত্তম সংখ্যাটি নির্বাচন করুন :\n[(5+5)²]², [5×5×5]², [5+5+5]³, [5⁵+5⁵+5⁵+5⁵]",
+      "options": [
+        "[(5+5)²]²",
+        "[5×5×5]²",
+        "[5+5+5]³",
+        "[5⁵+5⁵+5⁵+5⁵]"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "[(5+5)²]² = (10²)² = 10⁴ = 10,000\n[5×5×5]² = 125² = 15,625\n[5+5+5]³ = 15³ = 3,375\n[5⁵+5⁵+5⁵+5⁵] = 4 × 3,125 = 12,500\nবৃহত্তম = 15,625\nউত্তর: [5×5×5]²",
+      "calc": "max(((5 + 5)**2)**2, (5*5*5)**2, (5 + 5 + 5)**3, 5**5 + 5**5 + 5**5 + 5**5)",
+      "values": [
+        "((5 + 5)**2)**2",
+        "(5*5*5)**2",
+        "(5 + 5 + 5)**3",
+        "5**5 + 5**5 + 5**5 + 5**5"
+      ],
+      "note": "Exponents are written with superscript digits."
+    },
+    {
+      "id": "py23s4-063",
+      "pn": 63,
+      "section": "gs",
+      "topic": "gs-current",
+      "q": "NASA লুসি মহাকাশযান চালু করেছে কোন মহাকাশীয় বস্তু পর্যবেক্ষণ করতে?",
+      "options": [
+        "চাঁদ",
+        "বৃহস্পতি",
+        "গ্রহাণু",
+        "উল্কা"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "নাসার লুসি মহাকাশযান (উৎক্ষেপণ অক্টোবর 2021) বৃহস্পতির কক্ষপথে থাকা ট্রোজান **গ্রহাণুগুলি** পর্যবেক্ষণের প্রথম মিশন। সম্পর্কিত তথ্য: নাসার ডার্ট মিশন 2022 সালে ডাইমরফস গ্রহাণুকে ধাক্কা দিয়ে তার কক্ষপথ বদলে দিয়েছিল।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-064",
+      "pn": 64,
+      "section": "gs",
+      "topic": "gs-sports",
+      "q": "তাইকোয়ান্দোর ‘উৎপত্তি দেশ’ কোনটি?",
+      "options": [
+        "কোরিয়া",
+        "চীন",
+        "জাপান",
+        "ফিলিপাইন"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "তাইকোয়ান্দো **কোরিয়ার** মার্শাল আর্ট; 2000 সালের সিডনি অলিম্পিক থেকে এটি অলিম্পিকের পদক-ইভেন্ট। সম্পর্কিত তথ্য: জুডো ও কারাটের উৎপত্তি জাপানে।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-065",
+      "pn": 65,
+      "section": "gs",
+      "topic": "gs-static",
+      "q": "‘হর্নবিল উৎসব’ পালিত হয় (অনুষ্ঠিত হয়) কোন রাজ্যে?",
+      "options": [
+        "মণিপুর",
+        "অরুণাচল প্রদেশ",
+        "নাগাল্যান্ড",
+        "মিজোরাম"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "হর্নবিল উৎসব প্রতি বছর 1-10 ডিসেম্বর **নাগাল্যান্ডের** কোহিমার কাছে কিসামা হেরিটেজ ভিলেজে পালিত হয়; একে ‘উৎসবের উৎসব’ বলা হয়। সম্পর্কিত তথ্য: নাগা লোকসংস্কৃতিতে পূজনীয় হর্নবিল পাখির নামেই উৎসবের নাম।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-066",
+      "pn": 66,
+      "section": "gs",
+      "topic": "gs-current",
+      "q": "কোন দেশ 50তম জি7 শীর্ষ সম্মেলন 2024 আয়োজন করেছিল?",
+      "options": [
+        "জাপান",
+        "ইতালি",
+        "আমেরিকা",
+        "ব্রাজিল"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "50তম জি7 শীর্ষ সম্মেলন (জুন 2024) আয়োজন করেছিল **ইতালি**, আপুলিয়ার বোর্গো এগনাজিয়ায়। সম্পর্কিত তথ্য: 51তম জি7 শীর্ষ সম্মেলন 2025 সালে কানাডার কানানাস্কিসে অনুষ্ঠিত হয়।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-067",
+      "pn": 67,
+      "section": "arithmetic",
+      "topic": "ar-time-work",
+      "q": "A ও B দুটি কল দিয়ে একটি ট্যাঙ্ককে ভর্তি করতে যথাক্রমে 5 ঘণ্টা ও 20 ঘণ্টা সময় লাগে। ট্যাঙ্কটিতে ছিদ্র থাকার ফলে দুটি কল একসাথে খোলা অবস্থায় ট্যাঙ্কটি ভর্তি করতে 30 মিনিট সময় বেশি লাগে। যদি ট্যাঙ্কটি ভর্তি থাকে, তবে কেবলমাত্র ছিদ্র থাকার জন্য কত সময় পরে ট্যাঙ্কটি খালি হবে?",
+      "options": [
+        "{{frac:4 1/2}} ঘণ্টা",
+        "9 ঘণ্টা",
+        "18 ঘণ্টা",
+        "36 ঘণ্টা"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "দুটি কল একসাথে 1 ঘণ্টায় ভর্তি করে {{frac:1/5}} + {{frac:1/20}} = {{frac:1/4}} অংশ, অর্থাৎ 4 ঘণ্টায় পূর্ণ\nছিদ্রসহ সময় = 4 ঘণ্টা 30 মিনিট = {{frac:9/2}} ঘণ্টা, অর্থাৎ 1 ঘণ্টায় {{frac:2/9}} অংশ\nছিদ্র 1 ঘণ্টায় খালি করে = {{frac:1/4}} − {{frac:2/9}} = {{frac:1/36}} অংশ\nশর্টকাট: ছিদ্রের সময় = (4 × 4.5) ÷ (4.5 − 4) = 36 ঘণ্টা\nউত্তর: 36 ঘণ্টা",
+      "calc": "1 / (F(1, 5) + F(1, 20) - 1 / (1 / (F(1, 5) + F(1, 20)) + F(1, 2)))",
+      "values": [
+        "F(9, 2)",
+        "9",
+        "18",
+        "36"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-068",
+      "pn": 68,
+      "section": "gs",
+      "topic": "gs-science",
+      "q": "বায়ুমণ্ডলের চাপ মাপার বৈজ্ঞানিক যন্ত্রের নাম কী?",
+      "options": [
+        "গ্যালভানোমিটার",
+        "ফ্যাদোমিটার",
+        "ব্যারোমিটার",
+        "অল্টিমিটার"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "বায়ুমণ্ডলের চাপ মাপা হয় **ব্যারোমিটার** দিয়ে; পারদ ব্যারোমিটার আবিষ্কার করেন টরিসেলি (1643)। সম্পর্কিত তথ্য: গ্যালভানোমিটার তড়িৎপ্রবাহ শনাক্ত করে, ফ্যাদোমিটার সমুদ্রের গভীরতা এবং অল্টিমিটার উচ্চতা মাপে।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-069",
+      "pn": 69,
+      "section": "gs",
+      "topic": "gs-history-ancient",
+      "q": "নিম্নলিখিত ধাতুগুলির মধ্যে কোনটির ব্যবহার হরপ্পাবাসীরা জানতেন না?",
+      "options": [
+        "তামা",
+        "লোহা",
+        "ব্রোঞ্জ",
+        "সোনা"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "হরপ্পাবাসীরা তামা, ব্রোঞ্জ, সোনা ও রুপোর ব্যবহার জানলেও **লোহার** ব্যবহার জানত না; তাই হরপ্পা সভ্যতা তাম্র-ব্রোঞ্জ যুগের সভ্যতা। সম্পর্কিত তথ্য: ভারতে লোহার ব্যাপক ব্যবহার শুরু হয় পরবর্তী বৈদিক যুগে, তখন লোহাকে ‘শ্যাম অয়স’ বা ‘কৃষ্ণ অয়স’ বলা হত।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-070",
+      "pn": 70,
+      "section": "gs",
+      "topic": "gs-sports",
+      "q": "কোন দেশকে ফিফার প্রতিষ্ঠাতা সদস্য হিসেবে বিবেচনা করা হয়?",
+      "options": [
+        "ফ্রান্স",
+        "বেলজিয়াম",
+        "নেদারল্যান্ডস",
+        "সুইজারল্যান্ড"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "ফিফা প্রতিষ্ঠিত হয় 21 মে 1904 প্যারিসে; প্রতিষ্ঠাতা সাতটি দেশ ফ্রান্স, বেলজিয়াম, ডেনমার্ক, নেদারল্যান্ডস, স্পেন, সুইডেন ও সুইজারল্যান্ড। সরকারি উত্তরমালা **ফ্রান্স** ধরেছে, কারণ ফ্রান্সের রাজধানী প্যারিসেই ফিফার জন্ম। তবে বিকল্পের চারটি দেশই প্রতিষ্ঠাতা সদস্য, তাই প্রশ্নটি বিতর্কিত: বেলজিয়াম, নেদারল্যান্ডস ও সুইজারল্যান্ডও সমানভাবে সঠিক। সম্পর্কিত তথ্য: ফিফার সদর দপ্তর সুইজারল্যান্ডের জুরিখে।",
+      "note": "All four options were among FIFA's seven founding members (1904); the official key gives France."
+    },
+    {
+      "id": "py23s4-071",
+      "pn": 71,
+      "section": "arithmetic",
+      "topic": "ar-hcf-lcm",
+      "q": "যদি দুটি 2 অঙ্কের সংখ্যা x এবং y-এর ল.সা.গু. এবং গ.সা.গু. যথাক্রমে 36 এবং 6 হয়, এবং x ≤ y হয়, তাহলে x : y হল",
+      "options": [
+        "2 : 3",
+        "1 : 2",
+        "3 : 5",
+        "4 : 5"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "দুটি সংখ্যার গুণফল = ল.সা.গু. × গ.সা.গু. = 36 × 6 = 216\nসংখ্যা দুটি 6a ও 6b (a, b পরস্পর মৌলিক), তাই ab = 216 ÷ 36 = 6\n(a, b) = (1, 6) হলে সংখ্যা 6 ও 36 — কিন্তু 6 দুই অঙ্কের নয়\n(a, b) = (2, 3) হলে সংখ্যা 12 ও 18 — দুটিই দুই অঙ্কের\nx : y = 12 : 18 = 2 : 3\nউত্তর: 2 : 3",
+      "calc": "[(x // gcd(x, y), y // gcd(x, y)) for x in range(10, 100) for y in range(x, 100) if gcd(x, y) == 6 and x*y == 216][0]",
+      "values": [
+        "(2, 3)",
+        "(1, 2)",
+        "(3, 5)",
+        "(4, 5)"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-072",
+      "pn": 72,
+      "section": "gs",
+      "topic": "gs-sports",
+      "q": "অলিম্পিকের জন্য যোগ্যতা অর্জনকারী প্রথম ভারতীয় মহিলা জিমন্যাস্ট কে?",
+      "options": [
+        "ঝুলন গোস্বামী",
+        "দীপা কর্মকার",
+        "মিতালী রাজ",
+        "গীতা ফোগাট"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "ত্রিপুরার **দীপা কর্মকার** 2016 রিও অলিম্পিকে যোগ্যতা অর্জনকারী প্রথম ভারতীয় মহিলা জিমন্যাস্ট; ভল্ট ইভেন্টে তিনি চতুর্থ হন। সম্পর্কিত তথ্য: তিনি ‘প্রোদুনোভা’ ভল্টের জন্য বিখ্যাত এবং 2016 সালে খেলরত্ন পুরস্কার পান; ঝুলন ও মিতালী ক্রিকেটার, গীতা ফোগাট কুস্তিগির।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-073",
+      "pn": 73,
+      "section": "gs",
+      "topic": "gs-current",
+      "q": "18তম লোকসভায় স্পিকার (অধ্যক্ষ) হিসাবে কে পুনঃনির্বাচিত হয়েছেন?",
+      "options": [
+        "জগদীপ ধনখড়",
+        "ওম বিড়লা",
+        "হরিবংশ নারায়ণ সিং",
+        "সুমিত্রা মহাজন"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "জুন 2024-এ **ওম বিড়লা** ধ্বনি ভোটে 18তম লোকসভার স্পিকার হিসেবে পুনর্নির্বাচিত হন। সম্পর্কিত তথ্য: সংবিধানের 93 নং ধারায় লোকসভার স্পিকার ও ডেপুটি স্পিকার নির্বাচনের কথা বলা আছে; জগদীপ ধনখড় ছিলেন উপরাষ্ট্রপতি তথা রাজ্যসভার চেয়ারম্যান।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-074",
+      "pn": 74,
+      "section": "arithmetic",
+      "topic": "ar-time-distance",
+      "q": "{{frac:2 2/9}} মিটার/সেকেন্ড গতিবেগের কিমি/ঘণ্টা-য় পরিবর্তিত গতিবেগ কত?",
+      "options": [
+        "6 কিমি/ঘণ্টা",
+        "12 কিমি/ঘণ্টা",
+        "8 কিমি/ঘণ্টা",
+        "10 কিমি/ঘণ্টা"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "মিটার/সেকেন্ড থেকে কিমি/ঘণ্টা করতে {{frac:18/5}} দিয়ে গুণ করতে হয়\n{{frac:2 2/9}} = {{frac:20/9}}\n{{frac:20/9}} × {{frac:18/5}} = 8\nউত্তর: 8 কিমি/ঘণ্টা",
+      "calc": "F(20, 9) * F(18, 5)",
+      "values": [
+        "6",
+        "12",
+        "8",
+        "10"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-075",
+      "pn": 75,
+      "section": "gs",
+      "topic": "gs-static",
+      "q": "চিলড্রেনস ফিল্ম সোসাইটি অফ ইন্ডিয়া প্রতিষ্ঠিত হয়",
+      "options": [
+        "1955 সালে",
+        "1956 সালে",
+        "1990 সালে",
+        "1959 সালে"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "চিলড্রেনস ফিল্ম সোসাইটি অফ ইন্ডিয়া প্রতিষ্ঠিত হয় **1955 সালে**, জওহরলাল নেহরুর উদ্যোগে। সম্পর্কিত তথ্য: এর সদর দপ্তর মুম্বইয়ে; প্রথম চেয়ারম্যান ছিলেন হৃদয়নাথ কুঞ্জরু।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-076",
+      "pn": 76,
+      "section": "arithmetic",
+      "topic": "ar-number",
+      "q": "8270-এর সাথে সর্বনিম্ন কোন ধনাত্মক পূর্ণসংখ্যা যোগ করলে সেটি 16 দ্বারা বিভাজ্য হবে?",
+      "options": [
+        "2",
+        "4",
+        "8",
+        "6"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "8270 ÷ 16: 16 × 516 = 8256, ভাগশেষ = 8270 − 8256 = 14\nযোগ করতে হবে = 16 − 14 = 2\nযাচাই: 8272 ÷ 16 = 517\nশর্টকাট: যোগ করার সংখ্যা = ভাজক − ভাগশেষ\nউত্তর: 2",
+      "calc": "(16 - 8270 % 16) % 16",
+      "values": [
+        "2",
+        "4",
+        "8",
+        "6"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-077",
+      "pn": 77,
+      "section": "arithmetic",
+      "topic": "ar-profit-loss",
+      "q": "একজন ব্যবসায়ী দু-প্রকার কফি যথাক্রমে 8,000 টাকা ও 10,000 টাকা কুইন্টাল দরে ক্রয় করে 10:6 অনুপাতে মিশ্রিত করলেন। যদি তিনি মোটের উপর 20% লাভ করেন, তবে ওই মিশ্রিত কফি কত টাকা কুইন্টাল দরে বিক্রয় করেন?",
+      "options": [
+        "10,500 টাকা",
+        "3,500 টাকা",
+        "9,500 টাকা",
+        "10,200 টাকা"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "16 কুইন্টাল মিশ্রণের দাম = 10 × 8,000 + 6 × 10,000 = 1,40,000 টাকা\nপ্রতি কুইন্টালের গড় ক্রয়মূল্য = 1,40,000 ÷ 16 = 8,750 টাকা\n20% লাভে বিক্রয়মূল্য = 8,750 × {{frac:120/100}} = 10,500 টাকা\nউত্তর: 10,500 টাকা",
+      "calc": "F(10*8000 + 6*10000, 16) * F(120, 100)",
+      "values": [
+        "10500",
+        "3500",
+        "9500",
+        "10200"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-078",
+      "pn": 78,
+      "section": "arithmetic",
+      "topic": "ar-profit-loss",
+      "q": "একটি সাইকেলের ধার্যমূল্য 4,000 টাকা। সাইকেলটি বিক্রয় করার সময় পরপর দুবার যথাক্রমে 20% ও 10% ছাড় দিলে ক্রেতার বাঁচবে",
+      "options": [
+        "800 টাকা",
+        "320 টাকা",
+        "1,120 টাকা",
+        "480 টাকা"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "20% ছাড়ের পর দাম = 4,000 × {{frac:80/100}} = 3,200 টাকা\n10% ছাড়ের পর দাম = 3,200 × {{frac:90/100}} = 2,880 টাকা\nক্রেতার সাশ্রয় = 4,000 − 2,880 = 1,120 টাকা\nশর্টকাট: সমতুল্য ছাড় = 20 + 10 − (20 × 10) ÷ 100 = 28%; 4,000-এর 28% = 1,120\nউত্তর: 1,120 টাকা",
+      "calc": "4000 - 4000 * F(80, 100) * F(90, 100)",
+      "values": [
+        "800",
+        "320",
+        "1120",
+        "480"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-079",
+      "pn": 79,
+      "section": "gs",
+      "topic": "gs-history-ancient",
+      "q": "নিম্নলিখিত কোন শাসক মহাবলিপুরমের রথমন্দির নির্মাণ করেছিলেন?",
+      "options": [
+        "দ্বিতীয় পুলকেশী",
+        "রাজেন্দ্র চোল",
+        "দ্বিতীয় নরসিংহ বর্মণ",
+        "রাজরাজ"
+      ],
+      "answer": "C",
+      "status": "dropped",
+      "explanation": "মহাবলিপুরমের পঞ্চরথ (একশিলা রথমন্দির) নির্মাণ করেন পল্লব রাজা **প্রথম নরসিংহবর্মণ (মামল্ল)**, দ্বিতীয় নন; তাই কোনো বিকল্পই পুরোপুরি সঠিক নয় এবং কমিশন প্রশ্নটি বাতিল করেছে। সম্পর্কিত তথ্য: মহাবলিপুরমের তটমন্দির নির্মাণ করেন দ্বিতীয় নরসিংহবর্মণ (রাজসিংহ)।",
+      "note": "Cancelled by the Commission (mark awarded to all candidates). The Pancha Rathas were built by Narasimhavarman I; option C names Narasimhavarman II, so no option is strictly correct. C is kept as the nearest answer."
+    },
+    {
+      "id": "py23s4-080",
+      "pn": 80,
+      "section": "arithmetic",
+      "topic": "ar-percentage",
+      "q": "একটি শহরের মোট জনসংখ্যা 6000 এবং মোট জনসংখ্যার {{frac:3/12}} অংশ পুরুষ, বাকিরা মহিলা। যদি পুরুষের 30% বিবাহিত হয়, তবে শতকরা বিবাহিত মহিলার সংখ্যা—",
+      "options": [
+        "10%",
+        "15%",
+        "25%",
+        "35%"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "পুরুষ = 6000 × {{frac:3/12}} = 1500, মহিলা = 6000 − 1500 = 4500\nবিবাহিত পুরুষ = 1500-এর 30% = 450\nপ্রত্যেক বিবাহিত পুরুষের স্ত্রী এই শহরেরই ধরলে বিবাহিত মহিলা = 450\nবিবাহিত মহিলার শতকরা হার = (450 ÷ 4500) × 100 = 10%\nউত্তর: 10%",
+      "calc": "100 * F(1500 * 30 // 100, 6000 - 1500)",
+      "values": [
+        "10",
+        "15",
+        "25",
+        "35"
+      ],
+      "note": "Assumes every married man is married to a woman of the same city; the percentage is of the female population."
+    },
+    {
+      "id": "py23s4-081",
+      "pn": 81,
+      "section": "arithmetic",
+      "topic": "ar-time-work",
+      "q": "X, Y-এর দ্বিগুণ দক্ষ এবং তারা একসাথে একটি কাজ 20 দিনে সম্পূর্ণ করে। কতদিনে X একা সেই কাজটি শেষ করবে?",
+      "options": [
+        "22 দিন",
+        "30 দিন",
+        "35 দিন",
+        "40 দিন"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "X ও Y-এর কাজের ক্ষমতার অনুপাত = 2 : 1\nএকসাথে দিনে 3 একক কাজ, 20 দিনে মোট কাজ = 60 একক\nX একা দিনে 2 একক করে, সময় = 60 ÷ 2 = 30 দিন\nশর্টকাট: X একা = 20 × {{frac:3/2}} = 30 দিন\nউত্তর: 30 দিন",
+      "calc": "F(20 * (2 + 1), 2)",
+      "values": [
+        "22",
+        "30",
+        "35",
+        "40"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-082",
+      "pn": 82,
+      "section": "arithmetic",
+      "topic": "ar-time-distance",
+      "q": "এক ব্যক্তি 84 মিনিটে 6 কিমি দূরত্ব অতিক্রম করার সিদ্ধান্ত নিলেন। তিনি ওই দূরত্বের {{frac:2/3}} অংশ 4 কিমি/ঘণ্টা বেগে এবং অবশিষ্টাংশ অন্য গতিবেগে যাওয়ার সিদ্ধান্ত নিলেন। {{frac:2/3}} অংশ দূরত্ব অতিক্রান্ত হওয়ার পরের গতিবেগ নির্ণয় করুন।",
+      "options": [
+        "4.5 কিমি/ঘণ্টা",
+        "5 কিমি/ঘণ্টা",
+        "5.5 কিমি/ঘণ্টা",
+        "6 কিমি/ঘণ্টা"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "দূরত্বের {{frac:2/3}} = 6 × {{frac:2/3}} = 4 কিমি\n4 কিমি/ঘণ্টা বেগে 4 কিমি যেতে সময় = 1 ঘণ্টা = 60 মিনিট\nবাকি সময় = 84 − 60 = 24 মিনিট = {{frac:2/5}} ঘণ্টা\nবাকি দূরত্ব = 6 − 4 = 2 কিমি\nগতিবেগ = 2 ÷ {{frac:2/5}} = 5 কিমি/ঘণ্টা\nউত্তর: 5 কিমি/ঘণ্টা",
+      "calc": "F(6 - 4) / (F(84, 60) - F(4, 4))",
+      "values": [
+        "F(9, 2)",
+        "5",
+        "F(11, 2)",
+        "6"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-083",
+      "pn": 83,
+      "section": "gs",
+      "topic": "gs-static",
+      "q": "অগ্নি-মন্দির কীসের সাথে সম্পর্কিত?",
+      "options": [
+        "হিন্দু ধর্মমত",
+        "ইহুদি ধর্মমত",
+        "জৈন ধর্মমত",
+        "জরথুস্ট্রিয়ান ধর্মমত"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "অগ্নি-মন্দির (আগিয়ারি বা আতশ বেহরাম) **জরথুস্ট্রীয় (পারসি) ধর্মের** উপাসনাস্থল, যেখানে পবিত্র অগ্নি সর্বদা প্রজ্বলিত রাখা হয়। সম্পর্কিত তথ্য: এই ধর্মের প্রবর্তক জরথুস্ট্র এবং ধর্মগ্রন্থ জেন্দ আবেস্তা।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-084",
+      "pn": 84,
+      "section": "gs",
+      "topic": "gs-science",
+      "q": "মানব রক্তের পিএইচ (pH)-এর মান হল",
+      "options": [
+        "7.4",
+        "8.3",
+        "6.8",
+        "7"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "মানুষের রক্তের pH প্রায় **7.4** (7.35 থেকে 7.45), অর্থাৎ রক্ত সামান্য ক্ষারীয়। সম্পর্কিত তথ্য: পাকস্থলীর পাচক রস হাইড্রোক্লোরিক অ্যাসিডের জন্য তীব্র অম্লীয় (pH প্রায় 1.5 থেকে 2)।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-085",
+      "pn": 85,
+      "section": "gs",
+      "topic": "gs-static",
+      "q": "নিম্নলিখিত কোন রাষ্ট্রের জাতিসংঘে নিরাপত্তা পরিষদে ভেটো ক্ষমতা নেই?",
+      "options": [
+        "আমেরিকা যুক্তরাষ্ট্র",
+        "যুক্তরাজ্য",
+        "কানাডা",
+        "ফ্রান্স"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "নিরাপত্তা পরিষদের পাঁচ স্থায়ী সদস্য — আমেরিকা যুক্তরাষ্ট্র, যুক্তরাজ্য, ফ্রান্স, রাশিয়া ও চীন — ভেটো ক্ষমতার অধিকারী; **কানাডা** স্থায়ী সদস্য নয়। সম্পর্কিত তথ্য: নিরাপত্তা পরিষদে মোট 15 সদস্য, তার মধ্যে 10টি অস্থায়ী সদস্য দুই বছরের জন্য নির্বাচিত হয়।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-086",
+      "pn": 86,
+      "section": "gs",
+      "topic": "gs-static",
+      "q": "PETA-এর পূর্ণরূপ, একটি সংগঠন যেটি পশুদের সাথে অশোভন আচরণের বিরুদ্ধে কাজ করে—",
+      "options": [
+        "মানুষ, পরিবেশ এবং চিকিৎসা করা প্রাণী",
+        "পশুদের নৈতিক চিকিৎসার জন্য মানুষ",
+        "পরিবেশ এবং প্রাণীদের চিকিৎসার জন্য মানুষ",
+        "প্রাণীদের পরিবেশ ও চিকিৎসার জন্য প্যানেল"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "PETA-র পূর্ণরূপ **People for the Ethical Treatment of Animals**, অর্থাৎ ‘পশুদের নৈতিক চিকিৎসার জন্য মানুষ’; এটি পশুদের প্রতি নিষ্ঠুরতার বিরুদ্ধে কাজ করা একটি আন্তর্জাতিক সংগঠন। সম্পর্কিত তথ্য: সংগঠনটি 1980 সালে আমেরিকা যুক্তরাষ্ট্রে ইনগ্রিড নিউকার্ক ও অ্যালেক্স প্যাচেকো প্রতিষ্ঠা করেন।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-087",
+      "pn": 87,
+      "section": "arithmetic",
+      "topic": "ar-time-distance",
+      "q": "এক ঘণ্টায় একটি নৌকা স্রোতের অনুকূলে 11 কিমি/ঘণ্টা বেগে এবং স্রোতের প্রতিকূলে 5 কিমি/ঘণ্টা বেগে যায়। স্থির জলে নৌকাটির গতিবেগ (কিমি/ঘণ্টা-এ) হল",
+      "options": [
+        "3 কিমি/ঘণ্টা",
+        "5 কিমি/ঘণ্টা",
+        "8 কিমি/ঘণ্টা",
+        "9 কিমি/ঘণ্টা"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "স্থির জলে নৌকার বেগ = (অনুকূল বেগ + প্রতিকূল বেগ) ÷ 2\n= (11 + 5) ÷ 2 = 8 কিমি/ঘণ্টা\nফাঁদ: (11 − 5) ÷ 2 = 3 হল স্রোতের বেগ, নৌকার নয়\nউত্তর: 8 কিমি/ঘণ্টা",
+      "calc": "F(11 + 5, 2)",
+      "values": [
+        "3",
+        "5",
+        "8",
+        "9"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-088",
+      "pn": 88,
+      "section": "gs",
+      "topic": "gs-science",
+      "q": "কোন বিজ্ঞানী সর্বপ্রথম গতিসূত্রের কথা বলেছিলেন?",
+      "options": [
+        "বার্নহার্ড নোবেল",
+        "আইজ্যাক নিউটন",
+        "সি. ভি. রামন",
+        "আইনস্টাইন"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "**আইজ্যাক নিউটন** 1687 সালে ‘প্রিন্সিপিয়া ম্যাথেমেটিকা’ গ্রন্থে গতির তিনটি সূত্র প্রথম প্রকাশ করেন। সম্পর্কিত তথ্য: একই গ্রন্থে তিনি মহাকর্ষের সূত্রও প্রকাশ করেন।",
+      "note": "The English version asks about 'equations of motion'; the Bengali version asks about the laws of motion."
+    },
+    {
+      "id": "py23s4-089",
+      "pn": 89,
+      "section": "gs",
+      "topic": "gs-static",
+      "q": "‘কলমকারি’ চিত্রকলা হল",
+      "options": [
+        "দক্ষিণ ভারতের হাতে আঁকা সুতিবস্ত্র।",
+        "উত্তর-পূর্ব ভারতে বাঁশের কাজের হস্তশিল্পের ওপর হাতে আঁকা চিত্রকলা।",
+        "পশ্চিম হিমালয় সংলগ্ন এলাকার পশমি বস্ত্রের উপর ব্লক-এ ছাপানো চিত্রকলা।",
+        "উত্তর-পশ্চিম ভারতের রেশমি বস্ত্রের উপর হাতে আঁকা শিল্পকলা।"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "কলমকারি হল **দক্ষিণ ভারতের** (মূলত অন্ধ্রপ্রদেশ) সুতিবস্ত্রের উপর কলম দিয়ে হাতে আঁকা বা ব্লকে ছাপা শিল্প। সম্পর্কিত তথ্য: এর দুটি প্রধান ধারা শ্রীকালহস্তী (হাতে আঁকা) ও মছলিপত্তনম (ব্লক ছাপা); মছলিপত্তনম কলমকারি জিআই ট্যাগ পেয়েছে।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-090",
+      "pn": 90,
+      "section": "gs",
+      "topic": "gs-awards",
+      "q": "কোন দেশের সশস্ত্র বাহিনী সম্প্রতি অসাধারণ পারফরম্যান্সের জন্য গোল্ডেন আউল পুরস্কারে ভূষিত হয়েছে?",
+      "options": [
+        "চীন",
+        "শ্রীলঙ্কা",
+        "সিঙ্গাপুর",
+        "ভারত"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "সরকারি উত্তরমালা অনুযায়ী অসাধারণ কৃতিত্বের জন্য **ভারতের** সশস্ত্র বাহিনী গোল্ডেন আউল পুরস্কারে ভূষিত হয়েছে। সংবাদ অনুযায়ী 2024 সালে শ্রীলঙ্কার ডিফেন্স সার্ভিসেস কমান্ড অ্যান্ড স্টাফ কলেজ (DSCSC) ভারতীয় সশস্ত্র বাহিনীকে এই সম্মান দেয়; অর্থাৎ শ্রীলঙ্কা পুরস্কারদাতা, প্রাপক ভারত। সম্পর্কিত তথ্য: ভারতের তিন সশস্ত্র বাহিনীর সর্বাধিনায়ক হলেন রাষ্ট্রপতি।",
+      "note": "Fact could not be independently verified; the answer follows the official key."
+    },
+    {
+      "id": "py23s4-091",
+      "pn": 91,
+      "section": "gs",
+      "topic": "gs-awards",
+      "q": "কে আন্তর্জাতিক বুকার প্রাইজ 2024 লাভ করেছেন?",
+      "options": [
+        "মিস জেনি এরপেনবেক",
+        "মার্গারেট এটউড",
+        "টনি মরিসন",
+        "জে. কে. রাউলিং"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "আন্তর্জাতিক বুকার প্রাইজ 2024 পান জার্মান লেখিকা **জেনি এরপেনবেক**, ‘কাইরোস’ উপন্যাসের জন্য (অনুবাদক মাইকেল হফম্যান)। সম্পর্কিত তথ্য: 2025 সালে এই পুরস্কার পান কন্নড় লেখিকা বানু মুশতাক, ‘হার্ট ল্যাম্প’ গ্রন্থের জন্য (অনুবাদক দীপা ভাস্তি)।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-092",
+      "pn": 92,
+      "section": "gs",
+      "topic": "gs-science",
+      "q": "একটি আলোকতড়িৎ ক্রিয়ার প্রভাবে ব্যবহৃত ধাতুর কার্য অপেক্ষকের এস.আই. একক কী?",
+      "options": [
+        "জুল",
+        "নিউটন",
+        "প্যাসকেল",
+        "হার্টজ"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "কার্য অপেক্ষক হল ধাতু থেকে ইলেকট্রন মুক্ত করার জন্য প্রয়োজনীয় ন্যূনতম শক্তি, তাই এর এস.আই. একক **জুল**; ব্যবহারিকভাবে একে প্রায়ই ইলেকট্রন-ভোল্টে প্রকাশ করা হয়। সম্পর্কিত তথ্য: আলোকতড়িৎ ক্রিয়ার ব্যাখ্যার জন্য আইনস্টাইন 1921 সালের নোবেল পুরস্কার পান।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-093",
+      "pn": 93,
+      "section": "gs",
+      "topic": "gs-history-modern",
+      "q": "কে এশিয়াটিক সোসাইটি অফ্ বেঙ্গল প্রতিষ্ঠা করেন?",
+      "options": [
+        "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+        "মধুসূদন দত্ত",
+        "চার্লস উইলকিনস্",
+        "স্যার উইলিয়াম জোন্স"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "এশিয়াটিক সোসাইটি অফ বেঙ্গল প্রতিষ্ঠা করেন **স্যার উইলিয়াম জোন্স**, 15 জানুয়ারি 1784 কলকাতায় (গভর্নর-জেনারেল ওয়ারেন হেস্টিংসের সময়ে)। সম্পর্কিত তথ্য: চার্লস উইলকিনস 1785 সালে ভগবদ্গীতার প্রথম ইংরেজি অনুবাদ করেন।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-094",
+      "pn": 94,
+      "section": "arithmetic",
+      "topic": "ar-ratio",
+      "q": "পিতা, মাতা ও পুত্রের বর্তমান বয়সের অনুপাত 6 : 5 : 1। যখন পুত্রের বয়স পিতার বর্তমান বয়সের সমান হবে তখন তাদের তিনজনের বয়সের সমষ্টি হবে 135 বছর। মায়ের বর্তমান বয়স নির্ণয় করো",
+      "options": [
+        "30 বছর",
+        "36 বছর",
+        "25 বছর",
+        "35 বছর"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "বর্তমান বয়স: পিতা 6k, মাতা 5k, পুত্র k\nপুত্রের বয়স 6k হতে লাগবে 5k বছর\nতখন বয়স: পিতা 11k, মাতা 10k, পুত্র 6k; সমষ্টি 27k = 135 ⇒ k = 5\nমায়ের বর্তমান বয়স = 5 × 5 = 25 বছর\nউত্তর: 25 বছর",
+      "calc": "5 * F(135, (6 + 5 + 1) + 3*5)",
+      "values": [
+        "30",
+        "36",
+        "25",
+        "35"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-095",
+      "pn": 95,
+      "section": "arithmetic",
+      "topic": "ar-average",
+      "q": "10 টি সংখ্যার গড় হল 20। প্রতিটি সংখ্যা যদি 5 করে বৃদ্ধি পায়, তাহলে নতুন গড় কত?",
+      "options": [
+        "24",
+        "20",
+        "30",
+        "25"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "প্রতিটি সংখ্যা 5 করে বাড়লে গড়ও ঠিক 5 বাড়ে\nনতুন গড় = 20 + 5 = 25\nযাচাই: মোট 200 থেকে বেড়ে 250, 250 ÷ 10 = 25\nউত্তর: 25",
+      "calc": "F(10*20 + 10*5, 10)",
+      "values": [
+        "24",
+        "20",
+        "30",
+        "25"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-096",
+      "pn": 96,
+      "section": "gs",
+      "topic": "gs-current",
+      "q": "কোন রাষ্ট্র 2025-2026 এই সময়কালের মেয়াদে সম্মিলিত জাতিপুঞ্জের, নিরাপত্তা পরিষদের অস্থায়ী সদস্য হিসাবে নির্বাচিত হয়নি?",
+      "options": [
+        "পাকিস্তান",
+        "সোমালিয়া",
+        "ডেনমার্ক",
+        "শ্রীলঙ্কা"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "জুন 2024-এ 2025-2026 মেয়াদের জন্য নিরাপত্তা পরিষদের অস্থায়ী সদস্য নির্বাচিত হয় পাকিস্তান, সোমালিয়া, ডেনমার্ক, গ্রিস ও পানামা; **শ্রীলঙ্কা** নির্বাচিত হয়নি। সম্পর্কিত তথ্য: ভারত শেষবার 2021-2022 মেয়াদে অষ্টমবারের জন্য অস্থায়ী সদস্য ছিল।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-097",
+      "pn": 97,
+      "section": "arithmetic",
+      "topic": "ar-number",
+      "q": "একটি পরীক্ষায় মোট 62 টি প্রশ্ন ছিল। প্রতিটি সঠিক উত্তরের জন্য 2 নম্বর দেওয়া হয় এবং প্রতিটি ভুল উত্তরের জন্য 1 নম্বর কাটা হয়। রমেন প্রতিটি প্রশ্নের উত্তর দিয়ে মোট 34 নম্বর পেয়েছিল। রমেন কতগুলি প্রশ্নের সঠিক উত্তর দিয়েছিল তা নির্ণয় করুন।",
+      "options": [
+        "34",
+        "28",
+        "33",
+        "32"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "ধরি সঠিক উত্তর c, ভুল উত্তর 62 − c\n2c − (62 − c) = 34\n3c = 96 ⇒ c = 32\nযাচাই: 32 × 2 − 30 × 1 = 64 − 30 = 34\nউত্তর: 32",
+      "calc": "F(34 + 62*1, 2 + 1)",
+      "values": [
+        "34",
+        "28",
+        "33",
+        "32"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s4-098",
+      "pn": 98,
+      "section": "gs",
+      "topic": "gs-geography",
+      "q": "ভারতের আমিন্দিভি দ্বীপপুঞ্জ নীচের কোনটির জন্য সবচেয়ে বেশি পরিচিত?",
+      "options": [
+        "প্রবালপ্রাচীর / প্রাচীর",
+        "অতল ভক্ত",
+        "সিমাউন্ট",
+        "মোহনা"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "আমিন্দিভি দ্বীপপুঞ্জ লাক্ষাদ্বীপের উত্তরাংশের দ্বীপগোষ্ঠী, যা **প্রবাল প্রাচীর ও প্রবাল অ্যাটল** দিয়ে গঠিত। সম্পর্কিত তথ্য: 9° চ্যানেল মিনিকয়কে লাক্ষাদ্বীপের মূল দ্বীপগুলি থেকে এবং 8° চ্যানেল মিনিকয়কে মালদ্বীপ থেকে পৃথক করেছে।",
+      "note": "Bengali option B is printed 'অতল ভক্ত' (for 'Abyssal Fans')."
+    },
+    {
+      "id": "py23s4-099",
+      "pn": 99,
+      "section": "gs",
+      "topic": "gs-history-ancient",
+      "q": "‘যোগ’-এর মূল নীচের কোন বেদের স্তোত্রে পাওয়া যায়?",
+      "options": [
+        "ঋগ্বেদ",
+        "অথর্ববেদ",
+        "যজুর্বেদ",
+        "সামবেদ"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "‘যোগ’ শব্দ ও ধারণার মূল প্রথম পাওয়া যায় **ঋগ্বেদের** স্তোত্রে। সম্পর্কিত তথ্য: পতঞ্জলি ‘যোগসূত্র’ গ্রন্থে যোগকে সুসংবদ্ধ রূপ দেন; 2015 থেকে প্রতি বছর 21 জুন আন্তর্জাতিক যোগ দিবস পালিত হয়।",
+      "note": ""
+    },
+    {
+      "id": "py23s4-100",
+      "pn": 100,
+      "section": "arithmetic",
+      "topic": "ar-time-work",
+      "q": "20 জন লোক একটি কাজ 10 দিনে সম্পূর্ণ করতে পারে। 5 দিন পরে আরও 20 জন লোক দলে যোগ দিল। তাহলে সম্পূর্ণ কাজটি শেষ হতে মোট কতদিন লাগবে?",
+      "options": [
+        "7.5 দিন",
+        "8 দিন",
+        "8.5 দিন",
+        "6 দিন"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "মোট কাজ = 20 × 10 = 200 জন-দিন\n5 দিনে হয়েছে 20 × 5 = 100 জন-দিন, বাকি 100 জন-দিন\nএখন লোক 40 জন, বাকি কাজে সময় = 100 ÷ 40 = 2.5 দিন\nমোট সময় = 5 + 2.5 = 7.5 দিন\nউত্তর: 7.5 দিন",
+      "calc": "5 + F(20*10 - 20*5, 20 + 20)",
+      "values": [
+        "F(15, 2)",
+        "8",
+        "F(17, 2)",
+        "6"
+      ],
+      "note": ""
+    }
+  ]
+}

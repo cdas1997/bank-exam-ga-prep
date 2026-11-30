@@ -1,0 +1,501 @@
+{
+  "mock": 6,
+  "section": "english",
+  "questions": [
+    {
+      "id": "m06e01",
+      "topic": "en-prepositions",
+      "q": "He was found guilty ___ murder and sentenced to life imprisonment.",
+      "options": [
+        "for",
+        "of",
+        "with",
+        "in"
+      ],
+      "answer": "B",
+      "explanation": "We say **guilty of** a crime or fault. 'Guilty for murder' is a common error; 'for' goes with 'punished for' or 'sentenced for', not with 'guilty'.",
+      "difficulty": 1
+    },
+    {
+      "id": "m06e02",
+      "topic": "en-prepositions",
+      "q": "I am grateful ___ you for your timely help.",
+      "options": [
+        "to",
+        "for",
+        "with",
+        "of"
+      ],
+      "answer": "A",
+      "explanation": "We are **grateful to** a person **for** a thing. Since 'for your timely help' already names the thing, the blank before the person needs 'to'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m06e03",
+      "topic": "en-prepositions",
+      "q": "Your pen is similar ___ mine.",
+      "options": [
+        "with",
+        "as",
+        "than",
+        "to"
+      ],
+      "answer": "D",
+      "explanation": "The adjective 'similar' always takes **to**: similar to something. 'Similar with' and 'similar as' are incorrect.",
+      "difficulty": 1
+    },
+    {
+      "id": "m06e04",
+      "topic": "en-prepositions",
+      "q": "She takes great pride ___ her work.",
+      "options": [
+        "on",
+        "of",
+        "in",
+        "at"
+      ],
+      "answer": "C",
+      "explanation": "We **take pride in** something. 'On' is tempting because of the verb form 'pride oneself on', but the noun 'pride' takes 'in'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m06e05",
+      "topic": "en-phrasal-verbs",
+      "q": "While walking in the garden, he suddenly ___ a brilliant idea to solve the problem.",
+      "options": [
+        "hit at",
+        "hit back",
+        "hit out",
+        "hit upon"
+      ],
+      "answer": "D",
+      "explanation": "**Hit upon** (or hit on) means to discover or think of something suddenly. 'Hit at' and 'hit out' mean to attack, and 'hit back' means to retaliate.",
+      "difficulty": 2
+    },
+    {
+      "id": "m06e06",
+      "topic": "en-phrasal-verbs",
+      "q": "After a long argument, the father finally gave in to his son's demand.\nHere 'gave in' means",
+      "options": [
+        "objected",
+        "yielded",
+        "distributed",
+        "postponed"
+      ],
+      "answer": "B",
+      "explanation": "**Give in** means to yield or stop resisting. 'Distributed' is the meaning of 'give out' (or 'give away'), not 'give in'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m06e07",
+      "topic": "en-idioms",
+      "q": "The thief and the watchman were hand in glove; that is how the theft took place.\nHere 'hand in glove' means",
+      "options": [
+        "working together closely in secret",
+        "bitter enemies",
+        "total strangers",
+        "afraid of each other"
+      ],
+      "answer": "A",
+      "explanation": "**Hand in glove** means in close partnership, usually for some dishonest purpose. The context of the theft shows they were secretly working together, not enemies or strangers.",
+      "difficulty": 1
+    },
+    {
+      "id": "m06e08",
+      "topic": "en-idioms",
+      "q": "After years of quarrelling, the two neighbours decided to bury the hatchet.\nHere 'bury the hatchet' means",
+      "options": [
+        "go to court",
+        "hide their weapons",
+        "make peace",
+        "divide their land"
+      ],
+      "answer": "C",
+      "explanation": "**Bury the hatchet** means to end a quarrel and make peace. 'Hide their weapons' is only the literal meaning of the words, not the idiom.",
+      "difficulty": 1
+    },
+    {
+      "id": "m06e09",
+      "topic": "en-idioms",
+      "q": "When he said that poverty was the root of the problem, he hit the nail on the ___.",
+      "options": [
+        "point",
+        "head",
+        "top",
+        "mark"
+      ],
+      "answer": "B",
+      "explanation": "The idiom is **hit the nail on the head**, meaning to say exactly the right thing. 'Hit the mark' is a separate idiom; it is never 'the nail on the mark'.",
+      "difficulty": 1
+    },
+    {
+      "id": "m06e10",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Gigantic' is",
+      "options": [
+        "Tiny",
+        "Graceful",
+        "Gentle",
+        "Huge"
+      ],
+      "answer": "D",
+      "explanation": "**Gigantic** means extremely large, so its synonym is **huge**. 'Tiny' is its opposite.",
+      "difficulty": 1
+    },
+    {
+      "id": "m06e11",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Hamper' is",
+      "options": [
+        "Hinder",
+        "Help",
+        "Hurry",
+        "Hide"
+      ],
+      "answer": "A",
+      "explanation": "As a verb, **hamper** means to obstruct or slow down, i.e. **hinder**: heavy rain hampered the rescue work. 'Help' is nearly its opposite.",
+      "difficulty": 2
+    },
+    {
+      "id": "m06e12",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Garrulous' is",
+      "options": [
+        "Silent",
+        "Generous",
+        "Talkative",
+        "Fierce"
+      ],
+      "answer": "C",
+      "explanation": "**Garrulous** means excessively talkative, especially about trivial things. 'Silent' is its opposite, and 'Generous' only looks similar because it also begins with 'g'.",
+      "difficulty": 3
+    },
+    {
+      "id": "m06e13",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Genuine' is",
+      "options": [
+        "Real",
+        "Fake",
+        "Authentic",
+        "Pure"
+      ],
+      "answer": "B",
+      "explanation": "**Genuine** means real or authentic, so its opposite is **fake**. 'Real' and 'Authentic' are synonyms, not antonyms.",
+      "difficulty": 1
+    },
+    {
+      "id": "m06e14",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Gradual' is",
+      "options": [
+        "Sudden",
+        "Slow",
+        "Steady",
+        "Continuous"
+      ],
+      "answer": "A",
+      "explanation": "**Gradual** means happening slowly, step by step; its opposite is **sudden**. 'Slow' and 'Steady' are close in meaning to 'gradual', not opposite.",
+      "difficulty": 2
+    },
+    {
+      "id": "m06e15",
+      "topic": "en-one-word",
+      "q": "A person who lives alone in a lonely place, away from society, especially for religious reasons, is called a/an",
+      "options": [
+        "Pilgrim",
+        "Nomad",
+        "Emigrant",
+        "Hermit"
+      ],
+      "answer": "D",
+      "explanation": "A **hermit** lives in solitude, often for religious reasons. A pilgrim travels to a holy place, a nomad wanders from place to place, and an emigrant leaves his country to settle abroad.",
+      "difficulty": 1
+    },
+    {
+      "id": "m06e16",
+      "topic": "en-one-word",
+      "q": "A person who eats too much is called a/an",
+      "options": [
+        "Gourmet",
+        "Carnivore",
+        "Glutton",
+        "Vegetarian"
+      ],
+      "answer": "C",
+      "explanation": "A **glutton** eats greedily and too much. A gourmet is a judge of good food, not a big eater, and a carnivore is a flesh-eating animal.",
+      "difficulty": 2
+    },
+    {
+      "id": "m06e17",
+      "topic": "en-spelling",
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Guarantee",
+        "Garantee",
+        "Guarentee",
+        "Gaurantee"
+      ],
+      "answer": "A",
+      "explanation": "The correct spelling is **g-u-a-r-a-n-t-e-e**: 'gu' at the start, 'a' before 'ntee'. The other forms drop the 'u', change the second 'a' to 'e', or swap 'ua' to 'au'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m06e18",
+      "topic": "en-spelling",
+      "q": "The miser kept a secret ___ of gold coins under the floor of his house.",
+      "options": [
+        "horde",
+        "herd",
+        "hard",
+        "hoard"
+      ],
+      "answer": "D",
+      "explanation": "A **hoard** is a hidden store of money or valuables. A **horde** is a large crowd of people, and a herd is a group of animals.",
+      "difficulty": 2
+    },
+    {
+      "id": "m06e19",
+      "topic": "en-voice",
+      "q": "Change the voice: The hunter had shot the tiger.",
+      "options": [
+        "The tiger was shot by the hunter.",
+        "The tiger has been shot by the hunter.",
+        "The tiger had been shot by the hunter.",
+        "The tiger had shot by the hunter."
+      ],
+      "answer": "C",
+      "explanation": "The past perfect active (had + V3) becomes **had been + V3** in the passive. 'Was shot' changes the tense, and 'had shot by' leaves out 'been'.",
+      "difficulty": 1
+    },
+    {
+      "id": "m06e20",
+      "topic": "en-voice",
+      "q": "Change the voice: Why did you beat the dog?",
+      "options": [
+        "Why the dog was beaten by you?",
+        "Why was the dog beaten by you?",
+        "Why had the dog been beaten by you?",
+        "Why was the dog beat by you?"
+      ],
+      "answer": "B",
+      "explanation": "A past simple question becomes **Why + was/were + object + V3 + by + agent?** The question order (was before the subject) must stay, the tense must not change, and the past participle of 'beat' is 'beaten'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m06e21",
+      "topic": "en-narration",
+      "q": "Choose the correct indirect form: He said, 'Alas! I am undone.'",
+      "options": [
+        "He exclaimed with joy that he was undone.",
+        "He exclaimed with sorrow that he is undone.",
+        "He said with sorrow alas that he was undone.",
+        "He exclaimed with sorrow that he was undone."
+      ],
+      "answer": "D",
+      "explanation": "In indirect speech the interjection **Alas** is dropped and its feeling is expressed as 'exclaimed with sorrow' (or sadly), and 'am' changes to **was**. 'With joy' gives the wrong feeling, and 'is' keeps the present tense.",
+      "difficulty": 2
+    },
+    {
+      "id": "m06e22",
+      "topic": "en-transformation",
+      "q": "Change into an assertive sentence: Who does not love his motherland?",
+      "options": [
+        "No one loves his motherland.",
+        "Everyone does not love his motherland.",
+        "Everyone loves his motherland.",
+        "Nobody can love his motherland."
+      ],
+      "answer": "C",
+      "explanation": "A rhetorical question with 'not' ('Who does not ...?') becomes a positive statement: **Everyone loves his motherland.** 'No one loves ...' reverses the meaning, and 'Everyone does not love ...' means that some people do not.",
+      "difficulty": 2
+    },
+    {
+      "id": "m06e23",
+      "topic": "en-transformation",
+      "q": "Change into an exclamatory sentence: It is a very beautiful sight.",
+      "options": [
+        "What a beautiful sight it is!",
+        "What beautiful sight it is!",
+        "What a beautiful sight is it!",
+        "How a beautiful sight it is!"
+      ],
+      "answer": "A",
+      "explanation": "The pattern is **What + a + adjective + noun + subject + verb!** 'What beautiful sight' drops the article, 'is it' wrongly uses question order, and 'How' cannot stand before 'a'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m06e24",
+      "topic": "en-parts-of-speech",
+      "q": "The earth moves round the sun.— The word 'round' in this sentence is a/an",
+      "options": [
+        "Adverb",
+        "Preposition",
+        "Adjective",
+        "Noun"
+      ],
+      "answer": "B",
+      "explanation": "'Round' is followed by its object 'the sun' and relates it to the verb 'moves', so it is a **preposition**. Without an object, as in 'He turned round', it would be an adverb.",
+      "difficulty": 2
+    },
+    {
+      "id": "m06e25",
+      "topic": "en-tense-agreement",
+      "q": "One of my friends ___ gone to Darjeeling for a holiday.",
+      "options": [
+        "have",
+        "are",
+        "were",
+        "has"
+      ],
+      "answer": "D",
+      "explanation": "In **one of + plural noun**, the subject is 'one', so the verb is singular: 'One of my friends has gone'. 'Have' wrongly agrees with 'friends'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m06e26",
+      "topic": "en-tense-agreement",
+      "q": "If it rains tomorrow, we ___ at home.",
+      "options": [
+        "would stay",
+        "had stayed",
+        "will stay",
+        "stayed"
+      ],
+      "answer": "C",
+      "explanation": "For a likely future condition, the if-clause takes the simple present ('rains') and the main clause takes **will + verb**. 'Would stay' belongs to an unlikely condition such as 'If it rained ...'.",
+      "difficulty": 1
+    },
+    {
+      "id": "m06e27",
+      "topic": "en-fill-in",
+      "q": "The train arrived ___ hour late.",
+      "options": [
+        "an",
+        "a",
+        "the",
+        "No article"
+      ],
+      "answer": "A",
+      "explanation": "The 'h' in **hour** is silent, so the word begins with a vowel sound and takes **an**. 'A' is used only before a consonant sound.",
+      "difficulty": 1
+    },
+    {
+      "id": "m06e28",
+      "topic": "en-fill-in",
+      "q": "The ___ villagers believed every rumour that the stranger spread about the haunted house.",
+      "options": [
+        "gallant",
+        "gullible",
+        "gracious",
+        "grateful"
+      ],
+      "answer": "B",
+      "explanation": "**Gullible** means easily deceived or ready to believe anything. 'Gallant' means brave, 'gracious' courteous and 'grateful' thankful, none of which explains believing every rumour.",
+      "difficulty": 2
+    },
+    {
+      "id": "m06e29",
+      "topic": "en-misc",
+      "q": "The adjective form of 'glory' is",
+      "options": [
+        "glorify",
+        "gloriously",
+        "glorification",
+        "glorious"
+      ],
+      "answer": "D",
+      "explanation": "**Glorious** (full of glory) is the adjective. 'Glorify' is a verb, 'gloriously' an adverb and 'glorification' a noun.",
+      "difficulty": 1
+    },
+    {
+      "id": "m06e30",
+      "topic": "en-misc",
+      "q": "The soldiers fought like lions.— The figure of speech used here is",
+      "options": [
+        "Simile",
+        "Metaphor",
+        "Personification",
+        "Hyperbole"
+      ],
+      "answer": "A",
+      "explanation": "A **simile** compares two unlike things using 'like' or 'as'; here the soldiers are compared to lions with 'like'. A metaphor would make the comparison without 'like' or 'as' ('The soldiers were lions').",
+      "difficulty": 1
+    },
+    {
+      "id": "m06e31",
+      "topic": "en-prepositions",
+      "q": "The new clerk is quite capable ___ handling the accounts.",
+      "options": [
+        "for",
+        "of",
+        "in",
+        "to"
+      ],
+      "answer": "B",
+      "explanation": "**Capable** takes **of** followed by a noun or gerund: capable of handling. 'Capable for' and 'capable to' are incorrect.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m06e32",
+      "topic": "en-prepositions",
+      "q": "Ravi is jealous ___ his brother's success.",
+      "options": [
+        "with",
+        "at",
+        "for",
+        "of"
+      ],
+      "answer": "D",
+      "explanation": "The adjective **jealous** takes **of**: jealous of someone or of someone's success. 'Jealous with' and 'jealous at' are incorrect.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m06e33",
+      "topic": "en-idioms",
+      "q": "Ever since he lost his job, the poor man has been living from hand to mouth.\nHere 'living from hand to mouth' means",
+      "options": [
+        "living in great luxury",
+        "living by begging",
+        "having barely enough for daily needs",
+        "working with his hands"
+      ],
+      "answer": "C",
+      "explanation": "**From hand to mouth** means having only just enough money for one's immediate needs, with nothing saved. It does not mean begging or doing manual work.",
+      "difficulty": 2,
+      "spare": true
+    },
+    {
+      "id": "m06e34",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Gregarious' is",
+      "options": [
+        "Sociable",
+        "Greedy",
+        "Lonely",
+        "Gracious"
+      ],
+      "answer": "A",
+      "explanation": "**Gregarious** means fond of company, i.e. **sociable**. 'Lonely' is nearly its opposite, and 'Greedy' only sounds similar.",
+      "difficulty": 2,
+      "spare": true
+    },
+    {
+      "id": "m06e35",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Hilarious' is",
+      "options": [
+        "Mournful",
+        "Healthy",
+        "Amusing",
+        "Hostile"
+      ],
+      "answer": "C",
+      "explanation": "**Hilarious** means extremely funny, so **amusing** is the synonym. 'Mournful' (sad) is its opposite.",
+      "difficulty": 1,
+      "spare": true
+    }
+  ]
+}

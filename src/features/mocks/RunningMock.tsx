@@ -2,24 +2,27 @@ import { useEffect, useState } from 'react';
 import { TopBar } from '@/components/layout/TopBar';
 import { Button } from '@/components/ui/Button';
 import { ConfirmBox } from '@/components/ui/ConfirmBox';
+import { RichText } from '@/components/ui/RichText';
 import { navigate } from '@/hooks/useHashRoute';
 import { useNow } from '@/hooks/useNow';
 import { formatClock } from '@/lib/dates';
-import { PaletteState, mockLabel, paletteState } from '@/lib/mock';
-import type { Bank, LiveMock } from '@/lib/types';
+import { mockLabel, sectionRanges } from '@/lib/mock';
+import type { Exam, LiveMock } from '@/lib/types';
 import { profileStore } from '@/store/profileStore';
+import { PaletteGrid, PaletteLegend } from './PaletteGrid';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 const WARN_SECS = 300;
 
-type RunningMockProps = { bank: Bank; live: LiveMock };
+type RunningMockProps = { exam: Exam; live: LiveMock };
 
 function finishAndReview(): void {
   const record = profileStore.finishLive();
   navigate(record ? { name: 'review', id: record.id } : { name: 'mocks' });
 }
 
-export function RunningMock({ bank, live }: RunningMockProps) {
+export function RunningMock({ exam, live }: RunningMockProps) {
+  const { bank } = exam;
   const now = useNow(1000);
   const [confirm, setConfirm] = useState<'submit' | 'quit' | null>(null);
   const timeUp = now >= live.endsAt;
@@ -39,6 +42,8 @@ export function RunningMock({ bank, live }: RunningMockProps) {
   const answered = Object.keys(live.responses).length;
   const left = (live.endsAt - now) / 1000;
   const last = live.questionIds.length - 1;
+  const ranges = sectionRanges(live.questionIds, bank, exam.paper.sections);
+  const current = ranges.find((r) => live.index >= r.from && live.index <= r.to);
 
   function go(index: number): void {
     profileStore.goToQuestion(index);
@@ -71,7 +76,8 @@ export function RunningMock({ bank, live }: RunningMockProps) {
     <>
       <TopBar>
         <span className="mock-pos">
-          {mockLabel(live)} · Q {live.index + 1}/{live.questionIds.length}
+          {mockLabel(live, exam)}
+          {current ? ` · ${current.section.name}` : ''} · Q {live.index + 1}/{live.questionIds.length}
         </span>
         <span className={`timer${left <= WARN_SECS ? ' warn' : ''}`} role="timer" aria-label="Time left">
           {formatClock(left)}
@@ -89,16 +95,43 @@ export function RunningMock({ bank, live }: RunningMockProps) {
             onCancel={() => setConfirm(null)}
           />
         ) : null}
-        <article className="qcard">
+        {ranges.length > 1 ? (
+          <div className="chips sectionchips" role="group" aria-label="Jump to subject">
+            {ranges.map((r) => {
+              const ids = live.questionIds.slice(r.from, r.to + 1);
+              const done = ids.filter((q) => live.responses[q] !== undefined).length;
+              return (
+                <button
+                  key={r.section.group}
+                  type="button"
+                  className="chip"
+                  lang={r.section.lang || undefined}
+                  aria-pressed={current?.section.group === r.section.group}
+                  onClick={() => go(r.from)}
+                >
+                  {r.section.name}
+                  <span className="num">
+                    {done}/{ids.length}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        ) : null}
+        <article className="qcard" lang={question.lang || undefined}>
           <div className="qmeta">
             <span className="qno">Question {live.index + 1}</span>
           </div>
-          <p className="qtext">{question.text}</p>
+          <p className="qtext">
+            <RichText text={question.text} />
+          </p>
           <div className="opts" role="group" aria-label="Options">
             {question.options.map((text, i) => (
               <button key={text} type="button" className={`opt${picked === i ? ' is-picked' : ''}`} aria-pressed={picked === i} onClick={() => pick(i)}>
                 <span className="letter">{LETTERS[i]}</span>
-                <span>{text}</span>
+                <span>
+                  <RichText text={text} />
+                </span>
               </button>
             ))}
           </div>
@@ -117,28 +150,19 @@ export function RunningMock({ bank, live }: RunningMockProps) {
         </div>
         <section className="stack-sm" aria-label="Question palette">
           <p className="label">Question palette · {answered} answered</p>
-          <div className="pgrid">
-            {live.questionIds.map((qid, i) => {
-              const state = paletteState(live, i);
-              return (
-                <button
-                  key={qid}
-                  type="button"
-                  className={`pbtn${state === PaletteState.NotVisited ? '' : ` ${state}`}${i === live.index ? ' is-current' : ''}`}
-                  aria-label={`Question ${i + 1}, ${state.replace('-', ' ')}`}
-                  onClick={() => go(i)}
-                >
-                  {i + 1}
-                </button>
-              );
-            })}
-          </div>
-          <div className="legend">
-            <span><i className="answered" />Answered</span>
-            <span><i className="not-answered" />Not answered</span>
-            <span><i />Not visited</span>
-            <span><i className="marked" />Marked for review</span>
-          </div>
+          {ranges.length > 1 ? (
+            ranges.map((r) => (
+              <div key={r.section.group} className="stack-sm">
+                <p className="sub" lang={r.section.lang || undefined}>
+                  {r.section.name} · Q {r.from + 1}–{r.to + 1}
+                </p>
+                <PaletteGrid live={live} from={r.from} to={r.to} onGo={go} />
+              </div>
+            ))
+          ) : (
+            <PaletteGrid live={live} from={0} to={last} onGo={go} />
+          )}
+          <PaletteLegend />
         </section>
         {confirm === 'quit' ? (
           <ConfirmBox message="Quit this mock? Your answers in it will be thrown away." confirmLabel="Quit mock" onConfirm={quit} onCancel={() => setConfirm(null)} />

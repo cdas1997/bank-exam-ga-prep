@@ -5,3 +5,4 @@ artifact
 .DS_Store
 __pycache__/
 pdf.staging*
+scripts/raw/wbpsc/source/

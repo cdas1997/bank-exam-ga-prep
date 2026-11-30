@@ -1,0 +1,501 @@
+{
+  "mock": 2,
+  "section": "english",
+  "questions": [
+    {
+      "id": "m02e01",
+      "topic": "en-prepositions",
+      "q": "He is junior ___ me by two years.",
+      "options": [
+        "than",
+        "to",
+        "from",
+        "with"
+      ],
+      "answer": "B",
+      "explanation": "Adjectives of Latin origin such as junior, senior, superior, inferior and prior take 'to', not 'than'. So the correct sentence is 'He is junior to me by two years.'",
+      "difficulty": 1
+    },
+    {
+      "id": "m02e02",
+      "topic": "en-prepositions",
+      "q": "You must abstain ___ smoking if you wish to stay healthy.",
+      "options": [
+        "of",
+        "for",
+        "against",
+        "from"
+      ],
+      "answer": "D",
+      "explanation": "'Abstain' is always followed by 'from' (abstain from something). 'Abstain of' and 'abstain against' are incorrect.",
+      "difficulty": 2
+    },
+    {
+      "id": "m02e03",
+      "topic": "en-prepositions",
+      "q": "The court acquitted him ___ the charge of murder.",
+      "options": [
+        "of",
+        "from",
+        "with",
+        "for"
+      ],
+      "answer": "A",
+      "explanation": "A person is acquitted 'of' a charge, just as he is accused 'of' it. 'Acquitted from' is not idiomatic; 'with' goes with 'charged', not 'acquitted'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m02e04",
+      "topic": "en-prepositions",
+      "q": "He insisted ___ paying the bill himself.",
+      "options": [
+        "for",
+        "at",
+        "on",
+        "to"
+      ],
+      "answer": "C",
+      "explanation": "'Insist' takes 'on' (or 'upon'): insist on doing something. 'Insist for' is a common error.",
+      "difficulty": 1
+    },
+    {
+      "id": "m02e05",
+      "topic": "en-phrasal-verbs",
+      "q": "The Second World War ___ in 1939.",
+      "options": [
+        "broke out",
+        "broke up",
+        "broke down",
+        "broke off"
+      ],
+      "answer": "A",
+      "explanation": "'Break out' means to start suddenly, used of a war, fire or epidemic. 'Break up' means to end or disperse, 'break down' means to collapse or stop working, and 'break off' means to end suddenly (talks, relations).",
+      "difficulty": 1
+    },
+    {
+      "id": "m02e06",
+      "topic": "en-phrasal-verbs",
+      "q": "The new evidence ___ the witness's statement; he had told the truth after all.",
+      "options": [
+        "bore with",
+        "bore up",
+        "bore out",
+        "bore down"
+      ],
+      "answer": "C",
+      "explanation": "'Bear out' means to confirm or support a statement. 'Bear with' means to be patient with someone, and 'bear up' means to stay brave in difficulty.",
+      "difficulty": 2
+    },
+    {
+      "id": "m02e07",
+      "topic": "en-idioms",
+      "q": "The ancestral house became a bone of contention between the two brothers.— The idiom 'a bone of contention' means",
+      "options": [
+        "a serious illness",
+        "a hidden treasure",
+        "a difficult task",
+        "a subject of dispute"
+      ],
+      "answer": "D",
+      "explanation": "'A bone of contention' is a subject over which people quarrel. Here the house is the cause of dispute between the brothers.",
+      "difficulty": 1
+    },
+    {
+      "id": "m02e08",
+      "topic": "en-idioms",
+      "q": "Stop beating about the bush and tell me plainly what you want.— 'Beating about the bush' means",
+      "options": [
+        "speaking rudely",
+        "avoiding the main point",
+        "working very hard",
+        "hiding from danger"
+      ],
+      "answer": "B",
+      "explanation": "'To beat about the bush' means to talk around a subject without coming to the main point. The speaker wants a plain, direct answer instead.",
+      "difficulty": 1
+    },
+    {
+      "id": "m02e09",
+      "topic": "en-idioms",
+      "q": "The accused made a clean breast of his crime before the judge.— 'Made a clean breast of' means",
+      "options": [
+        "denied it firmly",
+        "tried to justify it",
+        "confessed it fully",
+        "felt sorry for it"
+      ],
+      "answer": "C",
+      "explanation": "'To make a clean breast of' something means to confess it completely. 'Felt sorry for it' is tempting, but the idiom is about confession, not regret.",
+      "difficulty": 3
+    },
+    {
+      "id": "m02e10",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Benevolent' is",
+      "options": [
+        "Kind",
+        "Cruel",
+        "Wealthy",
+        "Brave"
+      ],
+      "answer": "A",
+      "explanation": "'Benevolent' means kind and well-meaning towards others. 'Wealthy' is wrong: a benevolent person need not be rich.",
+      "difficulty": 1
+    },
+    {
+      "id": "m02e11",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Brittle' is",
+      "options": [
+        "Flexible",
+        "Bright",
+        "Bitter",
+        "Fragile"
+      ],
+      "answer": "D",
+      "explanation": "'Brittle' means hard but easily broken, as brittle glass is; so 'fragile' is the synonym. 'Flexible' is nearly its opposite, since a flexible thing bends without breaking.",
+      "difficulty": 2
+    },
+    {
+      "id": "m02e12",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Banal' is",
+      "options": [
+        "Forbidden",
+        "Commonplace",
+        "Original",
+        "Ruinous"
+      ],
+      "answer": "B",
+      "explanation": "'Banal' means dull because it is too ordinary, i.e. commonplace or trite. 'Forbidden' is a trap based on the word 'ban', and 'original' is its antonym.",
+      "difficulty": 3
+    },
+    {
+      "id": "m02e13",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Barren' is",
+      "options": [
+        "Dry",
+        "Desolate",
+        "Fertile",
+        "Empty"
+      ],
+      "answer": "C",
+      "explanation": "'Barren' means unable to produce crops or fruit, so its opposite is 'fertile'. 'Dry', 'desolate' and 'empty' are close in meaning to barren, not opposite.",
+      "difficulty": 1
+    },
+    {
+      "id": "m02e14",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Benign' is",
+      "options": [
+        "Malignant",
+        "Harmless",
+        "Gentle",
+        "Kindly"
+      ],
+      "answer": "A",
+      "explanation": "'Benign' means gentle or harmless (a benign tumour is not dangerous); its opposite is 'malignant', meaning harmful or deadly. The other three options are synonyms of benign.",
+      "difficulty": 2
+    },
+    {
+      "id": "m02e15",
+      "topic": "en-one-word",
+      "q": "A person who loves and collects books is called a/an",
+      "options": [
+        "Bibliographer",
+        "Biographer",
+        "Philanthropist",
+        "Bibliophile"
+      ],
+      "answer": "D",
+      "explanation": "A bibliophile is a lover and collector of books. A bibliographer compiles lists of books, a biographer writes the life of another person, and a philanthropist loves mankind.",
+      "difficulty": 2
+    },
+    {
+      "id": "m02e16",
+      "topic": "en-one-word",
+      "q": "An event that takes place once in every two years is called",
+      "options": [
+        "Triennial",
+        "Biennial",
+        "Perennial",
+        "Bicentennial"
+      ],
+      "answer": "B",
+      "explanation": "'Biennial' means happening once every two years. 'Triennial' means every three years, 'bicentennial' marks 200 years, and 'perennial' means lasting all the year round or for a very long time.",
+      "difficulty": 2
+    },
+    {
+      "id": "m02e17",
+      "topic": "en-spelling",
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Beaurocracy",
+        "Bureaucrasy",
+        "Bureaucracy",
+        "Burocracy"
+      ],
+      "answer": "C",
+      "explanation": "The correct spelling is 'bureaucracy' (bureau + -cracy). The other forms either misspell 'bureau' or wrongly end in '-crasy'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m02e18",
+      "topic": "en-spelling",
+      "q": "Please reserve a lower ___ for my mother on the night train.",
+      "options": [
+        "berth",
+        "birth",
+        "breath",
+        "booth"
+      ],
+      "answer": "A",
+      "explanation": "A 'berth' is a sleeping place in a train or ship. 'Birth' (being born) sounds the same but has a different meaning, and 'breath' is air taken into the lungs.",
+      "difficulty": 1
+    },
+    {
+      "id": "m02e19",
+      "topic": "en-voice",
+      "q": "Change the voice: The boy is flying a kite.",
+      "options": [
+        "A kite is flown by the boy.",
+        "A kite was being flown by the boy.",
+        "A kite has been flown by the boy.",
+        "A kite is being flown by the boy."
+      ],
+      "answer": "D",
+      "explanation": "The present continuous active ('is flying') becomes 'is being + past participle' in the passive. 'A kite is flown' loses the continuous sense, and 'was being flown' changes the tense.",
+      "difficulty": 1
+    },
+    {
+      "id": "m02e20",
+      "topic": "en-voice",
+      "q": "Change the voice: Who taught you French?",
+      "options": [
+        "By whom are you taught French?",
+        "By whom were you taught French?",
+        "By whom you were taught French?",
+        "By whom was you taught French?"
+      ],
+      "answer": "B",
+      "explanation": "In the passive of a 'Who' question, 'who' becomes 'by whom', the past tense is kept ('were taught') and the question order (auxiliary before subject) remains. 'By whom you were taught French?' uses statement order, which is wrong in a direct question.",
+      "difficulty": 3
+    },
+    {
+      "id": "m02e21",
+      "topic": "en-narration",
+      "q": "Choose the correct indirect form: He said to me, \"Please lend me your pen.\"",
+      "options": [
+        "He requested me to lend him my pen.",
+        "He requested me to lend me his pen.",
+        "He requested to me to lend him your pen.",
+        "He told me that please lend him my pen."
+      ],
+      "answer": "A",
+      "explanation": "A request is reported with 'requested + object + to-infinitive', and 'please' is dropped. The pronouns change from the speaker's side: 'me' becomes 'him' and 'your' becomes 'my'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m02e22",
+      "topic": "en-transformation",
+      "q": "Being tired, he went to bed early.— This is a/an",
+      "options": [
+        "Complex sentence",
+        "Compound sentence",
+        "Simple sentence",
+        "Exclamatory sentence"
+      ],
+      "answer": "C",
+      "explanation": "The sentence has only one finite verb ('went'); 'being tired' is a participle phrase, not a clause. A sentence with a single main clause is a simple sentence, not complex.",
+      "difficulty": 2
+    },
+    {
+      "id": "m02e23",
+      "topic": "en-transformation",
+      "q": "Choose the correct transformation: As soon as the thief saw the police, he ran away.",
+      "options": [
+        "No sooner did the thief see the police when he ran away.",
+        "No sooner the thief saw the police than he ran away.",
+        "Hardly did the thief see the police than he ran away.",
+        "No sooner did the thief see the police than he ran away."
+      ],
+      "answer": "D",
+      "explanation": "'As soon as' becomes 'No sooner ... than', with the auxiliary 'did' placed before the subject. 'No sooner' never takes 'when', and 'Hardly' is paired with 'when', not 'than'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m02e24",
+      "topic": "en-parts-of-speech",
+      "q": "I am quite well now.— The word 'well' in this sentence is a/an",
+      "options": [
+        "Adjective",
+        "Adverb",
+        "Noun",
+        "Verb"
+      ],
+      "answer": "A",
+      "explanation": "When 'well' means 'in good health', it is an adjective describing the subject 'I' after the linking verb 'am'. In 'She sings well', by contrast, it is an adverb.",
+      "difficulty": 3
+    },
+    {
+      "id": "m02e25",
+      "topic": "en-tense-agreement",
+      "q": "The number of students in our class ___ fifty.",
+      "options": [
+        "are",
+        "is",
+        "were",
+        "have been"
+      ],
+      "answer": "B",
+      "explanation": "'The number of' + plural noun takes a singular verb, because the subject is 'number'. Compare 'A number of students are absent', which means 'many students' and takes a plural verb.",
+      "difficulty": 2
+    },
+    {
+      "id": "m02e26",
+      "topic": "en-tense-agreement",
+      "q": "My uncle ___ in this town since 2015.",
+      "options": [
+        "is living",
+        "lived",
+        "has been living",
+        "was living"
+      ],
+      "answer": "C",
+      "explanation": "An action that began in the past and is still continuing, used with 'since', needs the present perfect continuous: 'has been living'. 'Is living', 'lived' and 'was living' cannot be used with 'since 2015' here.",
+      "difficulty": 1
+    },
+    {
+      "id": "m02e27",
+      "topic": "en-fill-in",
+      "q": "___ Himalayas are the highest mountains in the world.",
+      "options": [
+        "A",
+        "An",
+        "The",
+        "No article"
+      ],
+      "answer": "C",
+      "explanation": "The definite article 'the' is used before the names of mountain ranges, rivers, seas and oceans: the Himalayas, the Ganga. Single peaks take no article, as in Mount Everest.",
+      "difficulty": 1
+    },
+    {
+      "id": "m02e28",
+      "topic": "en-fill-in",
+      "q": "The ___ child hid behind her mother and would not speak to the guests.",
+      "options": [
+        "boastful",
+        "blissful",
+        "baleful",
+        "bashful"
+      ],
+      "answer": "D",
+      "explanation": "'Bashful' means shy, which fits a child who hides and will not speak. 'Boastful' means fond of praising oneself, 'blissful' means very happy and 'baleful' means threatening.",
+      "difficulty": 2
+    },
+    {
+      "id": "m02e29",
+      "topic": "en-misc",
+      "q": "The plural of 'brother-in-law' is",
+      "options": [
+        "brother-in-laws",
+        "brothers-in-law",
+        "brothers-in-laws",
+        "brother-ins-law"
+      ],
+      "answer": "B",
+      "explanation": "In a compound noun, the main word takes the plural sign: brother-in-law becomes brothers-in-law. Adding 's' at the end, as in 'brother-in-laws', is wrong.",
+      "difficulty": 1
+    },
+    {
+      "id": "m02e30",
+      "topic": "en-misc",
+      "q": "Betty Botter bought some butter.— The figure of speech used in the sentence is",
+      "options": [
+        "Alliteration",
+        "Simile",
+        "Metaphor",
+        "Personification"
+      ],
+      "answer": "A",
+      "explanation": "Alliteration is the repetition of the same consonant sound at the beginning of nearby words, here the 'b' in Betty, Botter, bought and butter. There is no comparison, so it is neither a simile nor a metaphor.",
+      "difficulty": 1
+    },
+    {
+      "id": "m02e31",
+      "topic": "en-prepositions",
+      "q": "Beware ___ pickpockets in a crowded bus.",
+      "options": [
+        "from",
+        "with",
+        "at",
+        "of"
+      ],
+      "answer": "D",
+      "explanation": "'Beware' is followed by 'of': beware of dogs, beware of pickpockets. 'Beware from' is a common error.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m02e32",
+      "topic": "en-prepositions",
+      "q": "I have no objection ___ your proposal.",
+      "options": [
+        "for",
+        "to",
+        "with",
+        "on"
+      ],
+      "answer": "B",
+      "explanation": "The noun 'objection' takes 'to': have an objection to something. 'Objection for' is incorrect.",
+      "difficulty": 2,
+      "spare": true
+    },
+    {
+      "id": "m02e33",
+      "topic": "en-idioms",
+      "q": "We must nip this evil practice in the ___.",
+      "options": [
+        "root",
+        "seed",
+        "bud",
+        "stem"
+      ],
+      "answer": "C",
+      "explanation": "'To nip in the bud' means to stop something at its very beginning, before it can grow. 'Root' brings to mind 'strike at the root', which is a different expression.",
+      "difficulty": 2,
+      "spare": true
+    },
+    {
+      "id": "m02e34",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Bizarre' is",
+      "options": [
+        "Busy",
+        "Strange",
+        "Brave",
+        "Beautiful"
+      ],
+      "answer": "B",
+      "explanation": "'Bizarre' means very strange or odd. The other options merely begin with 'b' and are unrelated in meaning.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m02e35",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Boisterous' is",
+      "options": [
+        "Boastful",
+        "Silent",
+        "Obedient",
+        "Noisy"
+      ],
+      "answer": "D",
+      "explanation": "'Boisterous' means noisy, lively and rough. 'Boastful' only sounds similar and means fond of praising oneself; 'silent' is nearly its opposite.",
+      "difficulty": 2,
+      "spare": true
+    }
+  ]
+}

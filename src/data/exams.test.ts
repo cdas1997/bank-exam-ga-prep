@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { ExamKey } from '@/lib/types';
-import { EXAMS, examByKey } from './index';
+import { BUNDLED_EXAMS, EXAMS, examByKey, loadExam } from './index';
 
 /** Questions per topic in every SBI Clerk paper set: 27 current affairs, 16 banking, 7 static. */
 const SBI_SET_MIX: Record<string, number> = {
@@ -22,7 +22,7 @@ const SBI_SET_MIX: Record<string, number> = {
 
 describe('exam courses', () => {
   it('lists the upcoming exam first and finds a course by key', () => {
-    expect(EXAMS.map((e) => e.key)).toEqual([ExamKey.SbiClerk, ExamKey.NiclAssistant, ExamKey.IbpsPo]);
+    expect(EXAMS.map((e) => e.key)).toEqual([ExamKey.WbpscClerk, ExamKey.SbiClerk, ExamKey.NiclAssistant, ExamKey.IbpsPo]);
     expect(examByKey(ExamKey.IbpsPo)?.name).toBe('IBPS PO Mains 2026');
     expect(examByKey(null)).toBeNull();
   });
@@ -37,7 +37,7 @@ describe('exam courses', () => {
 
   it('gives each course its own set of question ids', () => {
     // A question may appear word for word in both courses; progress never mixes because each course saves separately.
-    for (const exam of EXAMS) expect(exam.knownIds.size, exam.name).toBe(exam.bank.all.length);
+    for (const exam of BUNDLED_EXAMS) expect(exam.knownIds.size, exam.name).toBe(exam.bank.all.length);
   });
 
   describe('NICL Assistant Mains', () => {
@@ -92,6 +92,62 @@ describe('exam courses', () => {
       for (const q of bank?.all ?? []) {
         expect(new Set(q.options.map((o) => o.trim().toLowerCase())).size, q.id).toBe(4);
         expect(q.explanation.length, q.id).toBeGreaterThan(20);
+      }
+    });
+  });
+
+  describe('WBPSC Clerkship', () => {
+    it('stays out of the main bundle until it is opened', () => {
+      expect(BUNDLED_EXAMS.map((e) => e.key)).not.toContain(ExamKey.WbpscClerk);
+      expect(examByKey(ExamKey.WbpscClerk)).toBeNull();
+    });
+
+    it('is a 100-question, 90-minute paper marked +1 / -0.25 with English 30, GS 40, Arithmetic 30', async () => {
+      const wb = await loadExam(ExamKey.WbpscClerk);
+      expect(examByKey(ExamKey.WbpscClerk)).toBe(wb);
+      expect(wb.marking).toEqual({ right: 1, wrong: 0.25 });
+      expect(wb.maxMarks).toBe(100);
+      expect(wb.paper.seconds).toBe(5400);
+      expect(wb.paper.sections.map((s) => [s.group, s.questions])).toEqual([
+        ['english', 30],
+        ['gs', 40],
+        ['arithmetic', 30],
+      ]);
+      expect(wb.examDate).toBe('2026-12-26');
+      expect(wb.counts).toEqual({ questions: wb.bank.all.length, sets: wb.bank.sets.length });
+    });
+
+    it('gives every mock 30 English, 40 GS and 30 Arithmetic questions, English first', async () => {
+      const wb = await loadExam(ExamKey.WbpscClerk);
+      for (const set of wb.bank.sets.filter((s) => s.kind === 'mock')) {
+        const groups = set.questions.map((q) => wb.bank.topicByKey.get(q.topic)?.group);
+        expect(groups.filter((g) => g === 'english'), set.label).toHaveLength(30);
+        expect(groups.filter((g) => g === 'gs'), set.label).toHaveLength(40);
+        expect(groups.filter((g) => g === 'arithmetic'), set.label).toHaveLength(30);
+        expect(groups.slice(0, 30).every((g) => g === 'english'), set.label).toBe(true);
+      }
+      for (const set of wb.bank.sets.filter((s) => s.kind === 'pyq')) expect(set.questions, set.label).toHaveLength(100);
+    });
+
+    it('has four distinct options, an explanation and the right script on every question', async () => {
+      const wb = await loadExam(ExamKey.WbpscClerk);
+      for (const t of wb.bank.topics) {
+        for (const q of t.questions) {
+          expect(new Set(q.options.map((o) => o.trim().toLowerCase())).size, q.id).toBe(4);
+          expect(q.explanation.length, q.id).toBeGreaterThan(20);
+          if (t.lang === 'en') expect(/[\u0980-\u09FF]/.test(q.text + q.options.join('')), q.id).toBe(false);
+        }
+      }
+    });
+
+    it('has a note for a topic only where the routine and the bank can find it', async () => {
+      const wb = await loadExam(ExamKey.WbpscClerk);
+      const notes = wb.course?.notes.topics ?? [];
+      for (const n of notes) expect(['english', 'gs', 'arithmetic'], n.key).toContain(n.group);
+      for (const day of wb.course?.plan.days ?? []) {
+        for (const task of day.tasks) {
+          if (task.kind === 'learn' || task.kind === 'drill') expect(wb.bank.topicByKey.has(task.topic) || wb.course?.notes.byKey.has(task.topic), task.topic).toBe(true);
+        }
       }
     });
   });

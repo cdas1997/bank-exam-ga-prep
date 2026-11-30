@@ -4,6 +4,7 @@ import { EmptyState } from '@/components/ui/EmptyState';
 import { navigate } from '@/hooks/useHashRoute';
 import type { Exam } from '@/lib/types';
 import { ExportPdf } from './ExportPdf';
+import { pdfKeyFor } from './pdf';
 import { useSaveTarget } from './useSaveTarget';
 import { QaCategory } from './QaCategory';
 
@@ -28,7 +29,7 @@ export function QaPage({ exam, categoryKey }: QaPageProps) {
     <>
       <PageHead title="Questions & answers">
         All {bank.all.length} questions with the correct answer and the key fact, category by category. Read it like a revision book or
-        export it as a PDF.
+        export it as a PDF.{exam.pdf.per ? ' Mock questions appear here once you have taken that mock; the PDFs hold the official previous-year questions.' : ''}
       </PageHead>
       <main className="wrap stack">
         <div className="panel pad qa-controls">
@@ -49,7 +50,14 @@ export function QaPage({ exam, categoryKey }: QaPageProps) {
               ))}
             </select>
           </div>
-          <ExportPdf pdf={exam.pdf} categoryKey={current?.key ?? null} categoryName={current?.name ?? null} appearance="button" target={saveTarget} />
+          <ExportPdf
+            pdf={exam.pdf}
+            categoryKey={pdfKeyFor(exam.pdf, current ?? null)}
+            categoryName={exam.pdf.per ? `Previous-year questions${current ? ` - ${exam.paper.sections.find((s) => s.group === current.group)?.name ?? ''}` : ''}` : (current?.name ?? null)}
+            appearance="button"
+            target={saveTarget}
+            label={exam.pdf.per ? 'Previous-year questions as PDF' : undefined}
+          />
         </div>
         {categoryKey && !current ? <EmptyState>That category does not exist. Pick one from the list above.</EmptyState> : null}
         {current ? null : (
@@ -65,7 +73,7 @@ export function QaPage({ exam, categoryKey }: QaPageProps) {
         {topics.map((t) => (
           <QaCategory key={t.key} topic={t} pdf={exam.pdf} saveTarget={current ? null : saveTarget} />
         ))}
-        <Footer checked={bank.checked} />
+        <Footer checked={bank.checked} note={exam.sourceNote} />
       </main>
     </>
   );

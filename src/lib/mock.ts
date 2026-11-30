@@ -1,39 +1,87 @@
 import { isHot } from './bank';
-import { EXAM_PACE_SECS, choiceOf, isAnsweredWrong, netMarks, setStats } from './scoring';
-import { MockType, type Answers, type Bank, type Exam, type LiveMock, type MockRecord, type Question } from './types';
+import { choiceOf, isAnsweredWrong, netMarks, paperPace, setStats } from './scoring';
+import {
+  MockType,
+  type Answers,
+  type Bank,
+  type Exam,
+  type LiveMock,
+  type MockRecord,
+  type PaperSection,
+  type PaperSpec,
+  type Question,
+  type TopicGroup,
+} from './types';
 
 type MockConfig = { label: string; questions: number; seconds: number; blurb: string };
 
-export const MOCK_CONFIG: Readonly<Record<MockType, MockConfig>> = {
-  [MockType.Full]: {
-    label: 'Full mock',
-    questions: 50,
-    seconds: 35 * 60,
-    blurb: 'Same size and clock as the real GA section. About 70% of the questions come from the high-chance pool.',
-  },
-  [MockType.Quick]: {
-    label: 'Quick mock',
-    questions: 20,
-    seconds: 14 * 60,
-    blurb: 'Exam pace (42 seconds a question) for when you only have 15 minutes.',
-  },
-  [MockType.Weak]: {
-    label: 'Weak-areas mock',
-    questions: 25,
-    seconds: 25 * EXAM_PACE_SECS,
-    blurb: 'Built from your mistakes and your lowest-scoring topics, so you drill what costs you marks.',
-  },
-  [MockType.Set]: {
-    label: 'Full set',
-    questions: 50,
-    seconds: 35 * 60,
-    blurb: 'One full paper with the same topic mix, size and clock as the real section.',
-  },
-};
+/** The 50-question, 35-minute General Awareness section of the bank exams. */
+export const GA_PAPER: PaperSpec = { questions: 50, seconds: 35 * 60, noun: 'GA section', short: 'GA', sections: [] };
 
-/** "Set 3" for a paper set, otherwise the name of the mock type. */
-export function mockLabel(mock: Pick<MockRecord, 'type' | 'setNo'>): string {
-  return mock.type === MockType.Set && mock.setNo !== null ? `Set ${mock.setNo}` : MOCK_CONFIG[mock.type].label;
+const QUICK_QUESTIONS = 20;
+const WEAK_QUESTIONS = 25;
+
+/** Minutes, rounded up to the next 5. */
+function roughMinutes(seconds: number): number {
+  return Math.ceil(seconds / 300) * 5;
+}
+
+export function mockConfig(paper: PaperSpec): Readonly<Record<MockType, MockConfig>> {
+  const pace = paperPace(paper);
+  const quickSecs = Math.round(QUICK_QUESTIONS * pace);
+  return {
+    [MockType.Full]: {
+      label: 'Full mock',
+      questions: paper.questions,
+      seconds: paper.seconds,
+      blurb: `Same size and clock as the real ${paper.noun}. About 70% of the questions come from the high-chance pool.`,
+    },
+    [MockType.Quick]: {
+      label: 'Quick mock',
+      questions: QUICK_QUESTIONS,
+      seconds: quickSecs,
+      blurb: `Exam pace (${Math.round(pace)} seconds a question) for when you only have ${roughMinutes(quickSecs)} minutes.`,
+    },
+    [MockType.Weak]: {
+      label: 'Weak-areas mock',
+      questions: WEAK_QUESTIONS,
+      seconds: Math.round(WEAK_QUESTIONS * pace),
+      blurb: 'Built from your mistakes and your lowest-scoring topics, so you drill what costs you marks.',
+    },
+    [MockType.Set]: {
+      label: 'Full set',
+      questions: paper.questions,
+      seconds: paper.seconds,
+      blurb: 'One full paper with the same topic mix, size and clock as the real section.',
+    },
+    [MockType.Section]: {
+      label: 'Sectional test',
+      questions: 0,
+      seconds: 0,
+      blurb: 'One subject at exam pace.',
+    },
+  };
+}
+
+/** Clock for one paper set at the real paper's pace (35 minutes for a 50-question GA set). */
+export function setSeconds(questionCount: number, paper: PaperSpec): number {
+  return Math.round(questionCount * paperPace(paper));
+}
+
+export function sectionSeconds(section: PaperSection, paper: PaperSpec): number {
+  return setSeconds(section.questions, paper);
+}
+
+type LabelExam = Pick<Exam, 'bank' | 'paper'>;
+
+/** "Mock 3", "Set 3", "Clerkship 2023 · Session I", "English sectional" or the name of the mock type. */
+export function mockLabel(mock: Pick<MockRecord, 'type' | 'setNo' | 'section'>, exam: LabelExam): string {
+  if (mock.type === MockType.Set && mock.setNo !== null) return exam.bank.setByN.get(mock.setNo)?.label ?? `Set ${mock.setNo}`;
+  if (mock.type === MockType.Section) {
+    const name = exam.paper.sections.find((s) => s.group === mock.section)?.name;
+    return name ? `Sectional · ${name}` : 'Sectional test';
+  }
+  return mockConfig(exam.paper)[mock.type].label;
 }
 
 export const WEAK_MOCK_MIN_ANSWERS = 20;
@@ -54,7 +102,15 @@ function unique(list: readonly Question[]): Question[] {
   return list.filter((q) => (seen.has(q.id) ? false : (seen.add(q.id), true)));
 }
 
-type PickArgs = { type: MockType; bank: Bank; answers: Answers; random: () => number; setNo?: number | null };
+type PickArgs = {
+  type: MockType;
+  bank: Bank;
+  answers: Answers;
+  random: () => number;
+  paper: PaperSpec;
+  setNo?: number | null;
+  section?: TopicGroup;
+};
 
 function pickWeakAreas({ bank, answers, random }: PickArgs, count: number): Question[] {
   const weakest = bank.topics
@@ -75,9 +131,21 @@ function pickWeakAreas({ bank, answers, random }: PickArgs, count: number): Ques
   return shuffled(pool.slice(0, count), random);
 }
 
+/** One subject's questions, those not yet answered in practice first. */
+function pickSection({ bank, answers, random, paper, section }: PickArgs): Question[] {
+  const spec = paper.sections.find((s) => s.group === section);
+  if (!spec) return [];
+  const groupTopics = new Set(bank.topics.filter((t) => t.group === section).map((t) => t.key));
+  const pool = bank.all.filter((q) => groupTopics.has(q.topic) && !q.dropped);
+  const fresh = shuffled(pool.filter((q) => choiceOf(answers, q.id) === undefined), random);
+  const seen = shuffled(pool.filter((q) => choiceOf(answers, q.id) !== undefined), random);
+  return [...fresh, ...seen].slice(0, spec.questions);
+}
+
 export function pickMockQuestions(args: PickArgs): Question[] {
-  if (args.type === MockType.Set) return [...(args.bank.sets.find((s) => s.n === args.setNo)?.questions ?? [])];
-  const count = Math.min(MOCK_CONFIG[args.type].questions, args.bank.all.length);
+  if (args.type === MockType.Set) return [...(args.bank.setByN.get(args.setNo ?? -1)?.questions ?? [])];
+  if (args.type === MockType.Section) return pickSection(args);
+  const count = Math.min(mockConfig(args.paper)[args.type].questions, args.bank.all.length);
   if (args.type === MockType.Weak) return pickWeakAreas(args, count);
   const hot = shuffled(args.bank.all.filter(isHot), args.random);
   const rest = shuffled(args.bank.all.filter((q) => !isHot(q)), args.random);
@@ -87,23 +155,30 @@ export function pickMockQuestions(args: PickArgs): Question[] {
   return shuffled([...picked, ...topUp], args.random);
 }
 
+function limitFor(args: PickArgs, questionCount: number): number {
+  if (args.type === MockType.Set || args.type === MockType.Section) return setSeconds(questionCount, args.paper);
+  return mockConfig(args.paper)[args.type].seconds;
+}
+
 export function createLiveMock(args: PickArgs & { now: number }): LiveMock {
-  const config = MOCK_CONFIG[args.type];
-  return {
+  const questionIds = pickMockQuestions(args).map((q) => q.id);
+  const limitSecs = limitFor(args, questionIds.length);
+  const live: LiveMock = {
     id: `m${args.now}`,
     type: args.type,
     setNo: args.type === MockType.Set ? (args.setNo ?? null) : null,
-    questionIds: pickMockQuestions(args).map((q) => q.id),
+    questionIds,
     responses: {},
     marked: {},
     visited: [0],
     seconds: {},
     index: 0,
     startedAt: args.now,
-    endsAt: args.now + config.seconds * 1000,
-    limitSecs: config.seconds,
+    endsAt: args.now + limitSecs * 1000,
+    limitSecs,
     questionShownAt: args.now,
   };
+  return args.type === MockType.Section && args.section ? { ...live, section: args.section } : live;
 }
 
 export function isLiveRunning(live: LiveMock | null, now: number): live is LiveMock {
@@ -125,33 +200,89 @@ export function goToQuestion(live: LiveMock, index: number, now: number): LiveMo
   return { ...next, index: clamped, visited: next.visited.includes(clamped) ? next.visited : [...next.visited, clamped] };
 }
 
+function roundSeconds(seconds: Readonly<Record<string, number>>): Record<string, number> {
+  return Object.fromEntries(Object.entries(seconds).map(([id, s]) => [id, Math.round(s * 10) / 10]));
+}
+
+/** Questions the examining body cancelled are shown but never scored. */
+function scoredIds(questionIds: readonly string[], bank: Bank): string[] {
+  return questionIds.filter((id) => !bank.byId.get(id)?.dropped);
+}
+
 export function finishLiveMock(live: LiveMock, exam: Pick<Exam, 'bank' | 'marking'>, now: number): MockRecord {
   const { bank, marking } = exam;
   const done = accrueTime(live, now);
+  const scored = scoredIds(done.questionIds, bank);
   let right = 0;
   let wrong = 0;
-  for (const id of done.questionIds) {
+  for (const id of scored) {
     const r = done.responses[id];
     if (r === undefined) continue;
     if (r === bank.byId.get(id)?.answer) right += 1;
     else wrong += 1;
   }
-  return {
+  const record: MockRecord = {
     id: done.id,
     type: done.type,
     setNo: done.setNo,
     startedAt: done.startedAt,
     questionIds: done.questionIds,
     responses: done.responses,
-    seconds: done.seconds,
+    seconds: roundSeconds(done.seconds),
     right,
     wrong,
-    skipped: done.questionIds.length - right - wrong,
+    skipped: scored.length - right - wrong,
     net: netMarks(right, wrong, marking),
-    maxMarks: done.questionIds.length * marking.right,
+    maxMarks: scored.length * marking.right,
     usedMs: Math.min(now, done.endsAt) - done.startedAt,
     limitSecs: done.limitSecs,
   };
+  return done.section ? { ...record, section: done.section } : record;
+}
+
+/**
+ * Keeps at most `max` records, newest first, but never drops the newest attempt of a paper set: mock papers stay
+ * unlocked in practice only while an attempt is on record.
+ */
+export function trimMocks(mocks: readonly MockRecord[], max: number): MockRecord[] {
+  if (mocks.length <= max) return [...mocks];
+  const keepSet = new Set<string>();
+  const seenSets = new Set<number>();
+  for (const m of mocks) {
+    if (m.type !== MockType.Set || m.setNo === null || seenSets.has(m.setNo)) continue;
+    seenSets.add(m.setNo);
+    keepSet.add(m.id);
+  }
+  const room = Math.max(0, max - keepSet.size);
+  const others = mocks.filter((m) => !keepSet.has(m.id)).slice(0, room);
+  const keep = new Set([...keepSet, ...others.map((m) => m.id)]);
+  return mocks.filter((m) => keep.has(m.id));
+}
+
+export type SectionRange = { section: PaperSection; from: number; to: number };
+
+/** Where each subject sits in a paper, when every subject is one continuous run; otherwise []. */
+export function sectionRanges(questionIds: readonly string[], bank: Bank, sections: readonly PaperSection[]): SectionRange[] {
+  if (!sections.length) return [];
+  const groupOf = (id: string): TopicGroup | undefined => {
+    const q = bank.byId.get(id);
+    return q ? bank.topicByKey.get(q.topic)?.group : undefined;
+  };
+  const ranges: SectionRange[] = [];
+  questionIds.forEach((id, i) => {
+    const group = groupOf(id);
+    const last = ranges[ranges.length - 1];
+    if (last && last.section.group === group) {
+      last.to = i;
+      return;
+    }
+    const section = sections.find((s) => s.group === group);
+    if (!section) return;
+    ranges.push({ section, from: i, to: i });
+  });
+  const groups = ranges.map((r) => r.section.group);
+  const covered = ranges.reduce((sum, r) => sum + r.to - r.from + 1, 0);
+  return new Set(groups).size === groups.length && covered === questionIds.length ? ranges : [];
 }
 
 export const PaletteState = {

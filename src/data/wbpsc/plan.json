@@ -1,0 +1,816 @@
+{
+ "days": [
+  {
+   "date": "2026-12-01",
+   "title": "শুরু: নিজের অবস্থান দেখে নিন",
+   "note": "প্রথমে 2023 সালের আসল পেপার সময় ধরে দিন — নম্বর কম হলেও চিন্তা নেই, এটা শুধু কোথায় দুর্বল তা জানার জন্য। তারপর শতকরা পড়ুন।",
+   "tasks": [
+    {
+     "kind": "paper",
+     "set": 101
+    },
+    {
+     "kind": "learn",
+     "topic": "ar-percentage",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2026-11",
+     "practise": 0
+    },
+    {
+     "kind": "drill",
+     "topic": "gs-current",
+     "practise": 10
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "সংখ্যা, গ.সা.গু.-ল.সা.গু. আর Prepositions",
+   "note": "Prepositions সবচেয়ে বেশি আসে — টেবিলটা জোরে জোরে পড়ুন।",
+   "tasks": [
+    {
+     "kind": "learn",
+     "topic": "ar-number",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "ar-hcf-lcm",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "en-prepositions",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2026-10",
+     "practise": 0
+    },
+    {
+     "kind": "drill",
+     "topic": "gs-sports",
+     "practise": 10
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "title": "ভগ্নাংশ, দশমিক, সরলীকরণ আর Idioms",
+   "note": "বর্গ ও ঘনের টেবিল মুখস্থ শুরু করুন — প্রতিদিন 5 মিনিট।",
+   "tasks": [
+    {
+     "kind": "learn",
+     "topic": "ar-fractions",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "ar-decimals",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "ar-simplification",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "en-idioms",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2026-09",
+     "practise": 0
+    },
+    {
+     "kind": "drill",
+     "topic": "gs-awards",
+     "practise": 10
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "title": "অনুপাত, অংশীদারি, গড় আর Phrasal Verbs",
+   "note": "",
+   "tasks": [
+    {
+     "kind": "learn",
+     "topic": "ar-ratio",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "ar-partnership",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "ar-average",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "en-phrasal-verbs",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2026-08",
+     "practise": 0
+    },
+    {
+     "kind": "drill",
+     "topic": "gs-current",
+     "practise": 20
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "title": "লাভ-ক্ষতি, সুদ আর Synonyms-Antonyms",
+   "note": "সরল ও চক্রবৃদ্ধি সুদের সূত্র একসাথে লিখে মিলিয়ে নিন।",
+   "tasks": [
+    {
+     "kind": "learn",
+     "topic": "ar-profit-loss",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "ar-simple-interest",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "ar-compound-interest",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "en-synonyms",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "en-antonyms",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2026-07",
+     "practise": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "title": "সময়-দূরত্ব, সময়-কার্য আর One-word",
+   "note": "বিকেলে 2023-এর দ্বিতীয় পেপারটি সময় ধরে দিন।",
+   "tasks": [
+    {
+     "kind": "learn",
+     "topic": "ar-time-distance",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "ar-time-work",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "en-one-word",
+     "practise": 10
+    },
+    {
+     "kind": "paper",
+     "set": 102
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2026-06",
+     "practise": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "title": "প্রথম পূর্ণ মক",
+   "note": "ক্ষেত্রফল, ঘড়ি-ক্যালেন্ডার পড়ে Mock 1 দিন। প্রতিটি ভুল উত্তর দেখে নিন।",
+   "tasks": [
+    {
+     "kind": "learn",
+     "topic": "ar-area",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "ar-clock-calendar",
+     "practise": 10
+    },
+    {
+     "kind": "paper",
+     "set": 1
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2026-05",
+     "practise": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Voice, Narration, Transformation",
+   "note": "",
+   "tasks": [
+    {
+     "kind": "learn",
+     "topic": "en-voice",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "en-narration",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "en-transformation",
+     "practise": 10
+    },
+    {
+     "kind": "paper",
+     "set": 2
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2026-04",
+     "practise": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "title": "বাকি English আর সংবিধান",
+   "note": "",
+   "tasks": [
+    {
+     "kind": "learn",
+     "topic": "en-parts-of-speech",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "en-tense-agreement",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "en-spelling",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "en-fill-in",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "en-misc",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "gs-polity",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2026-03",
+     "practise": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "title": "আধুনিক ভারত আর Mock 3",
+   "note": "",
+   "tasks": [
+    {
+     "kind": "learn",
+     "topic": "gs-history-modern",
+     "practise": 10
+    },
+    {
+     "kind": "paper",
+     "set": 3
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2026-02",
+     "practise": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "প্রাচীন-মধ্যযুগ, ভূগোল আর 2023-এর তৃতীয় পেপার",
+   "note": "",
+   "tasks": [
+    {
+     "kind": "learn",
+     "topic": "gs-history-ancient",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "gs-geography",
+     "practise": 10
+    },
+    {
+     "kind": "paper",
+     "set": 103
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2026-01",
+     "practise": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "title": "পশ্চিমবঙ্গ, অর্থনীতি, বিজ্ঞান আর Mock 4",
+   "note": "",
+   "tasks": [
+    {
+     "kind": "learn",
+     "topic": "gs-west-bengal",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "gs-economy",
+     "practise": 10
+    },
+    {
+     "kind": "learn",
+     "topic": "gs-science",
+     "practise": 10
+    },
+    {
+     "kind": "paper",
+     "set": 4
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2025-12",
+     "practise": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "title": "স্থির সাধারণ জ্ঞান আর Mock 5",
+   "note": "এখন থেকে প্রতিদিন একটি পূর্ণ মক: 90 মিনিট পরীক্ষা, 90 মিনিট ভুল দেখা।",
+   "tasks": [
+    {
+     "kind": "learn",
+     "topic": "gs-static",
+     "practise": 10
+    },
+    {
+     "kind": "paper",
+     "set": 5
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2025-11",
+     "practise": 0
+    },
+    {
+     "kind": "revise",
+     "topics": [
+      "ar-number",
+      "ar-fractions",
+      "ar-decimals",
+      "ar-simplification",
+      "ar-hcf-lcm",
+      "ar-partnership",
+      "ar-average",
+      "ar-ratio"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Mock 6 আর পাটিগণিতের দুর্বল জায়গা",
+   "note": "",
+   "tasks": [
+    {
+     "kind": "paper",
+     "set": 6
+    },
+    {
+     "kind": "section",
+     "section": "arithmetic"
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2025-10",
+     "practise": 0
+    },
+    {
+     "kind": "revise",
+     "topics": [
+      "ar-percentage",
+      "ar-simple-interest",
+      "ar-compound-interest",
+      "ar-profit-loss",
+      "ar-time-distance",
+      "ar-time-work",
+      "ar-area",
+      "ar-clock-calendar"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Mock 7 আর 2023-এর চতুর্থ পেপার",
+   "note": "",
+   "tasks": [
+    {
+     "kind": "paper",
+     "set": 7
+    },
+    {
+     "kind": "paper",
+     "set": 104
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2025-09",
+     "practise": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Mock 8 আর English sectional",
+   "note": "",
+   "tasks": [
+    {
+     "kind": "paper",
+     "set": 8
+    },
+    {
+     "kind": "section",
+     "section": "english"
+    },
+    {
+     "kind": "revise",
+     "topics": [
+      "en-prepositions",
+      "en-phrasal-verbs",
+      "en-idioms",
+      "en-synonyms",
+      "en-antonyms",
+      "en-one-word",
+      "en-spelling"
+     ]
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2026-11",
+     "practise": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Mock 9 আর 2019-এর পেপার",
+   "note": "",
+   "tasks": [
+    {
+     "kind": "paper",
+     "set": 9
+    },
+    {
+     "kind": "paper",
+     "set": 105
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2026-10",
+     "practise": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Mock 10",
+   "note": "",
+   "tasks": [
+    {
+     "kind": "paper",
+     "set": 10
+    },
+    {
+     "kind": "section",
+     "section": "gs"
+    },
+    {
+     "kind": "revise",
+     "topics": [
+      "en-voice",
+      "en-narration",
+      "en-transformation",
+      "en-parts-of-speech",
+      "en-tense-agreement",
+      "en-fill-in",
+      "en-misc"
+     ]
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2026-09",
+     "practise": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Mock 11 আর 2019-এর দ্বিতীয় পেপার",
+   "note": "Mock 11 থেকে GS আর পাটিগণিত মেশানো থাকবে, 2023-এর আসল পেপারের মতো।",
+   "tasks": [
+    {
+     "kind": "paper",
+     "set": 11
+    },
+    {
+     "kind": "paper",
+     "set": 106
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2026-08",
+     "practise": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Mock 12",
+   "note": "",
+   "tasks": [
+    {
+     "kind": "paper",
+     "set": 12
+    },
+    {
+     "kind": "revise",
+     "topics": [
+      "gs-current",
+      "gs-sports",
+      "gs-awards",
+      "gs-static",
+      "gs-history-ancient",
+      "gs-history-modern",
+      "gs-geography",
+      "gs-west-bengal",
+      "gs-polity",
+      "gs-economy",
+      "gs-science"
+     ]
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2026-07",
+     "practise": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Mock 13",
+   "note": "",
+   "tasks": [
+    {
+     "kind": "paper",
+     "set": 13
+    },
+    {
+     "kind": "section",
+     "section": "arithmetic"
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2026-06",
+     "practise": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Mock 14",
+   "note": "",
+   "tasks": [
+    {
+     "kind": "paper",
+     "set": 14
+    },
+    {
+     "kind": "revise",
+     "topics": [
+      "ar-number",
+      "ar-fractions",
+      "ar-decimals",
+      "ar-simplification",
+      "ar-hcf-lcm",
+      "ar-partnership",
+      "ar-average",
+      "ar-ratio",
+      "ar-percentage",
+      "ar-simple-interest",
+      "ar-compound-interest",
+      "ar-profit-loss",
+      "ar-time-distance",
+      "ar-time-work",
+      "ar-area",
+      "ar-clock-calendar"
+     ]
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2026-05",
+     "practise": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Mock 15",
+   "note": "শেষ মক। সময় ভাগ: English 15 মিনিট, GS 20 মিনিট, পাটিগণিত 45 মিনিট, 10 মিনিট হাতে।",
+   "tasks": [
+    {
+     "kind": "paper",
+     "set": 15
+    },
+    {
+     "kind": "revise",
+     "topics": [
+      "en-prepositions",
+      "en-phrasal-verbs",
+      "en-idioms",
+      "en-synonyms",
+      "en-antonyms",
+      "en-one-word",
+      "en-spelling",
+      "en-voice",
+      "en-narration",
+      "en-transformation",
+      "en-parts-of-speech",
+      "en-tense-agreement",
+      "en-fill-in",
+      "en-misc"
+     ]
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2026-04",
+     "practise": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "title": "সব ভুল আরেকবার",
+   "note": "নতুন কিছু নয় — শুধু নিজের ভুল আর সাম্প্রতিক ঘটনার শেষ তিন মাস।",
+   "tasks": [
+    {
+     "kind": "revise",
+     "topics": [
+      "ar-number",
+      "ar-fractions",
+      "ar-decimals",
+      "ar-simplification",
+      "ar-hcf-lcm",
+      "ar-partnership",
+      "ar-average",
+      "ar-ratio",
+      "ar-percentage",
+      "ar-simple-interest",
+      "ar-compound-interest",
+      "ar-profit-loss",
+      "ar-time-distance",
+      "ar-time-work",
+      "ar-area",
+      "ar-clock-calendar"
+     ]
+    },
+    {
+     "kind": "revise",
+     "topics": [
+      "en-prepositions",
+      "en-phrasal-verbs",
+      "en-idioms",
+      "en-synonyms",
+      "en-antonyms",
+      "en-one-word",
+      "en-spelling",
+      "en-voice",
+      "en-narration",
+      "en-transformation",
+      "en-parts-of-speech",
+      "en-tense-agreement",
+      "en-fill-in",
+      "en-misc"
+     ]
+    },
+    {
+     "kind": "revise",
+     "topics": [
+      "gs-current",
+      "gs-sports",
+      "gs-awards",
+      "gs-static",
+      "gs-history-ancient",
+      "gs-history-modern",
+      "gs-geography",
+      "gs-west-bengal",
+      "gs-polity",
+      "gs-economy",
+      "gs-science"
+     ]
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2026-11",
+     "practise": 0
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2026-10",
+     "practise": 0
+    },
+    {
+     "kind": "learn",
+     "topic": "ca-2026-09",
+     "practise": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "title": "শুধু রিভিশন কার্ড",
+   "note": "প্রতিটি নোটের 'এক নজরে মনে রাখুন' অংশ পড়ুন, তাড়াতাড়ি ঘুমোন। কাল পরীক্ষা।",
+   "tasks": [
+    {
+     "kind": "revise",
+     "topics": [
+      "en-prepositions",
+      "en-phrasal-verbs",
+      "en-idioms",
+      "en-synonyms",
+      "en-antonyms",
+      "en-one-word",
+      "en-spelling",
+      "en-voice",
+      "en-narration",
+      "en-transformation",
+      "en-parts-of-speech",
+      "en-tense-agreement",
+      "en-fill-in",
+      "en-misc"
+     ]
+    },
+    {
+     "kind": "revise",
+     "topics": [
+      "gs-current",
+      "gs-sports",
+      "gs-awards",
+      "gs-static",
+      "gs-history-ancient",
+      "gs-history-modern",
+      "gs-geography",
+      "gs-west-bengal",
+      "gs-polity",
+      "gs-economy",
+      "gs-science"
+     ]
+    }
+   ]
+  }
+ ]
+}

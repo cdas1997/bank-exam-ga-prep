@@ -1,0 +1,1926 @@
+{
+  "paper": {
+    "key": "2023-s3",
+    "n": 103,
+    "label": "Clerkship 2023 · Session III",
+    "cycle": "Clerkship Examination 2023 (Advt. 13/2023)",
+    "date": "2024-11-17",
+    "session": "Session III",
+    "series": "A",
+    "key_source": "official-final",
+    "key_ref": "No. 727-PSC/CON(Q), 16.05.2025",
+    "layout": "Q1-30 English; Q31-100 General Studies and Arithmetic interleaved, printed bilingually (English left column, Bengali right column)"
+  },
+  "questions": [
+    {
+      "id": "py23s3-001",
+      "pn": 1,
+      "section": "english",
+      "topic": "en-parts-of-speech",
+      "q": "Choose the correct option to complete the sentence:\nBirds build ________ nests in trees.",
+      "options": [
+        "their",
+        "his",
+        "its",
+        "her"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "‘Birds’ is plural, so the plural possessive pronoun ‘their’ is required. ‘Its’ is singular and would fit only a singular subject such as ‘A bird’.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-002",
+      "pn": 2,
+      "section": "english",
+      "topic": "en-fill-in",
+      "q": "Fill in the blank with the correct modal verb:\nYou ________ have done a bit more to help instead of leaving everything to me.",
+      "options": [
+        "can",
+        "could",
+        "will",
+        "shall"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "‘Could have + past participle’ expresses an unfulfilled past possibility, often as a mild reproach. ‘Will have done’ and ‘shall have done’ refer to future completion, and ‘can have done’ is not used this way.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-003",
+      "pn": 3,
+      "section": "english",
+      "topic": "en-phrasal-verbs",
+      "q": "Replace the underlined verb with the appropriate phrasal verb from those given below:\nPlease postpone the decision till Monday.\n(Underlined: postpone)",
+      "options": [
+        "put off",
+        "put out",
+        "pull off",
+        "pull out"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "‘Put off’ means to postpone or delay. ‘Put out’ means to extinguish, and ‘pull off’ means to succeed in something difficult, so neither fits a decision being delayed.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-004",
+      "pn": 4,
+      "section": "english",
+      "topic": "en-transformation",
+      "q": "Change the following question into a statement:\nAren't you older than your sister?",
+      "options": [
+        "You have been older than your sister.",
+        "Your sister is older than you.",
+        "You were older than your sister.",
+        "You are older than your sister."
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "A negative question like ‘Aren't you older...?’ assumes the positive fact, so the statement is ‘You are older than your sister.’ The present tense must be kept, which rules out ‘were’ and ‘have been’, and option B reverses the meaning.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-005",
+      "pn": 5,
+      "section": "english",
+      "topic": "en-transformation",
+      "q": "Change the following statement into a question:\nThey had been waiting for her for two hours.",
+      "options": [
+        "Weren't they waiting for her for two hours?",
+        "Hadn't they been waiting for her for two hours?",
+        "Won't they wait for her for two hours?",
+        "Hadn't they waited for her for two hours?"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "The past perfect continuous tense must be kept in the question: ‘Hadn't they been waiting...?’ Option D changes the tense to the past perfect (‘had waited’), so it is wrong.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-006",
+      "pn": 6,
+      "section": "english",
+      "topic": "en-synonyms",
+      "q": "Select the word which is similar in meaning to ‘Evidence’:",
+      "options": [
+        "Papers",
+        "Documents",
+        "Accounts",
+        "Proof"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "‘Evidence’ means something that shows a fact to be true, i.e. proof. ‘Documents’ may contain evidence but are not a synonym of it.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-007",
+      "pn": 7,
+      "section": "english",
+      "topic": "en-idioms",
+      "q": "Replace the underlined word with the appropriate idiom from those given below:\nHe visits me occasionally.\n(Underlined: occasionally)",
+      "options": [
+        "off an on",
+        "off the cuff",
+        "off the record",
+        "on the go"
+      ],
+      "answer": "A",
+      "status": "dropped",
+      "explanation": "The idiom ‘off and on’ (or ‘on and off’) means occasionally, from time to time; option A was printed as ‘off an on’. ‘Off the cuff’ means without preparation and ‘on the go’ means busy, so neither means occasionally.",
+      "note": "The Commission cancelled this question in the final key (mark awarded to all). Option A is printed as ‘off an on’ (for ‘off and on’); A is kept as the intended answer."
+    },
+    {
+      "id": "py23s3-008",
+      "pn": 8,
+      "section": "english",
+      "topic": "en-voice",
+      "q": "Change the voice:\nThe mason is building the wall.",
+      "options": [
+        "The wall is being built by the mason.",
+        "The wall-building is being done by the mason.",
+        "The mason built the wall.",
+        "The wall built by the mason."
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "In the passive of the present continuous, ‘is building’ becomes ‘is being built’ and the object ‘the wall’ becomes the subject. Option D drops the auxiliary ‘is being’, and C is still active and in the past tense.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-009",
+      "pn": 9,
+      "section": "english",
+      "topic": "en-tense-agreement",
+      "q": "Complete the following sentence:\nShe ________ sea-shells by the sea-shore.",
+      "options": [
+        "sales",
+        "sells",
+        "sale",
+        "sell"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "A third-person singular subject (‘She’) in the simple present takes a verb ending in -s: ‘sells’. ‘Sales’ is a plural noun, not a verb, and ‘sell’ lacks agreement.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-010",
+      "pn": 10,
+      "section": "english",
+      "topic": "en-synonyms",
+      "q": "What is the synonym of the word languid?",
+      "options": [
+        "Laughter",
+        "Lazy",
+        "Lamp",
+        "Litter"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "‘Languid’ means slow, weak or lacking energy, so ‘lazy’ is the closest synonym. The other options only share the first letter.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-011",
+      "pn": 11,
+      "section": "english",
+      "topic": "en-prepositions",
+      "q": "Choose the correct option to complete the sentence:\nI travel to my office ________ the metro railway.",
+      "options": [
+        "by",
+        "under",
+        "through",
+        "with"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "‘By’ is used for a means of transport: by bus, by train, by the metro railway. ‘Through’ means passing within something and does not express the mode of travel.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-012",
+      "pn": 12,
+      "section": "english",
+      "topic": "en-prepositions",
+      "q": "Fill in the blank with the appropriate preposition from those given below:\nWe should rely ________ our own efforts.",
+      "options": [
+        "about",
+        "in",
+        "on",
+        "with"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "The verb ‘rely’ takes the preposition ‘on’ (or ‘upon’): rely on someone or something. ‘Rely in’ and ‘rely with’ are not idiomatic.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-013",
+      "pn": 13,
+      "section": "english",
+      "topic": "en-idioms",
+      "q": "Complete the following phrase with the appropriate word.\nA ________ in a China shop.",
+      "options": [
+        "horse",
+        "cat",
+        "rabbit",
+        "bull"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "‘A bull in a China shop’ describes a clumsy person who causes damage where care is needed. The idiom is fixed, so no other animal can replace ‘bull’.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-014",
+      "pn": 14,
+      "section": "english",
+      "topic": "en-fill-in",
+      "q": "Fill in the blank with the correct modal verb:\nSince you broke his camera, you ________ buy him a new one.",
+      "options": [
+        "should",
+        "would",
+        "will",
+        "may"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "‘Should’ expresses moral obligation or duty: since you broke the camera, you ought to replace it. ‘Would’ expresses a condition or habit, and ‘may’ only gives permission or possibility.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-015",
+      "pn": 15,
+      "section": "english",
+      "topic": "en-phrasal-verbs",
+      "q": "Replace the underlined verb with the appropriate phrasal verb from those given below:\nExperts are trying to discover the cause of the accident.\n(Underlined: discover)",
+      "options": [
+        "find under",
+        "find in",
+        "find out",
+        "find inside"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "‘Find out’ means to discover or learn a fact. ‘Find in’, ‘find under’ and ‘find inside’ are not phrasal verbs with this meaning.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-016",
+      "pn": 16,
+      "section": "english",
+      "topic": "en-synonyms",
+      "q": "What does the word severed mean?",
+      "options": [
+        "Severe",
+        "Cut-off",
+        "Excess",
+        "Diminish"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "‘Severed’ means cut off or separated completely. ‘Severe’ looks similar but is an adjective meaning harsh or serious.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-017",
+      "pn": 17,
+      "section": "english",
+      "topic": "en-phrasal-verbs",
+      "q": "Replace the underlined verb with the appropriate phrasal verb from those given below:\nThe thieves escaped with the stolen money.\n(Underlined: escaped)",
+      "options": [
+        "getting away",
+        "got in",
+        "get away",
+        "got away"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "‘Get away’ means to escape, and the sentence is in the past tense, so ‘got away’ is correct. ‘Get away’ is in the wrong tense and ‘getting away’ is not a finite verb.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-018",
+      "pn": 18,
+      "section": "english",
+      "topic": "en-synonyms",
+      "q": "Select the word which is similar in meaning to ‘Discrepancy’:",
+      "options": [
+        "Diffuse",
+        "Variety",
+        "Variance",
+        "Analogy"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "‘Discrepancy’ means a difference or lack of agreement between things, which is ‘variance’. ‘Variety’ means diversity, not a mismatch, and ‘analogy’ means a similarity.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-019",
+      "pn": 19,
+      "section": "english",
+      "topic": "en-phrasal-verbs",
+      "q": "Replace the underlined verb with the appropriate phrasal verb from those given below:\nPlease remove your socks before you enter the room.\n(Underlined: remove)",
+      "options": [
+        "bring out",
+        "bring down",
+        "take off",
+        "take in"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "‘Take off’ means to remove clothing such as socks or shoes. ‘Take in’ means to absorb, to understand or to deceive.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-020",
+      "pn": 20,
+      "section": "english",
+      "topic": "en-voice",
+      "q": "Change the following sentence into passive voice and select the correct answer:\nI will consult the resources at the archives and undertake a tour across the city.",
+      "options": [
+        "The resources will be consulted at the archives and a tour across the city will be undertaken.",
+        "The resources will be consulted at the archives and a tour across the city undertaken.",
+        "The resources will be consulted by I at the archives and I will undertake a tour across the city.",
+        "The resources will be consulted by me at the archives and a tour across the city will be undertaken."
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "Option D turns both clauses into the passive and keeps the agent in the object form ‘by me’, so the sentence still says who will act; the shared agent need not be repeated in the second clause. Option C uses the subject form ‘by I’ and leaves the second clause active, and B drops ‘will be’ from the second clause. Option A is also grammatical, since a pronoun agent is often left out of a passive sentence, so the item is arguable; the key prefers D because voice-change exercises keep the agent.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-021",
+      "pn": 21,
+      "section": "english",
+      "topic": "en-idioms",
+      "q": "Complete the following idiomatic expression.\nMake ________ while the sun shines.",
+      "options": [
+        "hurrah",
+        "hay",
+        "haste",
+        "hatrick"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "The proverb is ‘Make hay while the sun shines’: make good use of an opportunity while it lasts. ‘Haste’ belongs to a different proverb (‘Haste makes waste’).",
+      "note": ""
+    },
+    {
+      "id": "py23s3-022",
+      "pn": 22,
+      "section": "english",
+      "topic": "en-idioms",
+      "q": "What does the expression ‘Janus headed’ mean?",
+      "options": [
+        "Talkative",
+        "Hypocritical",
+        "Critical",
+        "Argumentative"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "Janus, the Roman god with two faces looking in opposite directions, gives ‘Janus-headed’ the sense of two-faced or hypocritical. ‘Critical’ and ‘argumentative’ describe attitudes, not deceit.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-023",
+      "pn": 23,
+      "section": "english",
+      "topic": "en-spelling",
+      "q": "Fill in the blank with the correct word:\nThe medical reports got ________ at the diagnostic centre.",
+      "options": [
+        "swapped",
+        "swiped",
+        "stunt",
+        "swish"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "‘Swapped’ means exchanged, here by mistake, which fits reports getting mixed up. ‘Swiped’ looks similar but means stolen or passed through a card reader.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-024",
+      "pn": 24,
+      "section": "english",
+      "topic": "en-tense-agreement",
+      "q": "Choose the correct option to complete the sentence:\nThe ________ cooked by him.",
+      "options": [
+        "food was",
+        "foods was",
+        "fooding was",
+        "food were"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "‘Food’ is an uncountable noun and takes a singular verb: ‘The food was cooked by him.’ ‘Food were’ breaks subject-verb agreement, and ‘foods was’ pairs a plural noun with a singular verb.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-025",
+      "pn": 25,
+      "section": "english",
+      "topic": "en-transformation",
+      "q": "Rewrite the following sentence in the comparative degree:\nThis is the least expensive shirt.",
+      "options": [
+        "This shirt is not so expensive.",
+        "This shirt is a little expensive.",
+        "This shirt is less expensive.",
+        "This shirt is too much expensive."
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "The superlative ‘the least expensive’ becomes the comparative ‘less expensive (than any other shirt)’, and C is the only comparative form offered. ‘Not so expensive’ is a positive-degree construction.",
+      "note": "The full comparative would be ‘This shirt is less expensive than any other shirt.’; option C is the official answer."
+    },
+    {
+      "id": "py23s3-026",
+      "pn": 26,
+      "section": "english",
+      "topic": "en-misc",
+      "q": "Arrange these groups of words in their correct order to form a logical sentence:\nM. to protect the Hasdeo Aranya forests\nN. from coal mining\nO. Alok Shukla led a successful campaign\nP. known as the “lungs of Chhattisgarh”",
+      "options": [
+        "PNOM",
+        "OMPN",
+        "NPMO",
+        "MONP"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "The sentence reads: ‘Alok Shukla led a successful campaign (O) to protect the Hasdeo Aranya forests (M) known as the “lungs of Chhattisgarh” (P) from coal mining (N).’ Orders starting with P, N or M leave the sentence without its subject at the start.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-027",
+      "pn": 27,
+      "section": "english",
+      "topic": "en-tense-agreement",
+      "q": "Choose the correct option to complete the sentence:\nSita ________ her mother.",
+      "options": [
+        "resembles",
+        "have resemble",
+        "has resemble",
+        "resemble"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "A singular subject (‘Sita’) in the simple present takes ‘resembles’; ‘resemble’ is a stative verb, so no continuous or perfect form is needed. ‘Has resemble’ is ungrammatical because ‘has’ would need the participle ‘resembled’.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-028",
+      "pn": 28,
+      "section": "english",
+      "topic": "en-transformation",
+      "q": "Change the following sentence into an affirmative one:\nThe two brothers are not unlike each other.",
+      "options": [
+        "The two brothers like each other.",
+        "The two brothers are like each other.",
+        "No two brothers like each other.",
+        "The two brothers, they like each other."
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "‘Not unlike’ is a double negative that equals a positive, so the brothers ‘are like each other’ (similar). Option A wrongly turns ‘like’ (similar to) into the verb ‘like’ (be fond of).",
+      "note": ""
+    },
+    {
+      "id": "py23s3-029",
+      "pn": 29,
+      "section": "english",
+      "topic": "en-idioms",
+      "q": "Replace the underlined word with the appropriate idiom from those given below:\nConsidering the urgency of the case, we must act quickly.\n(Underlined: Considering)",
+      "options": [
+        "In fact",
+        "In lieu of",
+        "In view of",
+        "In course of"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "‘In view of’ means considering or because of something. ‘In lieu of’ means instead of, which changes the meaning.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-030",
+      "pn": 30,
+      "section": "english",
+      "topic": "en-prepositions",
+      "q": "Fill in the blank with the appropriate preposition.\nWe will let you know about the process ________ due course.",
+      "options": [
+        "at",
+        "in",
+        "upon",
+        "for"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "The fixed phrase is ‘in due course’, meaning at the proper time. ‘At due course’ and ‘upon due course’ are not idiomatic.",
+      "note": ""
+    },
+    {
+      "id": "py23s3-031",
+      "pn": 31,
+      "section": "arithmetic",
+      "topic": "ar-ratio",
+      "q": "দুটি সংখ্যার মধ্যে প্রথমটিকে 20% বৃদ্ধি করলে এবং দ্বিতীয়টিকে 20% হ্রাস করলে সংখ্যাদুটি সমান হয়। প্রথম ও দ্বিতীয় সংখ্যাদুটির অনুপাত হয়",
+      "options": [
+        "3 : 2",
+        "2 : 3",
+        "1 : 1",
+        "3 : 5"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "ধরি, প্রথম সংখ্যা ক এবং দ্বিতীয় সংখ্যা খ।\nশর্ত অনুযায়ী, ক × 120% = খ × 80%\nক : খ = 80 : 120 = 2 : 3\nশর্টকাট: অনুপাত = (100 − 20) : (100 + 20) = 2 : 3\nউত্তর: 2 : 3",
+      "calc": "F(100-20, 100+20)",
+      "values": [
+        "F(3,2)",
+        "F(2,3)",
+        "F(1,1)",
+        "F(3,5)"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-032",
+      "pn": 32,
+      "section": "gs",
+      "topic": "gs-current",
+      "q": "কোন দেশগুলি ‘FALCON Shield-2023’ সামরিক মহড়ায় অংশগ্রহণ করেছিল?",
+      "options": [
+        "ভারত ও মার্কিন যুক্তরাষ্ট্র",
+        "চীন ও সংযুক্ত আরব এমিরেটস",
+        "চীন ও রাশিয়া",
+        "ভারত এবং সংযুক্ত আরব এমিরেটস"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "‘ফ্যালকন শিল্ড-2023’ ছিল **চীন ও সংযুক্ত আরব এমিরেটসের** বায়ুসেনার প্রথম যৌথ প্রশিক্ষণ মহড়া, যা আগস্ট 2023-এ চীনের শিনজিয়াং প্রদেশে হয়।\nসম্পর্কিত তথ্য: ভারত ও সংযুক্ত আরব এমিরেটসের প্রথম যৌথ স্থলসেনা মহড়ার নাম ‘ডেজার্ট সাইক্লোন’ (জানুয়ারি 2024, রাজস্থান)।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-033",
+      "pn": 33,
+      "section": "arithmetic",
+      "topic": "ar-percentage",
+      "q": "40 লিটার জল মিশ্রিত দুধে দুধ ও জলের অনুপাত 3 : 2। ওই মিশ্রণ থেকে 10 লিটার মিশ্রণ তুলে নিয়ে সমপরিমাণ দুধ মিশ্রিত করা হল। এই কাজটি পুনরায় আরও একবার করা হল। নতুন মিশ্রণে দুধ ও জলের অনুপাত কত?",
+      "options": [
+        "31 : 9",
+        "4 : 1",
+        "7 : 3",
+        "24 : 13"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "মিশ্রণে দুধ = 40 × {{frac:3/5}} = 24 লিটার, জল = 16 লিটার।\nপ্রতিবার মিশ্রণের {{frac:10/40}} = {{frac:1/4}} অংশ তুলে দুধ ঢালা হয়, তাই প্রতিবার জল আগের {{frac:3/4}} অংশ থাকে।\nদুবার পরে জল = 16 × {{frac:3/4}} × {{frac:3/4}} = 9 লিটার\nদুধ = 40 − 9 = 31 লিটার\nউত্তর: 31 : 9",
+      "calc": "(40 - 16*F(3,4)**2) / (16*F(3,4)**2)",
+      "values": [
+        "F(31,9)",
+        "F(4,1)",
+        "F(7,3)",
+        "F(24,13)"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-034",
+      "pn": 34,
+      "section": "gs",
+      "topic": "gs-awards",
+      "q": "কে 2024 সালে ‘পেন পিনটার পুরস্কার’ লাভ করেন?",
+      "options": [
+        "অরুন্ধতী রায়",
+        "সঞ্জনা ঠাকুর",
+        "অনিতা অগ্নিহোত্রী",
+        "ঝুম্পা লাহিড়ী"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "**অরুন্ধতী রায়** 2024 সালের পেন পিনটার পুরস্কার পান; নোবেলজয়ী নাট্যকার হ্যারল্ড পিন্টারের স্মরণে ইংলিশ পেন এই পুরস্কার দেয়।\nসম্পর্কিত তথ্য: 1997 সালে ‘দ্য গড অফ স্মল থিংস’ উপন্যাসের জন্য তিনি বুকার পুরস্কার পেয়েছিলেন।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-035",
+      "pn": 35,
+      "section": "arithmetic",
+      "topic": "ar-time-distance",
+      "q": "একটি ট্রেন 10 সেকেন্ডে 150 মিটার দৈর্ঘ্যের একটি স্টেশনের উপর দণ্ডায়মান একজন ব্যক্তিকে অতিক্রম করে এবং 22 সেকেন্ডে স্টেশনটিকে অতিক্রম করে, তাহলে ট্রেনটির গতিবেগ হল",
+      "options": [
+        "45 কিঃমি/ঘঃ",
+        "50 কিঃমি/ঘঃ",
+        "60 কিঃমি/ঘঃ",
+        "55 কিঃমি/ঘঃ"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "ব্যক্তিকে অতিক্রম করতে ট্রেন নিজের দৈর্ঘ্য যায় 10 সেকেন্ডে।\nস্টেশন অতিক্রম করতে নিজের দৈর্ঘ্য + 150 মিটার যায় 22 সেকেন্ডে।\nতাই অতিরিক্ত 12 সেকেন্ডে ট্রেন 150 মিটার যায়।\nগতিবেগ = 150 ÷ 12 = 12.5 মিটার/সেকেন্ড = 12.5 × {{frac:18/5}} = 45 কিমি/ঘণ্টা\nউত্তর: 45 কিঃমি/ঘঃ",
+      "calc": "F(150, 22-10) * F(18,5)",
+      "values": [
+        "45",
+        "50",
+        "60",
+        "55"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-036",
+      "pn": 36,
+      "section": "gs",
+      "topic": "gs-sports",
+      "q": "কে নরওয়ে চেস সুপার টুর্নামেন্ট, 2024-এ বিজয়ী হয়েছেন?",
+      "options": [
+        "ফ্যাবিয়ানো কারুনা",
+        "হিকারু নাকামুরা",
+        "গুকেশ ডোমারাজু",
+        "ম্যাগনাস কার্লসেন"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "নরওয়ের **ম্যাগনাস কার্লসেন** 2024 সালের নরওয়ে চেস টুর্নামেন্টে চ্যাম্পিয়ন হন; দ্বিতীয় হন হিকারু নাকামুরা।\nসম্পর্কিত তথ্য: এই টুর্নামেন্টেই ভারতের আর. প্রজ্ঞানন্দ প্রথমবার ক্লাসিক্যাল দাবায় কার্লসেনকে হারান।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-037",
+      "pn": 37,
+      "section": "gs",
+      "topic": "gs-sports",
+      "q": "একটি দাবাবোর্ডে কয়টি বর্গক্ষেত্র থাকে?",
+      "options": [
+        "65",
+        "32",
+        "64",
+        "99"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "দাবাবোর্ড 8 × 8 ছকের, তাই এতে **64টি** বর্গক্ষেত্র থাকে — 32টি সাদা ও 32টি কালো।\nসম্পর্কিত তথ্য: খেলার শুরুতে প্রত্যেক খেলোয়াড়ের 16টি করে ঘুঁটি থাকে।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-038",
+      "pn": 38,
+      "section": "arithmetic",
+      "topic": "ar-simplification",
+      "q": "একটি বিদ্যালয়ের একটি শ্রেণিতে একদল ছাত্র মোট 9,216 টাকা চাঁদা সংগ্রহ করল। ওই শ্রেণিতে যতজন ছাত্র প্রত্যেকে তত সংখ্যক চাঁদা দিল। ওই শ্রেণির ছাত্রসংখ্যা কত তা নির্ণয় করো।",
+      "options": [
+        "66",
+        "48",
+        "96",
+        "36"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "প্রত্যেক ছাত্র যত টাকা দিয়েছে, ছাত্রসংখ্যাও তত।\nতাই ছাত্রসংখ্যা × ছাত্রসংখ্যা = 9,216\nছাত্রসংখ্যা = 9216-এর বর্গমূল = 96 (কারণ 96 × 96 = 9216)\nশর্টকাট: 90 × 90 = 8100 ও 100 × 100 = 10000-এর মাঝে 9216, তাই মূল 91 থেকে 99-এর মধ্যে; শেষ অঙ্ক 6 বলে মূলের শেষ অঙ্ক 4 বা 6, অর্থাৎ 94 বা 96; 95 × 95 = 9025 < 9216, তাই মূল 96।\nউত্তর: 96",
+      "calc": "sqrt(9216)",
+      "values": [
+        "66",
+        "48",
+        "96",
+        "36"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-039",
+      "pn": 39,
+      "section": "gs",
+      "topic": "gs-west-bengal",
+      "q": "পশ্চিমবঙ্গের কোন জেলায় সর্বাধিক তামাক উৎপন্ন হয়?",
+      "options": [
+        "বীরভূম",
+        "বর্ধমান",
+        "কোচবিহার",
+        "উত্তর 24 পরগনা"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "পশ্চিমবঙ্গে সর্বাধিক তামাক উৎপন্ন হয় **কোচবিহার** জেলায় (মোতিহারি ও জাতি তামাক)।\nসম্পর্কিত তথ্য: রাজ্যের চা-চাষ মূলত দার্জিলিং, জলপাইগুড়ি ও আলিপুরদুয়ার জেলায় হয়।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-040",
+      "pn": 40,
+      "section": "gs",
+      "topic": "gs-static",
+      "q": "নিম্নলিখিত কোনটি জর্ডনের রাজধানী?",
+      "options": [
+        "হাভানা",
+        "আম্মান",
+        "লাগোস",
+        "অসলো"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "**আম্মান** জর্ডনের রাজধানী। হাভানা কিউবার এবং অসলো নরওয়ের রাজধানী; লাগোস নাইজেরিয়ার বৃহত্তম শহর (রাজধানী আবুজা)।\nসম্পর্কিত তথ্য: জর্ডনের মুদ্রা জর্ডানিয়ান দিনার।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-041",
+      "pn": 41,
+      "section": "arithmetic",
+      "topic": "ar-hcf-lcm",
+      "q": "7 দিয়ে বিভাজ্য এমন ক্ষুদ্রতম সংখ্যা নির্ণয় করো যা 8, 12, 16 দিয়ে ভাগ করলে প্রতি ক্ষেত্রে 3 ভাগশেষ থাকবে।",
+      "options": [
+        "140",
+        "147",
+        "154",
+        "133"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "8, 12, 16-এর ল.সা.গু. = 48\nতাই সংখ্যাটির রূপ 48 × ক + 3, এবং এটি 7 দিয়ে বিভাজ্য হতে হবে।\nক = 1 হলে 51, ক = 2 হলে 99 — কোনোটিই 7 দিয়ে বিভাজ্য নয়।\nক = 3 হলে 48 × 3 + 3 = 147 = 7 × 21\nউত্তর: 147",
+      "calc": "min(n for n in range(7, 2000, 7) if all(n % d == 3 for d in (8, 12, 16)))",
+      "values": [
+        "140",
+        "147",
+        "154",
+        "133"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-042",
+      "pn": 42,
+      "section": "arithmetic",
+      "topic": "ar-simplification",
+      "q": "A, B ও C তিনজন একত্রে দৈনিক 300 টাকা উপার্জন করে। আবার A ও C একত্রে 188 টাকা এবং B ও C একত্রে 152 টাকা দৈনিক উপার্জন করে। C-এর দৈনিক উপার্জন কত হবে?",
+      "options": [
+        "40 টাকা",
+        "68 টাকা",
+        "112 টাকা",
+        "150 টাকা"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "তিনজনের মোট দৈনিক আয় 300 টাকা।\nA ও C-এর আয় 188 টাকা, তাই B-এর আয় = 300 − 188 = 112 টাকা\nB ও C-এর আয় 152 টাকা, তাই A-এর আয় = 300 − 152 = 148 টাকা\nC-এর আয় = 300 − (112 + 148) = 40 টাকা\nশর্টকাট: দুই জোড়ার আয়ের যোগফল থেকে মোট আয় বাদ দিলে C-এর আয় = 188 + 152 − 300 = 40\nউত্তর: 40 টাকা",
+      "calc": "188 + 152 - 300",
+      "values": [
+        "40",
+        "68",
+        "112",
+        "150"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-043",
+      "pn": 43,
+      "section": "arithmetic",
+      "topic": "ar-fractions",
+      "q": "{{frac:1/5}} + {{frac:999 494/495}} × 99-এর মান",
+      "options": [
+        "99000",
+        "9900",
+        "98000",
+        "95000"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "{{frac:999 494/495}} = 1000 − {{frac:1/495}}\nতাই {{frac:999 494/495}} × 99 = 99000 − {{frac:99/495}} = 99000 − {{frac:1/5}}\nপ্রদত্ত রাশি = {{frac:1/5}} + 99000 − {{frac:1/5}} = 99000\nউত্তর: 99000",
+      "calc": "F(1,5) + (999 + F(494,495)) * 99",
+      "values": [
+        "99000",
+        "9900",
+        "98000",
+        "95000"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-044",
+      "pn": 44,
+      "section": "gs",
+      "topic": "gs-science",
+      "q": "নীচের কোন নিষ্ক্রিয় গ্যাস ক্যানসার চিকিৎসায় ব্যবহৃত হয়?",
+      "options": [
+        "হিলিয়াম",
+        "আর্গন",
+        "ক্রিপ্টন",
+        "রেডন"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "তেজস্ক্রিয় নিষ্ক্রিয় গ্যাস **রেডন** ক্যানসারের রেডিওথেরাপিতে ব্যবহৃত হয়।\nসম্পর্কিত তথ্য: আর্গন বৈদ্যুতিক বাল্বে এবং হিলিয়াম আবহাওয়া-বেলুনে ও ডুবুরিদের শ্বাসের গ্যাস-মিশ্রণে ব্যবহৃত হয়।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-045",
+      "pn": 45,
+      "section": "arithmetic",
+      "topic": "ar-simple-interest",
+      "q": "একটি অর্থমূল্যের সমান সুদের হারে 6 বছর এবং 9 বছর-এর সরল সুদের অনুপাত কত হবে?",
+      "options": [
+        "1 : 3",
+        "1 : 4",
+        "2 : 3",
+        "3 : 4"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "সরল সুদ = আসল × হার × সময় ÷ 100\nআসল ও সুদের হার একই থাকায় সরল সুদ সময়ের সমানুপাতিক।\n6 বছর ও 9 বছরের সুদের অনুপাত = 6 : 9 = 2 : 3\nউত্তর: 2 : 3",
+      "calc": "F(6, 9)",
+      "values": [
+        "F(1,3)",
+        "F(1,4)",
+        "F(2,3)",
+        "F(3,4)"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-046",
+      "pn": 46,
+      "section": "gs",
+      "topic": "gs-current",
+      "q": "সাম্প্রতিককালে কোন ইউনিয়ন টেরিটোরি (কেন্দ্রশাসিত অঞ্চল)/রাজ্য ইউ এল এল এ এস (নবভারত সাক্ষরতা কার্যক্রম)—এই প্রকল্পে পূর্ণ সাক্ষরতার লক্ষ্যমাত্রা অর্জন করেছে?",
+      "options": [
+        "লাদাখ",
+        "চণ্ডীগড়",
+        "কেরালা",
+        "মহারাষ্ট্র"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "জুন 2024-এ **লাদাখ** উল্লাস (নবভারত সাক্ষরতা কার্যক্রম)-এ পূর্ণ কার্যকরী সাক্ষরতা অর্জনকারী প্রথম প্রশাসনিক অঞ্চল হিসেবে ঘোষিত হয়।\nসম্পর্কিত তথ্য: উল্লাস প্রকল্পের মেয়াদ 2022-27; এর লক্ষ্য 15 বছরের বেশি বয়সি নিরক্ষর প্রাপ্তবয়স্কদের সাক্ষর করা।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-047",
+      "pn": 47,
+      "section": "gs",
+      "topic": "gs-polity",
+      "q": "ভারতের অ্যাটর্নি জেনারেল কার দ্বারা নিযুক্ত হন?",
+      "options": [
+        "রাষ্ট্রপতি",
+        "প্রধানমন্ত্রী",
+        "মুখ্যমন্ত্রী",
+        "সংসদের উভয় কক্ষ"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "সংবিধানের **76 নং ধারা** অনুযায়ী ভারতের অ্যাটর্নি জেনারেলকে **রাষ্ট্রপতি** নিযুক্ত করেন; তিনি কেন্দ্রের সর্বোচ্চ আইন-আধিকারিক।\nসম্পর্কিত তথ্য: অ্যাটর্নি জেনারেল সংসদে বক্তব্য রাখতে পারেন কিন্তু ভোট দিতে পারেন না (ধারা 88); রাজ্যের অ্যাডভোকেট জেনারেলকে নিযুক্ত করেন রাজ্যপাল (ধারা 165)।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-048",
+      "pn": 48,
+      "section": "arithmetic",
+      "topic": "ar-ratio",
+      "q": "12 টি বেল্ট ও 30 টি ওয়ালেটের দাম 8,940 টাকা হলে 4 টি বেল্ট ও 10 টি ওয়ালেটের দাম কত?",
+      "options": [
+        "2,780 টাকা",
+        "2,870 টাকা",
+        "2,890 টাকা",
+        "2,980 টাকা"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "12 টি বেল্ট ও 30 টি ওয়ালেট = 3 × (4 টি বেল্ট ও 10 টি ওয়ালেট)\nতাই 4 টি বেল্ট ও 10 টি ওয়ালেটের দাম = 8,940 ÷ 3 = 2,980 টাকা\nউত্তর: 2,980 টাকা",
+      "calc": "F(8940, 3)",
+      "values": [
+        "2780",
+        "2870",
+        "2890",
+        "2980"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-049",
+      "pn": 49,
+      "section": "gs",
+      "topic": "gs-current",
+      "q": "নরওয়ে, জার্মানি এবং ফিনল্যান্ড পশম খামার এবং স্তন্যপায়ী প্রাণীদের কোন রোগের রিপোর্ট করেছে?",
+      "options": [
+        "অ্যানথ্রাক্স",
+        "এভিয়ান ইনফ্লুয়েঞ্জা",
+        "পা ও মুখের রোগ",
+        "নীল জিহ্বা"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "নরওয়ে, জার্মানি ও ফিনল্যান্ডের পশম খামার ও স্তন্যপায়ী প্রাণীদের মধ্যে **এভিয়ান ইনফ্লুয়েঞ্জা** (বার্ড ফ্লু, H5N1) সংক্রমণের খবর মিলেছিল।\nসম্পর্কিত তথ্য: বার্ড ফ্লু ইনফ্লুয়েঞ্জা টাইপ-এ ভাইরাসঘটিত রোগ; অ্যানথ্রাক্স ব্যাকটেরিয়াঘটিত রোগ।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-050",
+      "pn": 50,
+      "section": "arithmetic",
+      "topic": "ar-percentage",
+      "q": "যদি A-র আয় B-এর থেকে 25% বেশি হয় তবে B-এর আয় A-র থেকে শতকরা কত কম হবে?",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "15%"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "ধরি, B-এর আয় 100 টাকা, তাহলে A-এর আয় 125 টাকা।\nB-এর আয় A-র থেকে কম = 125 − 100 = 25 টাকা\nশতকরা কম = {{frac:25/125}} × 100 = 20%\nশর্টকাট: 25 ÷ (100 + 25) × 100 = 20%\nউত্তর: 20%",
+      "calc": "F(25, 125) * 100",
+      "values": [
+        "20",
+        "25",
+        "30",
+        "15"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-051",
+      "pn": 51,
+      "section": "arithmetic",
+      "topic": "ar-number",
+      "q": "নীচের সংখ্যাগুলির মধ্যে যেটি অন্যদের থেকে আলাদা সেটি নির্বাচন করোঃ\n324, 441, 289, 326",
+      "options": [
+        "324",
+        "441",
+        "289",
+        "326"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "324 = 18 × 18, 441 = 21 × 21, 289 = 17 × 17 — তিনটিই পূর্ণবর্গ সংখ্যা।\n326 পূর্ণবর্গ নয়, কারণ 18 × 18 = 324 এবং 19 × 19 = 361-এর মাঝে কোনো পূর্ণবর্গ নেই।\nউত্তর: 326",
+      "calc": "tuple(n for n in (324, 441, 289, 326) if isqrt(n)**2 != n)[0]",
+      "values": [
+        "324",
+        "441",
+        "289",
+        "326"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-052",
+      "pn": 52,
+      "section": "gs",
+      "topic": "gs-current",
+      "q": "ভারতের প্রথম সেমিকন্ডাক্টর প্ল্যান্ট মাইক্রোন স্থাপন করতে প্রস্তুত কোন রাজ্যে?",
+      "options": [
+        "তামিলনাড়ু",
+        "গুজরাট",
+        "মহারাষ্ট্র",
+        "উত্তরপ্রদেশ"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "মার্কিন সংস্থা মাইক্রোন **গুজরাটের সানন্দে** সেমিকন্ডাক্টর অ্যাসেম্বলি ও টেস্টিং প্ল্যান্ট গড়ছে।\nসম্পর্কিত তথ্য: টাটা ইলেকট্রনিক্সের সেমিকন্ডাক্টর ফ্যাব্রিকেশন প্ল্যান্টও গুজরাটের ধোলেরায় তৈরি হচ্ছে।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-053",
+      "pn": 53,
+      "section": "gs",
+      "topic": "gs-science",
+      "q": "কোন ভিটামিনের অভাবে রাতকানা রোগ হয়?",
+      "options": [
+        "ভিটামিন এ",
+        "ভিটামিন বি",
+        "ভিটামিন সি",
+        "ভিটামিন ডি"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "**ভিটামিন এ**-র অভাবে রাতকানা রোগ হয়, কারণ রেটিনার রড কোষে রোডপসিন তৈরিতে এই ভিটামিন লাগে।\nসম্পর্কিত তথ্য: ভিটামিন সি-র অভাবে স্কার্ভি এবং ভিটামিন ডি-র অভাবে রিকেট রোগ হয়।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-054",
+      "pn": 54,
+      "section": "gs",
+      "topic": "gs-sports",
+      "q": "2024 আইসিসি পুরুষ টি20 বিশ্বকাপ কোথায় অনুষ্ঠিত হয়েছিল?",
+      "options": [
+        "ইউ. এস. এ. এবং ইউ. এ. ই.",
+        "ওমান এবং ইয়েমেন",
+        "ইউ. এস. এ. এবং ওয়েস্ট ইন্ডিজ",
+        "ইউ. এস. এ. এবং ইংল্যান্ড"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "2024 আইসিসি পুরুষ টি20 বিশ্বকাপ যৌথভাবে আয়োজন করে **ইউ. এস. এ. ও ওয়েস্ট ইন্ডিজ**।\nসম্পর্কিত তথ্য: বার্বাডোসে ফাইনালে দক্ষিণ আফ্রিকাকে হারিয়ে ভারত চ্যাম্পিয়ন হয়।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-055",
+      "pn": 55,
+      "section": "arithmetic",
+      "topic": "ar-average",
+      "q": "দুটি বস্তু X এবং Z-এর মূল্যের অনুপাত হল 1 : 3। যদি অন্য একটি বস্তু Y-এর মূল্য হয় ₹ 40, যেটা X এবং Z-এর মূল্যের গড়, তাহলে Z এবং X-এর মূল্যের পার্থক্য কত?",
+      "options": [
+        "₹ 20",
+        "₹ 60",
+        "₹ 30",
+        "₹ 40"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "X ও Z-এর মূল্যের গড় 40 টাকা, তাই দুটির মোট মূল্য = 80 টাকা।\nঅনুপাত 1 : 3, তাই X-এর মূল্য = 80 × {{frac:1/4}} = 20 টাকা, Z-এর মূল্য = 80 × {{frac:3/4}} = 60 টাকা\nপার্থক্য = 60 − 20 = 40 টাকা\nশর্টকাট: পার্থক্য = মোট × (3 − 1) ÷ (3 + 1) = 80 × 2 ÷ 4 = 40\nউত্তর: ₹ 40",
+      "calc": "2 * 40 * F(3 - 1, 3 + 1)",
+      "values": [
+        "20",
+        "60",
+        "30",
+        "40"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-056",
+      "pn": 56,
+      "section": "arithmetic",
+      "topic": "ar-percentage",
+      "q": "একটি শ্রেণিতে বালক ও বালিকাদের সংখ্যার অনুপাত 11 : 9। যদি বালকদের 30% এবং বালিকাদের 20% বার্ষিক পরীক্ষায় পাশ করে তবে ওই শ্রেণিতে শতকরা কতজন ছাত্রছাত্রী পাশ করেছে তা নির্ণয় করো।",
+      "options": [
+        "28.5%",
+        "25.5%",
+        "24.5%",
+        "23.5%"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "ধরি, বালক 11 জন ও বালিকা 9 জন, মোট 20 জন।\nপাশ করা বালক = 11 × 30% = 3.3, পাশ করা বালিকা = 9 × 20% = 1.8\nমোট পাশ = 3.3 + 1.8 = 5.1\nশতকরা পাশ = 5.1 ÷ 20 × 100 = 25.5%\nশর্টকাট (ভারযুক্ত গড়): (11 × 30 + 9 × 20) ÷ 20 = 510 ÷ 20 = 25.5\nউত্তর: 25.5%",
+      "calc": "F(11*30 + 9*20, 11 + 9)",
+      "values": [
+        "F(57,2)",
+        "F(51,2)",
+        "F(49,2)",
+        "F(47,2)"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-057",
+      "pn": 57,
+      "section": "gs",
+      "topic": "gs-science",
+      "q": "নীচের কোনটি ব্লুটুথ-এর উদাহরণ?",
+      "options": [
+        "ওয়াইড এরিয়া নেটওয়ার্ক",
+        "লোকাল এরিয়া নেটওয়ার্ক",
+        "পার্সোনাল এরিয়া নেটওয়ার্ক",
+        "উপরের কোনোটিই নয়"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "ব্লুটুথ খুব কম দূরত্বের (প্রায় 10 মিটার) বেতার যোগাযোগ, তাই এটি **পার্সোনাল এরিয়া নেটওয়ার্ক (PAN)**-এর উদাহরণ।\nসম্পর্কিত তথ্য: একটি অফিস বা ভবনের নেটওয়ার্ক হল লোকাল এরিয়া নেটওয়ার্ক, আর ইন্টারনেট সবচেয়ে বড় ওয়াইড এরিয়া নেটওয়ার্ক।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-058",
+      "pn": 58,
+      "section": "gs",
+      "topic": "gs-static",
+      "q": "ভারতীয় রেলওয়ের সহযোগী সংস্থা IRCTC দ্বারা চালিত প্রথম ‘প্রাইভেট’ ট্রেনের নাম কী?",
+      "options": [
+        "তেজস এক্সপ্রেস",
+        "স্বর্ণ শতাব্দী",
+        "গতিমান এক্সপ্রেস",
+        "দুরন্ত এক্সপ্রেস"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "IRCTC পরিচালিত প্রথম ‘প্রাইভেট’ ট্রেন **তেজস এক্সপ্রেস** (লখনউ–নয়াদিল্লি), চালু হয় অক্টোবর 2019-এ।\nসম্পর্কিত তথ্য: IRCTC-র দ্বিতীয় তেজস এক্সপ্রেস চলে আমেদাবাদ–মুম্বই রুটে।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-059",
+      "pn": 59,
+      "section": "gs",
+      "topic": "gs-polity",
+      "q": "ভারতীয় সংবিধান অনুযায়ী ভারতে জরুরি অবস্থা জারি করার ক্ষমতা কার আছে?",
+      "options": [
+        "প্রধানমন্ত্রী",
+        "রাষ্ট্রপতি",
+        "প্রধান বিচারপতি",
+        "সংসদ"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "সংবিধান অনুযায়ী জরুরি অবস্থা জারি করেন **রাষ্ট্রপতি** — জাতীয় জরুরি অবস্থা (ধারা 352), রাজ্যে রাষ্ট্রপতি শাসন (ধারা 356) ও আর্থিক জরুরি অবস্থা (ধারা 360)।\nসম্পর্কিত তথ্য: ভারতে প্রথম জাতীয় জরুরি অবস্থা জারি হয় 1962 সালে চীন-ভারত যুদ্ধের সময়; আর্থিক জরুরি অবস্থা আজও জারি হয়নি।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-060",
+      "pn": 60,
+      "section": "arithmetic",
+      "topic": "ar-time-work",
+      "q": "X একটি কাজ Y-এর দ্বিগুণ গতিতে সম্পন্ন করতে পারে। Y একা কাজটি 24 দিনে করতে পারে। তারা একসাথে কাজটি করলে কত দিনে কাজটি শেষ হবে?",
+      "options": [
+        "8 দিন",
+        "16 দিন",
+        "10 দিন",
+        "12 দিন"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "Y একা কাজটি করে 24 দিনে; X দ্বিগুণ দ্রুত, তাই X একা করে 12 দিনে।\nএকদিনে দুজনে করে = {{frac:1/12}} + {{frac:1/24}} = {{frac:3/24}} = {{frac:1/8}} অংশ\nসময় = 8 দিন\nশর্টকাট: 12 × 24 ÷ (12 + 24) = 288 ÷ 36 = 8\nউত্তর: 8 দিন",
+      "calc": "1 / (F(1,12) + F(1,24))",
+      "values": [
+        "8",
+        "16",
+        "10",
+        "12"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-061",
+      "pn": 61,
+      "section": "arithmetic",
+      "topic": "ar-partnership",
+      "q": "অমল ও বিমল একটি ব্যাবসা শুরু করলেন। অমল 9 মাসের জন্য 500 টাকা এবং বিমল 6 মাসের জন্য কিছু টাকা লগ্নি করলেন। যদি মোট লাভ 69 টাকা হয় এবং সেখান থেকে বিমল 46 টাকা পান তবে বিমল লগ্নি করেছিলেন—",
+      "options": [
+        "1500 টাকা",
+        "300 টাকা",
+        "450 টাকা",
+        "600 টাকা"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "অমলের মূলধন × সময় = 500 × 9 = 4500\nবিমলের লাভ 46 টাকা, তাই অমলের লাভ = 69 − 46 = 23 টাকা\nলাভের অনুপাত অমল : বিমল = 23 : 46 = 1 : 2\nতাই বিমলের মূলধন × 6 = 4500 × 2 = 9000\nবিমলের লগ্নি = 9000 ÷ 6 = 1500 টাকা\nউত্তর: 1500 টাকা",
+      "calc": "500 * 9 * F(46, 69 - 46) / 6",
+      "values": [
+        "1500",
+        "300",
+        "450",
+        "600"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-062",
+      "pn": 62,
+      "section": "arithmetic",
+      "topic": "ar-average",
+      "q": "12 জন ব্যক্তির মধ্যে প্রথম 11 জনের গড় ওজন 95 কিগ্রা। 12 তম ব্যক্তির ওজন 12 জন ব্যক্তির গড় ওজনের থেকে 33 কিগ্রা বেশি হলে 12 তম ব্যক্তির ওজন—",
+      "options": [
+        "128 কিগ্রা",
+        "97.45 কিগ্রা",
+        "128.75 কিগ্রা",
+        "131 কিগ্রা"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "প্রথম 11 জনের মোট ওজন = 11 × 95 = 1045 কিগ্রা\nধরি, 12 জনের গড় ওজন গ কিগ্রা, তাহলে 12 তম ব্যক্তির ওজন = গ + 33\n12 × গ = 1045 + গ + 33 → 11 × গ = 1078 → গ = 98\n12 তম ব্যক্তির ওজন = 98 + 33 = 131 কিগ্রা\nশর্টকাট: অতিরিক্ত 33 কিগ্রা বাকি 11 জনে ভাগ হয়ে গড় বাড়ে 3, নতুন গড় 98; ওজন = 98 + 33 = 131\nউত্তর: 131 কিগ্রা",
+      "calc": "F(11*95 + 33, 11) + 33",
+      "values": [
+        "128",
+        "F(9745,100)",
+        "F(12875,100)",
+        "131"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-063",
+      "pn": 63,
+      "section": "arithmetic",
+      "topic": "ar-time-work",
+      "q": "একটি ট্যাঙ্কার A ও B দুটি পাইপ দিয়ে ভর্তি করতে যথাক্রমে 60 মিনিট ও 40 মিনিট সময় লাগে। খালি অবস্থায় ট্যাঙ্কারটিকে A ও B দুটি পাইপ একসাথে ব্যবহার করে ভর্তি করতে কত সময় লাগবে?",
+      "options": [
+        "24 মিনিট",
+        "26 মিনিট",
+        "22 মিনিট",
+        "28 মিনিট"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "প্রথম পাইপ এক মিনিটে ভরে {{frac:1/60}} অংশ, দ্বিতীয় পাইপ ভরে {{frac:1/40}} অংশ।\nএকসাথে এক মিনিটে ভরে = {{frac:1/60}} + {{frac:1/40}} = {{frac:5/120}} = {{frac:1/24}} অংশ\nসময় = 24 মিনিট\nশর্টকাট: 60 × 40 ÷ (60 + 40) = 2400 ÷ 100 = 24\nউত্তর: 24 মিনিট",
+      "calc": "1 / (F(1,60) + F(1,40))",
+      "values": [
+        "24",
+        "26",
+        "22",
+        "28"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-064",
+      "pn": 64,
+      "section": "arithmetic",
+      "topic": "ar-percentage",
+      "q": "কমলালেবুর দাম {{frac:12 1/2}}% কমে যাওয়ায় একজন ক্রেতা 6 টাকায় 2টি বেশি কমলালেবু পায়। 1 ডজন কমলালেবুর হ্রাসপ্রাপ্ত মূল্য হল",
+      "options": [
+        "4.50 টাকা",
+        "5 টাকা",
+        "3.50 টাকা",
+        "5.50 টাকা"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "দাম {{frac:12 1/2}}% অর্থাৎ {{frac:1/8}} অংশ কমায় 6 টাকায় সাশ্রয় = 6 × {{frac:1/8}} = 0.75 টাকা\nএই 0.75 টাকায় 2টি বেশি কমলালেবু পাওয়া যায়।\nহ্রাসপ্রাপ্ত দামে 1টির দাম = 0.75 ÷ 2 = 0.375 টাকা\n1 ডজনের দাম = 0.375 × 12 = 4.50 টাকা\nউত্তর: 4.50 টাকা",
+      "calc": "6 * F(1,8) / 2 * 12",
+      "values": [
+        "F(9,2)",
+        "5",
+        "F(7,2)",
+        "F(11,2)"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-065",
+      "pn": 65,
+      "section": "gs",
+      "topic": "gs-static",
+      "q": "‘মোনালিসা’ কোন জাদুঘরে রাখা আছে?",
+      "options": [
+        "দ্য ব্রিটিশ মিউজিয়াম",
+        "দ্য ল্যুভর",
+        "দ্য মেট্রোপলিটন মিউজিয়াম অফ আর্ট",
+        "দ্য উফিজি গ্যালারি"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "লিওনার্দো দা ভিঞ্চির আঁকা ‘মোনালিসা’ প্যারিসের **ল্যুভর** জাদুঘরে রাখা আছে।\nসম্পর্কিত তথ্য: দা ভিঞ্চির আর-এক বিখ্যাত ছবি ‘দ্য লাস্ট সাপার’ ইতালির মিলান শহরে আছে।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-066",
+      "pn": 66,
+      "section": "gs",
+      "topic": "gs-static",
+      "q": "‘দ্য স্টারি নাইট’ কে এঁকেছেন?",
+      "options": [
+        "পাবলো পিকাসো",
+        "ভিনসেন্ট ভ্যান গগ",
+        "ক্লদ মনেট",
+        "সালভাদর ডালি"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "‘দ্য স্টারি নাইট’ (1889) এঁকেছিলেন ডাচ চিত্রশিল্পী **ভিনসেন্ট ভ্যান গগ**; ছবিটি নিউ ইয়র্কের মিউজিয়াম অফ মডার্ন আর্টে আছে।\nসম্পর্কিত তথ্য: ‘গের্নিকা’ পাবলো পিকাসোর এবং ‘দ্য পারসিস্টেন্স অফ মেমোরি’ সালভাদর ডালির আঁকা।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-067",
+      "pn": 67,
+      "section": "gs",
+      "topic": "gs-current",
+      "q": "কোন রাজ্য 18ই জুন – 20শে জুন, 2024-এ জাতীয় যোগ অলিম্পিয়াড (NYO)-এর আয়োজন করেছিল?",
+      "options": [
+        "মধ্যপ্রদেশ",
+        "কর্ণাটক",
+        "হরিয়ানা",
+        "জম্মু ও কাশ্মীর"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "18–20 জুন 2024 এনসিইআরটি আয়োজিত স্কুলপড়ুয়াদের জাতীয় যোগ অলিম্পিয়াড অনুষ্ঠিত হয় **কর্ণাটকের** মাইসুরুতে।\nবিকল্প D-র জম্মু ও কাশ্মীরের শ্রীনগরে 21 জুন 2024 আন্তর্জাতিক যোগ দিবসের প্রধান অনুষ্ঠান হয়েছিল, যোগ অলিম্পিয়াড নয়।\nসম্পর্কিত তথ্য: আন্তর্জাতিক যোগ দিবস 21 জুন; 2024-এর থিম ছিল ‘নিজের ও সমাজের জন্য যোগ’।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-068",
+      "pn": 68,
+      "section": "arithmetic",
+      "topic": "ar-time-distance",
+      "q": "স্থির জলে একটি নৌকার গতিবেগ 8 কিমি/ঘঃ এবং স্রোতের গতিবেগ 4 কিমি/ঘঃ। স্রোতের অনুকূলে 48 কিমি যেতে নৌকাটির কত সময় লাগবে তা নির্ণয় করো।",
+      "options": [
+        "12 ঘণ্টা",
+        "4 ঘণ্টা",
+        "8 ঘণ্টা",
+        "6 ঘণ্টা"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "স্রোতের অনুকূলে গতিবেগ = নৌকার বেগ + স্রোতের বেগ = 8 + 4 = 12 কিমি/ঘণ্টা\nসময় = দূরত্ব ÷ গতিবেগ = 48 ÷ 12 = 4 ঘণ্টা\n(স্রোতের প্রতিকূলে গেলে বেগ হত 8 − 4 = 4 কিমি/ঘণ্টা এবং সময় 12 ঘণ্টা।)\nউত্তর: 4 ঘণ্টা",
+      "calc": "F(48, 8 + 4)",
+      "values": [
+        "12",
+        "4",
+        "8",
+        "6"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-069",
+      "pn": 69,
+      "section": "gs",
+      "topic": "gs-static",
+      "q": "‘বৈটা বন্দনা’ কোন রাজ্যে পালিত হয়?",
+      "options": [
+        "ওড়িশা",
+        "আসাম",
+        "পশ্চিমবঙ্গ",
+        "মেঘালয়"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "**‘বৈটা বন্দনা’** ওড়িশার উৎসব; কার্তিক পূর্ণিমায় প্রাচীন কলিঙ্গের সমুদ্রবাণিজ্যের স্মরণে ছোট নৌকা ভাসানো হয়।\nসম্পর্কিত তথ্য: একই উপলক্ষে কটকে মহানদীর তীরে ‘বালিযাত্রা’ মেলা বসে।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-070",
+      "pn": 70,
+      "section": "arithmetic",
+      "topic": "ar-number",
+      "q": "দুটি সংখ্যার গুণফল 4,332 এবং তাদের ভাগফল {{frac:3/4}}। সংখ্যাদুটির সমষ্টি নির্ণয় করো।",
+      "options": [
+        "136",
+        "133",
+        "143",
+        "149"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "ভাগফল {{frac:3/4}}, তাই ধরি সংখ্যাদুটি 3 × ক ও 4 × ক।\nগুণফল = 12 × ক × ক = 4332 → ক × ক = 361 → ক = 19\nসংখ্যাদুটি 57 ও 76\nসমষ্টি = 57 + 76 = 133\nউত্তর: 133",
+      "calc": "7 * sqrt(F(4332, 12))",
+      "values": [
+        "136",
+        "133",
+        "143",
+        "149"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-071",
+      "pn": 71,
+      "section": "arithmetic",
+      "topic": "ar-hcf-lcm",
+      "q": "একটি বিদ্যালয়ের ছাত্রদের সমান সংখ্যক ছাত্রবিশিষ্ট 15, 18 অথবা 24টি সারিতে সাজানো যায় এবং তাদের আবার নিরেট বর্গাকারেও সাজানো যায়। ঐ বিদ্যালয়ে কমপক্ষে কতজন ছাত্র আছে তা নির্ণয় করো।",
+      "options": [
+        "4900",
+        "2500",
+        "3600",
+        "6400"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "15, 18, 24-এর ল.সা.গু. = 360 = 2 × 2 × 2 × 3 × 3 × 5\nপূর্ণবর্গ হতে প্রতিটি মৌলিক উৎপাদক জোড়ায় থাকতে হবে; 2 ও 5 জোড়াহীন।\nন্যূনতম ছাত্রসংখ্যা = 360 × 2 × 5 = 3600 (= 60 × 60)\nউত্তর: 3600",
+      "calc": "min(n*n for n in range(1, 200) if (n*n) % lcm(15, 18, 24) == 0)",
+      "values": [
+        "4900",
+        "2500",
+        "3600",
+        "6400"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-072",
+      "pn": 72,
+      "section": "arithmetic",
+      "topic": "ar-time-distance",
+      "q": "দুটি বিপরীতমুখী ট্রেন একটি 36 কিমি/ঘণ্টা ও অপরটি 45 কিমি/ঘণ্টা গতিবেগে যাত্রা করে এবং ধীরগতি সম্পন্ন ট্রেনে বসে এক ব্যক্তি দ্রুতগতি সম্পন্ন ট্রেনটিকে 8 সেকেন্ডে অতিক্রম করে। দ্রুতগতি সম্পন্ন ট্রেনটির দৈর্ঘ্য হল",
+      "options": [
+        "80 মিটার",
+        "100 মিটার",
+        "120 মিটার",
+        "180 মিটার"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "বিপরীতমুখী হওয়ায় আপেক্ষিক গতিবেগ = 36 + 45 = 81 কিমি/ঘণ্টা\n= 81 × {{frac:5/18}} = 22.5 মিটার/সেকেন্ড\nধীর ট্রেনের যাত্রী দ্রুত ট্রেনের শুধু দৈর্ঘ্যটুকু অতিক্রম হতে দেখেন 8 সেকেন্ডে।\nদ্রুত ট্রেনের দৈর্ঘ্য = 22.5 × 8 = 180 মিটার\nউত্তর: 180 মিটার",
+      "calc": "(36 + 45) * F(5, 18) * 8",
+      "values": [
+        "80",
+        "100",
+        "120",
+        "180"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-073",
+      "pn": 73,
+      "section": "arithmetic",
+      "topic": "ar-hcf-lcm",
+      "q": "দুটি সংখ্যার ল.সা.গু. ও গ.সা.গু. যথাক্রমে 2175 ও 145, যদি একটি সংখ্যা 725 হয় তাহলে অপর সংখ্যাটি কত তা নির্ণয় করো।",
+      "options": [
+        "425",
+        "315",
+        "435",
+        "450"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "দুটি সংখ্যার গুণফল = ল.সা.গু. × গ.সা.গু.\nঅপর সংখ্যা = (2175 × 145) ÷ 725\n2175 ÷ 725 = 3, তাই অপর সংখ্যা = 3 × 145 = 435\nউত্তর: 435",
+      "calc": "F(2175 * 145, 725)",
+      "values": [
+        "425",
+        "315",
+        "435",
+        "450"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-074",
+      "pn": 74,
+      "section": "gs",
+      "topic": "gs-sports",
+      "q": "জুড ফেলিক্স কোন ক্ষেত্রের একজন বিখ্যাত খেলোয়াড়?",
+      "options": [
+        "ভলিবল",
+        "টেনিস",
+        "ফুটবল",
+        "হকি"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "**জুড ফেলিক্স** ভারতের প্রাক্তন হকি অধিনায়ক; পরে তিনি কোচ হিসেবেও কাজ করেছেন।\nসম্পর্কিত তথ্য: হকির জাদুকর ধ্যানচাঁদের জন্মদিন 29 আগস্ট ভারতে জাতীয় ক্রীড়া দিবস হিসেবে পালিত হয়।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-075",
+      "pn": 75,
+      "section": "gs",
+      "topic": "gs-current",
+      "q": "ভারতীয় ন্যায় সংহিতার অধীনে তিনটি নতুন ফৌজদারি আইন কার্যকর করা হয়েছে",
+      "options": [
+        "1 জুলাই, 2024 থেকে",
+        "1 জুন, 2024 থেকে",
+        "24 জুন, 2024 থেকে",
+        "1 এপ্রিল, 2024 থেকে"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "ভারতীয় ন্যায় সংহিতা, ভারতীয় নাগরিক সুরক্ষা সংহিতা ও ভারতীয় সাক্ষ্য অধিনিয়ম — এই তিনটি নতুন ফৌজদারি আইন **1 জুলাই, 2024** থেকে কার্যকর হয়েছে।\nসম্পর্কিত তথ্য: এগুলি যথাক্রমে ভারতীয় দণ্ডবিধি (1860), ফৌজদারি কার্যবিধি ও ভারতীয় সাক্ষ্য আইন (1872)-এর পরিবর্তে এসেছে।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-076",
+      "pn": 76,
+      "section": "gs",
+      "topic": "gs-sports",
+      "q": "কোন খেলার উভয় দিকে সবচেয়ে বেশি সংখ্যক খেলোয়াড় অংশগ্রহণ করে?",
+      "options": [
+        "রাগবি",
+        "ওয়াটার পোলো",
+        "বেসবল",
+        "ফুটবল"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "রাগবি ইউনিয়নে প্রতি দলে **15 জন** খেলোয়াড় থাকে — বিকল্পগুলির মধ্যে সর্বাধিক।\nসম্পর্কিত তথ্য: ফুটবলে 11, বেসবলে 9 এবং ওয়াটার পোলোতে 7 জন খেলোয়াড় প্রতি দলে খেলে।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-077",
+      "pn": 77,
+      "section": "arithmetic",
+      "topic": "ar-number",
+      "q": "45 জন ছাত্রবিশিষ্ট একটি শ্রেণিতে সমস্ত ছাত্ররা দাবা এবং ব্যাডমিন্টন খেলার একটি অথবা দুটিতেই অংশগ্রহণ করেছে। 11 জন ছাত্র দুটি খেলাতেই অংশগ্রহণ করেছে যেখানে 17 জন ছাত্র কেবলমাত্র দাবা খেলাতে অংশগ্রহণ করেছে। মোট কতজন ছাত্র ব্যাডমিন্টন খেলায় অংশগ্রহণ করেছে?",
+      "options": [
+        "17 জন ছাত্র",
+        "11 জন ছাত্র",
+        "28 জন ছাত্র",
+        "6 জন ছাত্র"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "প্রত্যেক ছাত্র অন্তত একটি খেলায় অংশ নিয়েছে, মোট 45 জন।\nকেবলমাত্র দাবা খেলেছে 17 জন, তাই বাকি সবাই ব্যাডমিন্টন খেলেছে।\nব্যাডমিন্টন খেলেছে = 45 − 17 = 28 জন (এর মধ্যে 11 জন দুটিই খেলেছে, 17 জন কেবল ব্যাডমিন্টন)\nউত্তর: 28 জন ছাত্র",
+      "calc": "45 - 17",
+      "values": [
+        "17",
+        "11",
+        "28",
+        "6"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-078",
+      "pn": 78,
+      "section": "gs",
+      "topic": "gs-static",
+      "q": "‘জ্যামিতির জনক’ নামে পরিচিত কে?",
+      "options": [
+        "অ্যারিস্টটল",
+        "ইউক্লিড",
+        "পিথাগোরাস",
+        "কেপলার"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "গ্রিক গণিতজ্ঞ **ইউক্লিড**কে ‘জ্যামিতির জনক’ বলা হয়; তাঁর বিখ্যাত গ্রন্থ ‘এলিমেন্টস’।\nসম্পর্কিত তথ্য: অ্যারিস্টটলকে ‘জীববিদ্যার জনক’ বলা হয়।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-079",
+      "pn": 79,
+      "section": "gs",
+      "topic": "gs-west-bengal",
+      "q": "কলিকাতা বিশ্ববিদ্যালয় কত খ্রিস্টাব্দে প্রতিষ্ঠিত হয়েছিল?",
+      "options": [
+        "1857",
+        "1800",
+        "1847",
+        "1900"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "কলিকাতা বিশ্ববিদ্যালয় প্রতিষ্ঠিত হয় **1857** খ্রিস্টাব্দের 24 জানুয়ারি; একই বছরে বোম্বাই ও মাদ্রাজ বিশ্ববিদ্যালয়ও স্থাপিত হয়।\nসম্পর্কিত তথ্য: এর প্রথম উপাচার্য ছিলেন স্যার জেমস উইলিয়াম কোলভিল।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-080",
+      "pn": 80,
+      "section": "gs",
+      "topic": "gs-current",
+      "q": "কোন কেন্দ্রীয় মন্ত্রণালয় ‘দিব্য কলা মেলা’র আয়োজন করেছিল?",
+      "options": [
+        "এম. এস. এম. ই. মন্ত্রণালয়",
+        "সামাজিক ন্যায়বিচার ও ক্ষমতায়ন মন্ত্রণালয়",
+        "প্রতিরক্ষা মন্ত্রণালয়",
+        "বিজ্ঞান ও প্রযুক্তি মন্ত্রণালয়"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "‘দিব্য কলা মেলা’-র আয়োজক **সামাজিক ন্যায়বিচার ও ক্ষমতায়ন মন্ত্রণালয়**-এর বিশেষভাবে সক্ষম ব্যক্তিদের ক্ষমতায়ন বিভাগ; এখানে দিব্যাঙ্গ শিল্পী ও উদ্যোক্তাদের পণ্য প্রদর্শিত হয়।\nসম্পর্কিত তথ্য: প্রতি বছর 3 ডিসেম্বর আন্তর্জাতিক প্রতিবন্ধী দিবস পালিত হয়।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-081",
+      "pn": 81,
+      "section": "gs",
+      "topic": "gs-science",
+      "q": "নিম্নলিখিত কোনটি মানবদেহের দীর্ঘতম কোষ?",
+      "options": [
+        "স্নায়ু কোষ",
+        "অস্থি কোষ",
+        "পেশি কোষ",
+        "রক্ত কোষ"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "মানবদেহের দীর্ঘতম কোষ **স্নায়ু কোষ (নিউরন)**; এর অ্যাক্সন এক মিটারেরও বেশি লম্বা হতে পারে।\nসম্পর্কিত তথ্য: মানবদেহের বৃহত্তম কোষ ডিম্বাণু এবং ক্ষুদ্রতম কোষগুলির একটি শুক্রাণু।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-082",
+      "pn": 82,
+      "section": "gs",
+      "topic": "gs-sports",
+      "q": "প্রথম ভারতীয় মহিলা যিনি সাঁতরে পার হলেন ইংলিশ চ্যানেল—",
+      "options": [
+        "আরতি সাহা",
+        "আরতি মুখোপাধ্যায়",
+        "ভক্তি শর্মা",
+        "অনিতা সুদ"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "কলকাতার **আরতি সাহা** 29 সেপ্টেম্বর 1959 ইংলিশ চ্যানেল সাঁতরে পার হওয়া প্রথম ভারতীয় (ও এশীয়) মহিলা।\nসম্পর্কিত তথ্য: 1960 সালে তিনি প্রথম ভারতীয় মহিলা ক্রীড়াবিদ হিসেবে পদ্মশ্রী পান।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-083",
+      "pn": 83,
+      "section": "arithmetic",
+      "topic": "ar-time-distance",
+      "q": "একটি 250 মিটার লম্বা মালগাড়ি 33 কিঃমিঃ/ঘঃ বেগে ছুটছে। একটি যাত্রীবাহী ট্রেন একটি সমান্তরাল ট্র্যাকে একই অভিমুখে 60 কিঃমিঃ/ঘঃ বেগে পেছন থেকে ছুটে আসছে। যাত্রীবাহী ট্রেনটি মালগাড়ি অবধি পৌঁছোনোর পর সেটিকে অতিক্রম করতে কত সময় নেবে?",
+      "options": [
+        "2 মিনিট",
+        "1 মিনিট",
+        "1.5 মিনিট",
+        "3 মিনিট"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "প্রশ্নের ইংরেজি সংস্করণে যাত্রীবাহী (মেল) ট্রেনের দৈর্ঘ্য 200 মিটার দেওয়া আছে; বাংলা সংস্করণে তা ছাপা হয়নি।\nএকই অভিমুখে আপেক্ষিক গতিবেগ = 60 − 33 = 27 কিমি/ঘণ্টা = 27 × {{frac:5/18}} = 7.5 মিটার/সেকেন্ড\nঅতিক্রম করতে মোট দূরত্ব = 250 + 200 = 450 মিটার\nসময় = 450 ÷ 7.5 = 60 সেকেন্ড = 1 মিনিট\nউত্তর: 1 মিনিট",
+      "calc": "F(250 + 200, 1000) / (60 - 33) * 60",
+      "values": [
+        "2",
+        "1",
+        "F(3,2)",
+        "3"
+      ],
+      "note": "The Bengali text omits the passenger (mail) train's length; the English version on the same page gives it as 200 m, which the keyed answer uses ((250 + 200) m at 27 km/h = 1 minute)."
+    },
+    {
+      "id": "py23s3-084",
+      "pn": 84,
+      "section": "gs",
+      "topic": "gs-geography",
+      "q": "ফারাক্কা থেকে গঙ্গা নদীর জলের একটা অংশ (ভাগ) যাচ্ছে যে প্রতিবেশী দেশটিতে, সেটি হল",
+      "options": [
+        "নেপাল",
+        "ভুটান",
+        "বাংলাদেশ",
+        "মায়ানমার"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "মুর্শিদাবাদের ফারাক্কা ব্যারেজ থেকে গঙ্গার জলের একটি অংশ **বাংলাদেশ** পায়; এ নিয়ে 1996 সালে ভারত-বাংলাদেশ 30 বছরের গঙ্গা জলবণ্টন চুক্তি হয়।\nসম্পর্কিত তথ্য: ফারাক্কা ব্যারেজ চালু হয় 1975 সালে, মূল উদ্দেশ্য কলকাতা বন্দরের নাব্যতা রক্ষা।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-085",
+      "pn": 85,
+      "section": "gs",
+      "topic": "gs-history-modern",
+      "q": "1924 সালে কে হিন্দুস্তান রিপাবলিকান অ্যাসোসিয়েশন প্রতিষ্ঠা করেছিলেন?",
+      "options": [
+        "ভগত সিং",
+        "চন্দ্রশেখর আজাদ",
+        "যোগেশচন্দ্র চ্যাটার্জি",
+        "শচীন্দ্র সান্যাল"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "1924 সালে **শচীন্দ্রনাথ সান্যাল** (যোগেশচন্দ্র চট্টোপাধ্যায় ও রামপ্রসাদ বিসমিলের সহযোগিতায়) হিন্দুস্তান রিপাবলিকান অ্যাসোসিয়েশন প্রতিষ্ঠা করেন।\nযোগেশচন্দ্র চট্টোপাধ্যায়ও (C) প্রতিষ্ঠাতা সদস্যদের একজন হিসেবে উল্লিখিত হন, তাই প্রশ্নটি কিছুটা বিতর্কিত; তবে 3 অক্টোবর 1924 কানপুরের যে সভায় দলের নাম স্থির হয় তার সভাপতি ছিলেন শচীন্দ্রনাথ সান্যাল, এবং প্রতিষ্ঠাতা হিসেবে প্রচলিত উত্তর তাঁরই নাম।\nসম্পর্কিত তথ্য: 1928 সালে চন্দ্রশেখর আজাদ ও ভগত সিং-এর নেতৃত্বে এর নাম হয় হিন্দুস্তান সোশ্যালিস্ট রিপাবলিকান অ্যাসোসিয়েশন।",
+      "note": "Jogesh Chandra Chatterjee (option C) was a co-founder of the HRA with Sachindra Nath Sanyal; the final key accepts only D."
+    },
+    {
+      "id": "py23s3-086",
+      "pn": 86,
+      "section": "gs",
+      "topic": "gs-history-ancient",
+      "q": "জাতক কী?",
+      "options": [
+        "রাম ও সীতার গল্প",
+        "পাখি ও প্রাণীদের নিয়ে লেখা কবিতা",
+        "বুদ্ধের পূর্বজন্মের গল্প",
+        "একটি মহাকাব্য"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "জাতক হল **বুদ্ধের পূর্বজন্মের কাহিনি** — পালি ভাষায় লেখা প্রায় 550টি গল্প, যা সুত্ত পিটকের খুদ্দক নিকায়ের অন্তর্ভুক্ত।\nসম্পর্কিত তথ্য: বৌদ্ধ ধর্মগ্রন্থ ত্রিপিটকের তিনটি ভাগ — সুত্ত, বিনয় ও অভিধম্ম পিটক।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-087",
+      "pn": 87,
+      "section": "gs",
+      "topic": "gs-polity",
+      "q": "কবে সিকিম ভারতের একটি পূর্ণাঙ্গ রাজ্যে পরিণত হয়েছিল?",
+      "options": [
+        "1947",
+        "1965",
+        "1975",
+        "1985"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "সিকিম **1975** সালের 16 মে 36তম সংবিধান সংশোধনীর মাধ্যমে ভারতের 22তম পূর্ণাঙ্গ রাজ্য হয়।\nসম্পর্কিত তথ্য: এর আগে 35তম সংশোধনী (1974) দ্বারা সিকিমকে ‘সহযোগী রাজ্য’-এর মর্যাদা দেওয়া হয়েছিল।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-088",
+      "pn": 88,
+      "section": "arithmetic",
+      "topic": "ar-time-distance",
+      "q": "2 মিটার লম্বা একটি বাইক 22 মিটার লম্বা একটি সেতুকে 0.8 সেকেন্ডে অতিক্রম করে। বাইকটির গতিবেগ কিমি/ঘণ্টায় কত?",
+      "options": [
+        "30 কিমি/ঘঃ",
+        "108 কিমি/ঘঃ",
+        "60 কিমি/ঘঃ",
+        "25 কিমি/ঘঃ"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "অতিক্রান্ত দূরত্ব = বাইকের দৈর্ঘ্য + সেতুর দৈর্ঘ্য = 2 + 22 = 24 মিটার\nগতিবেগ = 24 ÷ 0.8 = 30 মিটার/সেকেন্ড\n= 30 × {{frac:18/5}} = 108 কিমি/ঘণ্টা\n(30 কিমি/ঘঃ বিকল্পটি একক রূপান্তর না করার ফাঁদ।)\nউত্তর: 108 কিমি/ঘঃ",
+      "calc": "F(2 + 22) / F(8, 10) * F(18, 5)",
+      "values": [
+        "30",
+        "108",
+        "60",
+        "25"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-089",
+      "pn": 89,
+      "section": "gs",
+      "topic": "gs-static",
+      "q": "CTBT নিম্নলিখিত কোনটির সাথে সম্পর্কযুক্ত?",
+      "options": [
+        "পারমাণবিক অস্ত্র",
+        "কেন্দ্রীয় কর",
+        "আন্তর্জাতিক সন্ত্রাসবাদ",
+        "উপরের কোনোটিই নয়"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "CTBT অর্থাৎ ব্যাপক পারমাণবিক পরীক্ষা নিষিদ্ধকরণ চুক্তি **পারমাণবিক অস্ত্র** পরীক্ষা বন্ধের চুক্তি, যা 1996 সালে রাষ্ট্রসংঘে গৃহীত হয়।\nসম্পর্কিত তথ্য: ভারত CTBT ও পরমাণু অস্ত্র প্রসার রোধ চুক্তি (NPT) — কোনোটিতেই স্বাক্ষর করেনি।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-090",
+      "pn": 90,
+      "section": "gs",
+      "topic": "gs-economy",
+      "q": "সাম্প্রতিক সংবাদে উঠে আসা UDGAM পোর্টাল কোন প্রতিষ্ঠান তৈরি করেছে?",
+      "options": [
+        "আর. বি. আই.",
+        "নাবার্ড",
+        "এস. আই. ডি. বি. আই.",
+        "এস. বি. আই."
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "দাবিহীন আমানতের খোঁজ পেতে **রিজার্ভ ব্যাংক অফ ইন্ডিয়া** আগস্ট 2023-এ উদ্গম (UDGAM) পোর্টাল চালু করে।\nসম্পর্কিত তথ্য: 10 বছর বা তার বেশি লেনদেনহীন আমানত রিজার্ভ ব্যাংকের ‘ডিপোজিটর এডুকেশন অ্যান্ড অ্যাওয়ারনেস ফান্ড’-এ স্থানান্তরিত হয়।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-091",
+      "pn": 91,
+      "section": "gs",
+      "topic": "gs-history-modern",
+      "q": "1817 সালে কলকাতার হিন্দু কলেজ কে প্রতিষ্ঠা করেন?",
+      "options": [
+        "উইলিয়াম কেরি",
+        "উইলিয়াম জোন্স",
+        "রাজা রামমোহন রায়",
+        "হেনরি লুই ভিভিয়ান ডিরোজিও"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "1817 সালে কলকাতায় হিন্দু কলেজ প্রতিষ্ঠায় **রাজা রামমোহন রায়**, ডেভিড হেয়ার, রাধাকান্ত দেব প্রমুখের উদ্যোগ ছিল; বিকল্পগুলির মধ্যে রামমোহন রায়ই সঠিক।\nসম্পর্কিত তথ্য: 1855 সালে হিন্দু কলেজের নাম হয় প্রেসিডেন্সি কলেজ; ডিরোজিও এই কলেজের শিক্ষক ছিলেন।",
+      "note": "Hindu College is usually credited to David Hare and leading Calcutta citizens with Rammohan Roy's support; David Hare is not an option, so the key's C is the best available answer."
+    },
+    {
+      "id": "py23s3-092",
+      "pn": 92,
+      "section": "gs",
+      "topic": "gs-science",
+      "q": "তেজস্ক্রিয়তার এস. আই. একক হল",
+      "options": [
+        "কোবাল্ট",
+        "ডেসিবেল",
+        "অ্যাম্পিয়ার",
+        "বেকেরেল"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "তেজস্ক্রিয়তার SI একক **বেকেরেল** — প্রতি সেকেন্ডে একটি নিউক্লীয় ক্ষয়।\nসম্পর্কিত তথ্য: তেজস্ক্রিয়তার পুরোনো একক কুরি; 1 কুরি = 3.7 × 10¹⁰ বেকেরেল।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-093",
+      "pn": 93,
+      "section": "arithmetic",
+      "topic": "ar-hcf-lcm",
+      "q": "চারটি ঘণ্টা 45 মিনিট, 1 ঘণ্টা, 1 ঘণ্টা 15 মিনিট ও 1 ঘণ্টা 30 মিনিট অন্তর বাজে। বেলা 12 টায় ঘণ্টাগুলি একসঙ্গে বাজার পর আবার কখন একসাথে বাজবে তা নির্ণয় করো।",
+      "options": [
+        "3 am",
+        "3 pm",
+        "4 am",
+        "4 pm"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "ঘণ্টাগুলি বাজে 45, 60, 75 ও 90 মিনিট অন্তর।\n45, 60, 75, 90-এর ল.সা.গু. = 900 মিনিট = 15 ঘণ্টা\nবেলা 12 টার 15 ঘণ্টা পরে = পরদিন রাত 3 টে (3 am)\nউত্তর: 3 am",
+      "calc": "(12 * 60 + lcm(45, 60, 75, 90)) // 60 % 24",
+      "values": [
+        "3",
+        "15",
+        "4",
+        "16"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-094",
+      "pn": 94,
+      "section": "gs",
+      "topic": "gs-current",
+      "q": "কোন দেশ ‘ক্লিনআপ টু ক্লিন এনার্জি’ পরিকল্পনা চালু করেছে?",
+      "options": [
+        "ভারত",
+        "মার্কিন যুক্তরাষ্ট্র",
+        "জাপান",
+        "জার্মানি"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "‘ক্লিনআপ টু ক্লিন এনার্জি’ **মার্কিন যুক্তরাষ্ট্রের** শক্তি দপ্তরের (DOE) 2023 সালের উদ্যোগ — পুরোনো পারমাণবিক কেন্দ্রের বর্জ্য পরিষ্কারের (‘ক্লিনআপ’) কাজ চলা দপ্তরের জমিতে সৌর ও অন্যান্য পরিচ্ছন্ন শক্তি প্রকল্প গড়ে তোলা এর লক্ষ্য।\nসম্পর্কিত তথ্য: ভারত 2070 সালের মধ্যে নেট-জিরো কার্বন নিঃসরণের লক্ষ্য ঘোষণা করেছে।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-095",
+      "pn": 95,
+      "section": "gs",
+      "topic": "gs-science",
+      "q": "নীচের কোনটি শক্তির একক নয়?",
+      "options": [
+        "জুল",
+        "কেলভিন",
+        "ইলেকট্রন-ভোল্ট",
+        "উপরের কোনোটিই নয়"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "explanation": "**কেলভিন** তাপমাত্রার SI একক, শক্তির নয়। জুল শক্তির SI একক এবং ইলেকট্রন-ভোল্টও শক্তির একক।\nসম্পর্কিত তথ্য: 1 ইলেকট্রন-ভোল্ট = 1.6 × 10⁻¹⁹ জুল।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-096",
+      "pn": 96,
+      "section": "gs",
+      "topic": "gs-science",
+      "q": "বায়ুমণ্ডলে যেটির ঘনত্ব বৃদ্ধির কারণে অ্যাসিড বৃষ্টি হয়—",
+      "options": [
+        "ওজোন ও ধূলিকণা",
+        "CO₂ এবং CO",
+        "SO₂ এবং CO",
+        "SO₂ এবং NO₂"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "বায়ুমণ্ডলের **সালফার ডাইঅক্সাইড ও নাইট্রোজেন ডাইঅক্সাইড** জলীয় বাষ্পের সঙ্গে বিক্রিয়া করে সালফিউরিক ও নাইট্রিক অ্যাসিড তৈরি করে, ফলে অ্যাসিড বৃষ্টি হয়।\nসম্পর্কিত তথ্য: সাধারণত pH 5.6-এর কম বৃষ্টির জলকে অ্যাসিড বৃষ্টি বলে; তাজমহলের ‘মার্বেল ক্যানসার’ এর উদাহরণ।",
+      "note": ""
+    },
+    {
+      "id": "py23s3-097",
+      "pn": 97,
+      "section": "arithmetic",
+      "topic": "ar-percentage",
+      "q": "1 থেকে 70-এর মধ্যে শতকরা কতগুলি সংখ্যার একক-এর ঘরের অঙ্কটি 1 অথবা 9?",
+      "options": [
+        "5%",
+        "25%",
+        "20%",
+        "30%"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "একক-এর ঘরে 1: 1, 11, 21, 31, 41, 51, 61 → 7টি\nএকক-এর ঘরে 9: 9, 19, 29, 39, 49, 59, 69 → 7টি\nমোট = 14টি সংখ্যা\nশতকরা = {{frac:14/70}} × 100 = 20%\nশর্টকাট: প্রতি 10টি সংখ্যায় এমন 2টি, অর্থাৎ 20%\nউত্তর: 20%",
+      "calc": "F(len([n for n in range(1, 71) if n % 10 in (1, 9)]), 70) * 100",
+      "values": [
+        "5",
+        "25",
+        "20",
+        "30"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-098",
+      "pn": 98,
+      "section": "arithmetic",
+      "topic": "ar-time-work",
+      "q": "10 জন কর্মী একটি কাজ 20 দিনে করতে পারে। 10 দিন পরে 50% কর্মী কাজ ছেড়ে দেয়। কাজটি শেষ করতে আরও কতদিন সময় লাগবে?",
+      "options": [
+        "20",
+        "5",
+        "15",
+        "30"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "explanation": "মোট কাজ = 10 × 20 = 200 কর্মী-দিন\n10 দিনে কাজ হয়েছে 10 × 10 = 100 কর্মী-দিন, বাকি 100 কর্মী-দিন\n50% কর্মী চলে যাওয়ায় থাকে 5 জন\nবাকি সময় = 100 ÷ 5 = 20 দিন\nউত্তর: 20",
+      "calc": "(10 * 20 - 10 * 10) // (10 - 10 * 50 // 100)",
+      "values": [
+        "20",
+        "5",
+        "15",
+        "30"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-099",
+      "pn": 99,
+      "section": "arithmetic",
+      "topic": "ar-ratio",
+      "q": "A ইংরেজিতে যত নম্বর পেয়েছে বিজ্ঞানে তার দ্বিগুণ নম্বর পেয়েছে। তার ইংরেজি, বিজ্ঞান ও অঙ্কে মোট নম্বর 180, যদি ইংরেজি ও অঙ্কে প্রাপ্ত নম্বরের অনুপাত 2 : 3 হয়, তবে বিজ্ঞানের প্রাপ্ত নম্বর কত?",
+      "options": [
+        "40",
+        "60",
+        "70",
+        "80"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "explanation": "ইংরেজি : অঙ্ক = 2 : 3 এবং বিজ্ঞান = 2 × ইংরেজি\nতাই ইংরেজি : বিজ্ঞান : অঙ্ক = 2 : 4 : 3\nমোট অংশ = 2 + 4 + 3 = 9\nবিজ্ঞানের নম্বর = 180 × {{frac:4/9}} = 80\nউত্তর: 80",
+      "calc": "180 * F(4, 2 + 4 + 3)",
+      "values": [
+        "40",
+        "60",
+        "70",
+        "80"
+      ],
+      "note": ""
+    },
+    {
+      "id": "py23s3-100",
+      "pn": 100,
+      "section": "gs",
+      "topic": "gs-current",
+      "q": "কোন দেশ ঘূর্ণিঝড় ‘রেমাল’-এর নামকরণ করেছে?",
+      "options": [
+        "থাইল্যান্ড",
+        "বাংলাদেশ",
+        "ওমান",
+        "শ্রীলঙ্কা"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "explanation": "ঘূর্ণিঝড় ‘রেমাল’-এর নাম দিয়েছে **ওমান**; আরবি শব্দ ‘রেমাল’-এর অর্থ বালি। মে 2024-এ এটি পশ্চিমবঙ্গ ও বাংলাদেশের উপকূলে আছড়ে পড়ে।\nসম্পর্কিত তথ্য: উত্তর ভারত মহাসাগরের ঘূর্ণিঝড়ের নামের তালিকা তৈরি করে এই অঞ্চলের 13টি সদস্য দেশ।",
+      "note": ""
+    }
+  ]
+}

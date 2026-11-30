@@ -89,6 +89,18 @@ export function loadProfile({ name, examKey }: ProfileSlot, knownIds: ReadonlySe
   return v ? parseProfile(v, knownIds) : emptyProfile();
 }
 
+/** Answers and mocks saved for a course, counted without loading its questions (for the exam picker). */
+export function peekProgress({ name, examKey }: ProfileSlot): { answered: number; mocks: number } {
+  const v = read(profileKey(name, examKey));
+  if (typeof v !== 'object' || v === null) return { answered: 0, mocks: 0 };
+  const answers: unknown = Reflect.get(v, 'answers');
+  const mocks: unknown = Reflect.get(v, 'mocks');
+  return {
+    answered: typeof answers === 'object' && answers !== null ? Object.keys(answers).length : 0,
+    mocks: Array.isArray(mocks) ? mocks.length : 0,
+  };
+}
+
 /** Returns false when the browser refuses storage (private mode, full disk). */
 export function saveProfile({ name, examKey }: ProfileSlot, profile: Profile): boolean {
   return write(profileKey(name, examKey), profile);

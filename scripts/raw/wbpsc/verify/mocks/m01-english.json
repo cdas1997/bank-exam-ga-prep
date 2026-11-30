@@ -1,0 +1,1125 @@
+{
+  "file": "m01-english.json",
+  "checks": [
+    {
+      "id": "m01e01",
+      "q": "The doctor advised him to abstain ___ smoking.",
+      "options": [
+        "from",
+        "of",
+        "with",
+        "against"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e01",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Abstain from' is the fixed preposition."
+        },
+        {
+          "id": "m01e01",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The fixed collocation is 'abstain from'."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e02",
+      "q": "She has been ill ___ last Monday.",
+      "options": [
+        "for",
+        "from",
+        "since",
+        "by"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e02",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "A point in time with the perfect continuous tense takes 'since'."
+        },
+        {
+          "id": "m01e02",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "'from last Monday' is common in Indian English, but Wren & Martin require 'since' with a point of time and the perfect continuous.",
+          "working": "A point of time with the perfect tense takes 'since'."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Checker noted 'from last Monday' occurs in Indian English; standard grammar (Wren & Martin) requires 'since' before a point of time with a perfect tense, so 'from' is not defensible. Key C kept."
+    },
+    {
+      "id": "m01e03",
+      "q": "In this office, Mr. Sen is senior ___ Mr. Roy by five years.",
+      "options": [
+        "than",
+        "to",
+        "from",
+        "over"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e03",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Latin comparatives (senior, junior, superior) take 'to', not 'than'."
+        },
+        {
+          "id": "m01e03",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Latin comparatives such as senior, junior and superior take 'to', not 'than'."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e04",
+      "q": "Every member of the club must abide ___ its rules.",
+      "options": [
+        "with",
+        "to",
+        "on",
+        "by"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e04",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Abide by' means obey or follow rules."
+        },
+        {
+          "id": "m01e04",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The phrasal verb is 'abide by' (rules)."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e05",
+      "q": "The cashier could not account for the shortage of cash.\nHere 'account for' means",
+      "options": [
+        "make up for",
+        "give a reason for",
+        "hide",
+        "pay for"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e05",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Account for' means explain or give a reason for."
+        },
+        {
+          "id": "m01e05",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Account for' means to explain or give a reason for."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e06",
+      "q": "Whenever we meet, Mr. Das asks after my father.\nHere 'asks after' means",
+      "options": [
+        "enquires about the health of",
+        "looks for",
+        "asks for money from",
+        "follows"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e06",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Ask after' means enquire about someone's health or welfare."
+        },
+        {
+          "id": "m01e06",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Ask after' means to enquire about someone's health or well-being."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e07",
+      "q": "The ancestral house became an apple of discord between the two brothers.\nHere 'an apple of discord' means",
+      "options": [
+        "an object of affection",
+        "a source of income",
+        "a symbol of unity",
+        "a cause of quarrel"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e07",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "The idiom is usually 'the apple of discord'. 'An' is a small irregularity but still acceptable.",
+          "working": "An apple of discord is a cause of quarrel."
+        },
+        {
+          "id": "m01e07",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "The usual form is 'the apple of discord', but 'an' is acceptable here.",
+          "working": "'Apple of discord' means a cause of quarrel or dispute."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Checkers noted the idiom is usually 'the apple of discord'; 'an apple of discord' is an accepted variant and the meaning 'a cause of quarrel' is unambiguous. Key D kept; wording unchanged."
+    },
+    {
+      "id": "m01e08",
+      "q": "He praises the minister only because he has an axe to grind.\nHere 'an axe to grind' means",
+      "options": [
+        "an old enmity",
+        "a heavy task to finish",
+        "a selfish motive",
+        "a weapon to sharpen"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e08",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'An axe to grind' means a selfish or private motive."
+        },
+        {
+          "id": "m01e08",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'An axe to grind' means a selfish or private motive."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e09",
+      "q": "Lack of confidence is the Achilles' heel of this talented batsman.\nHere 'Achilles' heel' means",
+      "options": [
+        "weak point",
+        "greatest strength",
+        "painful injury",
+        "lucky charm"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e09",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Achilles' heel' means a weak or vulnerable point."
+        },
+        {
+          "id": "m01e09",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Achilles' heel' means a weak or vulnerable point."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e10",
+      "q": "Choose the word nearest in meaning to 'Abundant'.",
+      "options": [
+        "Scarce",
+        "Plentiful",
+        "Absent",
+        "Abandoned"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e10",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Abundant means plentiful."
+        },
+        {
+          "id": "m01e10",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Abundant means plentiful."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e11",
+      "q": "Choose the word nearest in meaning to 'Arduous'.",
+      "options": [
+        "Ardent",
+        "Simple",
+        "Doubtful",
+        "Laborious"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e11",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Arduous means laborious or difficult. 'Ardent' is a look-alike distractor."
+        },
+        {
+          "id": "m01e11",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Arduous means laborious or difficult. 'Ardent' is a look-alike distractor."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e12",
+      "q": "Choose the word nearest in meaning to 'Alacrity'.",
+      "options": [
+        "Lethargy",
+        "Alarm",
+        "Eagerness",
+        "Arrogance"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e12",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Alacrity means cheerful eagerness or readiness."
+        },
+        {
+          "id": "m01e12",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Alacrity means brisk eagerness or readiness."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e13",
+      "q": "Choose the word opposite in meaning to 'Arrogant'.",
+      "options": [
+        "Proud",
+        "Humble",
+        "Haughty",
+        "Insolent"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e13",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Arrogant is the opposite of humble. The other three options are synonyms of arrogant."
+        },
+        {
+          "id": "m01e13",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Arrogant is the opposite of humble. The other options are synonyms."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e14",
+      "q": "Choose the word opposite in meaning to 'Adversity'.",
+      "options": [
+        "Prosperity",
+        "Misfortune",
+        "Hardship",
+        "Calamity"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e14",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Adversity is the opposite of prosperity. The other three options are synonyms of adversity."
+        },
+        {
+          "id": "m01e14",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Adversity is the opposite of prosperity. The other options are synonyms."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e15",
+      "q": "One word for: the life story of a person written by himself or herself",
+      "options": [
+        "Biography",
+        "Anthology",
+        "Autobiography",
+        "Autograph"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e15",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "A life story written by oneself is an autobiography."
+        },
+        {
+          "id": "m01e15",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "A life written by oneself is an autobiography."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e16",
+      "q": "One word for: a place where bees are kept",
+      "options": [
+        "Aviary",
+        "Aquarium",
+        "Arsenal",
+        "Apiary"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e16",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Apiary is a place for bees. Aviary is for birds."
+        },
+        {
+          "id": "m01e16",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Bees are kept in an apiary. An aviary is for birds."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e17",
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Accommodate",
+        "Accomodate",
+        "Acommodate",
+        "Acomodate"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e17",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Accommodate' has double c and double m."
+        },
+        {
+          "id": "m01e17",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The correct spelling has a double c and a double m: accommodate."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e18",
+      "q": "The Governor gave his ___ to the Bill.",
+      "options": [
+        "ascent",
+        "assent",
+        "accent",
+        "absent"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e18",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Assent means formal approval to a Bill. Ascent means climbing."
+        },
+        {
+          "id": "m01e18",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Assent' means formal approval of a Bill. 'Ascent' means climbing."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e19",
+      "q": "Change the voice: The peon is ringing the bell.",
+      "options": [
+        "The bell is rung by the peon.",
+        "The bell was being rung by the peon.",
+        "The bell is being rang by the peon.",
+        "The bell is being rung by the peon."
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e19",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Present continuous passive is 'is being' + past participle 'rung'."
+        },
+        {
+          "id": "m01e19",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Present continuous passive is 'is being' + past participle 'rung'."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e20",
+      "q": "Change the voice: Let him do the work.",
+      "options": [
+        "Let the work is done by him.",
+        "The work is let to be done by him.",
+        "Let the work be done by him.",
+        "Let the work be did by him."
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e20",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Let + object + be + past participle: 'Let the work be done by him.'"
+        },
+        {
+          "id": "m01e20",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Let + object + verb' becomes 'Let + object + be + past participle'."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e21",
+      "q": "Choose the correct indirect form: He said to me, 'Where are you going?'",
+      "options": [
+        "He asked me where was I going.",
+        "He asked me where I was going.",
+        "He said to me where I was going.",
+        "He asked me that where I was going."
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e21",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Reporting verb becomes 'asked', the question takes statement word order, no 'that', and 'are' backshifts to 'was'."
+        },
+        {
+          "id": "m01e21",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "A wh-question becomes 'asked' + wh-word with statement word order, the tense backshifts, and no 'that' is used."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e22",
+      "q": "The man who came yesterday is my uncle. — This is a/an",
+      "options": [
+        "Complex sentence",
+        "Simple sentence",
+        "Compound sentence",
+        "Exclamatory sentence"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e22",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "It has a main clause plus the relative clause 'who came yesterday', so it is complex."
+        },
+        {
+          "id": "m01e22",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "A main clause plus the relative clause 'who came yesterday' makes a complex sentence."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e23",
+      "q": "Choose the correct transformation without changing the meaning: He is too weak to walk.",
+      "options": [
+        "He is so weak that he can walk.",
+        "He is very weak that he cannot walk.",
+        "He is so weak that he cannot walk.",
+        "He is weak so that he cannot walk."
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e23",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Too ... to' becomes 'so ... that ... cannot'."
+        },
+        {
+          "id": "m01e23",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'too...to' becomes 'so...that...cannot'."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e24",
+      "q": "He works hard to support his family.\nThe word 'hard' in this sentence is a/an",
+      "options": [
+        "Adjective",
+        "Adverb",
+        "Noun",
+        "Verb"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e24",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Hard' modifies the verb 'works', so it is an adverb."
+        },
+        {
+          "id": "m01e24",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Hard' modifies the verb 'works', so it is an adverb."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e25",
+      "q": "Each of the boys ___ given a prize.",
+      "options": [
+        "were",
+        "have been",
+        "are",
+        "was"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e25",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Each of' + plural noun takes a singular verb: 'was given'."
+        },
+        {
+          "id": "m01e25",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Each of' takes a singular verb, so 'was'."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e26",
+      "q": "We ___ in this town since 2015.",
+      "options": [
+        "have been living",
+        "are living",
+        "were living",
+        "live"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e26",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "An action continuing since a past point uses the present perfect continuous."
+        },
+        {
+          "id": "m01e26",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Since 2015' with an action still continuing needs the present perfect continuous."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e27",
+      "q": "Rina bought ___ umbrella and ___ uniform for school.",
+      "options": [
+        "a, an",
+        "an, a",
+        "an, an",
+        "a, a"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e27",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Umbrella' begins with a vowel sound, so 'an'. 'Uniform' begins with a 'yu' sound, so 'a'."
+        },
+        {
+          "id": "m01e27",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Umbrella' begins with a vowel sound, so 'an'. 'Uniform' begins with a /ju/ sound, so 'a'."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e28",
+      "q": "You ___ not buy a ticket; entry to the fair is free.",
+      "options": [
+        "ought",
+        "used",
+        "need",
+        "dare"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e28",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Need not' expresses no necessity, which fits free entry. 'Dare not' is grammatical but gives the wrong meaning."
+        },
+        {
+          "id": "m01e28",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Need not' expresses absence of necessity. 'Ought not' would need 'to', and 'dare not' does not fit the meaning."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e29",
+      "q": "The plural of 'Analysis' is",
+      "options": [
+        "Analysises",
+        "Analysis",
+        "Analysies",
+        "Analyses"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e29",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Greek-origin '-is' words change to '-es': analysis becomes analyses."
+        },
+        {
+          "id": "m01e29",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Greek nouns ending in -is form the plural in -es: analysis becomes analyses."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e30",
+      "q": "The camel is the ship of the desert. — The figure of speech used here is",
+      "options": [
+        "Metaphor",
+        "Simile",
+        "Personification",
+        "Hyperbole"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01e30",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "It is a direct comparison without 'like' or 'as', so it is a metaphor."
+        },
+        {
+          "id": "m01e30",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "This is an implied comparison without 'like' or 'as', so it is a metaphor."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags."
+    },
+    {
+      "id": "m01e31",
+      "q": "Are you acquainted ___ the new headmaster?",
+      "options": [
+        "to",
+        "by",
+        "with",
+        "about"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m01e31",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Acquainted with' a person is the standard form."
+        },
+        {
+          "id": "m01e31",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The collocation is 'acquainted with' a person."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags. Unused spare."
+    },
+    {
+      "id": "m01e32",
+      "q": "The boy was so absorbed ___ the novel that he forgot his lunch.",
+      "options": [
+        "at",
+        "on",
+        "over",
+        "in"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m01e32",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Absorbed in' means deeply engrossed."
+        },
+        {
+          "id": "m01e32",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The collocation is 'absorbed in'."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags. Unused spare."
+    },
+    {
+      "id": "m01e33",
+      "q": "Rina keeps her quarrelsome neighbours at arm's length.\nHere 'keeps ... at arm's length' means",
+      "options": [
+        "avoids close contact with",
+        "helps whenever she can",
+        "fights daily with",
+        "lives very close to"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m01e33",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Keep at arm's length' means avoid intimacy or close contact."
+        },
+        {
+          "id": "m01e33",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Keep at arm's length' means to avoid close contact or intimacy."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags. Unused spare."
+    },
+    {
+      "id": "m01e34",
+      "q": "Choose the word nearest in meaning to 'Adroit'.",
+      "options": [
+        "Clumsy",
+        "Skilful",
+        "Upright",
+        "Proud"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m01e34",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Adroit means skilful or clever. Its antonym is clumsy."
+        },
+        {
+          "id": "m01e34",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Adroit means skilful or dexterous. 'Clumsy' is its antonym."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags. Unused spare."
+    },
+    {
+      "id": "m01e35",
+      "q": "Choose the word nearest in meaning to 'Amicable'.",
+      "options": [
+        "Hostile",
+        "Comical",
+        "Careless",
+        "Friendly"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m01e35",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Amicable means friendly or peaceable."
+        },
+        {
+          "id": "m01e35",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Amicable means friendly."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched the key at confidence 5 with no flags. Unused spare."
+    }
+  ]
+}

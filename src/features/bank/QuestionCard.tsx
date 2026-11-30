@@ -1,4 +1,5 @@
 import { memo } from 'react';
+import { RichText } from '@/components/ui/RichText';
 import { isHot } from '@/lib/bank';
 import type { Question } from '@/lib/types';
 
@@ -35,13 +36,16 @@ function Verdict({ question, choice, unanswered }: Pick<QuestionCardProps, 'ques
 
 function QuestionCardBase({ question, label, context, choice, display, unanswered = 'answer', secondsSpent, onPick }: QuestionCardProps) {
   return (
-    <article className="qcard">
+    <article className="qcard" lang={question.lang || undefined}>
       <div className="qmeta">
         <span className="qno">{label}</span>
         {context ? <span className="qtopic">{context}</span> : null}
         {isHot(question) ? <span className="hot">High chance</span> : null}
+        {question.dropped ? <span className="hot">Cancelled by the Commission</span> : null}
       </div>
-      <p className="qtext">{question.text}</p>
+      <p className="qtext">
+        <RichText text={question.text} />
+      </p>
       <div className="opts" role="group" aria-label="Options">
         {question.options.map((text, i) => (
           <button
@@ -52,14 +56,19 @@ function QuestionCardBase({ question, label, context, choice, display, unanswere
             onClick={() => onPick?.(question.id, i)}
           >
             <span className="letter">{LETTERS[i]}</span>
-            <span>{text}</span>
+            <span>
+              <RichText text={text} />
+            </span>
           </button>
         ))}
       </div>
       {display === 'result' ? (
         <div className="explain">
           <Verdict question={question} choice={choice} unanswered={unanswered} />
-          <p className="expl">{question.explanation}</p>
+          <p className="expl">
+            <RichText text={question.explanation} />
+          </p>
+          {question.source ? <p className="qsource">Source: {question.source}</p> : null}
           {secondsSpent ? <span className="timeused">Time spent: {Math.round(secondsSpent)}s</span> : null}
         </div>
       ) : null}

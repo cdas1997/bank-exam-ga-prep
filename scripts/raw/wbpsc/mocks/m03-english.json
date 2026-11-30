@@ -1,0 +1,486 @@
+{
+  "mock": 3,
+  "section": "english",
+  "questions": [
+    {
+      "id": "m03e01",
+      "topic": "en-prepositions",
+      "q": "He is junior ___ me by three years.",
+      "options": [
+        "than",
+        "to",
+        "from",
+        "of"
+      ],
+      "answer": "B",
+      "explanation": "Latin comparatives such as **junior, senior, superior, inferior, prior** take 'to', not 'than'. 'Junior than me' is a common error.",
+      "difficulty": 1
+    },
+    {
+      "id": "m03e02",
+      "topic": "en-prepositions",
+      "q": "The servant was accused ___ theft.",
+      "options": [
+        "for",
+        "with",
+        "about",
+        "of"
+      ],
+      "answer": "D",
+      "explanation": "We say **accused of** a crime but **charged with** a crime. 'Accused for' and 'accused with' are incorrect.",
+      "difficulty": 1
+    },
+    {
+      "id": "m03e03",
+      "topic": "en-prepositions",
+      "q": "The doctor says that the patient is now ___ danger.",
+      "options": [
+        "out of",
+        "off",
+        "from",
+        "over"
+      ],
+      "answer": "A",
+      "explanation": "The fixed expression is **out of danger**, meaning safe. 'Off danger' or 'over danger' is not English usage.",
+      "difficulty": 1
+    },
+    {
+      "id": "m03e31",
+      "topic": "en-prepositions",
+      "q": "He insisted ___ paying the bill himself.",
+      "options": [
+        "at",
+        "for",
+        "to",
+        "on"
+      ],
+      "answer": "D",
+      "explanation": "The verb 'insist' takes **on** (or 'upon'). 'Insisted for' and 'insisted to' are incorrect.",
+      "difficulty": 1
+    },
+    {
+      "id": "m03e05",
+      "topic": "en-phrasal-verbs",
+      "q": "The match was ___ because of heavy rain.",
+      "options": [
+        "called on",
+        "called off",
+        "called for",
+        "called in"
+      ],
+      "answer": "B",
+      "explanation": "**Call off** means to cancel. 'Call on' means to visit and 'call for' means to demand or require, so neither fits.",
+      "difficulty": 1
+    },
+    {
+      "id": "m03e06",
+      "topic": "en-phrasal-verbs",
+      "q": "While cleaning the old almirah, I came ___ some letters written by my grandfather.",
+      "options": [
+        "round",
+        "over",
+        "off",
+        "across"
+      ],
+      "answer": "D",
+      "explanation": "**Come across** means to find or meet by chance. 'Come round' means to regain consciousness or agree, and 'come off' means to succeed or become detached.",
+      "difficulty": 2
+    },
+    {
+      "id": "m03e07",
+      "topic": "en-idioms",
+      "q": "The politician shed crocodile tears over the plight of the flood victims. Here 'crocodile tears' means",
+      "options": [
+        "false sorrow",
+        "genuine grief",
+        "tears of joy",
+        "silent anger"
+      ],
+      "answer": "A",
+      "explanation": "**Crocodile tears** are insincere tears, a show of sorrow that is not really felt. 'Genuine grief' is the exact opposite.",
+      "difficulty": 1
+    },
+    {
+      "id": "m03e08",
+      "topic": "en-idioms",
+      "q": "The officer made the poor clerk a cat's paw in his dishonest dealings. The idiom 'a cat's paw' means",
+      "options": [
+        "a clever thief",
+        "a person used as a tool by another",
+        "a cruel master",
+        "a faithful servant"
+      ],
+      "answer": "B",
+      "explanation": "**A cat's paw** is a person used by someone else to do unpleasant or risky work for that person's benefit. It says nothing about faithfulness or cleverness.",
+      "difficulty": 2
+    },
+    {
+      "id": "m03e09",
+      "topic": "en-idioms",
+      "q": "To carry coals to Newcastle means",
+      "options": [
+        "to work very hard for little reward",
+        "to trade at a profit",
+        "to do something unnecessary or superfluous",
+        "to travel a long distance"
+      ],
+      "answer": "C",
+      "explanation": "Newcastle was famous for coal, so taking coal there is pointless; the idiom means **to do something superfluous**. It has nothing to do with profit or hard labour.",
+      "difficulty": 3
+    },
+    {
+      "id": "m03e10",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Candid' is",
+      "options": [
+        "Cunning",
+        "Cautious",
+        "Cheerful",
+        "Frank"
+      ],
+      "answer": "D",
+      "explanation": "**Candid** means open and honest in speech, i.e. frank. 'Cunning' is almost its opposite.",
+      "difficulty": 1
+    },
+    {
+      "id": "m03e11",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Conspicuous' is",
+      "options": [
+        "Noticeable",
+        "Suspicious",
+        "Hidden",
+        "Doubtful"
+      ],
+      "answer": "A",
+      "explanation": "**Conspicuous** means easily seen or attracting attention, i.e. noticeable. 'Hidden' is its antonym, and 'suspicious' only sounds similar.",
+      "difficulty": 2
+    },
+    {
+      "id": "m03e12",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Capricious' is",
+      "options": [
+        "Steady",
+        "Fickle",
+        "Greedy",
+        "Generous"
+      ],
+      "answer": "B",
+      "explanation": "**Capricious** means given to sudden, unaccountable changes of mood or behaviour, i.e. fickle. 'Steady' is its opposite.",
+      "difficulty": 3
+    },
+    {
+      "id": "m03e13",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Compulsory' is",
+      "options": [
+        "Necessary",
+        "Essential",
+        "Required",
+        "Optional"
+      ],
+      "answer": "D",
+      "explanation": "**Compulsory** means required by rule; its opposite is **optional**, left to one's choice. 'Necessary', 'essential' and 'required' are near-synonyms.",
+      "difficulty": 1
+    },
+    {
+      "id": "m03e14",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Concise' is",
+      "options": [
+        "Brief",
+        "Precise",
+        "Verbose",
+        "Clear"
+      ],
+      "answer": "C",
+      "explanation": "**Concise** means expressed in few words; its opposite is **verbose**, using more words than needed. 'Brief' is a synonym, not an antonym.",
+      "difficulty": 2
+    },
+    {
+      "id": "m03e15",
+      "topic": "en-one-word",
+      "q": "A person who eats human flesh is called a/an",
+      "options": [
+        "Cannibal",
+        "Carnivore",
+        "Herbivore",
+        "Omnivore"
+      ],
+      "answer": "A",
+      "explanation": "A **cannibal** eats the flesh of human beings. A 'carnivore' is any flesh-eating animal, so it is too general.",
+      "difficulty": 1
+    },
+    {
+      "id": "m03e16",
+      "topic": "en-one-word",
+      "q": "Persons living in the same period of time are called",
+      "options": [
+        "Colleagues",
+        "Contemporaries",
+        "Companions",
+        "Comrades"
+      ],
+      "answer": "B",
+      "explanation": "**Contemporaries** are people who live or work at the same time. 'Colleagues' are people who work in the same profession or office.",
+      "difficulty": 2
+    },
+    {
+      "id": "m03e17",
+      "topic": "en-spelling",
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Comittee",
+        "Commitee",
+        "Committee",
+        "Committe"
+      ],
+      "answer": "C",
+      "explanation": "The correct spelling is **Committee**, with double 'm', double 't' and double 'e'. Each of the other forms drops one of these doubled letters.",
+      "difficulty": 1
+    },
+    {
+      "id": "m03e18",
+      "topic": "en-spelling",
+      "q": "The teacher paid him a ___ for his neat handwriting.",
+      "options": [
+        "complement",
+        "complain",
+        "completion",
+        "compliment"
+      ],
+      "answer": "D",
+      "explanation": "A **compliment** is an expression of praise; one 'pays a compliment'. A 'complement' is something that completes or goes well with another thing.",
+      "difficulty": 2
+    },
+    {
+      "id": "m03e19",
+      "topic": "en-voice",
+      "q": "Change the voice: Someone has stolen my purse.",
+      "options": [
+        "My purse has been stolen.",
+        "My purse was stolen.",
+        "My purse had been stolen by someone.",
+        "My purse has stolen."
+      ],
+      "answer": "A",
+      "explanation": "Present perfect active (has stolen) becomes present perfect passive (**has been stolen**); an indefinite agent like 'someone' is usually dropped. 'Was stolen' and 'had been stolen' change the tense.",
+      "difficulty": 1
+    },
+    {
+      "id": "m03e20",
+      "topic": "en-voice",
+      "q": "Change the voice: Let him do the work.",
+      "options": [
+        "The work should be done by him.",
+        "Let the work be done by him.",
+        "Let the work is done by him.",
+        "Let him be done the work."
+      ],
+      "answer": "B",
+      "explanation": "Imperatives with 'let' take the pattern **Let + object + be + past participle + by + agent**. 'Should be done' changes the sense of the command.",
+      "difficulty": 2
+    },
+    {
+      "id": "m03e21",
+      "topic": "en-narration",
+      "q": "Choose the correct indirect form: He said to me, 'Will you help me tomorrow?'",
+      "options": [
+        "He told me that I would help him the next day.",
+        "He asked me if I will help him tomorrow.",
+        "He asked me if I would help him the next day.",
+        "He asked me would I help him the next day."
+      ],
+      "answer": "C",
+      "explanation": "A yes/no question is reported with **asked + if/whether**, in statement order; 'will' becomes 'would' and 'tomorrow' becomes 'the next day'. Option D keeps the question order, which is wrong in indirect speech.",
+      "difficulty": 2
+    },
+    {
+      "id": "m03e22",
+      "topic": "en-transformation",
+      "q": "He is rich but he is not happy. — This is a/an",
+      "options": [
+        "Simple sentence",
+        "Complex sentence",
+        "Exclamatory sentence",
+        "Compound sentence"
+      ],
+      "answer": "D",
+      "explanation": "Two independent clauses joined by the coordinating conjunction 'but' make a **compound sentence**. A complex sentence needs a subordinate clause.",
+      "difficulty": 1
+    },
+    {
+      "id": "m03e23",
+      "topic": "en-transformation",
+      "q": "Change into a simple sentence: As he was ill, he could not attend the meeting.",
+      "options": [
+        "Being ill, he could not attend the meeting.",
+        "He was ill and so he could not attend the meeting.",
+        "Since he was ill, he could not attend the meeting.",
+        "He was ill, therefore he could not attend the meeting."
+      ],
+      "answer": "A",
+      "explanation": "A simple sentence has only one finite verb, so the clause 'As he was ill' is reduced to the participle phrase **Being ill**. Options B and D are compound and option C is still complex.",
+      "difficulty": 2
+    },
+    {
+      "id": "m03e24",
+      "topic": "en-parts-of-speech",
+      "q": "In the sentence 'He came after the meeting was over', the word 'after' is a/an",
+      "options": [
+        "Preposition",
+        "Adverb",
+        "Conjunction",
+        "Adjective"
+      ],
+      "answer": "C",
+      "explanation": "Here 'after' joins the clause 'the meeting was over' to the main clause, so it is a **conjunction**. It would be a preposition only if followed by a noun alone, as in 'after the meeting'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m03e25",
+      "topic": "en-tense-agreement",
+      "q": "He ___ in this town since 2015.",
+      "options": [
+        "is living",
+        "has been living",
+        "lived",
+        "was living"
+      ],
+      "answer": "B",
+      "explanation": "An action that began in the past and is still continuing, marked by 'since', takes the **present perfect continuous** (has been living). 'Is living since' is a common error.",
+      "difficulty": 1
+    },
+    {
+      "id": "m03e26",
+      "topic": "en-tense-agreement",
+      "q": "Bread and butter ___ his usual breakfast.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have been"
+      ],
+      "answer": "A",
+      "explanation": "Two nouns joined by 'and' that express a single idea or dish take a **singular verb**. Here 'bread and butter' is one item of food, so 'are' is wrong.",
+      "difficulty": 2
+    },
+    {
+      "id": "m03e27",
+      "topic": "en-fill-in",
+      "q": "There is ___ university in our town.",
+      "options": [
+        "an",
+        "the",
+        "a",
+        "No article"
+      ],
+      "answer": "C",
+      "explanation": "The choice of 'a' or 'an' depends on sound, not spelling; 'university' begins with a 'yu' (consonant) sound, so it takes **a**. 'An' is the tempting but wrong choice.",
+      "difficulty": 1
+    },
+    {
+      "id": "m03e28",
+      "topic": "en-fill-in",
+      "q": "You ___ not hurry; we have plenty of time.",
+      "options": [
+        "need",
+        "must",
+        "ought",
+        "dare"
+      ],
+      "answer": "A",
+      "explanation": "**Need not** shows that something is not necessary, which fits 'we have plenty of time'. 'Must not' expresses prohibition, and 'ought' requires 'to'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m03e29",
+      "topic": "en-misc",
+      "q": "'The camel is the ship of the desert.' — The figure of speech used here is",
+      "options": [
+        "Simile",
+        "Personification",
+        "Hyperbole",
+        "Metaphor"
+      ],
+      "answer": "D",
+      "explanation": "The camel is directly called a ship without 'like' or 'as', so it is a **metaphor**. A simile would say 'the camel is like a ship'.",
+      "difficulty": 1
+    },
+    {
+      "id": "m03e30",
+      "topic": "en-misc",
+      "q": "The feminine gender of 'colt' is",
+      "options": [
+        "mare",
+        "filly",
+        "doe",
+        "ewe"
+      ],
+      "answer": "B",
+      "explanation": "A colt is a young male horse and a **filly** is a young female horse. 'Mare' is the feminine of 'horse' or 'stallion'.",
+      "difficulty": 3
+    },
+    {
+      "id": "m03e32",
+      "topic": "en-prepositions",
+      "q": "He is addicted ___ gambling.",
+      "options": [
+        "to",
+        "of",
+        "with",
+        "for"
+      ],
+      "answer": "A",
+      "explanation": "The adjective 'addicted' always takes **to**. 'Addicted of' and 'addicted with' are wrong.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m03e33",
+      "topic": "en-idioms",
+      "q": "Nobody believed his cock-and-bull story about the missing money. A 'cock-and-bull story' is",
+      "options": [
+        "a long and boring story",
+        "an absurd and unbelievable story",
+        "a story about animals",
+        "a true but sad story"
+      ],
+      "answer": "B",
+      "explanation": "**A cock-and-bull story** is a silly, improbable story offered as an excuse or explanation. It has nothing to do with animals, despite the words.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m03e34",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Copious' is",
+      "options": [
+        "Scanty",
+        "Accurate",
+        "Plentiful",
+        "Careless"
+      ],
+      "answer": "C",
+      "explanation": "**Copious** means abundant or plentiful. 'Scanty' is its antonym.",
+      "difficulty": 2,
+      "spare": true
+    },
+    {
+      "id": "m03e35",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Chaos' is",
+      "options": [
+        "Confusion",
+        "Disorder",
+        "Turmoil",
+        "Order"
+      ],
+      "answer": "D",
+      "explanation": "**Chaos** means complete disorder and confusion, so its opposite is **order**. 'Confusion', 'disorder' and 'turmoil' are all synonyms.",
+      "difficulty": 1,
+      "spare": true
+    }
+  ]
+}

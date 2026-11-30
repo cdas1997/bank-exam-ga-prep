@@ -1,4 +1,5 @@
-import { MockType, StudyMode, type AnswerRecord, type Answers, type LiveMock, type MockRecord, type Profile } from './types';
+import { netMarks } from './scoring';
+import { MockType, StudyMode, TopicGroup, type AnswerRecord, type Answers, type Exam, type LiveMock, type MockRecord, type Profile } from './types';
 
 export function emptyProfile(): Profile {
   return { answers: {}, mocks: [], live: null, mode: StudyMode.Practice };
@@ -17,7 +18,11 @@ function isStringArray(v: unknown): v is string[] {
 }
 
 function isMockType(v: unknown): v is MockType {
-  return v === MockType.Full || v === MockType.Quick || v === MockType.Weak || v === MockType.Set;
+  return Object.values(MockType).some((t) => t === v);
+}
+
+function toSection(v: unknown): TopicGroup | undefined {
+  return Object.values(TopicGroup).find((g) => g === v);
 }
 
 function parseAnswers(v: unknown): Answers {
@@ -49,7 +54,9 @@ function parseMock(v: unknown): MockRecord | null {
   if (startedAt === null || right === null || wrong === null || skipped === null) return null;
   if (net === null || maxMarks === null || usedMs === null || limitSecs === null) return null;
   if (v.type === MockType.Set && setNo === null) return null;
-  return {
+  const section = toSection(v.section);
+  if (v.type === MockType.Section && !section) return null;
+  const record: MockRecord = {
     id: v.id,
     type: v.type,
     setNo: v.type === MockType.Set ? setNo : null,
@@ -65,6 +72,7 @@ function parseMock(v: unknown): MockRecord | null {
     usedMs,
     limitSecs,
   };
+  return section ? { ...record, section } : record;
 }
 
 function parseLive(v: unknown): LiveMock | null {
@@ -78,9 +86,11 @@ function parseLive(v: unknown): LiveMock | null {
   const setNo = num(v, 'setNo');
   if (index === null || startedAt === null || endsAt === null || limitSecs === null || questionShownAt === null) return null;
   if (v.type === MockType.Set && setNo === null) return null;
+  const section = toSection(v.section);
+  if (v.type === MockType.Section && !section) return null;
   const marked: Record<string, true> = {};
   for (const k of Object.keys(v.marked)) marked[k] = true;
-  return {
+  const live: LiveMock = {
     id: v.id,
     type: v.type,
     setNo: v.type === MockType.Set ? setNo : null,
@@ -95,6 +105,7 @@ function parseLive(v: unknown): LiveMock | null {
     limitSecs,
     questionShownAt,
   };
+  return section ? { ...live, section } : live;
 }
 
 /** Validates data read from storage or a backup code; drops anything malformed or unknown to this bank. */
@@ -111,4 +122,26 @@ export function parseProfile(v: unknown, knownIds: ReadonlySet<string>): Profile
     live: live && live.questionIds.every((id) => knownIds.has(id)) ? live : null,
     mode: v.mode === StudyMode.Revision ? StudyMode.Revision : StudyMode.Practice,
   };
+}
+
+/**
+ * Re-marks saved mocks of multi-subject courses against the current answer key and marking, so a corrected key or
+ * a cancelled question also corrects past scores. Single-subject GA courses keep their records exactly as saved.
+ */
+export function rescore(profile: Profile, exam: Pick<Exam, 'bank' | 'marking' | 'paper'>): Profile {
+  if (!exam.paper.sections.length || !profile.mocks.length) return profile;
+  const { bank, marking } = exam;
+  const mocks = profile.mocks.map((m): MockRecord => {
+    const scored = m.questionIds.filter((id) => !bank.byId.get(id)?.dropped);
+    let right = 0;
+    let wrong = 0;
+    for (const id of scored) {
+      const r = m.responses[id];
+      if (r === undefined) continue;
+      if (r === bank.byId.get(id)?.answer) right += 1;
+      else wrong += 1;
+    }
+    return { ...m, right, wrong, skipped: scored.length - right - wrong, net: netMarks(right, wrong, marking), maxMarks: scored.length * marking.right };
+  });
+  return { ...profile, mocks };
 }

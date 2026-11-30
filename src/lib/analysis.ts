@@ -1,7 +1,7 @@
 import { isHot } from './bank';
 import { dayKey, examCountdown, startOfDay } from './dates';
 import { choiceOf, netMarks, percent, setStats } from './scoring';
-import { MockType, SetFilter, type Answers, type Bank, type Marking, type MockRecord, type Topic } from './types';
+import { MockType, SetFilter, type Answers, type Bank, type Marking, type MockRecord, type PaperSection, type Topic, type TopicGroup } from './types';
 
 export type DayActivity = { key: string; shortLabel: string; longLabel: string; count: number };
 
@@ -71,7 +71,7 @@ function isFullPaper(m: MockRecord): boolean {
 /** Average of the last three mocks (full papers preferred), scaled to the marks of the real section. */
 export function estimateScore(mocks: readonly MockRecord[], examMax: number): ScoreEstimate | null {
   const full = mocks.filter(isFullPaper).slice(0, 3);
-  const basis = full.length ? full : mocks.slice(0, 3);
+  const basis = full.length ? full : mocks.filter((m) => m.type !== MockType.Section).slice(0, 3);
   if (!basis.length) return null;
   const score = basis.reduce((sum, m) => sum + scaledToExam(m, examMax), 0) / basis.length;
   return { score, basedOn: basis.length, fullMocksOnly: full.length > 0 };
@@ -147,4 +147,34 @@ export function attemptNumber(mock: MockRecord, mocks: readonly MockRecord[]): n
 
 export function accuracyOf(right: number, wrong: number): number {
   return percent(right, right + wrong);
+}
+
+export type SectionResult = {
+  section: PaperSection;
+  right: number;
+  wrong: number;
+  skipped: number;
+  net: number;
+  /** seconds spent on this subject's questions */
+  seconds: number;
+  total: number;
+};
+
+/** Right, wrong, skipped, net and time per subject of a multi-subject paper; [] for single-subject papers. */
+export function mockSectionBreakdown(mock: MockRecord, bank: Bank, marking: Marking, sections: readonly PaperSection[]): SectionResult[] {
+  const rows = new Map<TopicGroup, SectionResult>(sections.map((section) => [section.group, { section, right: 0, wrong: 0, skipped: 0, net: 0, seconds: 0, total: 0 }]));
+  for (const id of mock.questionIds) {
+    const q = bank.byId.get(id);
+    const group = q ? bank.topicByKey.get(q.topic)?.group : undefined;
+    const row = group ? rows.get(group) : undefined;
+    if (!q || !row || q.dropped) continue;
+    row.total += 1;
+    row.seconds += mock.seconds[id] ?? 0;
+    const r = mock.responses[id];
+    if (r === undefined) row.skipped += 1;
+    else if (r === q.answer) row.right += 1;
+    else row.wrong += 1;
+    row.net = netMarks(row.right, row.wrong, marking);
+  }
+  return [...rows.values()].filter((r) => r.total > 0);
 }

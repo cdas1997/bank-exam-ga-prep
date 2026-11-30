@@ -1,0 +1,501 @@
+{
+  "mock": 5,
+  "section": "english",
+  "questions": [
+    {
+      "id": "m05e01",
+      "topic": "en-prepositions",
+      "q": "Students who score above 90 per cent are exempted ___ paying tuition fees.",
+      "options": [
+        "of",
+        "from",
+        "with",
+        "for"
+      ],
+      "answer": "B",
+      "explanation": "The fixed collocation is **exempt (exempted) from** something. 'Exempted of' and 'exempted for' are incorrect.",
+      "difficulty": 1
+    },
+    {
+      "id": "m05e02",
+      "topic": "en-prepositions",
+      "q": "My grandmother is very fond ___ gardening.",
+      "options": [
+        "of",
+        "with",
+        "for",
+        "at"
+      ],
+      "answer": "A",
+      "explanation": "The adjective **fond** always takes **of** (fond of music, fond of gardening). 'Fond for' and 'fond with' are common errors.",
+      "difficulty": 1
+    },
+    {
+      "id": "m05e03",
+      "topic": "en-prepositions",
+      "q": "This road is quite familiar ___ me; I have walked along it many times.",
+      "options": [
+        "with",
+        "by",
+        "for",
+        "to"
+      ],
+      "answer": "D",
+      "explanation": "A thing is **familiar to** a person, while a person is **familiar with** a thing. Here the subject is 'this road', so 'to' is correct; 'familiar with me' would wrongly mean the road knows me.",
+      "difficulty": 2
+    },
+    {
+      "id": "m05e04",
+      "topic": "en-prepositions",
+      "q": "I have complete faith ___ his honesty.",
+      "options": [
+        "on",
+        "at",
+        "in",
+        "upon"
+      ],
+      "answer": "C",
+      "explanation": "The noun **faith** takes **in** (faith in God, faith in a person). 'Faith on' is a common Indian error.",
+      "difficulty": 2
+    },
+    {
+      "id": "m05e05",
+      "topic": "en-phrasal-verbs",
+      "q": "The plan to build a new library in our village ___ because the funds were never sanctioned.",
+      "options": [
+        "fell out",
+        "fell back",
+        "fell in",
+        "fell through"
+      ],
+      "answer": "D",
+      "explanation": "**Fall through** means to fail or not happen, as a plan or deal does. 'Fall out' means to quarrel and 'fall back' means to retreat.",
+      "difficulty": 2
+    },
+    {
+      "id": "m05e06",
+      "topic": "en-phrasal-verbs",
+      "q": "The old widow ekes out a living by sewing clothes for her neighbours.\nHere 'ekes out' means",
+      "options": [
+        "spends lavishly",
+        "earns with great difficulty",
+        "gives up",
+        "borrows"
+      ],
+      "answer": "B",
+      "explanation": "To **eke out** a living is to make a bare living with great difficulty from scanty resources. It has nothing to do with spending, borrowing or giving up.",
+      "difficulty": 2
+    },
+    {
+      "id": "m05e07",
+      "topic": "en-idioms",
+      "q": "The clerk was warned by the manager for taking French leave last week.\nHere 'French leave' means",
+      "options": [
+        "absence without permission",
+        "leave to visit France",
+        "sick leave",
+        "paid holiday"
+      ],
+      "answer": "A",
+      "explanation": "**French leave** means staying away from work or duty without permission or notice. It has nothing to do with France or with any sanctioned leave.",
+      "difficulty": 1
+    },
+    {
+      "id": "m05e08",
+      "topic": "en-idioms",
+      "q": "Winning the national award was a ___ in his cap.",
+      "options": [
+        "flower",
+        "crown",
+        "feather",
+        "jewel"
+      ],
+      "answer": "C",
+      "explanation": "The idiom is **a feather in one's cap**, meaning an achievement one can be proud of. The other words do not form this fixed phrase.",
+      "difficulty": 1
+    },
+    {
+      "id": "m05e09",
+      "topic": "en-idioms",
+      "q": "Some leaders always try to fish in troubled waters.\nHere 'to fish in troubled waters' means",
+      "options": [
+        "to work under very difficult conditions",
+        "to try to bring peace among quarrelling people",
+        "to take great risks for the sake of others",
+        "to gain an advantage from a confused or disturbed situation"
+      ],
+      "answer": "D",
+      "explanation": "**To fish in troubled waters** is to take advantage of a confused or disturbed situation for one's own gain. It does not mean working hard or making peace.",
+      "difficulty": 2
+    },
+    {
+      "id": "m05e10",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Feeble' is",
+      "options": [
+        "Strong",
+        "Fierce",
+        "Weak",
+        "Foolish"
+      ],
+      "answer": "C",
+      "explanation": "**Feeble** means lacking physical strength, that is, **weak**. 'Strong' is its opposite, and 'fierce' and 'foolish' are unrelated.",
+      "difficulty": 1
+    },
+    {
+      "id": "m05e11",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Frugal' is",
+      "options": [
+        "Thrifty",
+        "Wasteful",
+        "Fruitful",
+        "Generous"
+      ],
+      "answer": "A",
+      "explanation": "**Frugal** means careful and sparing in spending money or using food, that is, **thrifty**. 'Wasteful' is its opposite, and 'fruitful' only looks similar.",
+      "difficulty": 2
+    },
+    {
+      "id": "m05e12",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Ephemeral' is",
+      "options": [
+        "Eternal",
+        "Transient",
+        "Ethereal",
+        "Essential"
+      ],
+      "answer": "B",
+      "explanation": "**Ephemeral** means lasting for a very short time, that is, **transient** or short-lived. 'Eternal' is its opposite, and 'ethereal' (delicate, heavenly) only sounds similar.",
+      "difficulty": 3
+    },
+    {
+      "id": "m05e13",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Flexible' is",
+      "options": [
+        "Elastic",
+        "Pliable",
+        "Supple",
+        "Rigid"
+      ],
+      "answer": "D",
+      "explanation": "**Flexible** means able to bend easily, so its opposite is **rigid** (stiff, unable to bend). 'Elastic', 'pliable' and 'supple' are all synonyms.",
+      "difficulty": 1
+    },
+    {
+      "id": "m05e14",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Emancipate' is",
+      "options": [
+        "Liberate",
+        "Enslave",
+        "Educate",
+        "Elevate"
+      ],
+      "answer": "B",
+      "explanation": "**Emancipate** means to set free from slavery or restraint, so its opposite is **enslave**. 'Liberate' is a synonym.",
+      "difficulty": 2
+    },
+    {
+      "id": "m05e15",
+      "topic": "en-one-word",
+      "q": "An inscription on a tomb in memory of the person buried there is called a/an",
+      "options": [
+        "Epigram",
+        "Epilogue",
+        "Epitaph",
+        "Epithet"
+      ],
+      "answer": "C",
+      "explanation": "An **epitaph** is the inscription on a tomb or gravestone. An epigram is a short witty saying, an epilogue is the concluding part of a book or play, and an epithet is a descriptive word or phrase.",
+      "difficulty": 2
+    },
+    {
+      "id": "m05e16",
+      "topic": "en-one-word",
+      "q": "The killing of one's own brother is called",
+      "options": [
+        "Fratricide",
+        "Patricide",
+        "Matricide",
+        "Regicide"
+      ],
+      "answer": "A",
+      "explanation": "**Fratricide** (Latin frater, brother) is the killing of one's own brother. Patricide is killing one's father, matricide one's mother and regicide a king.",
+      "difficulty": 2
+    },
+    {
+      "id": "m05e17",
+      "topic": "en-spelling",
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Embarass",
+        "Embarras",
+        "Emberrass",
+        "Embarrass"
+      ],
+      "answer": "D",
+      "explanation": "The correct spelling is **embarrass**, with double 'r' and double 's'. Dropping one 'r' (embarass) is the commonest mistake.",
+      "difficulty": 2
+    },
+    {
+      "id": "m05e18",
+      "topic": "en-spelling",
+      "q": "The bus ___ from Kolkata to Siliguri has been raised.",
+      "options": [
+        "fair",
+        "fare",
+        "fear",
+        "far"
+      ],
+      "answer": "B",
+      "explanation": "**Fare** is the money paid for a journey. Its homophone **fair** means just or a festival market, so it does not fit here.",
+      "difficulty": 1
+    },
+    {
+      "id": "m05e19",
+      "topic": "en-voice",
+      "q": "Change the voice: The firemen have extinguished the fire.",
+      "options": [
+        "The fire was extinguished by the firemen.",
+        "The fire had been extinguished by the firemen.",
+        "The fire has been extinguished by the firemen.",
+        "The fire has extinguished by the firemen."
+      ],
+      "answer": "C",
+      "explanation": "Present perfect active (have + past participle) becomes **has/have been + past participle** in the passive, keeping the tense. 'Was extinguished' and 'had been extinguished' change the tense, and 'has extinguished' omits 'been'.",
+      "difficulty": 1
+    },
+    {
+      "id": "m05e20",
+      "topic": "en-voice",
+      "q": "Change the voice: Did he write this letter?",
+      "options": [
+        "Was this letter written by him?",
+        "Is this letter written by him?",
+        "Had this letter been written by him?",
+        "Was this letter wrote by him?"
+      ],
+      "answer": "A",
+      "explanation": "A simple past question with 'did' becomes **Was/Were + subject + past participle** in the passive. 'Is' and 'had been' change the tense, and 'wrote' is the past tense, not the past participle.",
+      "difficulty": 1
+    },
+    {
+      "id": "m05e21",
+      "topic": "en-narration",
+      "q": "Choose the correct indirect form: My friend said to me, 'Let us go to the fair.'",
+      "options": [
+        "My friend proposed to me that they should go to the fair.",
+        "My friend told me that let us go to the fair.",
+        "My friend proposed to me that I should go to the fair.",
+        "My friend proposed to me that we should go to the fair."
+      ],
+      "answer": "D",
+      "explanation": "A proposal with **'Let us'** is reported with **proposed/suggested that ... should**. Since 'us' here means the friend and the narrator, it becomes **we**, not 'they' or 'I'.",
+      "difficulty": 3
+    },
+    {
+      "id": "m05e22",
+      "topic": "en-transformation",
+      "q": "Work hard or you will fail. — This is a/an",
+      "options": [
+        "Simple sentence",
+        "Complex sentence",
+        "Compound sentence",
+        "Exclamatory sentence"
+      ],
+      "answer": "C",
+      "explanation": "Two independent clauses ('Work hard' and 'you will fail') are joined by the coordinating conjunction **or**, so it is a **compound sentence**. It has no subordinate clause, so it is not complex.",
+      "difficulty": 2
+    },
+    {
+      "id": "m05e23",
+      "topic": "en-transformation",
+      "q": "Choose the correct transformation without changing the meaning: Mount Everest is the highest peak in the world.",
+      "options": [
+        "No other peak in the world is as high as Mount Everest.",
+        "Mount Everest is higher than any peak in the world.",
+        "No other peak in the world is higher as Mount Everest.",
+        "Very few peaks in the world are as high as Mount Everest."
+      ],
+      "answer": "A",
+      "explanation": "A superlative becomes the positive degree as **No other ... is as/so + positive + as**. The comparative form needs 'any **other** peak', and 'very few ... as high as' is the pattern for 'one of the highest'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m05e24",
+      "topic": "en-parts-of-speech",
+      "q": "The monk broke his fast at sunset. — The word 'fast' in this sentence is a/an",
+      "options": [
+        "Adjective",
+        "Noun",
+        "Adverb",
+        "Verb"
+      ],
+      "answer": "B",
+      "explanation": "Here 'fast' means a period of going without food and is the object of 'broke', preceded by 'his', so it is a **noun**. In 'He runs fast' it would be an adverb.",
+      "difficulty": 1
+    },
+    {
+      "id": "m05e25",
+      "topic": "en-tense-agreement",
+      "q": "My father ___ to Delhi last week.",
+      "options": [
+        "has gone",
+        "had gone",
+        "went",
+        "goes"
+      ],
+      "answer": "C",
+      "explanation": "An adverb of past time such as **last week** takes the **simple past** (went). The present perfect 'has gone' cannot be used with a definite past time.",
+      "difficulty": 1
+    },
+    {
+      "id": "m05e26",
+      "topic": "en-tense-agreement",
+      "q": "Fifty kilometres ___ too long a distance to walk in a day.",
+      "options": [
+        "are",
+        "were",
+        "have been",
+        "is"
+      ],
+      "answer": "D",
+      "explanation": "A plural noun of distance, amount or time considered as **one whole quantity** takes a **singular verb**: 'Fifty kilometres is a long distance'. 'Are' treats the kilometres as separate units.",
+      "difficulty": 2
+    },
+    {
+      "id": "m05e27",
+      "topic": "en-fill-in",
+      "q": "You ___ to respect your elders.",
+      "options": [
+        "should",
+        "ought",
+        "must",
+        "can"
+      ],
+      "answer": "B",
+      "explanation": "Of these modals only **ought** is followed by 'to' (ought to). 'Should', 'must' and 'can' take the bare infinitive (should respect, not should to respect).",
+      "difficulty": 1
+    },
+    {
+      "id": "m05e28",
+      "topic": "en-fill-in",
+      "q": "Our new teacher is so ___ that she is never satisfied unless every detail of our work is perfect.",
+      "options": [
+        "facetious",
+        "fictitious",
+        "fabulous",
+        "fastidious"
+      ],
+      "answer": "D",
+      "explanation": "**Fastidious** means very careful about detail and hard to please. 'Facetious' means joking at the wrong time, 'fictitious' means imaginary and 'fabulous' means wonderful.",
+      "difficulty": 3
+    },
+    {
+      "id": "m05e29",
+      "topic": "en-misc",
+      "q": "The feminine gender of 'fox' is",
+      "options": [
+        "vixen",
+        "foxess",
+        "doe",
+        "mare"
+      ],
+      "answer": "A",
+      "explanation": "The female fox is a **vixen**. 'Foxess' is not a word, 'doe' is a female deer or hare and 'mare' is a female horse.",
+      "difficulty": 2
+    },
+    {
+      "id": "m05e30",
+      "topic": "en-misc",
+      "q": "I have told you a thousand times not to touch my phone. — The figure of speech used here is",
+      "options": [
+        "Simile",
+        "Metaphor",
+        "Hyperbole",
+        "Personification"
+      ],
+      "answer": "C",
+      "explanation": "'A thousand times' is a deliberate exaggeration for emphasis, which is **hyperbole**. There is no comparison (simile, metaphor) and nothing lifeless is given human qualities (personification).",
+      "difficulty": 1
+    },
+    {
+      "id": "m05e31",
+      "topic": "en-prepositions",
+      "q": "Every citizen is entitled ___ the protection of the law.",
+      "options": [
+        "to",
+        "for",
+        "of",
+        "with"
+      ],
+      "answer": "A",
+      "explanation": "The fixed collocation is **entitled to** something (a right or benefit). 'Entitled for' is a common error.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m05e32",
+      "topic": "en-prepositions",
+      "q": "Darjeeling is famous ___ its tea.",
+      "options": [
+        "of",
+        "for",
+        "with",
+        "by"
+      ],
+      "answer": "B",
+      "explanation": "**Famous for** gives the reason a place or person is well known. 'Famous of' is incorrect.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m05e33",
+      "topic": "en-idioms",
+      "q": "Beware of fair-weather friends.\nA 'fair-weather friend' is one who",
+      "options": [
+        "stands by you only in good times",
+        "is honest and fair in all dealings",
+        "remains cheerful in every season",
+        "helps you in every crisis"
+      ],
+      "answer": "A",
+      "explanation": "A **fair-weather friend** is loyal only while things go well and deserts you in difficulty. 'Helps you in every crisis' describes the opposite, a true friend.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m05e34",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Futile' is",
+      "options": [
+        "Fruitful",
+        "Useless",
+        "Fatal",
+        "Fragile"
+      ],
+      "answer": "B",
+      "explanation": "**Futile** means producing no result, that is, **useless**. 'Fruitful' is its opposite, and 'fatal' and 'fragile' only look similar.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m05e35",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Eminent' is",
+      "options": [
+        "Imminent",
+        "Evident",
+        "Distinguished",
+        "Ordinary"
+      ],
+      "answer": "C",
+      "explanation": "**Eminent** means famous and respected in a field, that is, **distinguished**. Do not confuse it with **imminent**, which means about to happen.",
+      "difficulty": 2,
+      "spare": true
+    }
+  ]
+}

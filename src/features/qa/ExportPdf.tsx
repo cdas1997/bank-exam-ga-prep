@@ -32,14 +32,16 @@ type ExportPdfProps = {
   categoryName: string | null;
   appearance: 'button' | 'link';
   target: SaveTarget;
+  /** replaces the standard wording */
+  label?: string;
 };
 
-export function ExportPdf({ pdf, categoryKey, categoryName, appearance, target }: ExportPdfProps) {
+export function ExportPdf({ pdf, categoryKey, categoryName, appearance, target, label: customLabel }: ExportPdfProps) {
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState<string | null>(null);
   const href = pdfHref(pdf, categoryKey);
   const filename = pdfFilename(pdf, categoryName);
-  const label = appearance === 'button' ? 'Export as PDF' : 'Export this category as PDF';
+  const label = customLabel ?? (appearance === 'button' ? 'Export as PDF' : 'Export this category as PDF');
   const className = appearance === 'button' ? 'btn btn-primary' : 'textlink';
   const srName = appearance === 'link' && categoryName ? <span className="sr-only"> ({categoryName})</span> : null;
 

@@ -8,7 +8,9 @@ export type Route =
   | { name: 'mocks' }
   | { name: 'mock' }
   | { name: 'review'; id: string }
-  | { name: 'qa'; key: string | null };
+  | { name: 'qa'; key: string | null }
+  | { name: 'learn'; key: string | null }
+  | { name: 'plan' };
 
 const FILTERS: readonly string[] = Object.values(SetFilter);
 
@@ -30,6 +32,9 @@ export function parseRoute(hash: string): Route {
   if (h === 'mocks') return { name: 'mocks' };
   if (h === 'mock') return { name: 'mock' };
   if (h === 'qa') return { name: 'qa', key: null };
+  if (h === 'learn') return { name: 'learn', key: null };
+  if (h === 'plan') return { name: 'plan' };
+  if (h.startsWith('learn-')) return { name: 'learn', key: h.slice('learn-'.length) || null };
   if (h.startsWith('qa-')) {
     const key = h.slice('qa-'.length);
     return { name: 'qa', key: key && key !== 'all' ? key : null };
@@ -56,6 +61,10 @@ export function routeHref(route: Route): string {
       return `#review-${route.id}`;
     case 'qa':
       return route.key ? `#qa-${route.key}` : '#qa';
+    case 'learn':
+      return route.key ? `#learn-${route.key}` : '#learn';
+    case 'plan':
+      return '#plan';
     case 'set':
       return `#set-${route.key}${route.filter === SetFilter.All ? '' : `~${route.filter}`}`;
   }

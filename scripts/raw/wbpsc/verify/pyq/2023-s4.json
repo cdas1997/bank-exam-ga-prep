@@ -1,0 +1,1705 @@
+{
+  "paper": "2023-s4",
+  "checks": [
+    {
+      "id": "py23s4-001",
+      "q": "A word that is spelt or pronounced like another word but have completely different meaning is known as a/an",
+      "options": [
+        "Homonym",
+        "Synonym",
+        "Antonym",
+        "Paronym"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-002",
+      "q": "An animal that feeds on plants is called",
+      "options": [
+        "Carnivorous",
+        "Herbivorous",
+        "Insectivorous",
+        "Omnivorous"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-003",
+      "q": "What is the noun form of ‘Restrict’?",
+      "options": [
+        "Restricted",
+        "Restricting",
+        "Restriction",
+        "Restrictive"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "solvers": [
+        "C"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-004",
+      "q": "Fill in the blank with the correct preposition:\nWe’ve been working ________ this morning.",
+      "options": [
+        "in",
+        "at",
+        "since",
+        "on"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "solvers": [
+        "C"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-005",
+      "q": "Fill in the blank:\nA ________ of lions.",
+      "options": [
+        "herd",
+        "group",
+        "pride",
+        "pack"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "solvers": [
+        "C"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-006",
+      "q": "Choose the correct word to complete the following sentence:\nMy research focuses on the ________ half of the eighteenth century.",
+      "options": [
+        "later",
+        "latter",
+        "late",
+        "lateness"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-007",
+      "q": "Identify the clause in the following sentence:\nNeha played when evening came.",
+      "options": [
+        "Neha played",
+        "Played when evening",
+        "When evening came",
+        "Evening came"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "solvers": [
+        "C"
+      ],
+      "verdict": "key-stands",
+      "note": "Solver matched the key (conf 4) but flagged A: 'Neha played' is strictly the main clause. Key C stands as the subordinate clause the question targets."
+    },
+    {
+      "id": "py23s4-008",
+      "q": "Choose the correct plural form:",
+      "options": [
+        "Daughter-in-law",
+        "Daughters-in-law",
+        "Daughter-in-laws",
+        "Daughters-in-laws"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-009",
+      "q": "What is the antonym of Conform?\n(i) Rebel\n(ii) Hide\n(iii) Conflict\n(iv) Trust",
+      "options": [
+        "Both (i) and (iii)",
+        "Only (ii)",
+        "Both (i) and (ii)",
+        "Only (iii)"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-010",
+      "q": "Identify the type of the underlined noun:\nWisdom is always better than strength. (underlined word: Wisdom)",
+      "options": [
+        "Collective",
+        "Common",
+        "Material",
+        "Abstract"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "solvers": [
+        "D"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-011",
+      "q": "Convert the following direct speech to indirect speech:\nHe said, “I have passed the examination.”",
+      "options": [
+        "He said I am passed the examination.",
+        "He said that he had passed the examination.",
+        "He said that I passed the examination.",
+        "He has passed."
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-012",
+      "q": "‘Red-hot’ is a compound word that is formed by",
+      "options": [
+        "Noun and Noun",
+        "Adjective and Adjective",
+        "Noun and Gerund",
+        "Adjective and Verb"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-013",
+      "q": "Identify the correctly spelt word:",
+      "options": [
+        "Conotation",
+        "Conottation",
+        "Connotasion",
+        "Connotation"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "solvers": [
+        "D"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-014",
+      "q": "The army ________ the troubled places as curfew remained in force.\nChoose the correct option:",
+      "options": [
+        "moved",
+        "walked",
+        "patrolled",
+        "ran"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "solvers": [
+        "C"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-015",
+      "q": "Select the correct form of the simple sentence for the compound sentence mentioned below:\nHe was not confident, but he appeared for the interview.",
+      "options": [
+        "In spite of not being confident he appeared for the interview.",
+        "In spite of lacking in confidence he appeared for the interview.",
+        "Both (A) and (B)",
+        "He appeared for the interview though he was not confident."
+      ],
+      "answer": "C",
+      "status": "ok",
+      "solvers": [
+        "C"
+      ],
+      "verdict": "key-stands",
+      "note": "Solver matched the key (conf 3) but flagged a second option. Key C stands: A and B each leave 'appeared' as the only finite verb, and 'lacking in confidence' is idiomatic; D is complex."
+    },
+    {
+      "id": "py23s4-016",
+      "q": "The antonym of the word Gruelling is",
+      "options": [
+        "Cunning",
+        "Easy",
+        "Motivating",
+        "Dampening"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-017",
+      "q": "Form a correct and meaningful sentence by rearranging the following:\n(a) To sell\n(b) A gentleman\n(c) Who wishes to go abroad\n(d) Has a dog",
+      "options": [
+        "(b), (d), (c), (a)",
+        "(a), (b), (d), (c)",
+        "(b), (c), (d), (a)",
+        "(b), (a), (d), (c)"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "solvers": [
+        "C"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-018",
+      "q": "The making of the plan is in hand— Here ‘making’ is a/an",
+      "options": [
+        "Noun",
+        "Infinitive",
+        "Adjective",
+        "Gerund"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "key-stands",
+      "note": "Solver chose A (Noun). Key D stands as official; debatable because 'the making of' is a verbal noun (takes an article and an of-phrase, not a direct object), which traditional grammar treats as a pure noun."
+    },
+    {
+      "id": "py23s4-019",
+      "q": "What does the word Verisimilitude mean?",
+      "options": [
+        "Truth",
+        "Similar",
+        "Verified",
+        "Familiar"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-020",
+      "q": "Select the correct phrasal verb for the underlined word in the sentence:\nShe did not appear for the interview on time. (underlined word: appear)",
+      "options": [
+        "turn out",
+        "turn up",
+        "turn upon",
+        "turn in"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-021",
+      "q": "The plural form of ‘hypothesis’ is",
+      "options": [
+        "Hypotheses",
+        "Hypothysis",
+        "Hypothises",
+        "Hypothesis"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-022",
+      "q": "Who is an atheist?",
+      "options": [
+        "One who belives in the existence of God.",
+        "One who is confused about the existence of God.",
+        "One who does not believe in the existence of God.",
+        "One who is a follower of aesthetic principles."
+      ],
+      "answer": "C",
+      "status": "ok",
+      "solvers": [
+        "C"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-023",
+      "q": "One of my friends ________ visiting me this summer. Choose the correct option:",
+      "options": [
+        "are",
+        "will be",
+        "are being",
+        "will"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-024",
+      "q": "Complete the idiomatic expression.\nBirds of the same feather ________ together.",
+      "options": [
+        "fly",
+        "chirp",
+        "flock",
+        "sing"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "solvers": [
+        "C"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-025",
+      "q": "Our Sir teaches Mathematics ________ English.\nChoose the correct option:",
+      "options": [
+        "across",
+        "beside",
+        "besides",
+        "over"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "solvers": [
+        "C"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-026",
+      "q": "What is the negative form of the following sentence?\nAlfred was the best king that ever reigned in England.",
+      "options": [
+        "No other king as good as Alfred ever reigned in England.",
+        "Alfred remains peerless as a king in England.",
+        "Alfred was not the best king that ever reigned in England.",
+        "None of the above"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-027",
+      "q": "What is the synonym of Lurk?",
+      "options": [
+        "Lean",
+        "Hide",
+        "Play",
+        "Guide"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-028",
+      "q": "That is a fault that will right itself.\nThe underlined word has been used as a/an (underlined word: right)",
+      "options": [
+        "Adverb",
+        "Verb",
+        "Noun",
+        "Adjective"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-029",
+      "q": "Identify the complex sentence from the options below:",
+      "options": [
+        "He went to his father’s native place.",
+        "He succeeded although his success was not expected.",
+        "He was a mere boy but he offered to fight the giant.",
+        "He must have done his duty for he is a conscientious man."
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-030",
+      "q": "Cartography is the study of",
+      "options": [
+        "Carts",
+        "Maps",
+        "Graphic Art",
+        "Cartoons"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-031",
+      "q": "ক্রমটি সম্পূর্ণ করুন ঃ\n7, 11, 19, 35, 67, ?",
+      "options": [
+        "99",
+        "134",
+        "98",
+        "131"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "solvers": [
+        "D"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-032",
+      "q": "ভারতীয় সংবিধানের কোন ধারায় রাষ্ট্রপতির শাসন ভারতের যে কোনো রাজ্যে জারি করা যায়?",
+      "options": [
+        "326",
+        "370",
+        "352",
+        "356"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "solvers": [
+        "D"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-033",
+      "q": "কোন বছর ন্যাটো গঠিত হয়েছিল?",
+      "options": [
+        "1947 সালে",
+        "1949 সালে",
+        "1952 সালে",
+        "1960 সালে"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-034",
+      "q": "কোন ক্ষুদ্রতম সংখ্যা দিয়ে 5808-কে গুণ করলে গুণফল একটি পূর্ণবর্গ সংখ্যা হবে?",
+      "options": [
+        "2",
+        "3",
+        "7",
+        "11"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-035",
+      "q": "X, Y এবং Z একটি ব্যাবসার অংশীদার। ব্যাবসাটিতে X-এর মূলধনের দ্বিগুণ Y-এর মূলধনের 3 গুণের সমান এবং Y-এর মূলধন Z-এর মূলধনের 4 গুণের সমান। যদি লাভের পরিমাণ 2,97,000 টাকা হয়, তাহলে Y-এর ভাগ কত?",
+      "options": [
+        "1,18,000 টাকা",
+        "1,08,000 টাকা",
+        "1,28,000 টাকা",
+        "1,38,000 টাকা"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-036",
+      "q": "সিমন এবং অনিক তাদের আয়ের যথাক্রমে 25% ও 40% সঞ্চয় করে। যদি তাদের খরচ সমান থাকে, তবে সিমন ও অনিকের আয়ের অনুপাত কত তা নির্ণয় করুন।",
+      "options": [
+        "4 : 5",
+        "3 : 4",
+        "5 : 6",
+        "6 : 5"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-037",
+      "q": "এরিক. জে. হবস্‌বমের লেখা বইটি হল",
+      "options": [
+        "প্রাইড অ্যান্ড প্রেজুডিস",
+        "গ্রেট এক্সপেক্টেশানস্",
+        "দ্য এজ অব রেভলিউশনস্ (1789-1848 খ্রিঃ)",
+        "ক্রাইম অ্যান্ড পানিশমেন্ট"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "solvers": [
+        "C"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-038",
+      "q": "“An Era of Darkness : The British Empire in India” বইটি কে লিখেছিলেন?",
+      "options": [
+        "অমলেশ ত্রিপাঠী",
+        "শশী থারুর",
+        "হামিদ আনসারি",
+        "বিপানচন্দ্র"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-039",
+      "q": "আগামীকালের পরের দিন যদি শনিবার হয়, তবে গতকালের 3 দিন আগে কী বার ছিল?",
+      "options": [
+        "সোমবার",
+        "রবিবার",
+        "মঙ্গলবার",
+        "বুধবার"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-040",
+      "q": "ব্রহ্মপুত্র নদের একটি উপনদী হল",
+      "options": [
+        "ঘগ্গর বা ঘাগর নদী",
+        "মাহী নদী",
+        "কোশি নদী",
+        "মানস নদী"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "solvers": [
+        "D"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-041",
+      "q": "যদি P-এর 40% = Q-এর 0.75 = R-এর {{frac:1/4}} হয়, তবে P : Q : R-এর মান নির্ণয় করুন।",
+      "options": [
+        "15 : 7 : 25",
+        "3 : 26 : 28",
+        "16 : 8 : 5",
+        "15 : 8 : 24"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "solvers": [
+        "D"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-042",
+      "q": "এশিয়ান সার্ফিং চ্যাম্পিয়নশিপ 2023 কোন দেশ আয়োজন করেছিল?",
+      "options": [
+        "ভারত",
+        "মালদ্বীপ",
+        "মরিশাস",
+        "বাংলাদেশ"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-043",
+      "q": "একটি বইয়ের তাকের বিক্রয়মূল্য 2,000 টাকা কমে যাওয়ায় 10% লাভের বদলে 10% ক্ষতি হয়। বইয়ের তাকটির প্রকৃত বিক্রয়মূল্য কত?",
+      "options": [
+        "10,000 টাকা",
+        "11,000 টাকা",
+        "12,000 টাকা",
+        "9,000 টাকা"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-044",
+      "q": "‘আয়ুর্বেদ দিবস 2023’-এর থিম কী?",
+      "options": [
+        "এক স্বাস্থ্যের জন্য আয়ুর্বেদ",
+        "সমন্বিত ঔষধ",
+        "বাসুদৈব কুটুম্বকম",
+        "আয়ুর্বেদ অমৃত কাল"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-045",
+      "q": "যখন একটি বাস এক জায়গায় প্রতীক্ষারত অবস্থা থেকে হঠাৎ চলতে শুরু করে, তখন সেই বাসের যাত্রীরা মুহূর্তের জন্য পিছন দিকে হেলে যায়। এটি কোন বৈজ্ঞানিক সূত্রের উদাহরণ?",
+      "options": [
+        "নিউটনের প্রথম সূত্র",
+        "নিউটনের দ্বিতীয় সূত্র",
+        "নিউটনের তৃতীয় সূত্র",
+        "B এবং C উভয়ই"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-046",
+      "q": "কোন দেশ লিম্ফ্যাটিক ফাইলেরিয়াসিসের জন্য দেশব্যাপী মাস ড্রাগ অ্যাডমিনিস্ট্রেশন (এমডিএ) উদ্যোগ চালু করেছে?",
+      "options": [
+        "শ্রীলঙ্কা",
+        "নেপাল",
+        "ভারত",
+        "চীন"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "solvers": [
+        "C"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-047",
+      "q": "বরাকর কোন নদীর উপনদী?",
+      "options": [
+        "অজয়",
+        "ময়ূরাক্ষী",
+        "দামোদর",
+        "কংসাবতী"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "solvers": [
+        "C"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-048",
+      "q": "5 জন ছাত্র একটি সারিতে দাঁড়িয়ে আছে। প্রত্যেক ছাত্রের কাছে তার সামনের ছাত্রটির থেকে 2 টি করে বই বেশি আছে। তাহলে সমস্ত বইয়ের সংখ্যা",
+      "options": [
+        "সবসময়ই জোড়।",
+        "সবসময়ই বিজোড়।",
+        "জোড়ও হতে পারে, বিজোড়ও হতে পারে।",
+        "জোড় এবং বিজোড় কোনোটিই নয়।"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "solvers": [
+        "C"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-049",
+      "q": "একটি অর্থমূল্য সমপরিমাণ সরল সুদের হারে 5 বছরে 9,800 টাকা এবং 8 বছরে 12,005 টাকা হয়। বাৎসরিক সুদের হার হল",
+      "options": [
+        "5%",
+        "12%",
+        "8%",
+        "15%"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-050",
+      "q": "তিনটি ধনাত্মক পূর্ণসংখ্যা x, y এবং z এমন যে x+y+z একটি জোড় সংখ্যা। তাহলে নিম্নলিখিত কোনটি সঠিক নয়?",
+      "options": [
+        "সবকটি সংখ্যাই বিজোড় হতে পারে।",
+        "সবকটি সংখ্যাই জোড় হতে পারে।",
+        "x এবং y বিজোড় হতে পারে এবং z জোড় সংখ্যা।",
+        "y এবং z বিজোড় হতে পারে এবং x জোড় সংখ্যা।"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-051",
+      "q": "গান্ধীসাগর বন্যপ্রাণী অভয়ারণ্য যে কারণে বিখ্যাত—",
+      "options": [
+        "এখানে আছে চিতা সংরক্ষণ তথা পুনঃপ্রবর্তন প্রকল্প।",
+        "এখানে আছে সিংহ সংরক্ষণ তথা পুনঃপ্রবর্তন প্রকল্প।",
+        "এখানে আছে লাল পান্ডা সংরক্ষণ তথা পুনঃপ্রবর্তন প্রকল্প।",
+        "এখানে আছে কালো চিতা বা ব্ল্যাক প্যান্থার সংরক্ষণ তথা পুনঃপ্রবর্তন প্রকল্প।"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-052",
+      "q": "ফার্সি শব্দ শাহ মাত / চেকমেট-এর অর্থ কী?",
+      "options": [
+        "রাজা একা।",
+        "রাজা আশাহীন।",
+        "রাজার সাহায্য দরকার।",
+        "রাজা মারা গেছেন।"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "solvers": [
+        "D"
+      ],
+      "verdict": "key-stands",
+      "note": "Solver matched the key at low confidence. Key D stands as official; debatable: Wikipedia citing the Barnhart Etymological Dictionary glosses Persian shah mat as 'the king is helpless' (option B), with 'the king is dead' an alternative reading via Arabic mata 'died'; Wiktionary glosses it 'the king is amazed'."
+    },
+    {
+      "id": "py23s4-053",
+      "q": "নীচের কোন উপাদানটি মানবদেহে দেখা যায় না?",
+      "options": [
+        "তামা",
+        "জিঙ্ক",
+        "আয়োডিন",
+        "সীসা"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "solvers": [
+        "D"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-054",
+      "q": "যেটি সমগোত্রীয় নয় (তিনটির থেকে পৃথক) সেটি কোনটি, চিহ্নিত করুন ঃ",
+      "options": [
+        "নীল আর্মস্ট্রং",
+        "এডমন্ড হিলারী",
+        "ইউরি গ্যাগারিন",
+        "সুনিতা উইলিয়ামস"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-055",
+      "q": "একটি পুকুরে পদ্মফুলের সংখ্যা পরের দিন দ্বিগুণ হয়ে যায়। যদি 15 দিনে পুকুরটি অর্ধেক ভর্তি হয়, তাহলে কতদিনে সম্পূর্ণ পুকুরটি পদ্মফুলের দ্বারা ভর্তি হবে?",
+      "options": [
+        "16 দিন",
+        "30 দিন",
+        "29 দিন",
+        "উপরের কোনোটিই নয়"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-056",
+      "q": "দুটি স্টেশন X এবং Y-এর দূরত্ব 465 কিমি। একটি ট্রেন সকাল 10টায় X থেকে Y অভিমুখে 65 কিমি/ঘণ্টা বেগে যাত্রা শুরু করল। আরেকটি ট্রেন সকাল 11 টায় Y থেকে X অভিমুখে 35 কিমি/ঘণ্টা বেগে যাত্রা শুরু করল। ক-টার সময় দুটি ট্রেন মিলিত হবে?",
+      "options": [
+        "2 pm",
+        "5 pm",
+        "4 pm",
+        "3 pm"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "solvers": [
+        "D"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-057",
+      "q": "একটি ছাত্র 10 কিমি/ঘণ্টা বেগে সাইকেল চালিয়ে স্কুলে গেছে এবং 15 কিমি/ঘণ্টা বেগে ফিরে এসেছে। সম্পূর্ণ যাত্রাটির গড় গতিবেগ কত?",
+      "options": [
+        "12.5 কিমি/ঘণ্টা",
+        "14 কিমি/ঘণ্টা",
+        "12 কিমি/ঘণ্টা",
+        "13.5 কিমি/ঘণ্টা"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "solvers": [
+        "C"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-058",
+      "q": "9 − {{frac:3 3/11}}-এর {{frac:1 2/9}} ÷ {{frac:7/9}}-এর {{frac:5 1/7}} = ?",
+      "options": [
+        "11",
+        "8",
+        "9",
+        "7"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-059",
+      "q": "2018 সালে মুক্তি প্রাপ্ত হিন্দি ছবি ‘প্যাডম্যান’ কার প্রকৃত জীবন কাহিনী দ্বারা অনুপ্রাণিত হয়েছিল?",
+      "options": [
+        "অরুণাচলম মুরুগানান্থম",
+        "আর. বাল্কি",
+        "অক্ষয় কুমার",
+        "বিন্দেশ্বর পাঠক"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-060",
+      "q": "একটি শহরের বর্তমান জনসংখ্যা 2,00,000। জনসংখ্যা বৃদ্ধির হার প্রথম বছরে 10% এবং দ্বিতীয় বছরে 15% হলে দুই বছর পরে ওই শহরের জনসংখ্যা হবে—",
+      "options": [
+        "2,53,000",
+        "3,50,000",
+        "3,00,000",
+        "2,35,000"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-061",
+      "q": "ভানসদা জাতীয় উদ্যানটি কোথায় অবস্থিত?",
+      "options": [
+        "উত্তরপ্রদেশ",
+        "গুজরাট",
+        "রাজস্থান",
+        "মধ্যপ্রদেশ"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-062",
+      "q": "নিম্নলিখিত সংখ্যাগুলির মধ্যে বৃহত্তম সংখ্যাটি নির্বাচন করুন :\n[(5+5)²]², [5×5×5]², [5+5+5]³, [5⁵+5⁵+5⁵+5⁵]",
+      "options": [
+        "[(5+5)²]²",
+        "[5×5×5]²",
+        "[5+5+5]³",
+        "[5⁵+5⁵+5⁵+5⁵]"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-063",
+      "q": "NASA লুসি মহাকাশযান চালু করেছে কোন মহাকাশীয় বস্তু পর্যবেক্ষণ করতে?",
+      "options": [
+        "চাঁদ",
+        "বৃহস্পতি",
+        "গ্রহাণু",
+        "উল্কা"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "solvers": [
+        "C"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-064",
+      "q": "তাইকোয়ান্দোর ‘উৎপত্তি দেশ’ কোনটি?",
+      "options": [
+        "কোরিয়া",
+        "চীন",
+        "জাপান",
+        "ফিলিপাইন"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-065",
+      "q": "‘হর্নবিল উৎসব’ পালিত হয় (অনুষ্ঠিত হয়) কোন রাজ্যে?",
+      "options": [
+        "মণিপুর",
+        "অরুণাচল প্রদেশ",
+        "নাগাল্যান্ড",
+        "মিজোরাম"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "solvers": [
+        "C"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-066",
+      "q": "কোন দেশ 50তম জি7 শীর্ষ সম্মেলন 2024 আয়োজন করেছিল?",
+      "options": [
+        "জাপান",
+        "ইতালি",
+        "আমেরিকা",
+        "ব্রাজিল"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-067",
+      "q": "A ও B দুটি কল দিয়ে একটি ট্যাঙ্ককে ভর্তি করতে যথাক্রমে 5 ঘণ্টা ও 20 ঘণ্টা সময় লাগে। ট্যাঙ্কটিতে ছিদ্র থাকার ফলে দুটি কল একসাথে খোলা অবস্থায় ট্যাঙ্কটি ভর্তি করতে 30 মিনিট সময় বেশি লাগে। যদি ট্যাঙ্কটি ভর্তি থাকে, তবে কেবলমাত্র ছিদ্র থাকার জন্য কত সময় পরে ট্যাঙ্কটি খালি হবে?",
+      "options": [
+        "{{frac:4 1/2}} ঘণ্টা",
+        "9 ঘণ্টা",
+        "18 ঘণ্টা",
+        "36 ঘণ্টা"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "solvers": [
+        "D"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-068",
+      "q": "বায়ুমণ্ডলের চাপ মাপার বৈজ্ঞানিক যন্ত্রের নাম কী?",
+      "options": [
+        "গ্যালভানোমিটার",
+        "ফ্যাদোমিটার",
+        "ব্যারোমিটার",
+        "অল্টিমিটার"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "solvers": [
+        "C"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-069",
+      "q": "নিম্নলিখিত ধাতুগুলির মধ্যে কোনটির ব্যবহার হরপ্পাবাসীরা জানতেন না?",
+      "options": [
+        "তামা",
+        "লোহা",
+        "ব্রোঞ্জ",
+        "সোনা"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-070",
+      "q": "কোন দেশকে ফিফার প্রতিষ্ঠাতা সদস্য হিসেবে বিবেচনা করা হয়?",
+      "options": [
+        "ফ্রান্স",
+        "বেলজিয়াম",
+        "নেদারল্যান্ডস",
+        "সুইজারল্যান্ড"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "key-stands",
+      "note": "Solver matched the key at low confidence. Key A stands as official; debatable: per Wikipedia (FIFA), founders on 21 May 1904 in Paris were Belgium, Denmark, France, Netherlands, Spain, Sweden and Switzerland, so all four options are founding members."
+    },
+    {
+      "id": "py23s4-071",
+      "q": "যদি দুটি 2 অঙ্কের সংখ্যা x এবং y-এর ল.সা.গু. এবং গ.সা.গু. যথাক্রমে 36 এবং 6 হয়, এবং x ≤ y হয়, তাহলে x : y হল",
+      "options": [
+        "2 : 3",
+        "1 : 2",
+        "3 : 5",
+        "4 : 5"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-072",
+      "q": "অলিম্পিকের জন্য যোগ্যতা অর্জনকারী প্রথম ভারতীয় মহিলা জিমন্যাস্ট কে?",
+      "options": [
+        "ঝুলন গোস্বামী",
+        "দীপা কর্মকার",
+        "মিতালী রাজ",
+        "গীতা ফোগাট"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-073",
+      "q": "18তম লোকসভায় স্পিকার (অধ্যক্ষ) হিসাবে কে পুনঃনির্বাচিত হয়েছেন?",
+      "options": [
+        "জগদীপ ধনখড়",
+        "ওম বিড়লা",
+        "হরিবংশ নারায়ণ সিং",
+        "সুমিত্রা মহাজন"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-074",
+      "q": "{{frac:2 2/9}} মিটার/সেকেন্ড গতিবেগের কিমি/ঘণ্টা-য় পরিবর্তিত গতিবেগ কত?",
+      "options": [
+        "6 কিমি/ঘণ্টা",
+        "12 কিমি/ঘণ্টা",
+        "8 কিমি/ঘণ্টা",
+        "10 কিমি/ঘণ্টা"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "solvers": [
+        "C"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-075",
+      "q": "চিলড্রেনস ফিল্ম সোসাইটি অফ ইন্ডিয়া প্রতিষ্ঠিত হয়",
+      "options": [
+        "1955 সালে",
+        "1956 সালে",
+        "1990 সালে",
+        "1959 সালে"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-076",
+      "q": "8270-এর সাথে সর্বনিম্ন কোন ধনাত্মক পূর্ণসংখ্যা যোগ করলে সেটি 16 দ্বারা বিভাজ্য হবে?",
+      "options": [
+        "2",
+        "4",
+        "8",
+        "6"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-077",
+      "q": "একজন ব্যবসায়ী দু-প্রকার কফি যথাক্রমে 8,000 টাকা ও 10,000 টাকা কুইন্টাল দরে ক্রয় করে 10:6 অনুপাতে মিশ্রিত করলেন। যদি তিনি মোটের উপর 20% লাভ করেন, তবে ওই মিশ্রিত কফি কত টাকা কুইন্টাল দরে বিক্রয় করেন?",
+      "options": [
+        "10,500 টাকা",
+        "3,500 টাকা",
+        "9,500 টাকা",
+        "10,200 টাকা"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-078",
+      "q": "একটি সাইকেলের ধার্যমূল্য 4,000 টাকা। সাইকেলটি বিক্রয় করার সময় পরপর দুবার যথাক্রমে 20% ও 10% ছাড় দিলে ক্রেতার বাঁচবে",
+      "options": [
+        "800 টাকা",
+        "320 টাকা",
+        "1,120 টাকা",
+        "480 টাকা"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "solvers": [
+        "C"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-079",
+      "q": "নিম্নলিখিত কোন শাসক মহাবলিপুরমের রথমন্দির নির্মাণ করেছিলেন?",
+      "options": [
+        "দ্বিতীয় পুলকেশী",
+        "রাজেন্দ্র চোল",
+        "দ্বিতীয় নরসিংহ বর্মণ",
+        "রাজরাজ"
+      ],
+      "answer": "C",
+      "status": "dropped",
+      "solvers": [
+        "C"
+      ],
+      "verdict": "dropped",
+      "note": "Cancelled by the Commission (mark awarded to all candidates). The Pancha Rathas were built by Narasimhavarman I; option C names Narasimhavarman II, so no option is strictly correct. C is kept as the nearest answer."
+    },
+    {
+      "id": "py23s4-080",
+      "q": "একটি শহরের মোট জনসংখ্যা 6000 এবং মোট জনসংখ্যার {{frac:3/12}} অংশ পুরুষ, বাকিরা মহিলা। যদি পুরুষের 30% বিবাহিত হয়, তবে শতকরা বিবাহিত মহিলার সংখ্যা—",
+      "options": [
+        "10%",
+        "15%",
+        "25%",
+        "35%"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-081",
+      "q": "X, Y-এর দ্বিগুণ দক্ষ এবং তারা একসাথে একটি কাজ 20 দিনে সম্পূর্ণ করে। কতদিনে X একা সেই কাজটি শেষ করবে?",
+      "options": [
+        "22 দিন",
+        "30 দিন",
+        "35 দিন",
+        "40 দিন"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-082",
+      "q": "এক ব্যক্তি 84 মিনিটে 6 কিমি দূরত্ব অতিক্রম করার সিদ্ধান্ত নিলেন। তিনি ওই দূরত্বের {{frac:2/3}} অংশ 4 কিমি/ঘণ্টা বেগে এবং অবশিষ্টাংশ অন্য গতিবেগে যাওয়ার সিদ্ধান্ত নিলেন। {{frac:2/3}} অংশ দূরত্ব অতিক্রান্ত হওয়ার পরের গতিবেগ নির্ণয় করুন।",
+      "options": [
+        "4.5 কিমি/ঘণ্টা",
+        "5 কিমি/ঘণ্টা",
+        "5.5 কিমি/ঘণ্টা",
+        "6 কিমি/ঘণ্টা"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-083",
+      "q": "অগ্নি-মন্দির কীসের সাথে সম্পর্কিত?",
+      "options": [
+        "হিন্দু ধর্মমত",
+        "ইহুদি ধর্মমত",
+        "জৈন ধর্মমত",
+        "জরথুস্ট্রিয়ান ধর্মমত"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "solvers": [
+        "D"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-084",
+      "q": "মানব রক্তের পিএইচ (pH)-এর মান হল",
+      "options": [
+        "7.4",
+        "8.3",
+        "6.8",
+        "7"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-085",
+      "q": "নিম্নলিখিত কোন রাষ্ট্রের জাতিসংঘে নিরাপত্তা পরিষদে ভেটো ক্ষমতা নেই?",
+      "options": [
+        "আমেরিকা যুক্তরাষ্ট্র",
+        "যুক্তরাজ্য",
+        "কানাডা",
+        "ফ্রান্স"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "solvers": [
+        "C"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-086",
+      "q": "PETA-এর পূর্ণরূপ, একটি সংগঠন যেটি পশুদের সাথে অশোভন আচরণের বিরুদ্ধে কাজ করে—",
+      "options": [
+        "মানুষ, পরিবেশ এবং চিকিৎসা করা প্রাণী",
+        "পশুদের নৈতিক চিকিৎসার জন্য মানুষ",
+        "পরিবেশ এবং প্রাণীদের চিকিৎসার জন্য মানুষ",
+        "প্রাণীদের পরিবেশ ও চিকিৎসার জন্য প্যানেল"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-087",
+      "q": "এক ঘণ্টায় একটি নৌকা স্রোতের অনুকূলে 11 কিমি/ঘণ্টা বেগে এবং স্রোতের প্রতিকূলে 5 কিমি/ঘণ্টা বেগে যায়। স্থির জলে নৌকাটির গতিবেগ (কিমি/ঘণ্টা-এ) হল",
+      "options": [
+        "3 কিমি/ঘণ্টা",
+        "5 কিমি/ঘণ্টা",
+        "8 কিমি/ঘণ্টা",
+        "9 কিমি/ঘণ্টা"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "solvers": [
+        "C"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-088",
+      "q": "কোন বিজ্ঞানী সর্বপ্রথম গতিসূত্রের কথা বলেছিলেন?",
+      "options": [
+        "বার্নহার্ড নোবেল",
+        "আইজ্যাক নিউটন",
+        "সি. ভি. রামন",
+        "আইনস্টাইন"
+      ],
+      "answer": "B",
+      "status": "ok",
+      "solvers": [
+        "B"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-089",
+      "q": "‘কলমকারি’ চিত্রকলা হল",
+      "options": [
+        "দক্ষিণ ভারতের হাতে আঁকা সুতিবস্ত্র।",
+        "উত্তর-পূর্ব ভারতে বাঁশের কাজের হস্তশিল্পের ওপর হাতে আঁকা চিত্রকলা।",
+        "পশ্চিম হিমালয় সংলগ্ন এলাকার পশমি বস্ত্রের উপর ব্লক-এ ছাপানো চিত্রকলা।",
+        "উত্তর-পশ্চিম ভারতের রেশমি বস্ত্রের উপর হাতে আঁকা শিল্পকলা।"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-090",
+      "q": "কোন দেশের সশস্ত্র বাহিনী সম্প্রতি অসাধারণ পারফরম্যান্সের জন্য গোল্ডেন আউল পুরস্কারে ভূষিত হয়েছে?",
+      "options": [
+        "চীন",
+        "শ্রীলঙ্কা",
+        "সিঙ্গাপুর",
+        "ভারত"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "solvers": [
+        "D"
+      ],
+      "verdict": "key-stands",
+      "note": "Solver matched the key at low confidence from recall (2024 Golden Owl award to the Indian Armed Forces by Sri Lanka's DSCSC). Could not be independently verified online (web search budget exhausted, DSCSC site unreachable); the answer follows the official key."
+    },
+    {
+      "id": "py23s4-091",
+      "q": "কে আন্তর্জাতিক বুকার প্রাইজ 2024 লাভ করেছেন?",
+      "options": [
+        "মিস জেনি এরপেনবেক",
+        "মার্গারেট এটউড",
+        "টনি মরিসন",
+        "জে. কে. রাউলিং"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-092",
+      "q": "একটি আলোকতড়িৎ ক্রিয়ার প্রভাবে ব্যবহৃত ধাতুর কার্য অপেক্ষকের এস.আই. একক কী?",
+      "options": [
+        "জুল",
+        "নিউটন",
+        "প্যাসকেল",
+        "হার্টজ"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-093",
+      "q": "কে এশিয়াটিক সোসাইটি অফ্ বেঙ্গল প্রতিষ্ঠা করেন?",
+      "options": [
+        "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+        "মধুসূদন দত্ত",
+        "চার্লস উইলকিনস্",
+        "স্যার উইলিয়াম জোন্স"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "solvers": [
+        "D"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-094",
+      "q": "পিতা, মাতা ও পুত্রের বর্তমান বয়সের অনুপাত 6 : 5 : 1। যখন পুত্রের বয়স পিতার বর্তমান বয়সের সমান হবে তখন তাদের তিনজনের বয়সের সমষ্টি হবে 135 বছর। মায়ের বর্তমান বয়স নির্ণয় করো",
+      "options": [
+        "30 বছর",
+        "36 বছর",
+        "25 বছর",
+        "35 বছর"
+      ],
+      "answer": "C",
+      "status": "ok",
+      "solvers": [
+        "C"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-095",
+      "q": "10 টি সংখ্যার গড় হল 20। প্রতিটি সংখ্যা যদি 5 করে বৃদ্ধি পায়, তাহলে নতুন গড় কত?",
+      "options": [
+        "24",
+        "20",
+        "30",
+        "25"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "solvers": [
+        "D"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-096",
+      "q": "কোন রাষ্ট্র 2025-2026 এই সময়কালের মেয়াদে সম্মিলিত জাতিপুঞ্জের, নিরাপত্তা পরিষদের অস্থায়ী সদস্য হিসাবে নির্বাচিত হয়নি?",
+      "options": [
+        "পাকিস্তান",
+        "সোমালিয়া",
+        "ডেনমার্ক",
+        "শ্রীলঙ্কা"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "solvers": [
+        "D"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-097",
+      "q": "একটি পরীক্ষায় মোট 62 টি প্রশ্ন ছিল। প্রতিটি সঠিক উত্তরের জন্য 2 নম্বর দেওয়া হয় এবং প্রতিটি ভুল উত্তরের জন্য 1 নম্বর কাটা হয়। রমেন প্রতিটি প্রশ্নের উত্তর দিয়ে মোট 34 নম্বর পেয়েছিল। রমেন কতগুলি প্রশ্নের সঠিক উত্তর দিয়েছিল তা নির্ণয় করুন।",
+      "options": [
+        "34",
+        "28",
+        "33",
+        "32"
+      ],
+      "answer": "D",
+      "status": "ok",
+      "solvers": [
+        "D"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-098",
+      "q": "ভারতের আমিন্দিভি দ্বীপপুঞ্জ নীচের কোনটির জন্য সবচেয়ে বেশি পরিচিত?",
+      "options": [
+        "প্রবালপ্রাচীর / প্রাচীর",
+        "অতল ভক্ত",
+        "সিমাউন্ট",
+        "মোহনা"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-099",
+      "q": "‘যোগ’-এর মূল নীচের কোন বেদের স্তোত্রে পাওয়া যায়?",
+      "options": [
+        "ঋগ্বেদ",
+        "অথর্ববেদ",
+        "যজুর্বেদ",
+        "সামবেদ"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    },
+    {
+      "id": "py23s4-100",
+      "q": "20 জন লোক একটি কাজ 10 দিনে সম্পূর্ণ করতে পারে। 5 দিন পরে আরও 20 জন লোক দলে যোগ দিল। তাহলে সম্পূর্ণ কাজটি শেষ হতে মোট কতদিন লাগবে?",
+      "options": [
+        "7.5 দিন",
+        "8 দিন",
+        "8.5 দিন",
+        "6 দিন"
+      ],
+      "answer": "A",
+      "status": "ok",
+      "solvers": [
+        "A"
+      ],
+      "verdict": "agree",
+      "note": "Key and solver agree."
+    }
+  ]
+}

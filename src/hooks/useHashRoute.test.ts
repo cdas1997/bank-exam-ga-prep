@@ -14,6 +14,9 @@ describe('hash routes', () => {
       { name: 'review', id: 'm123' },
       { name: 'qa', key: null },
       { name: 'qa', key: 'rbi-circulars' },
+      { name: 'learn', key: null },
+      { name: 'learn', key: 'ar-hcf-lcm' },
+      { name: 'plan' },
     ] as const;
     for (const r of routes) expect(parseRoute(routeHref(r))).toEqual(r);
   });

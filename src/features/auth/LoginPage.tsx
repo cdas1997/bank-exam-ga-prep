@@ -1,9 +1,9 @@
 import { useState, type FormEvent } from 'react';
 import { Button } from '@/components/ui/Button';
-import type { Exam } from '@/lib/types';
+import type { ExamInfo } from '@/lib/types';
 import { checkUsername, listUsers } from '@/services/storage';
 
-type LoginPageProps = { exams: readonly Exam[]; onLogin: (name: string) => void };
+type LoginPageProps = { exams: readonly ExamInfo[]; onLogin: (name: string) => void };
 
 export function LoginPage({ exams, onLogin }: LoginPageProps) {
   const [name, setName] = useState('');
@@ -24,10 +24,10 @@ export function LoginPage({ exams, onLogin }: LoginPageProps) {
     <main className="wrap login">
       <div className="login-card">
         <div className="stack-sm">
-          <p className="label">Bank exams 2026 · General Awareness</p>
-          <h1>Bank Exam GA Prep</h1>
+          <p className="label">Exams 2026 · Bank GA and WBPSC Clerkship</p>
+          <h1>Exam Prep</h1>
           <p className="muted">
-            Fact-checked General Awareness questions, timed mocks, and an analysis of your weak spots. You choose your exam after
+            Fact-checked questions, timed mocks, and an analysis of your weak spots. You choose your exam after
             you sign in.
           </p>
           <ul className="courselist">
@@ -35,7 +35,7 @@ export function LoginPage({ exams, onLogin }: LoginPageProps) {
               <li key={exam.key}>
                 <b>{exam.name}</b>
                 <span className="specline">
-                  {exam.dateLabel} · {exam.bank.all.length} questions
+                  {exam.dateLabel} · {exam.counts.questions} questions
                 </span>
               </li>
             ))}

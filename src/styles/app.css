@@ -20,9 +20,9 @@
   --tip-bg: #15223A;
   --tip-ink: #FFFFFF;
   --guilloche: rgba(41, 68, 174, 0.09);
-  --f-display: "Source Serif 4", Georgia, "Times New Roman", serif;
-  --f-body: "Public Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --f-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --f-display: "Source Serif 4", "Noto Sans Bengali", Georgia, "Times New Roman", serif;
+  --f-body: "Public Sans", "Noto Sans Bengali", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --f-mono: "IBM Plex Mono", "Noto Sans Bengali", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
@@ -388,3 +388,66 @@ table.data a:hover { text-decoration: underline; }
 @media (prefers-reduced-motion: no-preference) {
   .opt, .chip, .btn, .trow, .rec, .qlink, .userchip { transition: background-color .15s ease, border-color .15s ease; }
 }
+
+/* Bengali text: taller lines, and no capitals or letter-spacing, which break conjuncts. */
+:lang(bn) { line-height: 1.75; }
+.qtext:lang(bn), :lang(bn) .qtext { font-size: 17.5px; line-height: 1.7; }
+:lang(bn) .label, .label:lang(bn), .h2:lang(bn), :lang(bn) .h2, .mtype h3:lang(bn) { text-transform: none; letter-spacing: 0; font-family: var(--f-body); }
+.sectionchips .chip[aria-pressed="true"] { border-color: var(--accent); }
+.qsource { color: var(--ink-3); font-size: 12.5px; line-height: 1.4; overflow-wrap: anywhere; margin-top: 6px; }
+
+/* Inline maths: stacked fractions and recurring decimals. */
+.frac { display: inline-flex; align-items: center; gap: 2px; vertical-align: middle; white-space: nowrap; }
+.frac-body { display: inline-flex; flex-direction: column; align-items: center; font-size: 0.78em; line-height: 1.1; }
+.frac-num { padding: 0 2px; border-bottom: 1px solid currentColor; }
+.frac-den { padding: 0 2px; }
+.rbar { text-decoration: overline; }
+.rdot { position: relative; }
+.rdot > span[aria-hidden="true"] { background: radial-gradient(circle, currentColor 1.4px, transparent 1.6px) top center / 0.6em 0.5em repeat-x; padding-top: 0.25em; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* Six tabs need short labels sooner on mid-width screens. */
+@media (min-width: 901px) and (max-width: 1120px) {
+  .tabs-6 .tab-long { display: none; }
+  .tabs-6 .tab-short { display: inline; }
+  .tabs-6 .tab-switch .tab-short { display: none; }
+}
+@media (max-width: 420px) { .tabs-6 .tab { font-size: 11px; padding: 4px 2px; } }
+
+/* Learn: notes and the day-by-day routine. */
+.today { padding: 16px 18px; border-color: var(--accent); }
+.planday { padding: 14px 16px; }
+.planday.is-today { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+.planday.is-past { opacity: 0.85; }
+.tasks { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.task { display: grid; grid-template-columns: 24px 1fr auto; align-items: center; gap: 10px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.task-mark { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; border: 1.5px solid var(--line); font-size: 13px; font-weight: 700; }
+.task.is-done .task-mark { background: var(--accent); border-color: var(--accent); color: var(--paper); }
+.task.is-done .task-text { color: var(--ink-2); }
+.task-text { color: inherit; text-decoration: none; overflow-wrap: anywhere; }
+a.task-text:hover { text-decoration: underline; }
+.task-state { font-size: 12.5px; color: var(--ink-3); white-space: nowrap; }
+.task.is-todo .task-state { color: var(--accent); font-weight: 600; }
+.task.is-later { opacity: 0.6; }
+.overdue summary { cursor: pointer; color: var(--ink-2); font-size: 14px; }
+.overdue[open] summary { margin-bottom: 8px; }
+.note { max-width: 760px; }
+.note-body { display: flex; flex-direction: column; gap: 12px; }
+.note-h { margin-top: 10px; }
+.note-p, .note-list { margin: 0; overflow-wrap: anywhere; }
+.note-list { padding-left: 1.3em; display: grid; gap: 4px; }
+.note-box { padding: 12px 14px; border: 1px solid var(--line); border-left-width: 4px; border-radius: 8px; background: var(--surface); overflow-wrap: anywhere; }
+.note-box p { margin: 0; }
+.note-box-title { font-weight: 700; margin: 0 0 4px; }
+.note-rule { border-left-color: var(--accent); }
+.note-trick { border-left-color: #1F7A45; }
+.note-mnemonic { border-left-color: #B07A00; background: color-mix(in srgb, #B07A00 7%, var(--surface)); }
+.note-trap { border-left-color: #B3261E; background: color-mix(in srgb, #B3261E 6%, var(--surface)); }
+.note-example { border-left-color: var(--ink-3); }
+.note-steps { margin: 6px 0; padding-left: 1.3em; display: grid; gap: 3px; }
+.note-answer { font-weight: 700; color: #1F7A45; }
+.note-src { font-weight: 400; color: var(--ink-3); font-size: 13px; }
+.note-table td, .note-table th { white-space: normal; }
+.recall { padding: 14px 16px; border-color: var(--ink-3); }
+.note-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+@media (max-width: 520px) { .note-nav { grid-template-columns: 1fr; } }

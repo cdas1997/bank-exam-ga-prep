@@ -20,6 +20,9 @@ const GROUPS: readonly { group: TopicGroup; title: string; note: string }[] = [
   { group: TopicGroup.Banking, title: 'Banking & financial awareness', note: '' },
   { group: TopicGroup.Static, title: 'Static GK', note: '' },
   { group: TopicGroup.Computer, title: 'Computer knowledge', note: '' },
+  { group: TopicGroup.English, title: 'English', note: '' },
+  { group: TopicGroup.GeneralStudies, title: 'সাধারণ জ্ঞান (General Studies)', note: '' },
+  { group: TopicGroup.Arithmetic, title: 'পাটিগণিত (Arithmetic)', note: '' },
 ];
 
 export function BankPage({ exam, answers, mode }: BankPageProps) {
@@ -69,7 +72,7 @@ export function BankPage({ exam, answers, mode }: BankPageProps) {
           <input
             id="search"
             type="search"
-            placeholder="Try repo rate, UPI, Mudra, SBI…"
+            placeholder={exam.paper.sections.length ? 'Try idiom, synonym, ভগ্নাংশ, সংবিধান…' : 'Try repo rate, UPI, Mudra, SBI…'}
             autoComplete="off"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
@@ -95,7 +98,7 @@ export function BankPage({ exam, answers, mode }: BankPageProps) {
             </section>
           ) : null;
         })}
-        <Footer checked={bank.checked} />
+        <Footer checked={bank.checked} note={exam.sourceNote} />
       </main>
     </>
   );

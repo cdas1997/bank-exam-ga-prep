@@ -1,15 +1,18 @@
 import { useEffect } from 'react';
+import { CourseLoading } from '@/components/layout/CourseLoading';
 import { SiteHeader, type Section } from '@/components/layout/SiteHeader';
-import { EXAMS, examByKey } from '@/data';
+import { EXAMS, examByKey, examInfoByKey } from '@/data';
 import { AnalysisPage } from '@/features/analysis';
 import { LoginPage } from '@/features/auth';
 import { BankPage, QuestionSetPage } from '@/features/bank';
 import { ExamPickerPage } from '@/features/exams';
+import { LearnPage, NotePage, PlanPage } from '@/features/learn';
 import { MockReview, MocksPage, RunningMock } from '@/features/mocks';
 import { QaPage } from '@/features/qa';
 import { navigate, parseRoute, useHash, type Route } from '@/hooks/useHashRoute';
 import { useNow } from '@/hooks/useNow';
 import { attemptNumber } from '@/lib/analysis';
+import { attemptedSets, unlockedBank } from '@/lib/bank';
 import { examPhase, phaseLabel } from '@/lib/dates';
 import { isLiveRunning } from '@/lib/mock';
 import { setStats } from '@/lib/scoring';
@@ -22,12 +25,13 @@ function sectionOf(route: Route): Section {
   if (route.name === 'bank' || route.name === 'set') return 'bank';
   if (route.name === 'mocks' || route.name === 'review' || route.name === 'mock') return 'mocks';
   if (route.name === 'qa') return 'qa';
+  if (route.name === 'learn' || route.name === 'plan') return 'learn';
   return 'analysis';
 }
 
 function handlePickExam(examKey: ExamKey): void {
   profileStore.selectExam(examKey);
-  navigate({ name: 'analysis' });
+  navigate(examInfoByKey(examKey)?.paper.sections.length ? { name: 'learn', key: null } : { name: 'analysis' });
   window.scrollTo(0, 0);
 }
 
@@ -35,12 +39,15 @@ export function App() {
   const hash = useHash();
   const route = parseRoute(hash);
   const user = useProfileState((s) => s.user);
-  const exam = examByKey(useProfileState((s) => s.examKey));
+  const examKey = useProfileState((s) => s.examKey);
+  const loading = useProfileState((s) => s.loading);
+  const loadError = useProfileState((s) => s.loadError);
+  const exam = loading ? null : examByKey(examKey);
   const profile = useProfileState((s) => s.profile);
   const storageOk = useProfileState((s) => s.storageOk);
   const now = useNow(MINUTE);
   const live = profile.live;
-  const liveExpired = live !== null && live.endsAt <= now;
+  const liveExpired = exam !== null && live !== null && live.endsAt <= now;
   const showRunning = route.name === 'mock' && isLiveRunning(live, now);
   const inCourse = Boolean(user && exam);
 
@@ -58,13 +65,24 @@ export function App() {
 
   if (!user) return <LoginPage exams={EXAMS} onLogin={(name) => profileStore.login(name)} />;
 
-  if (!exam) {
+  if (!examKey) {
     return <ExamPickerPage exams={EXAMS} user={user} now={now} onPick={handlePickExam} onSwitchUser={() => profileStore.logout()} />;
   }
 
-  if (showRunning && live) return <RunningMock bank={exam.bank} live={live} />;
+  if (!exam) {
+    return (
+      <CourseLoading
+        name={examInfoByKey(examKey)?.name ?? 'your course'}
+        error={loadError}
+        onRetry={() => window.location.reload()}
+        onSwitchExam={() => profileStore.leaveExam()}
+      />
+    );
+  }
 
-  const phase = examPhase(exam.bank.examDate, exam.endDate, now);
+  if (showRunning && live) return <RunningMock exam={exam} live={live} />;
+
+  const phase = examPhase(exam.examDate, exam.endDate, now);
 
   return (
     <div className="with-tabs with-head">
@@ -73,6 +91,7 @@ export function App() {
         brand={exam.brand}
         countdown={phase && phase.kind !== 'after' ? phaseLabel(phase) : null}
         user={user}
+        showLearn={exam.course !== null}
         onSwitchExam={() => profileStore.leaveExam()}
         onSwitchUser={() => profileStore.logout()}
       />
@@ -85,12 +104,16 @@ type PageProps = { route: Route; exam: Exam; user: string; now: number; storageO
 
 function Page({ route, exam, user, now, storageOk }: PageProps) {
   const profile = useProfileState((s) => s.profile);
-  const mocksPage = <MocksPage exam={exam} answeredCount={setStats(exam.bank.all, profile.answers).done} mocks={profile.mocks} live={profile.live} />;
+  // Practice, Q&A and analysis see a mock paper's questions only after that mock has been taken.
+  const view: Exam = { ...exam, bank: unlockedBank(exam.bank, attemptedSets(profile.mocks)) };
+  const mocksPage = (
+    <MocksPage exam={exam} view={view.bank} answeredCount={setStats(view.bank.all, profile.answers).done} mocks={profile.mocks} live={profile.live} />
+  );
   switch (route.name) {
     case 'bank':
-      return <BankPage exam={exam} answers={profile.answers} mode={profile.mode} />;
+      return <BankPage exam={view} answers={profile.answers} mode={profile.mode} />;
     case 'set':
-      return <QuestionSetPage key={`${route.key}~${route.filter}`} exam={exam} setKey={route.key} initialFilter={route.filter} answers={profile.answers} mode={profile.mode} />;
+      return <QuestionSetPage key={`${route.key}~${route.filter}`} exam={view} setKey={route.key} initialFilter={route.filter} answers={profile.answers} mode={profile.mode} />;
     case 'mocks':
     case 'mock':
       return mocksPage;
@@ -100,8 +123,17 @@ function Page({ route, exam, user, now, storageOk }: PageProps) {
       return <MockReview key={mock.id} exam={exam} mock={mock} attempt={attemptNumber(mock, profile.mocks)} canStartNew={!isLiveRunning(profile.live, now)} />;
     }
     case 'qa':
-      return <QaPage exam={exam} categoryKey={route.key} />;
+      return <QaPage exam={view} categoryKey={route.key} />;
+    case 'learn': {
+      if (!exam.course) return <AnalysisPage exam={view} user={user} profile={profile} storageOk={storageOk} now={now} />;
+      const note = route.key ? exam.course.notes.byKey.get(route.key) : undefined;
+      if (note) return <NotePage key={note.key} exam={exam} view={view.bank} note={note} answers={profile.answers} />;
+      return <LearnPage exam={exam} view={view.bank} profile={profile} now={now} />;
+    }
+    case 'plan':
+      if (!exam.course) return <AnalysisPage exam={view} user={user} profile={profile} storageOk={storageOk} now={now} />;
+      return <PlanPage exam={exam} view={view.bank} profile={profile} now={now} />;
     case 'analysis':
-      return <AnalysisPage exam={exam} user={user} profile={profile} storageOk={storageOk} now={now} />;
+      return <AnalysisPage exam={view} user={user} profile={profile} storageOk={storageOk} now={now} />;
   }
 }

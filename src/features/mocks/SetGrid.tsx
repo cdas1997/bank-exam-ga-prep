@@ -1,19 +1,25 @@
 import { Button } from '@/components/ui/Button';
 import { setHistory } from '@/lib/analysis';
 import { formatClock } from '@/lib/dates';
-import { MOCK_CONFIG } from '@/lib/mock';
+import { setSeconds } from '@/lib/mock';
 import { formatMarks, formatPlain } from '@/lib/scoring';
-import type { MockRecord, PaperSet } from '@/lib/types';
+import type { MockRecord, PaperSet, PaperSpec } from '@/lib/types';
 
 type SetGridProps = {
   sets: readonly PaperSet[];
   mocks: readonly MockRecord[];
   maxMarks: number;
+  paper: PaperSpec;
   disabled: boolean;
   onStart: (setNo: number) => void;
 };
 
-export function SetGrid({ sets, mocks, maxMarks, disabled, onStart }: SetGridProps) {
+function formatPaperDate(iso: string): string {
+  const d = new Date(`${iso}T00:00:00`);
+  return Number.isNaN(d.getTime()) ? iso : d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+}
+
+export function SetGrid({ sets, mocks, maxMarks, paper, disabled, onStart }: SetGridProps) {
   return (
     <div className="setgrid">
       {sets.map((set) => {
@@ -21,9 +27,10 @@ export function SetGrid({ sets, mocks, maxMarks, disabled, onStart }: SetGridPro
         const taken = history.attempts > 0;
         return (
           <div key={set.n} className={`setcard${taken ? ' is-taken' : ''}`}>
-            <h3>Set {set.n}</h3>
+            <h3>{set.label}</h3>
+            {set.source ? <span className="small muted">Held {formatPaperDate(set.source.date)}</span> : null}
             <span className="spec">
-              {set.questions.length} Q · {formatClock(MOCK_CONFIG.set.seconds)}
+              {set.questions.length} Q · {formatClock(setSeconds(set.questions.length, paper))}
             </span>
             {taken ? (
               <p className="setstate">
@@ -39,7 +46,7 @@ export function SetGrid({ sets, mocks, maxMarks, disabled, onStart }: SetGridPro
             <Button
               variant={taken ? 'secondary' : 'primary'}
               disabled={disabled}
-              aria-label={`${taken ? 'Reattempt' : 'Start'} set ${set.n}`}
+              aria-label={`${taken ? 'Reattempt' : 'Start'} ${set.label}`}
               onClick={() => onStart(set.n)}
             >
               {taken ? 'Reattempt' : 'Start'}

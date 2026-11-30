@@ -1,0 +1,1093 @@
+{
+  "file": "m03-english.json",
+  "checks": [
+    {
+      "id": "m03e01",
+      "q": "He is junior ___ me by three years.",
+      "options": [
+        "than",
+        "to",
+        "from",
+        "of"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e01",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Latin comparatives (junior, senior, superior) take 'to', not 'than'."
+        },
+        {
+          "id": "m03e01",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Latin comparatives (junior, senior, superior) take 'to', not 'than'."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e02",
+      "q": "The servant was accused ___ theft.",
+      "options": [
+        "for",
+        "with",
+        "about",
+        "of"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e02",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The fixed preposition is 'accused of' (compare 'charged with')."
+        },
+        {
+          "id": "m03e02",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "accuse someone of a crime; 'charged with' takes 'with', but 'accused' takes 'of'."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e03",
+      "q": "The doctor says that the patient is now ___ danger.",
+      "options": [
+        "out of",
+        "off",
+        "from",
+        "over"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e03",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The set phrase is 'out of danger'."
+        },
+        {
+          "id": "m03e03",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Fixed phrase 'out of danger'."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e31",
+      "q": "He insisted ___ paying the bill himself.",
+      "options": [
+        "at",
+        "for",
+        "to",
+        "on"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e31",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The fixed preposition is 'insist on'."
+        },
+        {
+          "id": "m03e31",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "insist on/upon + gerund."
+        }
+      ],
+      "verdict": "replaced",
+      "note": "Promoted spare; replaces m03e04 ('congratulated her friend ___ her success'), which was removed: both checkers agreed with key C ('on') but flagged 'congratulate for'. Usage guides and Merriam-Webster example sentences accept 'for' when praising an achievement or effort, so option B is arguably a second defensible answer. m03e31 is clean: both checkers D at confidence 5, no flags."
+    },
+    {
+      "id": "m03e05",
+      "q": "The match was ___ because of heavy rain.",
+      "options": [
+        "called on",
+        "called off",
+        "called for",
+        "called in"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e05",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Call off' means cancel."
+        },
+        {
+          "id": "m03e05",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "call off = cancel."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e06",
+      "q": "While cleaning the old almirah, I came ___ some letters written by my grandfather.",
+      "options": [
+        "round",
+        "over",
+        "off",
+        "across"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e06",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Come across' means find by chance."
+        },
+        {
+          "id": "m03e06",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "come across = find by chance."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e07",
+      "q": "The politician shed crocodile tears over the plight of the flood victims. Here 'crocodile tears' means",
+      "options": [
+        "false sorrow",
+        "genuine grief",
+        "tears of joy",
+        "silent anger"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e07",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Crocodile tears' means sorrow that is pretended, not felt."
+        },
+        {
+          "id": "m03e07",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "crocodile tears = insincere or false sorrow."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e08",
+      "q": "The officer made the poor clerk a cat's paw in his dishonest dealings. The idiom 'a cat's paw' means",
+      "options": [
+        "a clever thief",
+        "a person used as a tool by another",
+        "a cruel master",
+        "a faithful servant"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e08",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "A 'cat's paw' is a person used as a tool by someone else."
+        },
+        {
+          "id": "m03e08",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "cat's paw = a person used as a tool by another."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e09",
+      "q": "To carry coals to Newcastle means",
+      "options": [
+        "to work very hard for little reward",
+        "to trade at a profit",
+        "to do something unnecessary or superfluous",
+        "to travel a long distance"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e09",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Newcastle was a coal town, so taking coal there was pointless; the idiom means doing something unnecessary."
+        },
+        {
+          "id": "m03e09",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Newcastle already had plenty of coal, so taking coal there was superfluous."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e10",
+      "q": "A synonym of the word 'Candid' is",
+      "options": [
+        "Cunning",
+        "Cautious",
+        "Cheerful",
+        "Frank"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e10",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Candid means frank and open."
+        },
+        {
+          "id": "m03e10",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "candid = frank, outspoken."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e11",
+      "q": "A synonym of the word 'Conspicuous' is",
+      "options": [
+        "Noticeable",
+        "Suspicious",
+        "Hidden",
+        "Doubtful"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e11",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Conspicuous means easily noticed."
+        },
+        {
+          "id": "m03e11",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "conspicuous = easily noticed."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e12",
+      "q": "A synonym of the word 'Capricious' is",
+      "options": [
+        "Steady",
+        "Fickle",
+        "Greedy",
+        "Generous"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e12",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Capricious means changeable, which is fickle."
+        },
+        {
+          "id": "m03e12",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "capricious = changeable, fickle."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e13",
+      "q": "An antonym of the word 'Compulsory' is",
+      "options": [
+        "Necessary",
+        "Essential",
+        "Required",
+        "Optional"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e13",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The other three options are synonyms; the opposite of compulsory is optional."
+        },
+        {
+          "id": "m03e13",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "compulsory is the opposite of optional; the other three options are synonyms."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e14",
+      "q": "An antonym of the word 'Concise' is",
+      "options": [
+        "Brief",
+        "Precise",
+        "Verbose",
+        "Clear"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e14",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Concise means brief; its opposite is verbose (wordy)."
+        },
+        {
+          "id": "m03e14",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "concise is the opposite of verbose (wordy)."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e15",
+      "q": "A person who eats human flesh is called a/an",
+      "options": [
+        "Cannibal",
+        "Carnivore",
+        "Herbivore",
+        "Omnivore"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e15",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "A cannibal eats human flesh; a carnivore eats animal flesh in general."
+        },
+        {
+          "id": "m03e15",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "cannibal = one who eats human flesh; carnivore is any meat-eater."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e16",
+      "q": "Persons living in the same period of time are called",
+      "options": [
+        "Colleagues",
+        "Contemporaries",
+        "Companions",
+        "Comrades"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e16",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Contemporaries are people who live at the same time."
+        },
+        {
+          "id": "m03e16",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "contemporaries = people living in the same period."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e17",
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Comittee",
+        "Commitee",
+        "Committee",
+        "Committe"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e17",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The correct spelling doubles m, t and e: committee."
+        },
+        {
+          "id": "m03e17",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "committee has double m, double t, double e."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e18",
+      "q": "The teacher paid him a ___ for his neat handwriting.",
+      "options": [
+        "complement",
+        "complain",
+        "completion",
+        "compliment"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e18",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "A compliment is praise; a complement is something that completes."
+        },
+        {
+          "id": "m03e18",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "pay a compliment = praise; complement = something that completes."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e19",
+      "q": "Change the voice: Someone has stolen my purse.",
+      "options": [
+        "My purse has been stolen.",
+        "My purse was stolen.",
+        "My purse had been stolen by someone.",
+        "My purse has stolen."
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e19",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The present perfect active becomes 'has been stolen', and the agent 'someone' is dropped."
+        },
+        {
+          "id": "m03e19",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Present perfect active becomes has been + V3; the vague agent 'someone' is dropped."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e20",
+      "q": "Change the voice: Let him do the work.",
+      "options": [
+        "The work should be done by him.",
+        "Let the work be done by him.",
+        "Let the work is done by him.",
+        "Let him be done the work."
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e20",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The passive of 'Let + object + verb' is 'Let + object + be + past participle'."
+        },
+        {
+          "id": "m03e20",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Let + object + be + V3 + by + agent; A changes the mood/meaning."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e21",
+      "q": "Choose the correct indirect form: He said to me, 'Will you help me tomorrow?'",
+      "options": [
+        "He told me that I would help him the next day.",
+        "He asked me if I will help him tomorrow.",
+        "He asked me if I would help him the next day.",
+        "He asked me would I help him the next day."
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e21",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "A yes/no question becomes 'asked if'; 'will' backshifts to 'would' and 'tomorrow' becomes 'the next day'."
+        },
+        {
+          "id": "m03e21",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Yes/no question becomes asked + if; will becomes would; tomorrow becomes the next day. D keeps question order, which is wrong."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e22",
+      "q": "He is rich but he is not happy. — This is a/an",
+      "options": [
+        "Simple sentence",
+        "Complex sentence",
+        "Exclamatory sentence",
+        "Compound sentence"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e22",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Two independent clauses joined by the coordinating conjunction 'but' make a compound sentence."
+        },
+        {
+          "id": "m03e22",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Two independent clauses joined by the coordinating conjunction 'but'."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e23",
+      "q": "Change into a simple sentence: As he was ill, he could not attend the meeting.",
+      "options": [
+        "Being ill, he could not attend the meeting.",
+        "He was ill and so he could not attend the meeting.",
+        "Since he was ill, he could not attend the meeting.",
+        "He was ill, therefore he could not attend the meeting."
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e23",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The participle phrase 'Being ill' turns the reason clause into part of a simple sentence; the other options keep two clauses."
+        },
+        {
+          "id": "m03e23",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Participle phrase 'Being ill' leaves one finite verb; B and D are compound, C is complex."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e24",
+      "q": "In the sentence 'He came after the meeting was over', the word 'after' is a/an",
+      "options": [
+        "Preposition",
+        "Adverb",
+        "Conjunction",
+        "Adjective"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e24",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'After' introduces a clause with its own finite verb ('the meeting was over'), so it is a subordinating conjunction."
+        },
+        {
+          "id": "m03e24",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'after' introduces the clause 'the meeting was over', which has its own finite verb, so it is a conjunction."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e25",
+      "q": "He ___ in this town since 2015.",
+      "options": [
+        "is living",
+        "has been living",
+        "lived",
+        "was living"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e25",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Since 2015' marks an action continuing up to now, so the present perfect continuous fits."
+        },
+        {
+          "id": "m03e25",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'since + point of time' needs the present perfect continuous."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e26",
+      "q": "Bread and butter ___ his usual breakfast.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have been"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e26",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Bread and butter' names a single dish, so it takes a singular verb."
+        },
+        {
+          "id": "m03e26",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Bread and butter' is a single idea, so it takes a singular verb."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e27",
+      "q": "There is ___ university in our town.",
+      "options": [
+        "an",
+        "the",
+        "a",
+        "No article"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e27",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'University' starts with a 'yoo' (consonant) sound, so it takes 'a'."
+        },
+        {
+          "id": "m03e27",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'university' begins with a 'yu' consonant sound, so it takes 'a'."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e28",
+      "q": "You ___ not hurry; we have plenty of time.",
+      "options": [
+        "need",
+        "must",
+        "ought",
+        "dare"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e28",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'Need not' shows no necessity, which fits 'we have plenty of time'; 'must not' would forbid hurrying."
+        },
+        {
+          "id": "m03e28",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "'need not' = it is not necessary, which fits 'plenty of time'; 'must not' is a prohibition and 'ought' needs 'to'."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e29",
+      "q": "'The camel is the ship of the desert.' — The figure of speech used here is",
+      "options": [
+        "Simile",
+        "Personification",
+        "Hyperbole",
+        "Metaphor"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e29",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "It is a direct comparison without 'like' or 'as', so it is a metaphor."
+        },
+        {
+          "id": "m03e29",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "A direct comparison without 'like' or 'as' is a metaphor."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e30",
+      "q": "The feminine gender of 'colt' is",
+      "options": [
+        "mare",
+        "filly",
+        "doe",
+        "ewe"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03e30",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "A colt is a young male horse and a filly a young female; a mare is an adult female."
+        },
+        {
+          "id": "m03e30",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "colt = young male horse; filly = young female horse (mare is an adult)."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e32",
+      "q": "He is addicted ___ gambling.",
+      "options": [
+        "to",
+        "of",
+        "with",
+        "for"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m03e32",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The fixed preposition is 'addicted to'."
+        },
+        {
+          "id": "m03e32",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "addicted to something."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e33",
+      "q": "Nobody believed his cock-and-bull story about the missing money. A 'cock-and-bull story' is",
+      "options": [
+        "a long and boring story",
+        "an absurd and unbelievable story",
+        "a story about animals",
+        "a true but sad story"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m03e33",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "A cock-and-bull story is absurd and impossible to believe."
+        },
+        {
+          "id": "m03e33",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "cock-and-bull story = an absurd, unbelievable tale."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e34",
+      "q": "A synonym of the word 'Copious' is",
+      "options": [
+        "Scanty",
+        "Accurate",
+        "Plentiful",
+        "Careless"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m03e34",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Copious means abundant, which is plentiful."
+        },
+        {
+          "id": "m03e34",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "copious = abundant, plentiful; scanty is its antonym."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    },
+    {
+      "id": "m03e35",
+      "q": "An antonym of the word 'Chaos' is",
+      "options": [
+        "Confusion",
+        "Disorder",
+        "Turmoil",
+        "Order"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m03e35",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The other three options are synonyms; the opposite of chaos is order."
+        },
+        {
+          "id": "m03e35",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "chaos is the opposite of order; the other three options are synonyms."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched the key at confidence 5 with no second answer or issue."
+    }
+  ]
+}

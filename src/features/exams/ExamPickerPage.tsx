@@ -1,11 +1,12 @@
 import { Button } from '@/components/ui/Button';
+import { examByKey } from '@/data';
 import { setStats } from '@/lib/scoring';
-import type { Exam, ExamKey } from '@/lib/types';
-import { loadProfile } from '@/services/storage';
+import type { ExamInfo, ExamKey } from '@/lib/types';
+import { loadProfile, peekProgress } from '@/services/storage';
 import { ExamCard } from './ExamCard';
 
 type ExamPickerPageProps = {
-  exams: readonly Exam[];
+  exams: readonly ExamInfo[];
   user: string;
   now: number;
   onPick: (examKey: ExamKey) => void;
@@ -26,13 +27,16 @@ export function ExamPickerPage({ exams, user, now, onPick, onSwitchUser }: ExamP
         </header>
         <div className="examgrid">
           {exams.map((exam) => {
-            const saved = loadProfile({ name: user, examKey: exam.key }, exam.knownIds);
+            const ready = examByKey(exam.key);
+            const slot = { name: user, examKey: exam.key };
+            const saved = ready ? loadProfile(slot, ready.knownIds) : null;
+            const progress = saved && ready ? { answered: setStats(ready.bank.all, saved.answers).done, mocks: saved.mocks.length } : peekProgress(slot);
             return (
               <ExamCard
                 key={exam.key}
                 exam={exam}
-                done={setStats(exam.bank.all, saved.answers).done}
-                mocksTaken={saved.mocks.length}
+                done={progress.answered}
+                mocksTaken={progress.mocks}
                 now={now}
                 onOpen={() => onPick(exam.key)}
               />
