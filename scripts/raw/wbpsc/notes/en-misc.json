@@ -1,0 +1,428 @@
+{
+  "key": "en-misc",
+  "group": "english",
+  "title": "Gender, Number, Word Formation, Figures of Speech & Responses",
+  "lang": "en",
+  "minutes": 9,
+  "summary": "One-line MCQs: feminine of a noun, plural form, collective noun, noun/adjective form of a word, and naming the figure of speech in a famous line.",
+  "recall": [
+    "Drone → bee, drake → duck, colt → filly, buck → doe, gander → goose, stag → hind.",
+    "Same in singular and plural: deer, sheep, swine, aircraft, series, species.",
+    "-is → -es: hypothesis → hypotheses, crisis → crises, basis → bases, axis → axes.",
+    "Compound nouns: plural on the main word — daughters-in-law, passers-by, commanders-in-chief.",
+    "Pack of wolves, pride of lions, herd of cattle, swarm of bees, flock of sheep, school of fish.",
+    "Contrasting ideas side by side in balance = Antithesis (United we stand, divided we fall).",
+    "Positive statement → negative tag; negative → positive tag; I am → aren't I?; Let's → shall we?"
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "What the exam asks"
+    },
+    {
+      "t": "p",
+      "text": "In 2023 every session had 2-4 one-liners from this topic: **feminine gender** (Drone), **plural form** (Deer, hypothesis, daughter-in-law), **collective noun** (A ___ of wolves / lions), **noun or adjective form** (Restrict → restriction, Glory → glorious, Break → breach) and **figure of speech** (two Antithesis lines). Question tags and responses are less frequent but are Madhyamik-standard and cheap marks."
+    },
+    {
+      "t": "h",
+      "text": "Core rules"
+    },
+    {
+      "t": "rule",
+      "title": "Plurals",
+      "text": "Most nouns +s; -s/-sh/-ch/-x/-z +es (boxes). Consonant+y → -ies (city → cities); vowel+y → +s (days). -f/-fe → -ves for knife, wife, life, leaf, half, wolf, thief, shelf, loaf (but roofs, chiefs, beliefs, cliffs). -o: heroes, potatoes, tomatoes, echoes; but pianos, photos, radios."
+    },
+    {
+      "t": "rule",
+      "title": "Irregular and foreign plurals",
+      "text": "man → men, foot → feet, tooth → teeth, goose → geese, mouse → mice, ox → oxen, child → children.\n-is → -es (crisis → crises), -um → -a (datum → data, medium → media), -us → -i (radius → radii, stimulus → stimuli), -on → -a (phenomenon → phenomena, criterion → criteria)."
+    },
+    {
+      "t": "rule",
+      "title": "Compound nouns",
+      "text": "Make the **principal word** plural: son-in-law → sons-in-law, passer-by → passers-by, commander-in-chief → commanders-in-chief, maid-servant → maid-servants. Only man/woman + noun pluralise both: man-servant → men-servants."
+    },
+    {
+      "t": "rule",
+      "title": "Word formation suffixes",
+      "text": "Noun from verb: -tion/-sion (restrict → restriction, decide → decision), -ment (achieve → achievement), -ance/-ence (appear → appearance).\nAdjective from noun: -ous (glory → glorious, danger → dangerous), -ful, -al, -ic, -y, -able.\nVerb from noun/adjective: -en (strong → strengthen), -ify (glory → glorify), -ise/-ize (sympathy → sympathise).\nAdverb: adjective + -ly (gloriously)."
+    },
+    {
+      "t": "rule",
+      "title": "Question tags",
+      "text": "Positive sentence → negative tag; negative sentence → positive tag. Tag uses the same auxiliary and a pronoun subject: He can swim, **can't he**? She doesn't sing, **does she**? Never, hardly, seldom, scarcely, nobody, nothing make the sentence negative → positive tag (He hardly works, **does he**?)."
+    },
+    {
+      "t": "rule",
+      "title": "Short responses",
+      "text": "Agreeing with a positive: So + auxiliary + subject (I like tea. — **So do I.**). Agreeing with a negative: Neither/Nor + auxiliary + subject (I can't swim. — **Neither can I.**). Short answers: Yes, I do. / No, she isn't."
+    },
+    {
+      "t": "h",
+      "text": "Shortcuts and memory hooks"
+    },
+    {
+      "t": "trick",
+      "title": "Feminine options: eliminate by animal",
+      "text": "Every wrong option is usually the feminine of a different male in the same list (duck = drake, filly = colt, doe = buck). Match each option to its male; the one left is the answer."
+    },
+    {
+      "t": "trick",
+      "title": "Word-form questions: read the suffix",
+      "text": "-ly = adverb, -ous/-ive/-ful/-al = adjective, -tion/-ment/-ness/-ance = noun, -ed/-ing = verb forms. Asked for the noun? Strike every -ed, -ing, -ive, -ly option first."
+    },
+    {
+      "t": "trick",
+      "title": "Special tags",
+      "text": "I am → **aren't I**? · Let's → **shall we**? · Imperative (Shut the door) → **will you**? · Everybody/somebody → **they** (Everyone came, didn't they?) · There is → **isn't there**? · This/that → it."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "Antithesis = ANTI (opposite) + thesis",
+      "text": "Two opposite ideas balanced in one sentence: united/divided, stand/fall, err/forgive. Spot a pair of opposites in parallel halves → Antithesis."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "Oxymoron = 'sharp-dull' in Greek",
+      "text": "Oxymoron is itself an oxymoron: two contradictory words placed side by side (sweet sorrow, deafening silence). Antithesis contrasts ideas or clauses; Oxymoron joins two words."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "Simile Says 'like/as'",
+      "text": "Simile and 'Says' share S — a simile says like or as. Metaphor drops it: 'He is a lion'."
+    },
+    {
+      "t": "h",
+      "text": "High-yield lists"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Masculine",
+        "Feminine",
+        "Masculine",
+        "Feminine"
+      ],
+      "rows": [
+        [
+          "drone",
+          "bee",
+          "gander",
+          "goose"
+        ],
+        [
+          "drake",
+          "duck",
+          "stag",
+          "hind"
+        ],
+        [
+          "colt",
+          "filly",
+          "buck",
+          "doe"
+        ],
+        [
+          "bull / ox",
+          "cow",
+          "cock",
+          "hen"
+        ],
+        [
+          "dog",
+          "bitch",
+          "fox",
+          "vixen"
+        ],
+        [
+          "horse / stallion",
+          "mare",
+          "ram",
+          "ewe"
+        ],
+        [
+          "boar",
+          "sow",
+          "tiger",
+          "tigress"
+        ],
+        [
+          "lad",
+          "lass",
+          "bachelor",
+          "spinster"
+        ],
+        [
+          "wizard",
+          "witch",
+          "monk",
+          "nun"
+        ],
+        [
+          "nephew",
+          "niece",
+          "hero",
+          "heroine"
+        ],
+        [
+          "sultan",
+          "sultana",
+          "fiancé",
+          "fiancée"
+        ],
+        [
+          "emperor",
+          "empress",
+          "landlord",
+          "landlady"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Same singular & plural",
+        "Always plural",
+        "Irregular / foreign"
+      ],
+      "rows": [
+        [
+          "deer, sheep, swine",
+          "scissors, trousers, spectacles",
+          "hypothesis → hypotheses"
+        ],
+        [
+          "aircraft, series, species",
+          "tongs, thanks, alms",
+          "phenomenon → phenomena"
+        ],
+        [
+          "fish (usually)",
+          "cattle, police, people (plural verb)",
+          "criterion → criteria"
+        ],
+        [
+          "dozen, score (after a number: two dozen)",
+          "",
+          "radius → radii, datum → data"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Collective noun",
+        "Of",
+        "Collective noun",
+        "Of"
+      ],
+      "rows": [
+        [
+          "pack",
+          "wolves, hounds",
+          "pride",
+          "lions"
+        ],
+        [
+          "herd",
+          "cattle, elephants",
+          "flock",
+          "sheep, birds"
+        ],
+        [
+          "swarm",
+          "bees, locusts",
+          "school / shoal",
+          "fish"
+        ],
+        [
+          "fleet",
+          "ships",
+          "bunch",
+          "grapes, keys, flowers"
+        ],
+        [
+          "bevy",
+          "girls, larks",
+          "galaxy",
+          "stars"
+        ],
+        [
+          "gang",
+          "thieves, labourers",
+          "troupe",
+          "dancers, actors"
+        ],
+        [
+          "colony",
+          "ants",
+          "litter",
+          "puppies, kittens"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Figure of speech",
+        "What it does",
+        "Example"
+      ],
+      "rows": [
+        [
+          "Simile",
+          "comparison with like/as",
+          "As brave as a lion."
+        ],
+        [
+          "Metaphor",
+          "direct comparison",
+          "Life is a dream."
+        ],
+        [
+          "Personification",
+          "human qualities to things",
+          "The wind whispered."
+        ],
+        [
+          "Hyperbole",
+          "deliberate exaggeration",
+          "I have told you a thousand times."
+        ],
+        [
+          "Antithesis",
+          "contrasting ideas balanced",
+          "To err is human, to forgive divine."
+        ],
+        [
+          "Oxymoron",
+          "two contradictory words together",
+          "Parting is such sweet sorrow."
+        ],
+        [
+          "Alliteration",
+          "same consonant sound repeated at word starts",
+          "Peter Piper picked a peck of pickled peppers."
+        ],
+        [
+          "Onomatopoeia",
+          "sound imitates sense",
+          "The bees buzzed."
+        ],
+        [
+          "Apostrophe",
+          "addressing the absent or a thing",
+          "O Death, where is thy sting?"
+        ],
+        [
+          "Irony",
+          "meaning opposite to the words",
+          "What a lovely day! (in a storm)"
+        ],
+        [
+          "Epigram",
+          "short, witty, pointed saying",
+          "Child is father of the Man."
+        ],
+        [
+          "Pun",
+          "play on two meanings of a word",
+          "An ambassador is an honest man who lies abroad for his country."
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Worked examples"
+    },
+    {
+      "t": "example",
+      "q": "The feminine gender of Drone is\n(A) Duck (B) Bee (C) Filly (D) Doe",
+      "steps": [
+        "A drone is the male honey-bee.",
+        "Duck pairs with drake, filly with colt, doe with buck — eliminate.",
+        "Female of drone = bee."
+      ],
+      "answer": "(B) Bee",
+      "source": "Clerkship 2023 · Session I, Q9"
+    },
+    {
+      "t": "example",
+      "q": "The plural form of 'Deer' is\n(A) Doe (B) Deer (C) Deers (D) Drakes",
+      "steps": [
+        "Deer is one of the nouns with the same singular and plural.",
+        "Doe is the female deer, not a plural; 'deers' does not exist."
+      ],
+      "answer": "(B) Deer",
+      "source": "Clerkship 2023 · Session II, Q9"
+    },
+    {
+      "t": "example",
+      "q": "Identify the figure of speech: To err is human, to forgive divine\n(A) Hyperbole (B) Epigram (C) Irony (D) Antithesis",
+      "steps": [
+        "Two parallel halves: err ↔ forgive, human ↔ divine.",
+        "Opposite ideas balanced side by side = Antithesis."
+      ],
+      "answer": "(D) Antithesis",
+      "source": "Clerkship 2023 · Session II, Q29"
+    },
+    {
+      "t": "example",
+      "q": "Choose the correct plural form:\n(A) Daughter-in-law (B) Daughters-in-law (C) Daughter-in-laws (D) Daughters-in-laws",
+      "steps": [
+        "Compound noun → pluralise the main word.",
+        "Main word is 'daughter'; 'law' stays unchanged."
+      ],
+      "answer": "(B) Daughters-in-law",
+      "source": "Clerkship 2023 · Session IV, Q8"
+    },
+    {
+      "t": "example",
+      "q": "What is the noun form of 'Restrict'?\n(A) Restricted (B) Restricting (C) Restriction (D) Restrictive",
+      "steps": [
+        "-ed and -ing are verb forms; -ive is an adjective.",
+        "-tion makes the noun."
+      ],
+      "answer": "(C) Restriction",
+      "source": "Clerkship 2023 · Session IV, Q3"
+    },
+    {
+      "t": "example",
+      "q": "Add the tag: I am late, ______?",
+      "steps": [
+        "Positive sentence → negative tag.",
+        "'Amn't I' is not standard; the tag for 'I am' is 'aren't I'."
+      ],
+      "answer": "aren't I?",
+      "source": "Practice"
+    },
+    {
+      "t": "h",
+      "text": "Traps"
+    },
+    {
+      "t": "trap",
+      "text": "Plural options that pluralise the wrong part (daughter-in-laws, daughters-in-laws) or add -s to an invariable noun (deers, sheeps)."
+    },
+    {
+      "t": "trap",
+      "text": "Gender and number questions reuse animal words as decoys: the feminine options are the females of other males in the list, and 'Doe' appears as a decoy for the plural of deer."
+    },
+    {
+      "t": "trap",
+      "text": "Word-form decoys: for the adjective of glory, 'gloriously' is the adverb and 'glorification' is a noun — the answer is 'glorious'."
+    },
+    {
+      "t": "trap",
+      "text": "Antithesis vs Oxymoron vs Epigram: contrasting clauses = Antithesis; two clashing words = Oxymoron; Epigram is a witty saying — the Commission gave Antithesis for both 2023 lines."
+    },
+    {
+      "t": "trap",
+      "text": "Tags with 'hardly/never/nobody' take a positive tag (He never lies, does he?); 'Let's go' takes 'shall we', not 'will you'."
+    },
+    {
+      "t": "trap",
+      "text": "Agreeing with a negative needs 'Neither do I', not 'So do I' or 'Neither I do'."
+    }
+  ]
+}

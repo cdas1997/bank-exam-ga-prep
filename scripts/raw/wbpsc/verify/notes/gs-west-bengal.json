@@ -1,0 +1,13 @@
+{
+  "key": "gs-west-bengal",
+  "ok": true,
+  "checked": "2026-11-30",
+  "fixes": [
+    "Removed unverifiable claim of 5 proposed new districts in a 2026 budget (and the '28' line in the trap)",
+    "Jaldapara corrected from sanctuary to National Park (2014)",
+    "Removed Durgapur Steel Plant 1959 date (commissioning year not certain)",
+    "Reworded 2019 district-count trap: no option was correct, provisional key gave 24 (no official cancellation)",
+    "Removed speculative note about change of state government affecting schemes",
+    "All 5 PYQ examples confirmed against pyq JSON"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "key": "en-transformation",
+  "ok": true,
+  "checked": "2026-11-30",
+  "fixes": [
+    "Recall line on assertive\u2192interrogative: separated plain conversion (move auxiliary) from rhetorical negative-question form; it wrongly implied every affirmative becomes a negative question.",
+    "Removed unverified claim 'Every recent paper has 1-4 questions here'.",
+    "Fixed 'always \u2192 never not' to 'always \u2192 never + opposite word (always punctual \u2192 never unpunctual)'.",
+    "Reworded trap that claimed the Commission plants specific wrong forms (unverifiable).",
+    "All six worked examples confirmed against pyq JSON (2019 FN Q89; 2023 S1 Q24, S2 Q16, S2 Q23, S3 Q28, S4 Q15) with matching wording and answers."
+  ]
+}

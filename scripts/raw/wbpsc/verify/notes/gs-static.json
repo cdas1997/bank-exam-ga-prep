@@ -1,0 +1,12 @@
+{
+  "key": "gs-static",
+  "ok": true,
+  "checked": "2026-11-30",
+  "fixes": [
+    "Trick 'সদর দপ্তরের চার শহর': OECD is not a UN body; reworded to 'বড় আন্তর্জাতিক সংস্থা'.",
+    "Currency trick: removed false 'most currencies shared' claim and outdated 'লেভ'/unclear 'ক্রুন'; examples now লেক, সোল, নায়রা, সিডি.",
+    "Ukraine currency spelling fixed to হ্রিভনিয়া; capital shown as কিয়েভ (কিইভ).",
+    "Days table: 21 Feb placed before 28 Feb.",
+    "Firsts table: row label fixed to 'প্রথম নোবেলজয়ী ভারতীয়'."
+  ]
+}

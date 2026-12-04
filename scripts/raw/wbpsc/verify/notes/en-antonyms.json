@@ -1,0 +1,10 @@
+{
+  "key": "en-antonyms",
+  "ok": true,
+  "checked": "2026-11-30",
+  "fixes": [
+    "Removed bogus 'super ↔ infer' prefix pair from Partner prefixes trick (inferior is not in-+fer); superior/inferior stays in the adjective table.",
+    "Mnemonic cue 'gRUELling hides cRUEL' corrected to 'rhymes with' (cruel is not inside gruelling).",
+    "All 6 PYQ examples/table citations confirmed against pyq JSON (wording and keys)."
+  ]
+}

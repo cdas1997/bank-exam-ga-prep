@@ -1,0 +1,8 @@
+{
+  "key": "ar-time-distance",
+  "ok": true,
+  "checked": "2026-11-30",
+  "fixes": [
+    "Trap on average speed: added the condition 'when the two speeds differ' to the claim that average speed is always below the simple mean. All 6 examples re-solved, all cited PYQ numbers/answers/options and the 27-question and category counts confirmed against pyq/*.json."
+  ]
+}

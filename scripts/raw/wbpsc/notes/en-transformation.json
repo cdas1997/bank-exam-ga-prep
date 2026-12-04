@@ -1,0 +1,252 @@
+{
+  "key": "en-transformation",
+  "group": "english",
+  "title": "Sentence Types & Transformation",
+  "lang": "en",
+  "minutes": 9,
+  "summary": "Identify simple/compound/complex sentences and pick the option that changes form (negative, degree, question, too…to) without changing meaning.",
+  "recall": [
+    "Simple = one finite verb; Compound = two main clauses joined by and/but/or/so/for; Complex = main clause + subordinate clause (that, who, when, because, although, if).",
+    "Golden rule: the form changes, the meaning never does — reject any option that reverses the meaning.",
+    "Superlative → Comparative: 'more … than any other …'; → Positive: 'No other … is so/as … as …'.",
+    "'as good as' (equal) → Negative: 'not better than' (swap the persons).",
+    "so … that … cannot ↔ too … to (the 'too' form has no 'not').",
+    "Assertive → Interrogative: move the auxiliary before the subject (You have had → Have you had?). Rhetorical form: affirmative statement ↔ negative question (He was a villain → Was he not a villain?).",
+    "Double negative = positive: 'not unlike' = like; 'not incomplete' = complete.",
+    "Exclamatory ↔ Assertive: What a … / How … ! ↔ It is a very … / It is very …"
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "What the exam asks"
+    },
+    {
+      "t": "p",
+      "text": "Types seen in the 2019 and 2023 papers: (1) **identify** a sentence as simple / compound / complex, or pick the complex one from four; (2) **assertive → interrogative** and **question → statement**; (3) **affirmative ↔ negative** (so…that…not ↔ too…to, double negatives, superlative → 'No other…'); (4) **degree of comparison** (superlative → comparative / positive); (5) **compound → simple**. Options usually include one that reverses the meaning — that is the trap."
+    },
+    {
+      "t": "h",
+      "text": "Core rules"
+    },
+    {
+      "t": "rule",
+      "title": "Sentence by structure",
+      "text": "**Simple**: one subject + one finite verb (She left early.)\n**Compound**: two or more main clauses joined by **and, but, or, so, for, yet, either…or, not only…but also** (The moon was bright and we could see our way.)\n**Complex**: one main clause + at least one subordinate clause beginning with **that, who, which, when, while, because, since, if, unless, though/although, whenever, where** (He succeeded although his success was not expected.)"
+    },
+    {
+      "t": "rule",
+      "title": "Affirmative ↔ Negative (meaning unchanged)",
+      "text": "Use the opposite word + not: complete → not incomplete; always → never not; everyone → there is no one who … not.\n**as … as** → not + comparative: He is as good as I am → I am not better than he is.\n**Superlative** → No other … as/so … as: Alfred was the best king → No other king was as good as Alfred.\n**Only/alone** → none but / nobody but: Only he can do it → None but he can do it."
+    },
+    {
+      "t": "rule",
+      "title": "Degree of comparison",
+      "text": "Superlative: A is the tallest boy in the class.\nComparative: A is taller than any other boy in the class.\nPositive: No other boy in the class is as tall as A.\n'One of the …est' → 'taller than most other …' → 'very few … are as tall as …'."
+    },
+    {
+      "t": "rule",
+      "title": "Interrogative ↔ Assertive",
+      "text": "Plain conversion: move the auxiliary (is/are/was/have/had/do/did) before the subject, keep the tense: You have had your dinner → Have you had your dinner?\nRhetorical: affirmative statement ↔ negative question, negative statement ↔ affirmative question: He was a villain → Was he not a villain? / Nobody can do it → Who can do it?"
+    },
+    {
+      "t": "rule",
+      "title": "Exclamatory ↔ Assertive",
+      "text": "What a fine day it is! → It is a very fine day.\nHow beautiful the rose is! → The rose is very beautiful.\nAlas! He is dead. → It is sad that he is dead.\nWould that I were young! → I wish I were young."
+    },
+    {
+      "t": "rule",
+      "title": "Removal of too … to",
+      "text": "too + adj + to + verb → so + adj + that + subject + cannot/could not + verb.\nHe is too weak to walk ↔ He is so weak that he cannot walk.\nKeep the tense: was too … to → so … that … could not."
+    },
+    {
+      "t": "rule",
+      "title": "Compound / Complex → Simple",
+      "text": "Replace the second finite verb with a participle, infinitive, gerund or phrase: but/though → **in spite of** + -ing/noun; because → **owing to / being**; and → participle (Having finished, he left).\nHe was not confident, but he appeared → In spite of not being confident, he appeared."
+    },
+    {
+      "t": "h",
+      "text": "Shortcuts and memory hooks"
+    },
+    {
+      "t": "trick",
+      "title": "Meaning test first",
+      "text": "Before checking grammar, ask: 'Does this option say the same thing?' Strike out every option that flips the meaning (adds a plain 'not', makes the person better/worse, changes tense). Usually only one survives."
+    },
+    {
+      "t": "trick",
+      "title": "Count finite verbs",
+      "text": "One finite verb → simple. Two clauses: look at the joining word — and/but/or/so/for → compound; that/who/when/because/although/if → complex."
+    },
+    {
+      "t": "trick",
+      "title": "Negative question = positive fact",
+      "text": "'Aren't you older than your sister?' means 'You are older than your sister.' Drop 'not', keep the tense."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "FANBOYS = compound",
+      "text": "For, And, Nor, But, Or, Yet, So join equal (main) clauses → compound. Anything else that makes a clause depend → complex."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "S → C → P = 'est → er than any other → no other as'",
+      "text": "Superlative 'the tallest', Comparative 'taller than any other', Positive 'no other … as tall as'. The word 'other' must appear in both C and P."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "Too has no not",
+      "text": "too … to never takes 'not'; so … that takes 'cannot'."
+    },
+    {
+      "t": "h",
+      "text": "High-yield conversions"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Given",
+        "Converted"
+      ],
+      "rows": [
+        [
+          "He is the heaviest of all the boys.",
+          "No other boy is as heavy as him. (positive)"
+        ],
+        [
+          "This book is the most interesting book I have read.",
+          "This book is more interesting than any other book I have read. (comparative)"
+        ],
+        [
+          "This is the least expensive shirt.",
+          "This shirt is less expensive than any other shirt. (comparative)"
+        ],
+        [
+          "He is as good as I am.",
+          "I am not better than he is. (negative)"
+        ],
+        [
+          "Alfred was the best king that ever reigned in England.",
+          "No other king as good as Alfred ever reigned in England. (negative)"
+        ],
+        [
+          "He is so weak that he cannot walk.",
+          "He is too weak to walk. (affirmative)"
+        ],
+        [
+          "The two brothers are not unlike each other.",
+          "The two brothers are like each other. (affirmative)"
+        ],
+        [
+          "Aren't you older than your sister?",
+          "You are older than your sister. (assertive)"
+        ],
+        [
+          "What a fine day it is!",
+          "It is a very fine day. (assertive)"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Worked examples"
+    },
+    {
+      "t": "example",
+      "q": "Change the following sentence into an affirmative one:\nHe is so weak that he cannot walk.\n(A) He is too weak to walk. (B) He cannot walk because he is weak. (C) Walking is impossible for him for he is weak. (D) Weakness disables him from walking.",
+      "steps": [
+        "so … that … cannot becomes too … to.",
+        "(B) still has 'cannot', so it is not affirmative.",
+        "(A) keeps the meaning and removes the negative."
+      ],
+      "answer": "(A) He is too weak to walk.",
+      "source": "Clerkship 2023 · Session II, Q23"
+    },
+    {
+      "t": "example",
+      "q": "Rewrite the following sentence in the positive degree:\nHe is the heaviest of all the boys.\n(A) He is one of the heaviest boys. (B) No other boy is as heavy as him. (C) He is one of the heavy boys. (D) He is heavier among the heavy boys.",
+      "steps": [
+        "Superlative → positive: No other … as … as.",
+        "(A) 'one of the heaviest' weakens the meaning.",
+        "(B) fits the pattern."
+      ],
+      "answer": "(B) No other boy is as heavy as him.",
+      "source": "Clerkship 2023 · Session II, Q16"
+    },
+    {
+      "t": "example",
+      "q": "What kind of a sentence is the following?\nThe moon was bright and we could see our way.\n(A) Complex (B) Simple (C) Compound (D) Exclamatory",
+      "steps": [
+        "Two finite verbs: was, could see → not simple.",
+        "Joined by 'and' (FANBOYS) → two main clauses.",
+        "So it is compound."
+      ],
+      "answer": "(C) Compound sentence",
+      "source": "Clerkship 2023 · Session I, Q24"
+    },
+    {
+      "t": "example",
+      "q": "Change the following sentence into an affirmative one:\nThe two brothers are not unlike each other.\n(A) The two brothers like each other. (B) The two brothers are like each other. (C) No two brothers like each other. (D) The two brothers, they like each other.",
+      "steps": [
+        "not + unlike = double negative = like.",
+        "'like' here means similar (preposition), not the verb 'to be fond of'.",
+        "So: are like each other."
+      ],
+      "answer": "(B) The two brothers are like each other.",
+      "source": "Clerkship 2023 · Session III, Q28"
+    },
+    {
+      "t": "example",
+      "q": "Change the following statement into an interrogative sentence:\nYou have had your dinner.\n(A) Had you have your dinner? (B) Have you had your dinner? (C) What about your dinner, did you have it? (D) Did you have your dinner?",
+      "steps": [
+        "Auxiliary 'have' moves before the subject.",
+        "Tense stays present perfect, so (D) 'Did' is wrong."
+      ],
+      "answer": "(B) Have you had your dinner?",
+      "source": "Clerkship 2019 · Q89 (first paper)"
+    },
+    {
+      "t": "example",
+      "q": "Select the correct form of the simple sentence for the compound sentence mentioned below:\nHe was not confident, but he appeared for the interview.\n(A) In spite of not being confident he appeared for the interview. (B) In spite of lacking in confidence he appeared for the interview. (C) Both (A) and (B) (D) He appeared for the interview though he was not confident.",
+      "steps": [
+        "Two finite verbs joined by 'but' → compound; a simple sentence needs one finite verb.",
+        "'but' (contrast) → in spite of + -ing.",
+        "(A) and (B) both have one finite verb and keep the meaning.",
+        "(D) uses 'though' + a second verb → complex, not simple."
+      ],
+      "answer": "(C) Both (A) and (B)",
+      "source": "Clerkship 2023 · Session IV, Q15"
+    },
+    {
+      "t": "h",
+      "text": "Traps"
+    },
+    {
+      "t": "trap",
+      "text": "**Plain negation**: 'Alfred was not the best king' or 'He is not as good as I am' only adds 'not' and reverses the meaning — always wrong."
+    },
+    {
+      "t": "trap",
+      "text": "**'One of the …est'** offered for 'the …est' weakens the meaning; reject it."
+    },
+    {
+      "t": "trap",
+      "text": "**Comparative without 'other'**: 'taller than any boy' is wrong when he is in the same group — it must be 'any other boy'."
+    },
+    {
+      "t": "trap",
+      "text": "**Tense change** in questions: 'You have had' → 'Did you have' changes the tense; keep the same auxiliary."
+    },
+    {
+      "t": "trap",
+      "text": "**'for' and 'but' joining clauses make a compound**, not complex; 'although/because/that/whenever' make a complex sentence."
+    },
+    {
+      "t": "trap",
+      "text": "**Word-meaning switch**: 'like' (similar) turned into 'like' (be fond of) — reject such options."
+    },
+    {
+      "t": "trap",
+      "text": "**Wrong forms** often offered as options: 'too much expensive', 'very much interesting', 'more better' — never correct."
+    }
+  ]
+}

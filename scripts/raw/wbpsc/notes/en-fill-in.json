@@ -1,0 +1,277 @@
+{
+  "key": "en-fill-in",
+  "group": "english",
+  "title": "Articles, Modals & Vocabulary Fill-ins",
+  "lang": "en",
+  "minutes": 9,
+  "summary": "One-blank (sometimes four-blank) sentences: pick the right modal, article/quantifier, collective noun, -ed/-ing adjective or context word.",
+  "recall": [
+    "can = ability/permission; could have + V3 = you had the chance but did not (reproach).",
+    "should = duty/advice; must has no past form, so use had to for past obligation.",
+    "a little = some; little = hardly any; the little = all of the small amount there was.",
+    "a before consonant SOUND (a university, a one-rupee coin); an before vowel SOUND (an hour, an MLA).",
+    "-ed adjective = how a person feels (bored); -ing = what causes it (boring).",
+    "Collective nouns: pack of wolves, pride of lions, herd of cattle, swarm of bees, flock of sheep.",
+    "as ... as for equal comparison; live on an income.",
+    "Look-alikes: credulous (believes easily) vs credible (believable); eligible (qualified) vs illegible (unreadable)."
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "What the exam asks"
+    },
+    {
+      "t": "p",
+      "text": "About 2-4 of the 100 marks. 2023 papers asked: modal verbs (can, could, should), a little / little / the little, a collective noun (A ______ of wolves / lions), bored vs boring, a conjunction, a four-blank sentence (can, as, as, on), and a context verb (patrolled). 2019 papers asked one-word vocabulary fill-ins built on look-alike words: eligible/illegible, credulous/credible, illiterate, illegal, believable, abnormal."
+    },
+    {
+      "t": "h",
+      "text": "Core rules"
+    },
+    {
+      "t": "rule",
+      "title": "Modals",
+      "text": "**can** = ability / permission (present)\n**could** = past ability, polite request; **could have + V3** = possible in the past but not done\n**may** = permission / possibility\n**should / ought to** = duty, advice\n**must** = strong necessity (present); past = **had to**\n**will / shall** = future; **would** = past of will, imagined result\nAfter every modal: base verb (can go, never can goes / can to go)."
+    },
+    {
+      "t": "rule",
+      "title": "Articles",
+      "text": "**a / an** go by the first SOUND, not letter: a university, a European, a one-eyed man; an hour, an honest man, an MLA.\n**the** = a particular or already known thing, unique things (the sun), superlatives (the best), rivers/seas/mountain ranges (the Ganga, the Himalayas).\nNo article before most proper names, languages, games, meals in general (play cricket, speak Bengali)."
+    },
+    {
+      "t": "rule",
+      "title": "Quantifiers",
+      "text": "With uncountable nouns: **a little** (some, positive), **little** (hardly any, negative), **the little** (the whole small amount that exists).\nWith countable nouns: **a few / few / the few** in the same way.\n**much** + uncountable, **many** + countable."
+    },
+    {
+      "t": "rule",
+      "title": "-ed vs -ing adjectives",
+      "text": "Person's feeling: bored, interested, tired, surprised.\nThing that causes it: boring, interesting, tiring, surprising.\nAfter get / feel / become + person, use the -ed form."
+    },
+    {
+      "t": "h",
+      "text": "Shortcuts and memory hooks"
+    },
+    {
+      "t": "trick",
+      "title": "Read the clue word first",
+      "text": "Every vocabulary blank has a clue: 'can't even sign her name' → illiterate; 'could not understand the handwriting' → illegible; 'believed that God had drunk the milk' → credulous. Find the clue, then match the meaning."
+    },
+    {
+      "t": "trick",
+      "title": "Tense test for modals",
+      "text": "If the rest of the sentence is past (broke down, stayed), the modal must be past too: had to, could. 'Must' and 'have to' are wrong in a past sentence."
+    },
+    {
+      "t": "trick",
+      "title": "Multi-blank questions",
+      "text": "Do not solve every blank. Fix the surest blank (e.g. 'as ... as' pair, or 'live on' an income) and eliminate options at once."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "a little = a LITTLE hope (glass half full); little = LITTLE hope (glass nearly empty)",
+      "text": "The article 'a' adds something positive; without it, the meaning turns negative. 'The' means all of whatever little there was."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "ED = Emotion Done to me; ING = It's Nature Gives it",
+      "text": "I am bored (feeling inside me); the film is boring (the film causes it)."
+    },
+    {
+      "t": "mnemonic",
+      "cue": "CREDULOUS = Cred-U-Lous: 'You believe Lots'",
+      "text": "credulous = too ready to believe; credible = believable; creditable = deserving praise."
+    },
+    {
+      "t": "h",
+      "text": "High-yield items"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Collective noun",
+        "Used for"
+      ],
+      "rows": [
+        [
+          "pack",
+          "wolves, hounds"
+        ],
+        [
+          "pride",
+          "lions"
+        ],
+        [
+          "herd",
+          "cattle, elephants, deer"
+        ],
+        [
+          "flock",
+          "sheep, birds"
+        ],
+        [
+          "swarm",
+          "bees, locusts"
+        ],
+        [
+          "school / shoal",
+          "fish"
+        ],
+        [
+          "bunch",
+          "grapes, keys, flowers"
+        ],
+        [
+          "fleet",
+          "ships"
+        ],
+        [
+          "crowd",
+          "people"
+        ],
+        [
+          "bevy",
+          "girls, ladies"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Word",
+        "Meaning",
+        "Confused with"
+      ],
+      "rows": [
+        [
+          "eligible",
+          "qualified to be chosen",
+          "illegible = cannot be read"
+        ],
+        [
+          "credulous",
+          "believes too easily",
+          "credible = believable; creditable = praiseworthy"
+        ],
+        [
+          "illiterate",
+          "cannot read or write",
+          "literate = can read and write"
+        ],
+        [
+          "illegal",
+          "against the law",
+          "antisocial = harmful to society (not necessarily unlawful)"
+        ],
+        [
+          "latter",
+          "second of two",
+          "later = afterwards in time"
+        ],
+        [
+          "except",
+          "leaving out",
+          "accept = receive / agree"
+        ],
+        [
+          "bear",
+          "tolerate",
+          "bare = uncovered"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Worked examples"
+    },
+    {
+      "t": "example",
+      "q": "Fill in the blank with the correct modal verb:\nYou ________ have done a bit more to help instead of leaving everything to me.\n(A) can (B) could (C) will (D) shall",
+      "steps": [
+        "Pattern is modal + have + V3 (have done): talking about the past.",
+        "'could have done' = it was possible, but you did not do it (complaint).",
+        "can/will/shall have done do not give this meaning."
+      ],
+      "answer": "(B) could",
+      "source": "Clerkship 2023 · Session III, Q2"
+    },
+    {
+      "t": "example",
+      "q": "Fill in the blank with the correct modal verb:\nSince you broke his camera, you ________ buy him a new one.\n(A) should (B) would (C) will (D) may",
+      "steps": [
+        "The clue 'since you broke' shows a duty.",
+        "Duty / moral obligation = should."
+      ],
+      "answer": "(A) should",
+      "source": "Clerkship 2023 · Session III, Q14"
+    },
+    {
+      "t": "example",
+      "q": "Fill in the blank with the correct option:\n______ grain they had was damaged by sea-water.\n(A) A little (B) Little (C) The little (D) So little",
+      "steps": [
+        "'they had' points to a particular, known quantity.",
+        "The whole of that small amount was damaged → the little."
+      ],
+      "answer": "(C) The little",
+      "source": "Clerkship 2023 · Session II, Q22"
+    },
+    {
+      "t": "example",
+      "q": "Fill in the blanks:\nA man ______ live ______ satisfactorily ______ he does at present ______ half his present income.\n(A) could, very, as, by (B) can, as, as, on (C) would, as, like, with (D) will, very, since, by",
+      "steps": [
+        "Equal comparison needs 'as ... as' → only (B) has as, as.",
+        "Check: we live ON an income. 'can' = it is possible."
+      ],
+      "answer": "(B) can, as, as, on",
+      "source": "Clerkship 2023 · Session I, Q20"
+    },
+    {
+      "t": "example",
+      "q": "Replace the missing word:\nThe man was so ___ that he believed that God Himself had drunk the milk offered.\n(A) credible (B) creditable (C) credulous (D) incredible",
+      "steps": [
+        "Clue: he believed something impossible very easily.",
+        "Too ready to believe = credulous."
+      ],
+      "answer": "(C) credulous",
+      "source": "Clerkship 2019 · Forenoon, Q74"
+    },
+    {
+      "t": "example",
+      "q": "I ______ swim when I was five, but now I ______ not.\n(A) can, could (B) could, can (C) must, can (D) may, could",
+      "steps": [
+        "'when I was five' is past → could.",
+        "'now' is present → can."
+      ],
+      "answer": "(B) could, can",
+      "source": "Practice"
+    },
+    {
+      "t": "h",
+      "text": "Traps"
+    },
+    {
+      "t": "trap",
+      "text": "**boring vs bored**: 'People get ______' needs bored (the people feel it). Students pick boring because it 'sounds' right."
+    },
+    {
+      "t": "trap",
+      "text": "**herd / group / pack** are offered for lions: only **pride** is correct. 'Group' is always a trap - too general."
+    },
+    {
+      "t": "trap",
+      "text": "**must** in a past sentence ('The car broke down and we ______ get a taxi') is wrong: use had to."
+    },
+    {
+      "t": "trap",
+      "text": "Look-alike options: illegible/eligible, credible/credulous/creditable, later/latter. Read every letter before marking."
+    },
+    {
+      "t": "trap",
+      "text": "Choosing 'a' or 'an' by the letter: it is an hour, a university, a one-day match, an MBA."
+    },
+    {
+      "t": "trap",
+      "text": "Options that fit grammar but not the clue: 'antisocial' and 'shameful' are not why a government punishes - 'illegal' is."
+    }
+  ]
+}

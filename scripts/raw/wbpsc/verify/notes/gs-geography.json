@@ -1,0 +1,10 @@
+{
+  "key": "gs-geography",
+  "ok": true,
+  "checked": "2026-11-30",
+  "fixes": [
+    "Intro: removed unverifiable '3-5 questions per session' claim.",
+    "Intro: list of rivers that 'do not cross borders' wrongly included Brahmaputra, Hindon, Manas; reduced to Damodar.",
+    "Yamuna tributaries: removed Tons (bank side not as per NCERT list); added Sind on right bank per NCERT Class 11."
+  ]
+}

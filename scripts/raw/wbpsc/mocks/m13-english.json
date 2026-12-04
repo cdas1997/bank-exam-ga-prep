@@ -1,0 +1,501 @@
+{
+  "mock": 13,
+  "section": "english",
+  "questions": [
+    {
+      "id": "m13e01",
+      "topic": "en-prepositions",
+      "q": "The Principal congratulated Anita ___ her brilliant result.",
+      "options": [
+        "on",
+        "for",
+        "at",
+        "with"
+      ],
+      "answer": "A",
+      "explanation": "One congratulates a person 'on' an achievement. 'Congratulate for' is a common slip but is not the standard form.",
+      "difficulty": 1
+    },
+    {
+      "id": "m13e02",
+      "topic": "en-prepositions",
+      "q": "The old miser was totally devoid ___ pity for the poor.",
+      "options": [
+        "from",
+        "in",
+        "of",
+        "with"
+      ],
+      "answer": "C",
+      "explanation": "'Devoid' is always followed by 'of'. 'Devoid from' and 'devoid with' do not exist in standard English.",
+      "difficulty": 2
+    },
+    {
+      "id": "m13e03",
+      "topic": "en-prepositions",
+      "q": "Our team triumphed ___ the rival school in the final match.",
+      "options": [
+        "on",
+        "over",
+        "against",
+        "upon"
+      ],
+      "answer": "B",
+      "explanation": "One 'triumphs over' an opponent. 'Against' names the opponent of a match but is not the collocation with 'triumph'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m13e04",
+      "topic": "en-prepositions",
+      "q": "The poor traveller had a great thirst ___ cold water after the long walk.",
+      "options": [
+        "of",
+        "to",
+        "with",
+        "for"
+      ],
+      "answer": "D",
+      "explanation": "'Thirst' (and 'hunger') takes 'for': thirst for water, thirst for knowledge. The other prepositions are not idiomatic.",
+      "difficulty": 1
+    },
+    {
+      "id": "m13e05",
+      "topic": "en-phrasal-verbs",
+      "q": "Little Riya takes after her mother in looks and manners. Here 'takes after' means",
+      "options": [
+        "follows behind",
+        "chases",
+        "looks at",
+        "resembles"
+      ],
+      "answer": "D",
+      "explanation": "'Take after' means to resemble an older relative in appearance or character. 'Chases' fits 'run after', not 'take after'.",
+      "difficulty": 1
+    },
+    {
+      "id": "m13e06",
+      "topic": "en-phrasal-verbs",
+      "q": "We waited for an hour, but the chief guest did not turn up. Here 'turn up' means",
+      "options": [
+        "refuse",
+        "arrive",
+        "return home",
+        "be rejected"
+      ],
+      "answer": "B",
+      "explanation": "'Turn up' means to appear or arrive, usually unexpectedly or late. 'Turn down' (not 'turn up') is the phrasal verb meaning to reject.",
+      "difficulty": 1
+    },
+    {
+      "id": "m13e07",
+      "topic": "en-idioms",
+      "q": "The police arrested two small traders, but they were only the tip of the iceberg in the huge smuggling racket. Here 'tip of the iceberg' means",
+      "options": [
+        "a small visible part of a much bigger problem",
+        "a cold and dangerous situation",
+        "the most important leader",
+        "a sudden failure"
+      ],
+      "answer": "A",
+      "explanation": "The phrase refers to the small part of a problem that is seen while the larger part stays hidden, as only a tenth of an iceberg is above water.",
+      "difficulty": 2
+    },
+    {
+      "id": "m13e08",
+      "topic": "en-idioms",
+      "q": "The two sides fought tooth and nail over the ownership of the land. Here 'tooth and nail' means",
+      "options": [
+        "with weapons",
+        "in a cruel manner",
+        "with great force and determination",
+        "without any plan"
+      ],
+      "answer": "C",
+      "explanation": "'Tooth and nail' means with all one's strength and determination. It does not mean literal biting and scratching.",
+      "difficulty": 2
+    },
+    {
+      "id": "m13e09",
+      "topic": "en-idioms",
+      "q": "After losing three matches in a row, the champion decided to throw in the towel. Here 'throw in the towel' means",
+      "options": [
+        "to give up",
+        "to start afresh",
+        "to take revenge",
+        "to clean up"
+      ],
+      "answer": "A",
+      "explanation": "The idiom comes from boxing, where a towel thrown into the ring signals surrender; it means to admit defeat and give up.",
+      "difficulty": 1
+    },
+    {
+      "id": "m13e10",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Tenacious' is",
+      "options": [
+        "Tender",
+        "Temporary",
+        "Persistent",
+        "Tense"
+      ],
+      "answer": "C",
+      "explanation": "'Tenacious' means holding firmly to a purpose, that is, persistent. 'Tender' and 'Tense' only look like it by their first letters.",
+      "difficulty": 2
+    },
+    {
+      "id": "m13e11",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Tranquil' is",
+      "options": [
+        "Turbulent",
+        "Peaceful",
+        "Tiresome",
+        "Talkative"
+      ],
+      "answer": "B",
+      "explanation": "'Tranquil' means calm and free from disturbance, that is, peaceful. 'Turbulent' is its opposite.",
+      "difficulty": 1
+    },
+    {
+      "id": "m13e12",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Thwart' is",
+      "options": [
+        "Assist",
+        "Twist",
+        "Tease",
+        "Foil"
+      ],
+      "answer": "D",
+      "explanation": "'Thwart' means to prevent someone from carrying out a plan, which is 'foil'. 'Assist' is the opposite, and 'Twist' only resembles it in sound.",
+      "difficulty": 2
+    },
+    {
+      "id": "m13e13",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Timid' is",
+      "options": [
+        "Shy",
+        "Cautious",
+        "Fearful",
+        "Bold"
+      ],
+      "answer": "D",
+      "explanation": "'Timid' means lacking courage; its opposite is 'bold'. 'Shy', 'cautious' and 'fearful' are close in meaning to 'timid', not opposite.",
+      "difficulty": 1
+    },
+    {
+      "id": "m13e14",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Tedious' is",
+      "options": [
+        "Boring",
+        "Interesting",
+        "Lengthy",
+        "Tiresome"
+      ],
+      "answer": "B",
+      "explanation": "'Tedious' means dull and tiresome, so its opposite is 'interesting'. 'Boring' and 'tiresome' are synonyms, and 'lengthy' is only partly related.",
+      "difficulty": 1
+    },
+    {
+      "id": "m13e15",
+      "topic": "en-one-word",
+      "q": "A person who never drinks alcohol is called a/an",
+      "options": [
+        "Teetotaller",
+        "Tippler",
+        "Traveller",
+        "Tenant"
+      ],
+      "answer": "A",
+      "explanation": "A 'teetotaller' abstains completely from alcoholic drink. A 'tippler' is a habitual drinker, the opposite.",
+      "difficulty": 1
+    },
+    {
+      "id": "m13e16",
+      "topic": "en-one-word",
+      "q": "Government by priests or by religious leaders in the name of God is called",
+      "options": [
+        "Aristocracy",
+        "Democracy",
+        "Theocracy",
+        "Plutocracy"
+      ],
+      "answer": "C",
+      "explanation": "'Theocracy' (Greek theos, God) is rule by religious leaders. 'Aristocracy' is rule by nobles and 'plutocracy' is rule by the rich.",
+      "difficulty": 2
+    },
+    {
+      "id": "m13e17",
+      "topic": "en-spelling",
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Threshold",
+        "Threshhold",
+        "Thresold",
+        "Thereshold"
+      ],
+      "answer": "A",
+      "explanation": "The correct spelling is 'threshold', with a single 'h' after 'thres' and then 'hold'. The doubled-h form 'threshhold' is a common error.",
+      "difficulty": 2
+    },
+    {
+      "id": "m13e18",
+      "topic": "en-spelling",
+      "q": "The climate of Darjeeling in spring is ___, neither too hot nor too cold.",
+      "options": [
+        "temporary",
+        "temporal",
+        "temperate",
+        "temperamental"
+      ],
+      "answer": "C",
+      "explanation": "'Temperate' means mild and moderate. 'Temporary' means lasting a short time, and 'temperamental' describes moody persons.",
+      "difficulty": 2
+    },
+    {
+      "id": "m13e19",
+      "topic": "en-voice",
+      "q": "Change the voice: Are they building a new bridge over the river?",
+      "options": [
+        "Was a new bridge built over the river by them?",
+        "Is a new bridge being built over the river by them?",
+        "Has a new bridge been built over the river by them?",
+        "Is a new bridge built over the river by them?"
+      ],
+      "answer": "B",
+      "explanation": "Present continuous active 'are building' becomes 'is being built' in the passive. The other options change the tense.",
+      "difficulty": 3
+    },
+    {
+      "id": "m13e20",
+      "topic": "en-voice",
+      "q": "Change the voice: The thief was caught by the police.",
+      "options": [
+        "The police have caught the thief.",
+        "The police were catching the thief.",
+        "The thief caught the police.",
+        "The police caught the thief."
+      ],
+      "answer": "D",
+      "explanation": "A simple past passive 'was caught' returns to the simple past active 'caught', with the agent 'the police' as subject.",
+      "difficulty": 1
+    },
+    {
+      "id": "m13e21",
+      "topic": "en-narration",
+      "q": "Choose the correct indirect form: The teacher said, 'The earth moves round the sun.'",
+      "options": [
+        "The teacher said that the earth moved round the sun.",
+        "The teacher said that the earth had moved round the sun.",
+        "The teacher told that the earth was moving round the sun.",
+        "The teacher said that the earth moves round the sun."
+      ],
+      "answer": "D",
+      "explanation": "A universal truth keeps its present tense in indirect speech even after a past reporting verb, so 'moves' stays unchanged.",
+      "difficulty": 2
+    },
+    {
+      "id": "m13e22",
+      "topic": "en-transformation",
+      "q": "Change into a complex sentence: The accused confessed his guilt.",
+      "options": [
+        "The accused confessed and he was guilty.",
+        "The accused confessed that he was guilty.",
+        "The accused confessed because he was guilty.",
+        "The accused confessed whether he was guilty."
+      ],
+      "answer": "B",
+      "explanation": "The noun phrase 'his guilt' becomes the noun clause 'that he was guilty'. 'Because' would add a reason that the original does not give.",
+      "difficulty": 2
+    },
+    {
+      "id": "m13e23",
+      "topic": "en-transformation",
+      "q": "Change into the superlative degree: Gold is heavier than any other metal.",
+      "options": [
+        "Gold is the heaviest of all metals.",
+        "Gold is heavier than all metals.",
+        "Gold is the heaviest than any metal.",
+        "Gold is as heavy as any other metal."
+      ],
+      "answer": "A",
+      "explanation": "'Heavier than any other' corresponds to 'the heaviest of all'. The other options either mix degrees or change the meaning.",
+      "difficulty": 2
+    },
+    {
+      "id": "m13e24",
+      "topic": "en-parts-of-speech",
+      "q": "The rich should help the poor. The word 'rich' in this sentence is a/an",
+      "options": [
+        "Adjective",
+        "Adverb",
+        "Noun",
+        "Pronoun"
+      ],
+      "answer": "C",
+      "explanation": "Here 'the rich' means rich people, so 'rich' after 'the' and as a subject works as a noun. Standing alone it would be an adjective.",
+      "difficulty": 2
+    },
+    {
+      "id": "m13e25",
+      "topic": "en-tense-agreement",
+      "q": "Neither of the two roads ___ to the village.",
+      "options": [
+        "leads",
+        "lead",
+        "are leading",
+        "have led"
+      ],
+      "answer": "A",
+      "explanation": "'Neither' with 'of' takes a singular verb, so 'leads' is correct. 'Two roads' is only a tempting plural.",
+      "difficulty": 2
+    },
+    {
+      "id": "m13e26",
+      "topic": "en-tense-agreement",
+      "q": "By the time we reached the station, the train ___.",
+      "options": [
+        "has left",
+        "left",
+        "had left",
+        "was leaving"
+      ],
+      "answer": "C",
+      "explanation": "Of two past events, the earlier one takes the past perfect: the train left first, then we reached.",
+      "difficulty": 2
+    },
+    {
+      "id": "m13e27",
+      "topic": "en-fill-in",
+      "q": "He gave the beggar ___ one-rupee coin.",
+      "options": [
+        "an",
+        "a",
+        "the",
+        "no article"
+      ],
+      "answer": "B",
+      "explanation": "'One' begins with the sound 'w', a consonant sound, so 'a' is used, not 'an'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m13e28",
+      "topic": "en-fill-in",
+      "q": "He is so ___ that he often hurts people with his blunt remarks.",
+      "options": [
+        "tactful",
+        "tacit",
+        "tactical",
+        "tactless"
+      ],
+      "answer": "D",
+      "explanation": "'Tactless' means lacking skill in dealing with people's feelings. 'Tactful' is the opposite, and 'tacit' means unspoken.",
+      "difficulty": 1
+    },
+    {
+      "id": "m13e29",
+      "topic": "en-misc",
+      "q": "The feminine gender of 'Tiger' is",
+      "options": [
+        "Tigeress",
+        "Tigra",
+        "Tigerine",
+        "Tigress"
+      ],
+      "answer": "D",
+      "explanation": "The feminine of 'tiger' is 'tigress', formed by adding '-ess' after dropping 'er'.",
+      "difficulty": 1
+    },
+    {
+      "id": "m13e30",
+      "topic": "en-misc",
+      "q": "'The pen is mightier than the sword.' The figure of speech used here is",
+      "options": [
+        "Simile",
+        "Metonymy",
+        "Hyperbole",
+        "Onomatopoeia"
+      ],
+      "answer": "B",
+      "explanation": "'Pen' stands for writing and 'sword' for military force, each named by something closely associated with it; that is metonymy.",
+      "difficulty": 3
+    },
+    {
+      "id": "m13e31",
+      "topic": "en-prepositions",
+      "q": "Meera has a natural talent ___ music.",
+      "options": [
+        "for",
+        "of",
+        "to",
+        "with"
+      ],
+      "answer": "A",
+      "explanation": "'Talent' takes 'for': a talent for music. The other prepositions are not idiomatic here.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m13e32",
+      "topic": "en-idioms",
+      "q": "After a year of idleness, Raju decided to turn over a new leaf. Here 'turn over a new leaf' means",
+      "options": [
+        "to read a new book",
+        "to change his job",
+        "to begin behaving in a better way",
+        "to take a long rest"
+      ],
+      "answer": "C",
+      "explanation": "The idiom means to make a fresh start and improve one's conduct, not to turn a page.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m13e33",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Taciturn' is",
+      "options": [
+        "Reserved",
+        "Cheerful",
+        "Generous",
+        "Bitter"
+      ],
+      "answer": "A",
+      "explanation": "'Taciturn' means saying very little by nature, hence reserved. 'Cheerful' is the opposite sort of temperament.",
+      "difficulty": 2,
+      "spare": true
+    },
+    {
+      "id": "m13e34",
+      "topic": "en-phrasal-verbs",
+      "q": "The teacher told off the boys for making a noise in the library. Here 'told off' means",
+      "options": [
+        "praised",
+        "dismissed",
+        "scolded",
+        "advised politely"
+      ],
+      "answer": "C",
+      "explanation": "'Tell off' means to scold someone for a fault. 'Praised' is the opposite of the sense.",
+      "difficulty": 2,
+      "spare": true
+    },
+    {
+      "id": "m13e35",
+      "topic": "en-tense-agreement",
+      "q": "One of the books on the shelf ___ missing.",
+      "options": [
+        "are",
+        "is",
+        "were",
+        "have been"
+      ],
+      "answer": "B",
+      "explanation": "The subject is 'one', not 'books', so the singular 'is' is required.",
+      "difficulty": 1,
+      "spare": true
+    }
+  ]
+}

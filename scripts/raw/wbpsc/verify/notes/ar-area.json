@@ -1,0 +1,10 @@
+{
+  "key": "ar-area",
+  "ok": true,
+  "checked": "2026-11-30",
+  "fixes": [
+    "Verified all 6 worked examples, table rows, shortcuts and unit conversions with python: all correct.",
+    "Confirmed against the six pyq files (600 questions) that no rectangle/square area question appeared.",
+    "Removed the unverifiable claim that every course mock includes one question from this chapter."
+  ]
+}

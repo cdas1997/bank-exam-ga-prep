@@ -474,11 +474,11 @@
       "options": [
         "Sturdy",
         "Feeble",
-        "Rough",
-        "Rude"
+        "Rusty",
+        "Rotten"
       ],
       "answer": "A",
-      "explanation": "'Robust' means strong and healthy, that is, sturdy. 'Feeble' is its opposite, while 'Rough' and 'Rude' only resemble it in sound.",
+      "explanation": "'Robust' means strong and healthy, that is, sturdy. 'Feeble' is its opposite, while 'Rusty' and 'Rotten' merely begin with the same letters and suggest weakness or decay rather than strength.",
       "difficulty": 1,
       "spare": true
     },

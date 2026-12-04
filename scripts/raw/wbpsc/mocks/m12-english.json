@@ -1,0 +1,501 @@
+{
+  "mock": 12,
+  "section": "english",
+  "questions": [
+    {
+      "id": "m12e01",
+      "topic": "en-prepositions",
+      "q": "The teacher was fully satisfied ___ the progress of the class.",
+      "options": [
+        "of",
+        "with",
+        "by",
+        "at"
+      ],
+      "answer": "B",
+      "explanation": "'Satisfied' takes the preposition 'with' (satisfied with something).",
+      "difficulty": 1
+    },
+    {
+      "id": "m12e02",
+      "topic": "en-prepositions",
+      "q": "The old man has been suffering ___ chronic asthma for years.",
+      "options": [
+        "from",
+        "with",
+        "of",
+        "by"
+      ],
+      "answer": "A",
+      "explanation": "We 'suffer from' a disease; 'suffer with' and 'suffer of' are not the standard collocation.",
+      "difficulty": 1
+    },
+    {
+      "id": "m12e03",
+      "topic": "en-prepositions",
+      "q": "In mathematics, Anil is far superior ___ his younger brother.",
+      "options": [
+        "than",
+        "from",
+        "over",
+        "to"
+      ],
+      "answer": "D",
+      "explanation": "'Superior' is followed by 'to', never 'than'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m12e04",
+      "topic": "en-prepositions",
+      "q": "The clerk was strongly suspected ___ stealing the money from the cash box.",
+      "options": [
+        "for",
+        "with",
+        "of",
+        "about"
+      ],
+      "answer": "C",
+      "explanation": "'Suspect' of a crime is the standard construction: suspected of stealing.",
+      "difficulty": 2
+    },
+    {
+      "id": "m12e05",
+      "topic": "en-phrasal-verbs",
+      "q": "After the scandal became public, the Chairman decided to ___ from his post.",
+      "options": [
+        "step up",
+        "step down",
+        "step in",
+        "step out"
+      ],
+      "answer": "B",
+      "explanation": "'Step down' means to resign; 'step in' means to intervene and 'step up' means to increase or advance.",
+      "difficulty": 1
+    },
+    {
+      "id": "m12e06",
+      "topic": "en-phrasal-verbs",
+      "q": "Early in the morning the pilgrims ___ for Gangasagar.",
+      "options": [
+        "set up",
+        "set in",
+        "set out",
+        "set aside"
+      ],
+      "answer": "C",
+      "explanation": "'Set out' means to begin a journey; 'set up' means to establish and 'set aside' means to reserve.",
+      "difficulty": 2
+    },
+    {
+      "id": "m12e07",
+      "topic": "en-idioms",
+      "q": "Rina said she did not want the prize, but it was only sour grapes; she had failed to win it. Here 'sour grapes' means",
+      "options": [
+        "a bitter quarrel over a small matter",
+        "a feeling of sincere regret",
+        "an unexpected gain",
+        "pretending to despise what one cannot have"
+      ],
+      "answer": "D",
+      "explanation": "The phrase comes from Aesop's fable of the fox who called the unreachable grapes sour.",
+      "difficulty": 2
+    },
+    {
+      "id": "m12e08",
+      "topic": "en-idioms",
+      "q": "Behind the respectable front of that family lies a skeleton in the cupboard. Here 'a skeleton in the cupboard' means",
+      "options": [
+        "a shameful family secret kept hidden",
+        "a very old piece of furniture",
+        "a sign of great wealth",
+        "a useless possession"
+      ],
+      "answer": "A",
+      "explanation": "The idiom denotes a source of shame or embarrassment that a family conceals.",
+      "difficulty": 2
+    },
+    {
+      "id": "m12e09",
+      "topic": "en-idioms",
+      "q": "Our school is only a stone's throw from the railway station. Here 'a stone's throw' means",
+      "options": [
+        "a long and tiring distance",
+        "a very short distance",
+        "a sudden attack",
+        "a dangerous place"
+      ],
+      "answer": "B",
+      "explanation": "'A stone's throw' means a very short distance away.",
+      "difficulty": 1
+    },
+    {
+      "id": "m12e10",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Sluggish' is",
+      "options": [
+        "Swift",
+        "Sharp",
+        "Slow",
+        "Stubborn"
+      ],
+      "answer": "C",
+      "explanation": "'Sluggish' means slow-moving and lacking energy; 'Swift' is its opposite.",
+      "difficulty": 1
+    },
+    {
+      "id": "m12e11",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Succinct' is",
+      "options": [
+        "Brief",
+        "Lengthy",
+        "Vague",
+        "Clumsy"
+      ],
+      "answer": "A",
+      "explanation": "'Succinct' means expressed clearly in few words; 'Lengthy' is its opposite.",
+      "difficulty": 2
+    },
+    {
+      "id": "m12e12",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Solace' is",
+      "options": [
+        "Sorrow",
+        "Silence",
+        "Solitude",
+        "Comfort"
+      ],
+      "answer": "D",
+      "explanation": "'Solace' means comfort in distress; 'Sorrow' is nearly its opposite.",
+      "difficulty": 2
+    },
+    {
+      "id": "m12e13",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Spacious' is",
+      "options": [
+        "Vast",
+        "Cramped",
+        "Broad",
+        "Empty"
+      ],
+      "answer": "B",
+      "explanation": "'Spacious' means having plenty of room; 'Cramped' means lacking room.",
+      "difficulty": 1
+    },
+    {
+      "id": "m12e14",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Superficial' is",
+      "options": [
+        "Shallow",
+        "Trivial",
+        "Profound",
+        "Slight"
+      ],
+      "answer": "C",
+      "explanation": "'Superficial' means shallow or on the surface; 'Profound' means deep. 'Shallow' is a synonym, not an antonym.",
+      "difficulty": 3
+    },
+    {
+      "id": "m12e15",
+      "topic": "en-one-word",
+      "q": "A speech in which an actor on the stage speaks his thoughts aloud to himself is called a",
+      "options": [
+        "Soliloquy",
+        "Monologue",
+        "Dialogue",
+        "Prologue"
+      ],
+      "answer": "A",
+      "explanation": "A soliloquy is a speech made by a character alone on the stage; a dialogue is a talk between two or more persons.",
+      "difficulty": 2
+    },
+    {
+      "id": "m12e16",
+      "topic": "en-one-word",
+      "q": "A person who walks in his sleep is called a",
+      "options": [
+        "Insomniac",
+        "Sceptic",
+        "Spendthrift",
+        "Somnambulist"
+      ],
+      "answer": "D",
+      "explanation": "A somnambulist is a sleepwalker; an insomniac is one who cannot sleep.",
+      "difficulty": 2
+    },
+    {
+      "id": "m12e17",
+      "topic": "en-spelling",
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Seperate",
+        "Separate",
+        "Separete",
+        "Seprate"
+      ],
+      "answer": "B",
+      "explanation": "The correct spelling is 'Separate', with 'a' in the second syllable (sep-a-rate).",
+      "difficulty": 1
+    },
+    {
+      "id": "m12e18",
+      "topic": "en-spelling",
+      "q": "The shopkeeper sells pens, pencils, notebooks and other ___.",
+      "options": [
+        "stationery",
+        "stationary",
+        "stationer",
+        "stationing"
+      ],
+      "answer": "A",
+      "explanation": "'Stationery' (with 'e') means writing materials; 'stationary' means not moving.",
+      "difficulty": 2
+    },
+    {
+      "id": "m12e19",
+      "topic": "en-voice",
+      "q": "Change the voice: The students sang the national anthem.",
+      "options": [
+        "The national anthem is sung by the students.",
+        "The national anthem has been sung by the students.",
+        "The students were sung by the national anthem.",
+        "The national anthem was sung by the students."
+      ],
+      "answer": "D",
+      "explanation": "The simple past active becomes 'was/were + past participle' in the passive.",
+      "difficulty": 1
+    },
+    {
+      "id": "m12e20",
+      "topic": "en-voice",
+      "q": "Change the voice: Have they sold the old house?",
+      "options": [
+        "Was the old house sold by them?",
+        "Has the old house sold by them?",
+        "Has the old house been sold by them?",
+        "Had the old house been sold by them?"
+      ],
+      "answer": "C",
+      "explanation": "Present perfect active 'have sold' becomes 'has been sold' in the passive, and the question order is kept.",
+      "difficulty": 2
+    },
+    {
+      "id": "m12e21",
+      "topic": "en-narration",
+      "q": "Choose the correct indirect form: Sumit said to his mother, 'I shall visit you tomorrow.'",
+      "options": [
+        "Sumit told his mother that he will visit her tomorrow.",
+        "Sumit said to his mother that he would visit you the next day.",
+        "Sumit told his mother that he would visit her the next day.",
+        "Sumit told his mother that I would visit her the next day."
+      ],
+      "answer": "C",
+      "explanation": "'Shall' becomes 'would', 'you' becomes 'her' and 'tomorrow' becomes 'the next day'; 'said to' becomes 'told'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m12e22",
+      "topic": "en-transformation",
+      "q": "She spoke so softly that nobody could hear her. — This is a/an",
+      "options": [
+        "Simple sentence",
+        "Complex sentence",
+        "Compound sentence",
+        "Exclamatory sentence"
+      ],
+      "answer": "B",
+      "explanation": "It has a principal clause and a subordinate clause of result ('that nobody could hear her'), so it is complex.",
+      "difficulty": 1
+    },
+    {
+      "id": "m12e23",
+      "topic": "en-transformation",
+      "q": "Change into the positive degree: Silver is more precious than iron.",
+      "options": [
+        "Iron is as precious as silver.",
+        "Silver is not as precious as iron.",
+        "Silver is as precious as iron.",
+        "Iron is not as precious as silver."
+      ],
+      "answer": "D",
+      "explanation": "The positive form reverses the terms: 'Iron is not so/as precious as silver'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m12e24",
+      "topic": "en-parts-of-speech",
+      "q": "She is still sleeping in her room. The word 'still' in this sentence is a/an",
+      "options": [
+        "Adverb",
+        "Adjective",
+        "Noun",
+        "Conjunction"
+      ],
+      "answer": "A",
+      "explanation": "'Still' modifies the verb 'is sleeping' and tells how, so it is an adverb here.",
+      "difficulty": 1
+    },
+    {
+      "id": "m12e25",
+      "topic": "en-tense-agreement",
+      "q": "A number of students ___ absent from school today.",
+      "options": [
+        "is",
+        "has",
+        "are",
+        "being"
+      ],
+      "answer": "C",
+      "explanation": "'A number of' takes a plural verb; 'the number of' takes a singular verb.",
+      "difficulty": 1
+    },
+    {
+      "id": "m12e26",
+      "topic": "en-tense-agreement",
+      "q": "The train ___ by the time we reached the station.",
+      "options": [
+        "had left",
+        "has left",
+        "would leave",
+        "is leaving"
+      ],
+      "answer": "A",
+      "explanation": "An earlier past action before another past action takes the past perfect.",
+      "difficulty": 2
+    },
+    {
+      "id": "m12e27",
+      "topic": "en-fill-in",
+      "q": "Rahul has taken ___ M.Sc. in Physics from Calcutta University.",
+      "options": [
+        "a",
+        "the",
+        "some",
+        "an"
+      ],
+      "answer": "D",
+      "explanation": "The article depends on the sound: 'M' is pronounced 'em', a vowel sound, so 'an' is used.",
+      "difficulty": 1
+    },
+    {
+      "id": "m12e28",
+      "topic": "en-fill-in",
+      "q": "It is getting dark here. ___ I switch on the light?",
+      "options": [
+        "Must",
+        "Shall",
+        "Ought",
+        "Dare"
+      ],
+      "answer": "B",
+      "explanation": "'Shall I' is used to make an offer or ask for a suggestion; 'must' and 'ought' do not fit.",
+      "difficulty": 1
+    },
+    {
+      "id": "m12e29",
+      "topic": "en-misc",
+      "q": "The feminine gender of 'Sultan' is",
+      "options": [
+        "Sultaness",
+        "Sultana",
+        "Sultanee",
+        "Sultanress"
+      ],
+      "answer": "B",
+      "explanation": "'Sultana' is the standard feminine of 'Sultan'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m12e30",
+      "topic": "en-misc",
+      "q": "The sun smiled down on the little village. — The figure of speech used here is",
+      "options": [
+        "Simile",
+        "Metaphor",
+        "Personification",
+        "Hyperbole"
+      ],
+      "answer": "C",
+      "explanation": "A non-living thing (the sun) is given the human act of smiling, which is personification.",
+      "difficulty": 1
+    },
+    {
+      "id": "m12e31",
+      "topic": "en-prepositions",
+      "q": "The young soldier stuck ___ his decision even under heavy pressure.",
+      "options": [
+        "to",
+        "on",
+        "with",
+        "at"
+      ],
+      "answer": "A",
+      "explanation": "'Stick to' a decision or principle means to hold firmly to it.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m12e32",
+      "topic": "en-phrasal-verbs",
+      "q": "At the end of the lecture, the professor ___ the main points of the lesson.",
+      "options": [
+        "summed in",
+        "summed on",
+        "summed out",
+        "summed up"
+      ],
+      "answer": "D",
+      "explanation": "'Sum up' means to give a short summary of the main points.",
+      "difficulty": 2,
+      "spare": true
+    },
+    {
+      "id": "m12e33",
+      "topic": "en-idioms",
+      "q": "Beware of Kamal; he is a snake in the grass. Here 'a snake in the grass' means",
+      "options": [
+        "a very poor person",
+        "a person who is easily frightened",
+        "a treacherous person who pretends to be a friend",
+        "a lazy and careless person"
+      ],
+      "answer": "C",
+      "explanation": "The idiom describes a hidden enemy who seems friendly.",
+      "difficulty": 2,
+      "spare": true
+    },
+    {
+      "id": "m12e34",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Sporadic' is",
+      "options": [
+        "Constant",
+        "Occasional",
+        "Frequent",
+        "Sudden"
+      ],
+      "answer": "B",
+      "explanation": "'Sporadic' means happening now and then, at irregular intervals; 'constant' is the opposite.",
+      "difficulty": 2,
+      "spare": true
+    },
+    {
+      "id": "m12e35",
+      "topic": "en-fill-in",
+      "q": "The ___ of the lake was so calm that we could see our faces in it.",
+      "options": [
+        "service",
+        "surplus",
+        "summit",
+        "surface"
+      ],
+      "answer": "D",
+      "explanation": "'Surface' means the outer layer or top of water; 'service' and 'surplus' are different words.",
+      "difficulty": 1,
+      "spare": true
+    }
+  ]
+}

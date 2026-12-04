@@ -1,0 +1,8 @@
+{
+  "key": "ar-compound-interest",
+  "ok": true,
+  "checked": "2026-11-30",
+  "fixes": [
+    "Trap block: replaced the unsupported claim that 13,210 and 13,320 are 'the same digits shuffled' with a check on the last three digits (310). Re-solved all 6 examples, both tables and every shortcut figure with python3; all correct. The 4 PYQ examples match the pyq JSON (2019 FN Q55/Q63, 2019 AN Q41/Q57, 2023 S4 Q60) in wording, options and answers."
+  ]
+}

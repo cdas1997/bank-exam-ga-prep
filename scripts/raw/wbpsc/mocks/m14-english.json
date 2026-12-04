@@ -1,0 +1,501 @@
+{
+  "mock": 14,
+  "section": "english",
+  "questions": [
+    {
+      "id": "m14e01",
+      "topic": "en-prepositions",
+      "q": "The villagers were quite unaware ___ the approaching flood.",
+      "options": [
+        "about",
+        "of",
+        "for",
+        "with"
+      ],
+      "answer": "B",
+      "explanation": "'Unaware' takes the preposition 'of'. 'About' is a common but wrong collocation here.",
+      "difficulty": 1
+    },
+    {
+      "id": "m14e02",
+      "topic": "en-prepositions",
+      "q": "The match was postponed owing ___ heavy rain.",
+      "options": [
+        "of",
+        "for",
+        "by",
+        "to"
+      ],
+      "answer": "D",
+      "explanation": "'Owing to' is a compound preposition meaning 'because of'. The other options do not form a standard phrase.",
+      "difficulty": 2
+    },
+    {
+      "id": "m14e03",
+      "topic": "en-prepositions",
+      "q": "Eggs are usually sold ___ the dozen.",
+      "options": [
+        "by",
+        "in",
+        "on",
+        "for"
+      ],
+      "answer": "A",
+      "explanation": "We say 'sell by the dozen/kilo/metre'; 'by' shows the unit of measure.",
+      "difficulty": 1
+    },
+    {
+      "id": "m14e04",
+      "topic": "en-prepositions",
+      "q": "The thief was caught ___ the very act of stealing.",
+      "options": [
+        "at",
+        "on",
+        "in",
+        "during"
+      ],
+      "answer": "C",
+      "explanation": "The fixed phrase is 'caught in the act'. 'At' and 'on' do not fit this idiom.",
+      "difficulty": 1
+    },
+    {
+      "id": "m14e05",
+      "topic": "en-phrasal-verbs",
+      "q": "I can vouch for his honesty; he has never cheated anyone. Here 'vouch for' means",
+      "options": [
+        "give assurance about",
+        "complain about",
+        "search for",
+        "make fun of"
+      ],
+      "answer": "A",
+      "explanation": "'Vouch for' means to confirm or guarantee that someone or something is true or good. It is not about searching or complaining.",
+      "difficulty": 3
+    },
+    {
+      "id": "m14e06",
+      "topic": "en-phrasal-verbs",
+      "q": "We have used up all the sugar, so please buy some more. Here 'used up' means",
+      "options": [
+        "bought in bulk",
+        "stored safely",
+        "shared equally",
+        "finished completely"
+      ],
+      "answer": "D",
+      "explanation": "'Use up' means to consume something entirely until none is left.",
+      "difficulty": 1
+    },
+    {
+      "id": "m14e07",
+      "topic": "en-idioms",
+      "q": "She could not come to the party because she was feeling under the weather. Here 'under the weather' means",
+      "options": [
+        "very angry",
+        "slightly unwell",
+        "badly dressed",
+        "cheerful"
+      ],
+      "answer": "B",
+      "explanation": "'Under the weather' means mildly ill or in low spirits; it has nothing to do with clothes or rain.",
+      "difficulty": 1
+    },
+    {
+      "id": "m14e08",
+      "topic": "en-idioms",
+      "q": "Poverty and illiteracy form a vicious circle in many villages. Here 'a vicious circle' means",
+      "options": [
+        "a cruel gang of criminals",
+        "a round field with a fence",
+        "a situation in which one problem causes another that worsens the first",
+        "a series of cheerful events"
+      ],
+      "answer": "C",
+      "explanation": "A vicious circle is a chain in which each bad effect strengthens its own cause.",
+      "difficulty": 2
+    },
+    {
+      "id": "m14e09",
+      "topic": "en-idioms",
+      "q": "After the long debate, the opposition gained the upper hand. Here 'the upper hand' means",
+      "options": [
+        "control or advantage",
+        "a higher salary",
+        "a difficult task",
+        "sudden fear"
+      ],
+      "answer": "A",
+      "explanation": "'To gain the upper hand' means to get the advantage over a rival.",
+      "difficulty": 2
+    },
+    {
+      "id": "m14e10",
+      "topic": "en-synonyms",
+      "q": "Choose the word nearest in meaning to 'Vanquish'.",
+      "options": [
+        "Vanish",
+        "Punish",
+        "Value",
+        "Defeat"
+      ],
+      "answer": "D",
+      "explanation": "'Vanquish' means to defeat completely. 'Vanish' only looks similar; it means to disappear.",
+      "difficulty": 1
+    },
+    {
+      "id": "m14e11",
+      "topic": "en-synonyms",
+      "q": "Choose the word nearest in meaning to 'Venerable'.",
+      "options": [
+        "Vengeful",
+        "Valuable",
+        "Revered",
+        "Variable"
+      ],
+      "answer": "C",
+      "explanation": "'Venerable' describes a person worthy of deep respect, so 'revered' is closest. 'Vengeful' means eager for revenge.",
+      "difficulty": 3
+    },
+    {
+      "id": "m14e12",
+      "topic": "en-synonyms",
+      "q": "Choose the word nearest in meaning to 'Vigilant'.",
+      "options": [
+        "Violent",
+        "Watchful",
+        "Valiant",
+        "Vacant"
+      ],
+      "answer": "B",
+      "explanation": "'Vigilant' means keenly watchful to avoid danger. 'Valiant' means brave.",
+      "difficulty": 1
+    },
+    {
+      "id": "m14e13",
+      "topic": "en-antonyms",
+      "q": "Choose the word opposite in meaning to 'Valiant'.",
+      "options": [
+        "Brave",
+        "Clever",
+        "Careless",
+        "Cowardly"
+      ],
+      "answer": "D",
+      "explanation": "'Valiant' means brave, so its opposite is 'cowardly'. 'Brave' is a synonym, not an antonym.",
+      "difficulty": 1
+    },
+    {
+      "id": "m14e14",
+      "topic": "en-antonyms",
+      "q": "Choose the word opposite in meaning to 'Voluntary'.",
+      "options": [
+        "Compulsory",
+        "Willing",
+        "Generous",
+        "Casual"
+      ],
+      "answer": "A",
+      "explanation": "'Voluntary' means done by free choice; 'compulsory' means forced or required. 'Willing' is a synonym.",
+      "difficulty": 1
+    },
+    {
+      "id": "m14e15",
+      "topic": "en-one-word",
+      "q": "One word for: having no equal; the only one of its kind",
+      "options": [
+        "Universal",
+        "Unique",
+        "Unanimous",
+        "Uniform"
+      ],
+      "answer": "B",
+      "explanation": "'Unique' means being the only one of its kind. 'Unanimous' means agreed upon by all.",
+      "difficulty": 1
+    },
+    {
+      "id": "m14e16",
+      "topic": "en-one-word",
+      "q": "One word for: the wilful destruction of public or private property",
+      "options": [
+        "Vengeance",
+        "Vagrancy",
+        "Vandalism",
+        "Vanity"
+      ],
+      "answer": "C",
+      "explanation": "Vandalism is deliberate damage to property. Vengeance is revenge; vagrancy is a wandering life without a home.",
+      "difficulty": 1
+    },
+    {
+      "id": "m14e17",
+      "topic": "en-spelling",
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Unecessary",
+        "Unnecesary",
+        "Unnecessery",
+        "Unnecessary"
+      ],
+      "answer": "D",
+      "explanation": "Un- + necessary keeps both n's, and 'necessary' has one c and double s.",
+      "difficulty": 2
+    },
+    {
+      "id": "m14e18",
+      "topic": "en-spelling",
+      "q": "A weather ___ on the roof shows the direction of the wind.",
+      "options": [
+        "vane",
+        "vain",
+        "vein",
+        "veil"
+      ],
+      "answer": "A",
+      "explanation": "A 'vane' turns with the wind. 'Vain' means conceited or useless; 'vein' is a blood vessel; 'veil' is a covering.",
+      "difficulty": 2
+    },
+    {
+      "id": "m14e19",
+      "topic": "en-voice",
+      "q": "Change the voice: The villagers have elected a new headman.",
+      "options": [
+        "A new headman is elected by the villagers.",
+        "A new headman had been elected by the villagers.",
+        "A new headman has been elected by the villagers.",
+        "A new headman has elected the villagers."
+      ],
+      "answer": "C",
+      "explanation": "The present perfect active 'have elected' becomes 'has been elected' in the passive. Changing the tense, as in the other options, is wrong.",
+      "difficulty": 1
+    },
+    {
+      "id": "m14e20",
+      "topic": "en-voice",
+      "q": "Change the voice: Why did the manager reject the application?",
+      "options": [
+        "Why is the application rejected by the manager?",
+        "Why was the application rejected by the manager?",
+        "Why the application was rejected by the manager?",
+        "Why had the application been rejected by the manager?"
+      ],
+      "answer": "B",
+      "explanation": "Simple past 'did reject' becomes 'was rejected'; the question word stays first and the auxiliary comes before the subject.",
+      "difficulty": 2
+    },
+    {
+      "id": "m14e21",
+      "topic": "en-narration",
+      "q": "Choose the correct indirect form: Udit said to his mother, 'I am leaving for Delhi now.'",
+      "options": [
+        "Udit told his mother that he was leaving for Delhi then.",
+        "Udit told his mother that he is leaving for Delhi now.",
+        "Udit told his mother that he had been leaving for Delhi then.",
+        "Udit told his mother that I was leaving for Delhi then."
+      ],
+      "answer": "A",
+      "explanation": "'Said to' becomes 'told'; the present continuous shifts to past continuous, 'I' becomes 'he', and 'now' becomes 'then'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m14e22",
+      "topic": "en-transformation",
+      "q": "Unless you work hard, you will not pass. — This is a/an",
+      "options": [
+        "Simple sentence",
+        "Compound sentence",
+        "Exclamatory sentence",
+        "Complex sentence"
+      ],
+      "answer": "D",
+      "explanation": "It has a main clause and a subordinate clause beginning with 'unless', so it is complex.",
+      "difficulty": 2
+    },
+    {
+      "id": "m14e23",
+      "topic": "en-transformation",
+      "q": "Change into an interrogative sentence: Nobody can deny this fact.",
+      "options": [
+        "Can nobody deny this fact?",
+        "Who can deny this fact?",
+        "Who cannot deny this fact?",
+        "Why can nobody deny this fact?"
+      ],
+      "answer": "B",
+      "explanation": "A negative assertion 'Nobody can ...' becomes a positive rhetorical question 'Who can ...?'. 'Who cannot deny' reverses the meaning.",
+      "difficulty": 3
+    },
+    {
+      "id": "m14e24",
+      "topic": "en-parts-of-speech",
+      "q": "Everybody was present except Ravi. In this sentence 'except' is a/an",
+      "options": [
+        "Conjunction",
+        "Adverb",
+        "Preposition",
+        "Verb"
+      ],
+      "answer": "C",
+      "explanation": "'Except' here governs the noun 'Ravi', so it is a preposition.",
+      "difficulty": 2
+    },
+    {
+      "id": "m14e25",
+      "topic": "en-tense-agreement",
+      "q": "Five hundred rupees ___ a fair price for this bag.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have been"
+      ],
+      "answer": "A",
+      "explanation": "A sum of money treated as one amount takes a singular verb, so 'is' is correct.",
+      "difficulty": 2
+    },
+    {
+      "id": "m14e26",
+      "topic": "en-tense-agreement",
+      "q": "By the time the ambulance arrived, the patient ___.",
+      "options": [
+        "has died",
+        "had died",
+        "would die",
+        "is dying"
+      ],
+      "answer": "B",
+      "explanation": "Two past actions: the earlier one takes the past perfect 'had died'.",
+      "difficulty": 1
+    },
+    {
+      "id": "m14e27",
+      "topic": "en-fill-in",
+      "q": "She is ___ European.",
+      "options": [
+        "an",
+        "the",
+        "no article",
+        "a"
+      ],
+      "answer": "D",
+      "explanation": "'European' begins with the sound /yu/, a consonant sound, so 'a' is used.",
+      "difficulty": 2
+    },
+    {
+      "id": "m14e28",
+      "topic": "en-fill-in",
+      "q": "He worked hard so that he ___ pass the examination.",
+      "options": [
+        "may",
+        "must",
+        "might",
+        "shall"
+      ],
+      "answer": "C",
+      "explanation": "After a past-tense main verb, a purpose clause takes the past modal 'might'; 'may' belongs to present or future sense.",
+      "difficulty": 2
+    },
+    {
+      "id": "m14e29",
+      "topic": "en-misc",
+      "q": "The masculine gender of 'Widow' is",
+      "options": [
+        "Widower",
+        "Widowman",
+        "Widow-boy",
+        "Widowist"
+      ],
+      "answer": "A",
+      "explanation": "The masculine of 'widow' is 'widower'; it is one of the few masculines formed from the feminine word.",
+      "difficulty": 1
+    },
+    {
+      "id": "m14e30",
+      "topic": "en-misc",
+      "q": "The noun form of 'Valid' is",
+      "options": [
+        "Validate",
+        "Validly",
+        "Valuable",
+        "Validity"
+      ],
+      "answer": "D",
+      "explanation": "The noun from the adjective 'valid' is 'validity'. 'Validate' is a verb and 'validly' an adverb.",
+      "difficulty": 1
+    },
+    {
+      "id": "m14e31",
+      "topic": "en-prepositions",
+      "q": "He was absent ___ school yesterday.",
+      "options": [
+        "at",
+        "from",
+        "in",
+        "of"
+      ],
+      "answer": "B",
+      "explanation": "'Absent from' is the standard collocation.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m14e32",
+      "topic": "en-prepositions",
+      "q": "He succeeded ___ passing the examination in the first attempt.",
+      "options": [
+        "at",
+        "on",
+        "in",
+        "with"
+      ],
+      "answer": "C",
+      "explanation": "The verb 'succeed' takes 'in' before a gerund.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m14e33",
+      "topic": "en-idioms",
+      "q": "Every life has its ups and downs. Here 'ups and downs' means",
+      "options": [
+        "stairs and slopes",
+        "hills and valleys",
+        "rises in price",
+        "good and bad times"
+      ],
+      "answer": "D",
+      "explanation": "The idiom means changes of fortune, good and bad, in life.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m14e34",
+      "topic": "en-synonyms",
+      "q": "Choose the word nearest in meaning to 'Ubiquitous'.",
+      "options": [
+        "Omnipresent",
+        "Ugly",
+        "Rare",
+        "Unusual"
+      ],
+      "answer": "A",
+      "explanation": "'Ubiquitous' means found everywhere, i.e. omnipresent.",
+      "difficulty": 3,
+      "spare": true
+    },
+    {
+      "id": "m14e35",
+      "topic": "en-one-word",
+      "q": "One word for: a person who wanders from place to place with no fixed home",
+      "options": [
+        "Veteran",
+        "Vagabond",
+        "Vendor",
+        "Victim"
+      ],
+      "answer": "B",
+      "explanation": "A vagabond is a wanderer without a settled home.",
+      "difficulty": 2,
+      "spare": true
+    }
+  ]
+}

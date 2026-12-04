@@ -1,0 +1,8 @@
+{
+  "key": "ar-ratio",
+  "ok": true,
+  "checked": "2026-11-30",
+  "fixes": [
+    "Added exception (equal terms / 1 : 1) to the rule that adding the same number to both terms changes a ratio, in recall and rule block."
+  ]
+}
