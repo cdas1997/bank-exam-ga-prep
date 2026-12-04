@@ -1,0 +1,459 @@
+{
+  "facts": [
+    {
+      "id": "f-2026-02-u19-world-cup-india",
+      "category": "sports",
+      "month": "2026-02",
+      "date": "2026-02-06",
+      "statement_en": "India beat England by 100 runs in the final at Harare Sports Club, Harare, on 6 February 2026 to win the ICC Under-19 Men's Cricket World Cup for a record sixth time, with Vaibhav Sooryavanshi scoring 175 off 80 balls, the highest individual score in a U19 World Cup final.",
+      "statement_bn": "2026 সালের 6 ফেব্রুয়ারি হারারে স্পোর্টস ক্লাবে ফাইনালে ইংল্যান্ডকে 100 রানে হারিয়ে ভারত রেকর্ড ষষ্ঠবার আইসিসি অনূর্ধ্ব-19 পুরুষ ক্রিকেট বিশ্বকাপ জেতে; বৈভব সূর্যবংশী 80 বলে 175 রান করেন, যা অনূর্ধ্ব-19 বিশ্বকাপ ফাইনালে সর্বোচ্চ ব্যক্তিগত স্কোর।",
+      "related": "India's captain was Ayush Mhatre and England's captain was Thomas Rew.",
+      "related_bn": "ভারতের অধিনায়ক ছিলেন আয়ুষ মাত্রে এবং ইংল্যান্ডের অধিনায়ক টমাস রিউ।",
+      "sources": [
+        {
+          "url": "https://www.icc-cricket.com/news/dominant-india-beat-england-to-lift-the-u19-world-cup",
+          "publisher": "ICC",
+          "official": true
+        },
+        {
+          "url": "https://www.outlookindia.com/sports/cricket/india-vs-england-live-streaming-icc-under-19-world-cup-2026-final-result-toss-playing-xis",
+          "publisher": "Outlook India",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Related trimmed: removed unverified host/England-title claims (2026 edition co-hosted by Zimbabwe and Namibia). Main statement confirmed by ICC report."
+    },
+    {
+      "id": "f-2026-02-wpl-2026-rcb",
+      "category": "sports",
+      "month": "2026-02",
+      "date": "2026-02-05",
+      "statement_en": "Royal Challengers Bengaluru beat Delhi Capitals by six wickets in the Women's Premier League 2026 final at BCA Stadium, Vadodara, to win their second WPL title after 2024, with Smriti Mandhana scoring 87 off 41 balls.",
+      "statement_bn": "2026 সালের 5 ফেব্রুয়ারি ভদোদরার বিসিএ স্টেডিয়ামে উইমেন্স প্রিমিয়ার লিগ 2026-এর ফাইনালে রয়্যাল চ্যালেঞ্জার্স বেঙ্গালুরু দিল্লি ক্যাপিটালসকে 6 উইকেটে হারিয়ে 2024-এর পর দ্বিতীয়বার শিরোপা জেতে; স্মৃতি মান্ধানা 41 বলে 87 রান করেন।",
+      "related": "RCB captain was Smriti Mandhana and Delhi Capitals captain was Jemimah Rodrigues; Delhi made 203/4, then the highest total in a WPL final.",
+      "related_bn": "আরসিবি-র অধিনায়ক স্মৃতি মান্ধানা ও দিল্লি ক্যাপিটালসের অধিনায়ক জেমাইমা রদ্রিগেজ; দিল্লি 203/4 রান করে, যা তখন পর্যন্ত ডব্লিউপিএল ফাইনালে সর্বোচ্চ।",
+      "sources": [
+        {
+          "url": "https://www.wplt20.com",
+          "publisher": "Women's Premier League (WPL)",
+          "official": true
+        },
+        {
+          "url": "https://www.outlookindia.com/sports/cricket/royal-challengers-bengaluru-vs-delhi-capitals-wpl-2026-final-toss-update-playing-xis-rcb-vs-dc-match-report",
+          "publisher": "Outlook India",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed unverified Purple Cap claim from related; result, venue, score confirmed (Outlook India)."
+    },
+    {
+      "id": "f-2026-02-budget-capex",
+      "category": "national",
+      "month": "2026-02",
+      "date": "2026-02-01",
+      "statement_en": "Finance Minister Nirmala Sitharaman presented the Union Budget 2026-27 on 1 February 2026, proposing public capital expenditure of Rs 12.2 lakh crore and a fiscal deficit target of 4.3% of GDP for 2026-27, with no change in income tax rates or slabs.",
+      "statement_bn": "2026 সালের 1 ফেব্রুয়ারি কেন্দ্রীয় অর্থমন্ত্রী নির্মলা সীতারমন 2026-27 অর্থবর্ষের কেন্দ্রীয় বাজেট পেশ করেন; এতে সরকারি মূলধনী ব্যয় 12.2 লক্ষ কোটি টাকা এবং রাজকোষ ঘাটতির লক্ষ্য জিডিপির 4.3% ধরা হয়, আয়কর হার ও স্ল্যাবে কোনো পরিবর্তন হয়নি।",
+      "related": "Capital expenditure was Rs 11.2 lakh crore in the previous year; total expenditure is estimated at Rs 53.5 lakh crore; the Budget also announced a Dankuni (West Bengal) to Surat (Gujarat) freight corridor and seven high-speed rail corridors.",
+      "related_bn": "আগের বছরে মূলধনী ব্যয় ছিল 11.2 লক্ষ কোটি টাকা; মোট ব্যয়ের প্রাক্কলন 53.5 লক্ষ কোটি টাকা; বাজেটে ডানকুনি (পশ্চিমবঙ্গ) থেকে সুরাট (গুজরাট) পণ্য করিডর এবং সাতটি দ্রুতগতির রেল করিডরের ঘোষণাও ছিল।",
+      "sources": [
+        {
+          "url": "https://www.investindia.gov.in/team-india-blogs/indias-union-budget-fy-2026-27-key-highlights",
+          "publisher": "Invest India (Government of India)",
+          "official": true
+        },
+        {
+          "url": "https://scroll.in/latest/1090413/scroll_in",
+          "publisher": "Scroll.in",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-02-budget-biopharma-shakti",
+      "category": "national",
+      "month": "2026-02",
+      "date": "2026-02-01",
+      "statement_en": "The Union Budget 2026-27 announced Biopharma SHAKTI, a Rs 10,000 crore programme over five years to make India a global biopharma manufacturing hub.",
+      "statement_bn": "2026-27 সালের কেন্দ্রীয় বাজেটে বায়োফার্মা শক্তি (Biopharma SHAKTI) নামে পাঁচ বছরে 10,000 কোটি টাকার কর্মসূচি ঘোষণা করা হয়, যার লক্ষ্য ভারতকে বিশ্বের বায়োফার্মা উৎপাদন কেন্দ্র করে তোলা।",
+      "related": "The Budget was presented by Nirmala Sitharaman on 1 February 2026 (a Sunday).",
+      "related_bn": "বাজেটটি পেশ করেন নির্মলা সীতারমন, 2026 সালের 1 ফেব্রুয়ারি (রবিবার)।",
+      "sources": [
+        {
+          "url": "https://www.investindia.gov.in/team-india-blogs/indias-union-budget-fy-2026-27-key-highlights",
+          "publisher": "Invest India (Government of India)",
+          "official": true
+        },
+        {
+          "url": "https://www.businesstoday.in/union-budget/story/union-budget-2026-strategic-push-for-manufacturing-across-biopharma-semiconductors-and-rare-earths-513992-2026-02-01",
+          "publisher": "Business Today",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-02-rbi-mpc-repo-5-25",
+      "category": "economy",
+      "month": "2026-02",
+      "date": "2026-02-06",
+      "statement_en": "The Reserve Bank of India's Monetary Policy Committee, at its meeting of 4-6 February 2026, kept the policy repo rate unchanged at 5.25% with a neutral stance; the SDF rate stayed at 5.00% and the MSF rate and Bank Rate at 5.50%.",
+      "statement_bn": "2026 সালের 4-6 ফেব্রুয়ারির বৈঠকে ভারতীয় রিজার্ভ ব্যাংকের মুদ্রানীতি কমিটি রেপো রেট 5.25%-এ অপরিবর্তিত রাখে এবং নিরপেক্ষ অবস্থান বজায় রাখে; এসডিএফ রেট 5.00% এবং এমএসএফ রেট ও ব্যাংক রেট 5.50% থাকে।",
+      "related": "The decision to hold the rate was unanimous; the RBI Governor is Sanjay Malhotra; RBI's 2025-26 GDP growth estimate cited was 7.4% (first advance estimates).",
+      "related_bn": "রেট অপরিবর্তিত রাখার সিদ্ধান্ত সর্বসম্মত ছিল; আরবিআই গভর্নর সঞ্জয় মালহোত্রা; উদ্ধৃত 2025-26 জিডিপি বৃদ্ধির প্রাক্কলন 7.4% (প্রথম অগ্রিম অনুমান)।",
+      "sources": [
+        {
+          "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=62169",
+          "publisher": "Reserve Bank of India",
+          "official": true
+        },
+        {
+          "url": "https://www.tribuneindia.com/news/business/rbi-keeps-repo-rate-unchanged-at-5-25-maintains-neutral-stance-amid-global-policy-divergence/",
+          "publisher": "The Tribune",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-02-india-us-interim-framework",
+      "category": "international",
+      "month": "2026-02",
+      "date": "2026-02-07",
+      "statement_en": "India and the United States issued a joint statement announcing a framework for an Interim Agreement on reciprocal and mutually beneficial trade, under which the US would apply an 18% reciprocal tariff on Indian goods and India intends to buy 500 billion dollars of US goods over five years (the White House statement is dated 6 February; India released it on 7 February 2026).",
+      "statement_bn": "ভারত ও মার্কিন যুক্তরাষ্ট্র পারস্পরিক ও পারস্পরিক সুবিধাজনক বাণিজ্যের জন্য একটি অন্তর্বর্তী চুক্তির কাঠামো ঘোষণা করে যৌথ বিবৃতি প্রকাশ করে; এতে ভারতীয় পণ্যে মার্কিন শুল্ক 18% এবং পাঁচ বছরে ভারতের 500 বিলিয়ন ডলারের মার্কিন পণ্য কেনার অভিপ্রায় উল্লেখ আছে (হোয়াইট হাউসের বিবৃতির তারিখ 6 ফেব্রুয়ারি; ভারত 7 ফেব্রুয়ারি প্রকাশ করে)।",
+      "related": "The purchases cover energy products, aircraft and parts, precious metals, technology products and coking coal; the framework feeds into the wider Bilateral Trade Agreement (BTA) negotiations.",
+      "related_bn": "কেনাকাটার মধ্যে আছে জ্বালানি পণ্য, বিমান ও যন্ত্রাংশ, মূল্যবান ধাতু, প্রযুক্তি পণ্য ও কোকিং কয়লা; কাঠামোটি বৃহত্তর দ্বিপাক্ষিক বাণিজ্য চুক্তি (বিটিএ) আলোচনার অংশ।",
+      "sources": [
+        {
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/02/united-states-india-joint-statement",
+          "publisher": "The White House (US Government)",
+          "official": true
+        },
+        {
+          "url": "https://www.tribuneindia.com/news/india/india-us-issue-joint-statement-on-interim-trade-deal/",
+          "publisher": "The Tribune",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-02-manipur-khemchand-cm",
+      "category": "national",
+      "month": "2026-02",
+      "date": "2026-02-04",
+      "statement_en": "Yumnam Khemchand Singh of the BJP was sworn in as Chief Minister of Manipur on 4 February 2026 at Lok Bhavan, Imphal, after President's Rule, imposed on 13 February 2025, was revoked.",
+      "statement_bn": "রাষ্ট্রপতি শাসন (13 ফেব্রুয়ারি 2025-এ জারি) প্রত্যাহারের পর 2026 সালের 4 ফেব্রুয়ারি ইম্ফলের লোক ভবনে বিজেপির ইউমনাম খেমচাঁদ সিং মণিপুরের মুখ্যমন্ত্রী হিসেবে শপথ নেন।",
+      "related": "Governor Ajay Kumar Bhalla administered the oath; Nemcha Kipgen (BJP) and Losii Dikho (NPF) were sworn in as Deputy Chief Ministers; President's Rule followed the resignation of N. Biren Singh.",
+      "related_bn": "রাজ্যপাল অজয়কুমার ভাল্লা শপথ পাঠ করান; নেমচা কিপগেন (বিজেপি) ও লোসি দিখো (এনপিএফ) উপমুখ্যমন্ত্রী হিসেবে শপথ নেন; এন বীরেন সিংয়ের পদত্যাগের পর রাষ্ট্রপতি শাসন জারি হয়েছিল।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/presidents-rule-revoked-in-manipur/",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.deccanherald.com/amp/story/india%2Fmanipur%2Fyumnam-khemchand-singh-sworn-in-as-manipur-cm-governor-bhalla-administers-oath-3886319",
+          "publisher": "Deccan Herald",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-02-urban-challenge-fund",
+      "category": "national",
+      "month": "2026-02",
+      "date": "2026-02-13",
+      "statement_en": "On 13 February 2026 the Union Cabinet approved the Urban Challenge Fund with total central assistance of Rs 1 lakh crore, to unlock Rs 4 lakh crore of urban investment over five years.",
+      "statement_bn": "2026 সালের 13 ফেব্রুয়ারি কেন্দ্রীয় মন্ত্রিসভা মোট 1 লক্ষ কোটি টাকা কেন্দ্রীয় সহায়তা সহ 'আরবান চ্যালেঞ্জ ফান্ড' অনুমোদন করে, যার লক্ষ্য পাঁচ বছরে শহরাঞ্চলে 4 লক্ষ কোটি টাকার বিনিয়োগ।",
+      "related": "Central assistance covers 25% of project cost, provided projects raise at least 50% of cost from the market.",
+      "related_bn": "কেন্দ্রীয় সহায়তা প্রকল্পব্যয়ের 25%, শর্ত হলো প্রকল্পকে অন্তত 50% ব্যয় বাজার থেকে তুলতে হবে।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/cabinet-approves-launch-of-urban-challenge-fund-with-a-total-central-assistance-of-rs-one-lakh-crore",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://theprint.in/india/cabinet-approves-rs-1-lakh-crore-urban-challenge-fund-to-drive-market-led-urban-transformation/2854827",
+          "publisher": "ThePrint",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Meeting was held Friday 13 February 2026 (announced 14 February); date corrected."
+    },
+    {
+      "id": "f-2026-02-startup-fund-of-funds-2",
+      "category": "national",
+      "month": "2026-02",
+      "date": "2026-02-13",
+      "statement_en": "On 13 February 2026 the Union Cabinet approved Startup India Fund of Funds 2.0 with a corpus of Rs 10,000 crore to mobilise venture capital for startups.",
+      "statement_bn": "2026 সালের 13 ফেব্রুয়ারি কেন্দ্রীয় মন্ত্রিসভা স্টার্টআপগুলির জন্য ভেঞ্চার ক্যাপিটাল সংগ্রহের লক্ষ্যে 10,000 কোটি টাকার তহবিল নিয়ে 'স্টার্টআপ ইন্ডিয়া ফান্ড অফ ফান্ডস 2.0' অনুমোদন করে।",
+      "related": "The same Cabinet meeting also approved a 11.56 km Noida Metro extension from Sector 142 to Botanical Garden.",
+      "related_bn": "একই মন্ত্রিসভা বৈঠকে সেক্টর 142 থেকে বোটানিক্যাল গার্ডেন পর্যন্ত 11.56 কিমি নয়ডা মেট্রো সম্প্রসারণও অনুমোদিত হয়।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/cabinet-approves-launch-of-urban-challenge-fund-with-a-total-central-assistance-of-rs-one-lakh-crore",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.freepressjournal.in/business/cabinet-clears-mega-projects-worth-147-lakh-crore-rail-metro-startup-urban-push-get-big-boost",
+          "publisher": "Free Press Journal",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Meeting was held Friday 13 February 2026 (announced 14 February); date corrected."
+    },
+    {
+      "id": "f-2026-02-cabinet-seva-teerth",
+      "category": "national",
+      "month": "2026-02",
+      "date": "2026-02-13",
+      "statement_en": "The 13 February 2026 Union Cabinet meeting was the last held in South Block; future Cabinet meetings are to be held at Seva Teerth, and North and South Block will become part of the Yuga Yugeen Bharat Museum.",
+      "statement_bn": "2026 সালের 13 ফেব্রুয়ারির কেন্দ্রীয় মন্ত্রিসভার বৈঠক ছিল সাউথ ব্লকে শেষ বৈঠক; ভবিষ্যতে মন্ত্রিসভার বৈঠক হবে 'সেবা তীর্থ'-এ এবং নর্থ ব্লক ও সাউথ ব্লক 'যুগ যুগীন ভারত' জাদুঘরের অংশ হবে।",
+      "related": "At that final South Block meeting the Cabinet approved road and rail projects worth Rs 1,60,504 crore.",
+      "related_bn": "সাউথ ব্লকের সেই শেষ বৈঠকে মন্ত্রিসভা 1,60,504 কোটি টাকার সড়ক ও রেল প্রকল্প অনুমোদন করে।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/cabinet-approves-launch-of-urban-challenge-fund-with-a-total-central-assistance-of-rs-one-lakh-crore",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://morungexpress.com/cabinet-approves-road-rail-projects-worth-rs-160504-crore-in-last-south-block-meeting",
+          "publisher": "Morung Express",
+          "official": false
+        },
+        {
+          "url": "https://morungexpress.com/cabinet-approves-road-rail-projects-worth-rs-160504-crore-in-last-south-block-meeting",
+          "publisher": "Morung Express (IANS)",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Meeting was held Friday 13 February 2026 (announced 14 February); date corrected."
+    },
+    {
+      "id": "f-2026-02-exercise-dharma-guardian",
+      "category": "science-defence",
+      "month": "2026-02",
+      "date": "2026-02-24",
+      "statement_en": "The 7th edition of the India-Japan joint military exercise Dharma Guardian began on 24 February 2026 in Uttarakhand, with about 120 personnel from each side and a focus on semi-urban operations.",
+      "statement_bn": "ভারত-জাপান যৌথ সামরিক মহড়া 'ধর্ম গার্ডিয়ান'-এর সপ্তম সংস্করণ 2026 সালের 24 ফেব্রুয়ারি উত্তরাখণ্ডে শুরু হয়; প্রতি পক্ষের প্রায় 120 জন সেনা অংশ নেন এবং আধা-শহুরে পরিবেশে অভিযানের উপর জোর দেওয়া হয়।",
+      "related": "The Indian contingent is from the Ladakh Scouts and the Japanese side from the 32nd Infantry Regiment of the Japan Ground Self-Defence Force; the exercise runs until 9 March.",
+      "related_bn": "ভারতীয় দল লাদাখ স্কাউটস থেকে এবং জাপানি দল জাপান গ্রাউন্ড সেলফ-ডিফেন্স ফোর্সের 32তম পদাতিক রেজিমেন্ট থেকে; মহড়াটি 9 মার্চ পর্যন্ত চলে।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/7th-edition-of-annual-joint-military-exercise-dharma-guardian-between-india-japan-commences-today-in-uttarakhand",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.lokmattimes.com/national/india-japan-joint-military-exercise-dharma-guardian-2026-to-be-held-in-uttarakhand-from-feb-24-to-mar-9/amp",
+          "publisher": "Lokmat Times",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed unverified venue (Chaubattia) and alternation claim; rest confirmed by AIR."
+    },
+    {
+      "id": "f-2026-02-exercise-vajra-prahar",
+      "category": "science-defence",
+      "month": "2026-02",
+      "date": "2026-02-24",
+      "statement_en": "The 16th edition of the India-US joint special forces exercise Vajra Prahar began on 24 February 2026 at the Special Forces Training School, Bakloh, Himachal Pradesh.",
+      "statement_bn": "ভারত-মার্কিন যৌথ বিশেষ বাহিনী মহড়া 'বজ্র প্রহার'-এর ষোড়শ সংস্করণ 2026 সালের 24 ফেব্রুয়ারি হিমাচল প্রদেশের বাকলোর স্পেশাল ফোর্সেস ট্রেনিং স্কুলে শুরু হয়।",
+      "related": "The Indian side fielded 45 personnel from Army Special Forces and the US side 12 personnel from the Green Berets (per All India Radio).",
+      "related_bn": "ভারতের পক্ষে সেনা বিশেষ বাহিনীর 45 জন এবং মার্কিন পক্ষে গ্রিন বেরেটসের 12 জন অংশ নেন (অল ইন্ডিয়া রেডিওর তথ্য অনুযায়ী)।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/16th-edition-of-joint-special-forces-exercise-vajra-prahar-between-india-us-begins-today",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://newsable.asianetnews.com/amp/world/indiaus-to-hold-16th-edition-of-joint-exercise-vajra-prahar-2026-articleshow-hunp2so",
+          "publisher": "Asianet Newsable",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-02-india-brazil-critical-minerals",
+      "category": "international",
+      "month": "2026-02",
+      "date": "2026-02-21",
+      "statement_en": "India and Brazil signed an agreement on critical minerals and rare earths in New Delhi on 21 February 2026 during Brazilian President Luiz Inacio Lula da Silva's visit, and Prime Minister Narendra Modi set a target of raising bilateral trade beyond 20 billion dollars in five years.",
+      "statement_bn": "2026 সালের 21 ফেব্রুয়ারি ব্রাজিলের রাষ্ট্রপতি লুলা দা সিলভার ভারত সফরকালে নয়াদিল্লিতে ভারত ও ব্রাজিল গুরুত্বপূর্ণ খনিজ ও বিরল মৃত্তিকা বিষয়ে চুক্তি স্বাক্ষর করে; প্রধানমন্ত্রী নরেন্দ্র মোদি পাঁচ বছরে দ্বিপাক্ষিক বাণিজ্য 20 বিলিয়ন ডলারের বেশি করার লক্ষ্য ঘোষণা করেন।",
+      "related": "The signing took place at Hyderabad House; the acts also included an extension of tourism and business visas from five to ten years, and Lula suggested raising the trade target to 30 billion dollars.",
+      "related_bn": "স্বাক্ষর অনুষ্ঠান হায়দরাবাদ হাউসে হয়; পর্যটন ও ব্যবসায়িক ভিসার মেয়াদ পাঁচ থেকে দশ বছর করার চুক্তিও হয় এবং লুলা বাণিজ্য লক্ষ্য 30 বিলিয়ন ডলারে বাড়ানোর প্রস্তাব দেন।",
+      "sources": [
+        {
+          "url": "https://www.gov.br/planalto/en/latest-news/2026/02/201can-encounter-between-india-and-brazil-is-a-meeting-of-superlatives-201d-says-lula-in-new-delhi",
+          "publisher": "Government of Brazil (Planalto)",
+          "official": true
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/2/21/india-brazil-sign-critical-minerals-deal-as-partners-seek-trade-growth",
+          "publisher": "Al Jazeera",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-02-world-cancer-day-2026",
+      "category": "days",
+      "month": "2026-02",
+      "date": "2026-02-04",
+      "statement_en": "World Cancer Day, observed on 4 February, has the theme \"United by Unique\" in 2026, the final year of the 2025-2027 three-year campaign organised by the Union for International Cancer Control (UICC).",
+      "statement_bn": "4 ফেব্রুয়ারি পালিত বিশ্ব ক্যানসার দিবসের 2026 সালের প্রতিপাদ্য 'United by Unique'; এটি ইউনিয়ন ফর ইন্টারন্যাশনাল ক্যানসার কন্ট্রোল (ইউআইসিসি) আয়োজিত 2025-2027 তিন বছরের প্রচারাভিযানের শেষ বছর।",
+      "related": "The 2025-2027 campaign theme is \"United by Unique\", described as a journey from raising awareness to taking action.",
+      "related_bn": "2025-2027 প্রচারাভিযানের প্রতিপাদ্য \"United by Unique\", যা সচেতনতা থেকে পদক্ষেপ পর্যন্ত যাত্রা হিসেবে বর্ণিত।",
+      "sources": [
+        {
+          "url": "https://www.worldcancerday.org/",
+          "publisher": "Union for International Cancer Control (UICC)",
+          "official": true
+        },
+        {
+          "url": "https://www.drishtiias.com/state-pcs-current-affairs/world-cancer-day-2026/print_manually",
+          "publisher": "Drishti IAS",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-02-mukul-roy-death",
+      "category": "books-persons",
+      "month": "2026-02",
+      "date": "2026-02-23",
+      "statement_en": "Mukul Roy, former Union Railway Minister and a founding member of the Trinamool Congress, died in Kolkata on 23 February 2026 at the age of 71.",
+      "statement_bn": "প্রাক্তন কেন্দ্রীয় রেলমন্ত্রী ও তৃণমূল কংগ্রেসের প্রতিষ্ঠাতা সদস্য মুকুল রায় 2026 সালের 23 ফেব্রুয়ারি কলকাতায় 71 বছর বয়সে প্রয়াত হন।",
+      "related": "He was Union Railway Minister from 20 March to 21 September 2012; the Trinamool Congress was formed in January 1998; he was born on 17 April 1954 at Kanchrapara.",
+      "related_bn": "তিনি 2012 সালের 20 মার্চ থেকে 21 সেপ্টেম্বর পর্যন্ত কেন্দ্রীয় রেলমন্ত্রী ছিলেন; তৃণমূল কংগ্রেস গঠিত হয় 1998 সালের জানুয়ারিতে; তাঁর জন্ম 1954 সালের 17 এপ্রিল কাঁচরাপাড়ায়।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/former-railway-minister-and-rajya-sabha-mp-mukul-roy-passes-away",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mukul_Roy",
+          "publisher": "Wikipedia",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-02-grammy-2026-bad-bunny",
+      "category": "awards",
+      "month": "2026-02",
+      "date": "2026-02-01",
+      "statement_en": "At the 68th Grammy Awards on 1 February 2026 at Crypto.com Arena, Bad Bunny's DeBÍ TiRAR MáS FOToS won Album of the Year, Kendrick Lamar and SZA's \"luther\" won Record of the Year, Billie Eilish's \"WILDFLOWER\" won Song of the Year and Olivia Dean won Best New Artist.",
+      "statement_bn": "2026 সালের 1 ফেব্রুয়ারি ক্রিপ্টো ডটকম অ্যারেনায় 68তম গ্র্যামি পুরস্কারে ব্যাড বানির 'DeBÍ TiRAR MáS FOToS' বর্ষসেরা অ্যালবাম, কেন্ড্রিক ল্যামার ও সিজার 'luther' বর্ষসেরা রেকর্ড, বিলি আইলিশের 'WILDFLOWER' বর্ষসেরা গান এবং অলিভিয়া ডিন সেরা নতুন শিল্পী হন।",
+      "related": "The Song of the Year songwriters are Billie Eilish and Finneas O'Connell.",
+      "related_bn": "বর্ষসেরা গানের গীতিকার বিলি আইলিশ ও ফিনিয়াস ও'কনেল।",
+      "sources": [
+        {
+          "url": "https://grammy.com/news/2026-grammys-nominations-full-winners-nominees-list",
+          "publisher": "Recording Academy (GRAMMY.com)",
+          "official": true
+        },
+        {
+          "url": "https://www.npr.org/2026/02/01/nx-s1-5693046/2026-grammy-awards-full-list-winners-nominees",
+          "publisher": "NPR",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed 'first Spanish-language AOTY' claim (not checked); winners confirmed on grammy.com."
+    },
+    {
+      "id": "f-2026-02-au-39th-summit-ndayishimiye",
+      "category": "international",
+      "month": "2026-02",
+      "date": "2026-02-14",
+      "statement_en": "The 39th Ordinary Session of the African Union Assembly was held on 14-15 February 2026 at the AU headquarters in Addis Ababa, Ethiopia, and Burundi's President Evariste Ndayishimiye took over as AU Chairperson for 2026 from Angola's Joao Lourenco.",
+      "statement_bn": "আফ্রিকান ইউনিয়ন অ্যাসেম্বলির 39তম সাধারণ অধিবেশন 2026 সালের 14-15 ফেব্রুয়ারি ইথিওপিয়ার আদ্দিস আবাবায় এইউ সদর দপ্তরে অনুষ্ঠিত হয়; বুরুন্ডির রাষ্ট্রপতি এভারিস্ত ন্দাইশিমিয়ে অ্যাঙ্গোলার জোয়াও লোরেনসোর কাছ থেকে 2026 সালের এইউ চেয়ারপার্সনের দায়িত্ব নেন।",
+      "related": "The summit theme was \"Assuring Sustainable Water Availability and Achieving Safe Sanitation Systems to Realize the Goals of Agenda 2063\"; the AU Commission chair is Mahmoud Ali Youssouf.",
+      "related_bn": "সম্মেলনের প্রতিপাদ্য ছিল 'Assuring Sustainable Water Availability and Achieving Safe Sanitation Systems to Realize the Goals of Agenda 2063'; এইউ কমিশনের চেয়ারপার্সন মাহমুদ আলি ইউসুফ।",
+      "sources": [
+        {
+          "url": "https://www.au.int/en/summit/39",
+          "publisher": "African Union",
+          "official": true
+        },
+        {
+          "url": "https://allafrica.com/stories/202602160203.html",
+          "publisher": "AllAfrica",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Theme wording corrected per au.int; chair succession confirmed by AllAfrica."
+    }
+  ]
+}

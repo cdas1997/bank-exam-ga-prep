@@ -1,0 +1,501 @@
+{
+  "mock": 15,
+  "section": "english",
+  "questions": [
+    {
+      "id": "m15e01",
+      "topic": "en-prepositions",
+      "q": "The villagers protested ___ the closure of the only school in the area.",
+      "options": [
+        "for",
+        "against",
+        "with",
+        "to"
+      ],
+      "answer": "B",
+      "explanation": "'Protest' takes 'against' when we oppose something. 'With' would be used for a person, as in 'angry with'.",
+      "difficulty": 1
+    },
+    {
+      "id": "m15e02",
+      "topic": "en-prepositions",
+      "q": "Arun is deeply attached ___ his native village.",
+      "options": [
+        "with",
+        "for",
+        "to",
+        "by"
+      ],
+      "answer": "C",
+      "explanation": "'Attached' takes the preposition 'to'. 'With' is a common but incorrect choice.",
+      "difficulty": 1
+    },
+    {
+      "id": "m15e03",
+      "topic": "en-prepositions",
+      "q": "The teacher was angry ___ the boys for making a noise in the corridor.",
+      "options": [
+        "to",
+        "for",
+        "from",
+        "with"
+      ],
+      "answer": "D",
+      "explanation": "We are 'angry with' a person and 'angry at' a thing. Here a person (the boys) is the object, so 'with' is correct.",
+      "difficulty": 2
+    },
+    {
+      "id": "m15e04",
+      "topic": "en-prepositions",
+      "q": "A small child is wholly dependent ___ its parents.",
+      "options": [
+        "on",
+        "to",
+        "from",
+        "at"
+      ],
+      "answer": "A",
+      "explanation": "'Dependent' is followed by 'on'. 'Dependent to' is wrong.",
+      "difficulty": 1
+    },
+    {
+      "id": "m15e05",
+      "topic": "en-phrasal-verbs",
+      "q": "The company decided to wind up its business after three years of heavy losses. Here 'wind up' means",
+      "options": [
+        "close down",
+        "start afresh",
+        "expand",
+        "sell for profit"
+      ],
+      "answer": "A",
+      "explanation": "'Wind up' a business means to bring it to an end and close it. It does not mean to expand or start it.",
+      "difficulty": 2
+    },
+    {
+      "id": "m15e06",
+      "topic": "en-phrasal-verbs",
+      "q": "The effect of the anaesthetic will ___ after two hours, and you will feel the pain again.",
+      "options": [
+        "wear out",
+        "wear in",
+        "wear off",
+        "wear on"
+      ],
+      "answer": "C",
+      "explanation": "'Wear off' means to gradually disappear. 'Wear out' means to become useless through use or to exhaust.",
+      "difficulty": 2
+    },
+    {
+      "id": "m15e07",
+      "topic": "en-idioms",
+      "q": "The huge stadium built for one tournament has become a white elephant for the small town. Here 'white elephant' means",
+      "options": [
+        "a rare treasure",
+        "a sacred monument",
+        "a source of great pride",
+        "a costly possession of little use"
+      ],
+      "answer": "D",
+      "explanation": "A 'white elephant' is something expensive to keep but of little use. It is not a thing of value or pride.",
+      "difficulty": 2
+    },
+    {
+      "id": "m15e08",
+      "topic": "en-idioms",
+      "q": "We spent the whole day on a wild-goose chase, looking for an address that did not exist. Here 'a wild-goose chase' means",
+      "options": [
+        "a thrilling hunt",
+        "a foolish and fruitless search",
+        "a well-planned journey",
+        "a short walk"
+      ],
+      "answer": "B",
+      "explanation": "A 'wild-goose chase' is a hopeless search that leads nowhere. It has nothing to do with real geese.",
+      "difficulty": 1
+    },
+    {
+      "id": "m15e09",
+      "topic": "en-idioms",
+      "q": "Do not invite Rahul to the picnic; he is such a wet blanket. Here 'a wet blanket' means",
+      "options": [
+        "a very generous person",
+        "a lazy person",
+        "a person who loves rain",
+        "a person who spoils others' enjoyment"
+      ],
+      "answer": "D",
+      "explanation": "A 'wet blanket' dampens the spirits of others by being gloomy or discouraging.",
+      "difficulty": 1
+    },
+    {
+      "id": "m15e10",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Wily' is",
+      "options": [
+        "Cunning",
+        "Foolish",
+        "Honest",
+        "Gentle"
+      ],
+      "answer": "A",
+      "explanation": "'Wily' means clever in a crafty way, so 'cunning' is its synonym. 'Honest' is nearly its opposite.",
+      "difficulty": 2
+    },
+    {
+      "id": "m15e11",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Wrath' is",
+      "options": [
+        "Mercy",
+        "Anger",
+        "Sorrow",
+        "Delight"
+      ],
+      "answer": "B",
+      "explanation": "'Wrath' means intense anger. 'Mercy' is its opposite in attitude.",
+      "difficulty": 1
+    },
+    {
+      "id": "m15e12",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Wretched' is",
+      "options": [
+        "Cheerful",
+        "Wealthy",
+        "Miserable",
+        "Sturdy"
+      ],
+      "answer": "C",
+      "explanation": "'Wretched' means in a very unhappy or poor condition, i.e. miserable. 'Cheerful' is the opposite.",
+      "difficulty": 1
+    },
+    {
+      "id": "m15e13",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Wane' is",
+      "options": [
+        "Decline",
+        "Dwindle",
+        "Increase",
+        "Fade"
+      ],
+      "answer": "C",
+      "explanation": "To 'wane' is to grow smaller or weaker, as the moon does after full moon. Its opposite is to increase (wax). The other options are synonyms.",
+      "difficulty": 2
+    },
+    {
+      "id": "m15e14",
+      "topic": "en-antonyms",
+      "q": "An antonym of the word 'Zenith' is",
+      "options": [
+        "Summit",
+        "Nadir",
+        "Peak",
+        "Apex"
+      ],
+      "answer": "B",
+      "explanation": "'Zenith' is the highest point; 'nadir' is the lowest point. The other three options are synonyms of 'zenith'.",
+      "difficulty": 3
+    },
+    {
+      "id": "m15e15",
+      "topic": "en-one-word",
+      "q": "A person who dislikes or fears foreigners is called a/an",
+      "options": [
+        "Xenophobe",
+        "Misanthrope",
+        "Misogynist",
+        "Philanthropist"
+      ],
+      "answer": "A",
+      "explanation": "A 'xenophobe' fears or hates strangers or foreigners. A 'misanthrope' hates mankind in general.",
+      "difficulty": 2
+    },
+    {
+      "id": "m15e16",
+      "topic": "en-one-word",
+      "q": "A scientist who studies animals is called a/an",
+      "options": [
+        "Botanist",
+        "Geologist",
+        "Biologist",
+        "Zoologist"
+      ],
+      "answer": "D",
+      "explanation": "A 'zoologist' studies animals; a 'botanist' studies plants. 'Biologist' is wider, covering all living things.",
+      "difficulty": 1
+    },
+    {
+      "id": "m15e17",
+      "topic": "en-spelling",
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Wierd",
+        "Weird",
+        "Wried",
+        "Weerd"
+      ],
+      "answer": "B",
+      "explanation": "'Weird' is an exception to the rule 'i before e except after c'. The other forms are misspellings.",
+      "difficulty": 2
+    },
+    {
+      "id": "m15e18",
+      "topic": "en-spelling",
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Wensday",
+        "Wendesday",
+        "Wedensday",
+        "Wednesday"
+      ],
+      "answer": "D",
+      "explanation": "The correct spelling is W-E-D-N-E-S-D-A-Y, with a silent 'd' after 'We'.",
+      "difficulty": 1
+    },
+    {
+      "id": "m15e19",
+      "topic": "en-voice",
+      "q": "Change the voice: The teacher has punished the boys.",
+      "options": [
+        "The boys were punished by the teacher.",
+        "The boys had been punished by the teacher.",
+        "The boys have been punished by the teacher.",
+        "The boys are being punished by the teacher."
+      ],
+      "answer": "C",
+      "explanation": "Present perfect active 'has punished' becomes 'have been punished' in the passive. The other options change the tense.",
+      "difficulty": 1
+    },
+    {
+      "id": "m15e20",
+      "topic": "en-voice",
+      "q": "Change the voice: Who wrote this letter?",
+      "options": [
+        "By whom was this letter written?",
+        "By whom is this letter written?",
+        "By whom this letter was written?",
+        "Whom was this letter written?"
+      ],
+      "answer": "A",
+      "explanation": "The simple past 'wrote' becomes 'was written', and 'Who' becomes 'By whom' with question word order kept.",
+      "difficulty": 2
+    },
+    {
+      "id": "m15e21",
+      "topic": "en-narration",
+      "q": "Choose the correct indirect form: He said to her, 'I will help you tomorrow.'",
+      "options": [
+        "He said to her that he will help you tomorrow.",
+        "He told her that he will help her tomorrow.",
+        "He told her that he would help you the next day.",
+        "He told her that he would help her the next day."
+      ],
+      "answer": "D",
+      "explanation": "'Said to' becomes 'told'; 'will' becomes 'would', 'I' becomes 'he', 'you' becomes 'her' and 'tomorrow' becomes 'the next day'.",
+      "difficulty": 2
+    },
+    {
+      "id": "m15e22",
+      "topic": "en-transformation",
+      "q": "I shall help you if I can. — This is a/an",
+      "options": [
+        "Simple sentence",
+        "Compound sentence",
+        "Complex sentence",
+        "Exclamatory sentence"
+      ],
+      "answer": "C",
+      "explanation": "It has a principal clause 'I shall help you' and a subordinate conditional clause 'if I can', so it is complex.",
+      "difficulty": 1
+    },
+    {
+      "id": "m15e23",
+      "topic": "en-transformation",
+      "q": "Change into an assertive sentence: How beautiful the rose is!",
+      "options": [
+        "The rose is very beautiful.",
+        "The rose is not beautiful.",
+        "Is the rose beautiful?",
+        "What a beautiful rose!"
+      ],
+      "answer": "A",
+      "explanation": "An exclamatory sentence expressing admiration becomes an assertive one with 'very'. 'What a beautiful rose!' is still exclamatory.",
+      "difficulty": 2
+    },
+    {
+      "id": "m15e24",
+      "topic": "en-parts-of-speech",
+      "q": "Wow! That was a marvellous catch. The word 'Wow' in this sentence is a/an",
+      "options": [
+        "Adverb",
+        "Interjection",
+        "Conjunction",
+        "Noun"
+      ],
+      "answer": "B",
+      "explanation": "A word that expresses sudden emotion, such as surprise, is an interjection.",
+      "difficulty": 1
+    },
+    {
+      "id": "m15e25",
+      "topic": "en-tense-agreement",
+      "q": "Many a student ___ failed in this test.",
+      "options": [
+        "has",
+        "have",
+        "are",
+        "were"
+      ],
+      "answer": "A",
+      "explanation": "'Many a' is followed by a singular noun and a singular verb, so 'has failed' is correct.",
+      "difficulty": 2
+    },
+    {
+      "id": "m15e26",
+      "topic": "en-tense-agreement",
+      "q": "No sooner had he seen the police than he ___ away.",
+      "options": [
+        "runs",
+        "has run",
+        "had run",
+        "ran"
+      ],
+      "answer": "D",
+      "explanation": "'No sooner had' (past perfect) is followed by 'than' and the simple past. 'Had run' repeats the past perfect wrongly.",
+      "difficulty": 3
+    },
+    {
+      "id": "m15e27",
+      "topic": "en-fill-in",
+      "q": "___ Ganga is the holiest river of India.",
+      "options": [
+        "A",
+        "The",
+        "An",
+        "No article"
+      ],
+      "answer": "B",
+      "explanation": "The names of rivers take the definite article 'the'.",
+      "difficulty": 1
+    },
+    {
+      "id": "m15e28",
+      "topic": "en-fill-in",
+      "q": "Be ___ of strangers who offer you free gifts on the street.",
+      "options": [
+        "weary",
+        "wiry",
+        "wary",
+        "wry"
+      ],
+      "answer": "C",
+      "explanation": "'Wary' means cautious. 'Weary' means tired, 'wiry' means lean and strong, and 'wry' means twisted or ironic.",
+      "difficulty": 2
+    },
+    {
+      "id": "m15e29",
+      "topic": "en-misc",
+      "q": "The feminine gender of 'Wizard' is",
+      "options": [
+        "Wizardess",
+        "Wifey",
+        "Witch",
+        "Waitress"
+      ],
+      "answer": "C",
+      "explanation": "The feminine of 'wizard' is 'witch'. The other options are not its feminine form.",
+      "difficulty": 2
+    },
+    {
+      "id": "m15e30",
+      "topic": "en-misc",
+      "q": "'Many are called, but few are chosen.' — The figure of speech used here is",
+      "options": [
+        "Antithesis",
+        "Climax",
+        "Irony",
+        "Pun"
+      ],
+      "answer": "A",
+      "explanation": "Antithesis places two contrasting ideas ('many' and 'few') side by side in a balanced sentence.",
+      "difficulty": 2
+    },
+    {
+      "id": "m15e31",
+      "topic": "en-prepositions",
+      "q": "The beggar was clad ___ torn rags.",
+      "options": [
+        "with",
+        "in",
+        "by",
+        "of"
+      ],
+      "answer": "B",
+      "explanation": "'Clad' is followed by 'in' (clad in rags). 'Clad with' is incorrect.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m15e32",
+      "topic": "en-idioms",
+      "q": "The friendly stranger turned out to be a wolf in sheep's clothing. Here the idiom means",
+      "options": [
+        "a very kind shepherd",
+        "a brave person",
+        "a person who feels cold",
+        "a harmful person who looks harmless"
+      ],
+      "answer": "D",
+      "explanation": "A 'wolf in sheep's clothing' hides evil intentions behind a gentle appearance.",
+      "difficulty": 2,
+      "spare": true
+    },
+    {
+      "id": "m15e33",
+      "topic": "en-synonyms",
+      "q": "A synonym of the word 'Zealous' is",
+      "options": [
+        "Lazy",
+        "Enthusiastic",
+        "Careless",
+        "Timid"
+      ],
+      "answer": "B",
+      "explanation": "'Zealous' means full of eager enthusiasm. 'Lazy' is opposite in sense.",
+      "difficulty": 2,
+      "spare": true
+    },
+    {
+      "id": "m15e34",
+      "topic": "en-voice",
+      "q": "Change the voice: The farmers are harvesting the wheat.",
+      "options": [
+        "The wheat is being harvested by the farmers.",
+        "The wheat has been harvested by the farmers.",
+        "The wheat was being harvested by the farmers.",
+        "The wheat is harvested by the farmers."
+      ],
+      "answer": "A",
+      "explanation": "Present continuous active 'are harvesting' becomes 'is being harvested' in the passive.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m15e35",
+      "topic": "en-tense-agreement",
+      "q": "I ___ him since my childhood.",
+      "options": [
+        "know",
+        "knew",
+        "am knowing",
+        "have known"
+      ],
+      "answer": "D",
+      "explanation": "'Since' with a point of time needs the present perfect. 'Know' is not used in continuous form.",
+      "difficulty": 1,
+      "spare": true
+    }
+  ]
+}

@@ -1,0 +1,985 @@
+{
+ "file": "m06-english.json",
+ "checks": [
+  {
+   "id": "m06e01",
+   "q": "He was found guilty ___ murder and sentenced to life imprisonment.",
+   "options": [
+    "for",
+    "of",
+    "with",
+    "in"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e01",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e01",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e02",
+   "q": "I am grateful ___ you for your timely help.",
+   "options": [
+    "to",
+    "for",
+    "with",
+    "of"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e02",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e02",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e03",
+   "q": "Your pen is similar ___ mine.",
+   "options": [
+    "with",
+    "as",
+    "than",
+    "to"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e03",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e03",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e04",
+   "q": "She takes great pride ___ her work.",
+   "options": [
+    "on",
+    "of",
+    "in",
+    "at"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e04",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e04",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e05",
+   "q": "While walking in the garden, he suddenly ___ a brilliant idea to solve the problem.",
+   "options": [
+    "hit at",
+    "hit back",
+    "hit out",
+    "hit upon"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e05",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e05",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e06",
+   "q": "After a long argument, the father finally gave in to his son's demand.\nHere 'gave in' means",
+   "options": [
+    "objected",
+    "yielded",
+    "distributed",
+    "postponed"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e06",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e06",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e07",
+   "q": "The thief and the watchman were hand in glove; that is how the theft took place.\nHere 'hand in glove' means",
+   "options": [
+    "working together closely in secret",
+    "bitter enemies",
+    "total strangers",
+    "afraid of each other"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e07",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e07",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e08",
+   "q": "After years of quarrelling, the two neighbours decided to bury the hatchet.\nHere 'bury the hatchet' means",
+   "options": [
+    "go to court",
+    "hide their weapons",
+    "make peace",
+    "divide their land"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e08",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e08",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e09",
+   "q": "When he said that poverty was the root of the problem, he hit the nail on the ___.",
+   "options": [
+    "point",
+    "head",
+    "top",
+    "mark"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e09",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e09",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e10",
+   "q": "A synonym of the word 'Gigantic' is",
+   "options": [
+    "Tiny",
+    "Graceful",
+    "Gentle",
+    "Huge"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e10",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e10",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e11",
+   "q": "A synonym of the word 'Hamper' is",
+   "options": [
+    "Hinder",
+    "Help",
+    "Hurry",
+    "Hide"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e11",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e11",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e12",
+   "q": "A synonym of the word 'Garrulous' is",
+   "options": [
+    "Silent",
+    "Generous",
+    "Talkative",
+    "Fierce"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e12",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e12",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e13",
+   "q": "An antonym of the word 'Genuine' is",
+   "options": [
+    "Real",
+    "Fake",
+    "Authentic",
+    "Pure"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e13",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e13",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e14",
+   "q": "An antonym of the word 'Gradual' is",
+   "options": [
+    "Sudden",
+    "Slow",
+    "Steady",
+    "Continuous"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e14",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e14",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e15",
+   "q": "A person who lives alone in a lonely place, away from society, especially for religious reasons, is called a/an",
+   "options": [
+    "Pilgrim",
+    "Nomad",
+    "Emigrant",
+    "Hermit"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e15",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e15",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e16",
+   "q": "A person who eats too much is called a/an",
+   "options": [
+    "Gourmet",
+    "Carnivore",
+    "Glutton",
+    "Vegetarian"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e16",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e16",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e17",
+   "q": "Choose the correctly spelt word.",
+   "options": [
+    "Guarantee",
+    "Garantee",
+    "Guarentee",
+    "Gaurantee"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e17",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e17",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e18",
+   "q": "The miser kept a secret ___ of gold coins under the floor of his house.",
+   "options": [
+    "horde",
+    "herd",
+    "hard",
+    "hoard"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e18",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e18",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e19",
+   "q": "Change the voice: The hunter had shot the tiger.",
+   "options": [
+    "The tiger was shot by the hunter.",
+    "The tiger has been shot by the hunter.",
+    "The tiger had been shot by the hunter.",
+    "The tiger had shot by the hunter."
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e19",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e19",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e20",
+   "q": "Change the voice: Why did you beat the dog?",
+   "options": [
+    "Why the dog was beaten by you?",
+    "Why was the dog beaten by you?",
+    "Why had the dog been beaten by you?",
+    "Why was the dog beat by you?"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e20",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e20",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e21",
+   "q": "Choose the correct indirect form: He said, 'Alas! I am undone.'",
+   "options": [
+    "He exclaimed with joy that he was undone.",
+    "He exclaimed with sorrow that he is undone.",
+    "He said with sorrow alas that he was undone.",
+    "He exclaimed with sorrow that he was undone."
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e21",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e21",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e22",
+   "q": "Change into an assertive sentence: Who does not love his motherland?",
+   "options": [
+    "No one loves his motherland.",
+    "Everyone does not love his motherland.",
+    "Everyone loves his motherland.",
+    "Nobody can love his motherland."
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e22",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e22",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e23",
+   "q": "Change into an exclamatory sentence: It is a very beautiful sight.",
+   "options": [
+    "What a beautiful sight it is!",
+    "What beautiful sight it is!",
+    "What a beautiful sight is it!",
+    "How a beautiful sight it is!"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e23",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e23",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e24",
+   "q": "The earth moves round the sun.— The word 'round' in this sentence is a/an",
+   "options": [
+    "Adverb",
+    "Preposition",
+    "Adjective",
+    "Noun"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e24",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e24",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e25",
+   "q": "One of my friends ___ gone to Darjeeling for a holiday.",
+   "options": [
+    "have",
+    "are",
+    "were",
+    "has"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e25",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e25",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e26",
+   "q": "If it rains tomorrow, we ___ at home.",
+   "options": [
+    "would stay",
+    "had stayed",
+    "will stay",
+    "stayed"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e26",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e26",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e27",
+   "q": "The train arrived ___ hour late.",
+   "options": [
+    "an",
+    "a",
+    "the",
+    "No article"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e27",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e27",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e28",
+   "q": "The ___ villagers believed every rumour that the stranger spread about the haunted house.",
+   "options": [
+    "gallant",
+    "gullible",
+    "gracious",
+    "grateful"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e28",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e28",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e29",
+   "q": "The adjective form of 'glory' is",
+   "options": [
+    "glorify",
+    "gloriously",
+    "glorification",
+    "glorious"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e29",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e29",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e30",
+   "q": "The soldiers fought like lions.— The figure of speech used here is",
+   "options": [
+    "Simile",
+    "Metaphor",
+    "Personification",
+    "Hyperbole"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m06e30",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e30",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e31",
+   "q": "The new clerk is quite capable ___ handling the accounts.",
+   "options": [
+    "for",
+    "of",
+    "in",
+    "to"
+   ],
+   "answer": "B",
+   "spare": true,
+   "checkers": [
+    {
+     "id": "m06e31",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e31",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e32",
+   "q": "Ravi is jealous ___ his brother's success.",
+   "options": [
+    "with",
+    "at",
+    "for",
+    "of"
+   ],
+   "answer": "D",
+   "spare": true,
+   "checkers": [
+    {
+     "id": "m06e32",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e32",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e33",
+   "q": "Ever since he lost his job, the poor man has been living from hand to mouth.\nHere 'living from hand to mouth' means",
+   "options": [
+    "living in great luxury",
+    "living by begging",
+    "having barely enough for daily needs",
+    "working with his hands"
+   ],
+   "answer": "C",
+   "spare": true,
+   "checkers": [
+    {
+     "id": "m06e33",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e33",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e34",
+   "q": "A synonym of the word 'Gregarious' is",
+   "options": [
+    "Sociable",
+    "Greedy",
+    "Lonely",
+    "Gracious"
+   ],
+   "answer": "A",
+   "spare": true,
+   "checkers": [
+    {
+     "id": "m06e34",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e34",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  },
+  {
+   "id": "m06e35",
+   "q": "A synonym of the word 'Hilarious' is",
+   "options": [
+    "Mournful",
+    "Healthy",
+    "Amusing",
+    "Hostile"
+   ],
+   "answer": "C",
+   "spare": true,
+   "checkers": [
+    {
+     "id": "m06e35",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m06e35",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key at confidence 5."
+  }
+ ]
+}

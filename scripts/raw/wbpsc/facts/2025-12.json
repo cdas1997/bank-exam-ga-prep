@@ -1,0 +1,715 @@
+{
+  "facts": [
+    {
+      "id": "f-2025-12-squash-world-cup-india",
+      "category": "sports",
+      "month": "2025-12",
+      "date": "2025-12-14",
+      "statement_en": "India won the WSF Squash World Cup for the first time on 14 December 2025 in Chennai, beating top seed Hong Kong, China 3-0 in the final.",
+      "statement_bn": "2025 সালের 14 ডিসেম্বর চেন্নাইয়ে ডব্লিউএসএফ স্কোয়াশ বিশ্বকাপের ফাইনালে শীর্ষ বাছাই হংকংকে (চিন) 3-0 ব্যবধানে হারিয়ে ভারত প্রথমবার এই শিরোপা জেতে।",
+      "related": "Joshna Chinappa, Abhay Singh and Anahat Singh won the ties in the final; India's previous best in the event was bronze in 2023.",
+      "related_bn": "ফাইনালে জোশনা চিনাপ্পা, অভয় সিং ও অনাহত সিং জয় পান; এই প্রতিযোগিতায় ভারতের আগের সেরা ফল ছিল 2023 সালের ব্রোঞ্জ।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/india-wins-squash-world-cup-defeats-hong-kong-3-0",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://thebridge.in/squash/india-crowned-champions-of-squash-world-cup-55456",
+          "publisher": "The Bridge",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-junior-hockey-wc-germany",
+      "category": "sports",
+      "month": "2025-12",
+      "date": "2025-12-10",
+      "statement_en": "Germany beat Spain 3-2 in a shoot-out (1-1 after regulation) in the final in Chennai on 10 December 2025 to win the FIH Men's Junior World Cup for a record eighth time; India won bronze by beating Argentina 4-2.",
+      "statement_bn": "2025 সালের 10 ডিসেম্বর চেন্নাইয়ে এফআইএইচ পুরুষ জুনিয়র হকি বিশ্বকাপের ফাইনালে জার্মানি শুটআউটে স্পেনকে 3-2 ব্যবধানে (নির্ধারিত সময়ে 1-1) হারিয়ে রেকর্ড অষ্টমবার শিরোপা জেতে; ভারত আর্জেন্টিনাকে 4-2 গোলে হারিয়ে ব্রোঞ্জ পায়।",
+      "related": "It was Spain's first appearance in a Junior World Cup final and Germany's 10th; the tournament was hosted in Tamil Nadu (Chennai).",
+      "related_bn": "স্পেন প্রথমবার জুনিয়র বিশ্বকাপের ফাইনালে ওঠে, জার্মানির এটি ছিল দশমতম ফাইনাল; টুর্নামেন্টটি তামিলনাড়ুর চেন্নাইয়ে হয়।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/germany-defeat-spain-in-shoot-out-to-win-mens-junior-hockey-world-cup",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.africahockey.org/germany-win-record-extending-8th-hockey-mens-junior-world-cup/",
+          "publisher": "Africa Hockey",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-fifa-world-cup-2026-draw",
+      "category": "sports",
+      "month": "2025-12",
+      "date": "2025-12-05",
+      "statement_en": "The final draw for the 2026 FIFA World Cup was held on 5 December 2025 at the Kennedy Center in Washington, D.C., placing 48 teams into 12 groups of four.",
+      "statement_bn": "2026 ফিফা বিশ্বকাপের চূড়ান্ত ড্র 2025 সালের 5 ডিসেম্বর ওয়াশিংটন ডি.সি.-র কেনেডি সেন্টারে অনুষ্ঠিত হয়; 48টি দলকে চারটি করে 12টি গ্রুপে ভাগ করা হয়।",
+      "related": "The 2026 final is scheduled for 19 July 2026 at MetLife Stadium, East Rutherford, New Jersey; 48 teams is the largest field in World Cup history.",
+      "related_bn": "2026 বিশ্বকাপের ফাইনাল 19 জুলাই 2026 নিউ জার্সির ইস্ট রাদারফোর্ডের মেটলাইফ স্টেডিয়ামে হওয়ার কথা; 48 দল বিশ্বকাপের ইতিহাসে সর্বাধিক।",
+      "sources": [
+        {
+          "url": "https://inside.fifa.com/news/world-cup-2026-draw-gianni-infantino-reaction-donald-trump",
+          "publisher": "FIFA",
+          "official": true
+        },
+        {
+          "url": "https://www.kennedy-center.org/news-room/press-release-landing-page/kennedy-center-to-host-fifa-world-cup-26-final-draw/",
+          "publisher": "Kennedy Center",
+          "official": true
+        },
+        {
+          "url": "https://www.cbsnews.com/live-updates/fifa-mens-world-cup-draw-2026-kennedy-center",
+          "publisher": "CBS News",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-world-blitz-carlsen-arjun",
+      "category": "sports",
+      "month": "2025-12",
+      "date": "2025-12-30",
+      "statement_en": "At the FIDE World Blitz Championship in Doha (25-30 December 2025), Magnus Carlsen won his ninth World Blitz title beating Nodirbek Abdusattorov in the final, while India's Arjun Erigaisi took the bronze.",
+      "statement_bn": "দোহায় (25-30 ডিসেম্বর 2025) ফিডে বিশ্ব ব্লিৎজ চ্যাম্পিয়নশিপে ম্যাগনাস কার্লসেন ফাইনালে নদিরবেক আবদুসাত্তোরভকে হারিয়ে নবমবার বিশ্ব ব্লিৎজ শিরোপা জেতেন; ভারতের অর্জুন এরিগাইসি ব্রোঞ্জ পান।",
+      "related": "Arjun Erigaisi lost his semi-final to Abdusattorov and shared third place with Fabiano Caruana; he is only the second Indian man after Viswanathan Anand to win a World Blitz medal.",
+      "related_bn": "অর্জুন এরিগাইসি সেমিফাইনালে আবদুসাত্তোরভের কাছে হেরে ফাবিয়ানো কারুয়ানার সঙ্গে যৌথভাবে তৃতীয় হন; বিশ্বনাথন আনন্দের পর তিনি দ্বিতীয় ভারতীয় পুরুষ যিনি বিশ্ব ব্লিৎজে পদক পেলেন।",
+      "sources": [
+        {
+          "url": "https://www.fide.com/magnus-carlsen-and-bibisara-assaubayeva-win-world-blitz-crowns/",
+          "publisher": "FIDE",
+          "official": true
+        },
+        {
+          "url": "https://www.newsonair.gov.in/grandmaster-arjun-erigaisi-wins-bronze-medal-losing-in-semifinal-of-world-blitz-chess-championship-in-doha",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-world-blitz-women-assaubayeva",
+      "category": "sports",
+      "month": "2025-12",
+      "date": "2025-12-30",
+      "statement_en": "Kazakhstan's Bibisara Assaubayeva won the Women's World Blitz title in Doha on 30 December 2025, her third, beating Anna Muzychuk 2.5-1.5 in the final.",
+      "statement_bn": "2025 সালের 30 ডিসেম্বর দোহায় কাজাখস্তানের বিবিসারা আসাউবায়েভা ফাইনালে আন্না মুজিচুককে 2.5-1.5 ব্যবধানে হারিয়ে তৃতীয়বার মহিলা বিশ্ব ব্লিৎজ শিরোপা জেতেন।",
+      "related": "The Women's World Blitz is run by FIDE; the 2025 edition was held at Qatar University's Sports and Events Complex, Doha.",
+      "related_bn": "মহিলা বিশ্ব ব্লিৎজ ফিডে আয়োজন করে; 2025 সালের আসর দোহার কাতার বিশ্ববিদ্যালয়ের স্পোর্টস অ্যান্ড ইভেন্টস কমপ্লেক্সে হয়।",
+      "sources": [
+        {
+          "url": "https://www.fide.com/magnus-carlsen-and-bibisara-assaubayeva-win-world-blitz-crowns/",
+          "publisher": "FIDE",
+          "official": true
+        },
+        {
+          "url": "https://www.outlookindia.com/sports/others/fide-world-blitz-championship-2025-magnus-carlsen-title-win-arjun-erigaisi-bronze",
+          "publisher": "Outlook India",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-world-rapid-humpy-arjun-bronze",
+      "category": "sports",
+      "month": "2025-12",
+      "date": "2025-12-28",
+      "statement_en": "At the FIDE World Rapid Championship in Doha, India's Arjun Erigaisi (open) and Koneru Humpy (women) both won bronze; Magnus Carlsen won the open title and Alexandra Goryachkina the women's title.",
+      "statement_bn": "দোহায় ফিডে বিশ্ব র‍্যাপিড চ্যাম্পিয়নশিপে ভারতের অর্জুন এরিগাইসি (ওপেন) ও কোনেরু হাম্পি (মহিলা) দুজনেই ব্রোঞ্জ জেতেন; ওপেনে চ্যাম্পিয়ন ম্যাগনাস কার্লসেন, মহিলাদের বিভাগে আলেকজান্দ্রা গোরিয়াচকিনা।",
+      "related": "Carlsen scored 10.5 points for his sixth World Rapid title; the event was held in Doha, Qatar.",
+      "related_bn": "কার্লসেন 10.5 পয়েন্ট পেয়ে ষষ্ঠবার বিশ্ব র‍্যাপিড শিরোপা জেতেন; প্রতিযোগিতা কাতারের দোহায় অনুষ্ঠিত হয়।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/arjun-erigaisi-and-koneru-humpy-win-bronze-at-2025-fide-world-rapid-championships/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.fide.com/2025/12/28/",
+          "publisher": "FIDE",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-u19-asia-cup-pakistan",
+      "category": "sports",
+      "month": "2025-12",
+      "date": "2025-12-21",
+      "statement_en": "Pakistan beat India by 191 runs in the final of the ACC Men's Under-19 Asia Cup in Dubai on 21 December 2025; opener Sameer Minhas scored 172.",
+      "statement_bn": "2025 সালের 21 ডিসেম্বর দুবাইয়ে অনূর্ধ্ব-19 এশিয়া কাপের ফাইনালে পাকিস্তান ভারতকে 191 রানে হারায়; ওপেনার সামির মিনহাস 172 রান করেন।",
+      "related": "Pakistan made 347 for 8 and India were bowled out for 156; it was the biggest winning margin in a U-19 Asia Cup final and Pakistan's second title.",
+      "related_bn": "পাকিস্তান 8 উইকেটে 347 রান করে, ভারত 156 রানে অলআউট হয়; এটি অনূর্ধ্ব-19 এশিয়া কাপ ফাইনালের সর্বাধিক ব্যবধানের জয় এবং পাকিস্তানের দ্বিতীয় শিরোপা।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/pakistan-beat-india-to-clinch-u19-asia-cup-title",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.dawn.com/news/1962442",
+          "publisher": "Dawn",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-deepavali-unesco-ich",
+      "category": "awards",
+      "month": "2025-12",
+      "date": "2025-12-10",
+      "statement_en": "On 10 December 2025 UNESCO inscribed Deepavali on the Representative List of the Intangible Cultural Heritage of Humanity, during the 20th session of its Intergovernmental Committee held at the Red Fort, New Delhi.",
+      "statement_bn": "2025 সালের 10 ডিসেম্বর নয়াদিল্লির লালকেল্লায় অনুষ্ঠিত ইউনেস্কোর আন্তঃসরকারি কমিটির 20তম অধিবেশনে দীপাবলি মানবতার অধরা সাংস্কৃতিক ঐতিহ্যের প্রতিনিধিত্বমূলক তালিকায় অন্তর্ভুক্ত হয়।",
+      "related": "PIB counts Deepavali as India's 16th element on the list; earlier Indian entries include Kumbh Mela, Durga Puja in Kolkata, Garba and Yoga.",
+      "related_bn": "পিআইবি-র হিসাবে এটি তালিকায় ভারতের 16তম উপাদান; আগের তালিকাভুক্তির মধ্যে কুম্ভ মেলা, কলকাতার দুর্গাপুজো, গরবা ও যোগ রয়েছে।",
+      "sources": [
+        {
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2201375",
+          "publisher": "PIB, Ministry of Culture",
+          "official": true
+        },
+        {
+          "url": "https://www.newsonair.gov.in/unesco-adds-deepavali-to-intangible-cultural-heritage-list",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-unesco-ich-session-red-fort",
+      "category": "international",
+      "month": "2025-12",
+      "date": "2025-12-08",
+      "statement_en": "India hosted the 20th session of the UNESCO Intergovernmental Committee for Safeguarding the Intangible Cultural Heritage at the Red Fort, New Delhi, from 8 to 13 December 2025, for the first time.",
+      "statement_bn": "ইউনেস্কোর অধরা সাংস্কৃতিক ঐতিহ্য সুরক্ষা বিষয়ক আন্তঃসরকারি কমিটির 20তম অধিবেশন ভারত প্রথমবার 2025 সালের 8 থেকে 13 ডিসেম্বর নয়াদিল্লির লালকেল্লায় আয়োজন করে।",
+      "related": "Deepavali was inscribed during this session on 10 December 2025.",
+      "related_bn": "এই অধিবেশনেই 2025 সালের 10 ডিসেম্বর দীপাবলি তালিকাভুক্ত হয়।",
+      "sources": [
+        {
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2201375",
+          "publisher": "PIB, Ministry of Culture",
+          "official": true
+        },
+        {
+          "url": "https://www.tribuneindia.com/news/world/glowing-recognition-deepavali-inscribed-on-unescos-intangible-cultural-heritage-list-of-humanity",
+          "publisher": "The Tribune",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-raj-kumar-goyal-cic",
+      "category": "national",
+      "month": "2025-12",
+      "date": "2025-12-15",
+      "statement_en": "Former Law Secretary Raj Kumar Goyal was sworn in as India's Chief Information Commissioner by President Droupadi Murmu at Rashtrapati Bhavan on 15 December 2025.",
+      "statement_bn": "প্রাক্তন আইন সচিব রাজ কুমার গোয়াল 2025 সালের 15 ডিসেম্বর রাষ্ট্রপতি ভবনে রাষ্ট্রপতি দ্রৌপদী মুর্মুর কাছে মুখ্য তথ্য কমিশনার হিসেবে শপথ নেন।",
+      "related": "He succeeded Heeralal Samariya; eight Information Commissioners took oath the same day, bringing the 11-member Central Information Commission to full strength.",
+      "related_bn": "তিনি হীরালাল সামারিয়ার স্থলাভিষিক্ত হন; একই দিনে আটজন তথ্য কমিশনারও শপথ নেন, ফলে 11 সদস্যের কেন্দ্রীয় তথ্য কমিশন পূর্ণ শক্তিতে পৌঁছায়।",
+      "sources": [
+        {
+          "url": "https://presidentofindia.nic.in/press_releases/press-communique-31",
+          "publisher": "Rashtrapati Bhavan",
+          "official": true
+        },
+        {
+          "url": "https://cic.gov.in/cicrg",
+          "publisher": "Central Information Commission",
+          "official": true
+        },
+        {
+          "url": "https://www.deccanherald.com/amp/story/india/ex-bureaucrat-raj-kumar-goyal-sworn-in-as-chief-information-commissioner-3831280",
+          "publisher": "Deccan Herald",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-vb-g-ram-g-act",
+      "category": "national",
+      "month": "2025-12",
+      "date": "2025-12-18",
+      "statement_en": "Parliament passed the Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin) (VB-G RAM G) Bill, 2025 on 18 December 2025, replacing the MGNREGA 2005 and raising the statutory rural job guarantee to 125 days a year; the President gave assent on 21 December.",
+      "statement_bn": "2025 সালের 18 ডিসেম্বর সংসদ ভিবি-জি রাম জি বিল, 2025 পাস করে, যা 2005 সালের এমজিএনআরইজিএ-র স্থলাভিষিক্ত হয় এবং গ্রামীণ কর্মসংস্থানের আইনি নিশ্চয়তা বছরে 125 দিনে বাড়ায়; রাষ্ট্রপতি 21 ডিসেম্বর সম্মতি দেন।",
+      "related": "MGNREGA guaranteed 100 days of wage employment per rural household; the new law raises it to 125 days.",
+      "related_bn": "এমজিএনআরইজিএ গ্রামীণ পরিবারকে বছরে 100 দিনের কাজের নিশ্চয়তা দিত; নতুন আইনে তা 125 দিন।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/president-murmu-assents-to-vb-g-ram-g-bill-2025",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://scroll.in/latest/1089414/scroll_in",
+          "publisher": "Scroll.in",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-insurance-fdi-100-bill",
+      "category": "economy",
+      "month": "2025-12",
+      "date": "2025-12-17",
+      "statement_en": "Parliament passed the Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Bill, 2025 (Lok Sabha on 16 December, Rajya Sabha on 17 December), raising the FDI limit in insurance from 74% to 100%.",
+      "statement_bn": "সংসদ সবকা বিমা সবকি রক্ষা (বিমা আইন সংশোধন) বিল, 2025 পাস করে (লোকসভায় 16 ডিসেম্বর, রাজ্যসভায় 17 ডিসেম্বর); বিমা ক্ষেত্রে এফডিআই-এর সীমা 74% থেকে বাড়িয়ে 100% করা হয়।",
+      "related": "The Bill amends the Insurance Act 1938, the LIC Act 1956 and the IRDA Act 1999; it was piloted by Finance Minister Nirmala Sitharaman.",
+      "related_bn": "বিলটি বিমা আইন 1938, এলআইসি আইন 1956 ও আইআরডিএ আইন 1999 সংশোধন করে; অর্থমন্ত্রী নির্মলা সীতারামন বিলটি পেশ করেন।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/rajya-sabha-takes-up-sabka-bima-sabki-raksha-bill-2025-for-consideration-and-passing/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.livelaw.in/news-updates/parliament-passes-sabka-bima-sabki-raksha-bill-allows-100-fdi-in-insurance-sector-513872",
+          "publisher": "LiveLaw",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-dhruv64-microprocessor",
+      "category": "science-defence",
+      "month": "2025-12",
+      "date": "2025-12-15",
+      "statement_en": "India launched DHRUV64, its first indigenous 1.0 GHz 64-bit dual-core RISC-V microprocessor, developed by C-DAC under the Microprocessor Development Programme, on 15 December 2025.",
+      "statement_bn": "2025 সালের 15 ডিসেম্বর ভারত প্রথম দেশীয় 1.0 গিগাহার্জ 64-বিট ডুয়াল-কোর RISC-V মাইক্রোপ্রসেসর ধ্রুব64 উন্মোচন করে, যা মাইক্রোপ্রসেসর উন্নয়ন কর্মসূচির অধীনে সি-ড্যাক তৈরি করেছে।",
+      "related": "DHRUV64 is the third chip under the DIR-V programme after THEJAS32 and THEJAS64; C-DAC is under MeitY.",
+      "related_bn": "ডিআইআর-ভি কর্মসূচিতে থেজাস32 ও থেজাস64-এর পর এটি তৃতীয় চিপ; সি-ড্যাক ইলেকট্রনিক্স ও তথ্যপ্রযুক্তি মন্ত্রকের অধীন।",
+      "sources": [
+        {
+          "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc20251215731801.pdf",
+          "publisher": "PIB, MeitY",
+          "official": true
+        },
+        {
+          "url": "https://www.techpowerup.com/344113/india-launches-dhruv64-its-first-1-ghz-64-bit-dual-core-risc-v-cpu",
+          "publisher": "TechPowerUp",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-lvm3-m6-bluebird",
+      "category": "science-defence",
+      "month": "2025-12",
+      "date": "2025-12-24",
+      "statement_en": "ISRO launched LVM3-M6 from Sriharikota on 24 December 2025, placing the US firm AST SpaceMobile's BlueBird Block-2 communication satellite in orbit under a commercial deal with NSIL.",
+      "statement_bn": "2025 সালের 24 ডিসেম্বর ইসরো শ্রীহরিকোটা থেকে এলভিএম3-এম6 উৎক্ষেপণ করে মার্কিন সংস্থা এএসটি স্পেসমোবাইলের ব্লুবার্ড ব্লক-2 যোগাযোগ উপগ্রহ কক্ষপথে স্থাপন করে; এটি এনএসআইএল-এর সঙ্গে বাণিজ্যিক চুক্তির অংশ।",
+      "related": "It was the sixth operational flight of LVM3, carrying the heaviest payload (about 6,100 kg) ever launched by an Indian rocket.",
+      "related_bn": "এটি এলভিএম3-এর ষষ্ঠ অপারেশনাল উড়ান এবং ভারতীয় রকেটে উৎক্ষিপ্ত সর্বাধিক ভারী পেলোড (প্রায় 6,100 কেজি) বহন করে।",
+      "sources": [
+        {
+          "url": "https://www.isro.gov.in/LVM3_M6_BlueBird_Block2_Mission.html",
+          "publisher": "ISRO",
+          "official": true
+        },
+        {
+          "url": "https://www.businesstoday.in/india/story/isro-successfully-launches-lvm3-m6-rocket-with-bluebird-block-2-satellite-setting-new-records-507954-2025-12-24",
+          "publisher": "Business Today",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-insv-kaundinya-voyage",
+      "category": "science-defence",
+      "month": "2025-12",
+      "date": "2025-12-29",
+      "statement_en": "The Indian Navy's stitched sailing vessel INSV Kaundinya began its maiden overseas voyage from Porbandar to Muscat, Oman, on 29 December 2025.",
+      "statement_bn": "2025 সালের 29 ডিসেম্বর ভারতীয় নৌসেনার সেলাই করা পালতোলা জাহাজ আইএনএসভি কৌণ্ডিণ্য গুজরাটের পোরবন্দর থেকে ওমানের মাস্কাটের উদ্দেশে প্রথম বিদেশ যাত্রা শুরু করে।",
+      "related": "The ship is built with the ancient stitched-plank technique by Kerala artisans, modelled on a 5th-century CE vessel in the Ajanta cave murals; it reached Muscat on 14 January 2026.",
+      "related_bn": "জাহাজটি কেরলের কারিগররা প্রাচীন সেলাই-পদ্ধতিতে তৈরি করেছেন, অজন্তা গুহাচিত্রে দেখা খ্রিস্টীয় 5ম শতকের জাহাজের আদলে; এটি 14 জানুয়ারি 2026 মাস্কাটে পৌঁছায়।",
+      "sources": [
+        {
+          "url": "https://www.pmindia.gov.in/en/news_updates/pm-lauds-insv-kaundinya-built-using-the-ancient-indian-stitched-ship-technique-embarking-on-her-maiden-voyage-from-porbandar-to-muscat-oman",
+          "publisher": "Prime Minister's Office",
+          "official": true
+        },
+        {
+          "url": "https://www.indemb-oman.gov.in/section/press-releases/insv-kaundinya-arrives-in-muscat-celebrating-shared-maritime-heritage-of-india-and-oman/",
+          "publisher": "Embassy of India, Muscat",
+          "official": true
+        },
+        {
+          "url": "https://www.marineinsight.com/indian-navy-stitched-sailing-vessel-insv-kaundinya-completes-maiden-voyage-to-muscat/",
+          "publisher": "Marine Insight",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-operation-sagar-bandhu-sealift",
+      "category": "national",
+      "month": "2025-12",
+      "date": "2025-12-06",
+      "statement_en": "On 6 December 2025 India facilitated an Indian Navy sealift of 997 tonnes of dry rations and relief material from Tamil Nadu to Sri Lanka under Operation Sagar Bandhu, India's relief effort after Cyclone Ditwah.",
+      "statement_bn": "2025 সালের 6 ডিসেম্বর ঘূর্ণিঝড় দিতওয়ার পর শ্রীলঙ্কার জন্য ভারতের ত্রাণ অভিযান অপারেশন সাগর বন্ধুর অধীনে ভারতীয় নৌসেনা তামিলনাড়ু থেকে 997 টন শুকনো রসদ ও ত্রাণ সামগ্রী শ্রীলঙ্কায় পাঠায়।",
+      "related": "Operation Sagar Bandhu was launched on 28 November 2025; INS Vikrant and INS Udaygiri were the first ships to deliver aid.",
+      "related_bn": "অপারেশন সাগর বন্ধু শুরু হয় 2025 সালের 28 নভেম্বর; আইএনএস বিক্রান্ত ও আইএনএস উদয়গিরি প্রথম ত্রাণ পৌঁছে দেয়।",
+      "sources": [
+        {
+          "url": "https://www.hcicolombo.gov.in/section/press-releases/1operation-sagar-bandhu-india-extends-immediate-humanitarian-relief-to-sri-lanka-amid-cyclone-ditwah/",
+          "publisher": "High Commission of India, Colombo",
+          "official": true
+        },
+        {
+          "url": "https://www.thestatesman.com/world/operation-sagar-bandhu-india-deploys-navy-army-for-relief-in-cyclone-hit-sri-lanka-1503520583.html/amp",
+          "publisher": "The Statesman",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-rashtra-prerna-sthal",
+      "category": "national",
+      "month": "2025-12",
+      "date": "2025-12-25",
+      "statement_en": "Prime Minister Narendra Modi inaugurated the Rashtra Prerna Sthal in Lucknow on 25 December 2025, the 101st birth anniversary of Atal Bihari Vajpayee.",
+      "statement_bn": "2025 সালের 25 ডিসেম্বর অটলবিহারী বাজপেয়ীর 101তম জন্মবার্ষিকীতে প্রধানমন্ত্রী নরেন্দ্র মোদী লখনউয়ে রাষ্ট্র প্রেরণা স্থল উদ্বোধন করেন।",
+      "related": "The memorial has 65-foot bronze statues of Vajpayee, Syama Prasad Mookerjee and Deendayal Upadhyaya; 25 December is observed as Good Governance Day.",
+      "related_bn": "স্মৃতিস্থলে বাজপেয়ী, শ্যামাপ্রসাদ মুখোপাধ্যায় ও দীনদয়াল উপাধ্যায়ের 65 ফুট ব্রোঞ্জ মূর্তি রয়েছে; 25 ডিসেম্বর সুশাসন দিবস হিসেবে পালিত হয়।",
+      "sources": [
+        {
+          "url": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-rashtra-prerna-sthal-in-lucknow-up",
+          "publisher": "Prime Minister's Office",
+          "official": true
+        },
+        {
+          "url": "https://www.thestatesman.com/india/pm-modi-inaugurates-rashtra-prerna-sthal-pays-tributes-to-vajpayee-on-his-101st-birth-anniversary-1503530542.html",
+          "publisher": "The Statesman",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-india-nz-fta-concluded",
+      "category": "international",
+      "month": "2025-12",
+      "date": "2025-12-22",
+      "statement_en": "India and New Zealand announced the conclusion of negotiations on a free trade agreement on 22 December 2025, after about nine months of talks.",
+      "statement_bn": "2025 সালের 22 ডিসেম্বর প্রায় নয় মাসের আলোচনার পর ভারত ও নিউজিল্যান্ড মুক্ত বাণিজ্য চুক্তির আলোচনা সম্পন্ন হওয়ার ঘোষণা দেয়।",
+      "related": "NZ Prime Minister Christopher Luxon said tariffs would fall on 95% of New Zealand's exports; the agreement was formally signed in New Delhi on 27 April 2026.",
+      "related_bn": "নিউজিল্যান্ডের প্রধানমন্ত্রী ক্রিস্টোফার লাক্সন জানান দেশটির 95% রপ্তানিতে শুল্ক কমবে; চুক্তিটি 27 এপ্রিল 2026 নয়াদিল্লিতে আনুষ্ঠানিকভাবে স্বাক্ষরিত হয়।",
+      "sources": [
+        {
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2207300",
+          "publisher": "PIB, Ministry of Commerce and Industry",
+          "official": true
+        },
+        {
+          "url": "https://www.1news.co.nz/2025/12/22/nz-secures-free-trade-deal-with-india-signing-expected-next-year",
+          "publisher": "1News (NZ)",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-india-oman-cepa-signed",
+      "category": "international",
+      "month": "2025-12",
+      "date": "2025-12-18",
+      "statement_en": "India and Oman signed the Comprehensive Economic Partnership Agreement (CEPA) in Muscat on 18 December 2025 during Prime Minister Modi's visit to Oman on 17-18 December.",
+      "statement_bn": "2025 সালের 17-18 ডিসেম্বর প্রধানমন্ত্রী মোদীর ওমান সফরকালে 18 ডিসেম্বর মাস্কাটে ভারত ও ওমান ব্যাপক অর্থনৈতিক অংশীদারিত্ব চুক্তি (সিইপিএ) স্বাক্ষর করে।",
+      "related": "Commerce Minister Piyush Goyal signed it with Oman's Qais bin Mohammed Al Yousef in the presence of Sultan Haitham bin Tarik; it is India's second CEPA with a GCC country after the UAE (2022).",
+      "related_bn": "বাণিজ্যমন্ত্রী পীযূষ গোয়েল ওমানের কায়েস বিন মোহাম্মদ আল ইউসেফের সঙ্গে সুলতান হাইথাম বিন তারিকের উপস্থিতিতে চুক্তি স্বাক্ষর করেন; সংযুক্ত আরব আমিরশাহির (2022) পর জিসিসি-র কোনো দেশের সঙ্গে এটি ভারতের দ্বিতীয় সিইপিএ।",
+      "sources": [
+        {
+          "url": "https://www.pmindia.gov.in/en/news_updates/list-of-outcomes-visit-of-pm-to-oman/",
+          "publisher": "Prime Minister's Office",
+          "official": true
+        },
+        {
+          "url": "https://www.arabnews.com/node/2626713",
+          "publisher": "Arab News",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-putin-india-23rd-summit",
+      "category": "international",
+      "month": "2025-12",
+      "date": "2025-12-05",
+      "statement_en": "Russian President Vladimir Putin made a State visit to India on 4-5 December 2025 for the 23rd India-Russia Annual Summit with Prime Minister Modi in New Delhi.",
+      "statement_bn": "2025 সালের 4-5 ডিসেম্বর রুশ প্রেসিডেন্ট ভ্লাদিমির পুতিন নয়াদিল্লিতে প্রধানমন্ত্রী মোদীর সঙ্গে 23তম ভারত-রাশিয়া বার্ষিক শীর্ষ সম্মেলনের জন্য রাষ্ট্রীয় সফরে ভারতে আসেন।",
+      "related": "The leaders agreed an economic cooperation programme to 2030 aimed at $100 billion annual trade; the 24th summit is to be held in Russia in 2026.",
+      "related_bn": "দুই নেতা 2030 পর্যন্ত অর্থনৈতিক সহযোগিতা কর্মসূচিতে সম্মত হন, লক্ষ্য বার্ষিক 100 বিলিয়ন ডলার বাণিজ্য; 24তম শীর্ষ সম্মেলন 2026 সালে রাশিয়ায় হওয়ার কথা।",
+      "sources": [
+        {
+          "url": "https://www.pmindia.gov.in/en/news_updates/joint-statement-following-the-23rd-india-russia-annual-summit/",
+          "publisher": "Prime Minister's Office",
+          "official": true
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2025/12/5/uninterrupted-oil-shipments-key-takeaways-from-putin-modi-talks-in-delhi",
+          "publisher": "Al Jazeera",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-who-traditional-medicine-summit",
+      "category": "international",
+      "month": "2025-12",
+      "date": "2025-12-17",
+      "statement_en": "The Second WHO Global Summit on Traditional Medicine was held in New Delhi from 17 to 19 December 2025, co-organised with the Government of India.",
+      "statement_bn": "পারম্পরিক চিকিৎসা বিষয়ক দ্বিতীয় ডব্লিউএইচও বৈশ্বিক শীর্ষ সম্মেলন 2025 সালের 17 থেকে 19 ডিসেম্বর ভারত সরকারের সঙ্গে যৌথভাবে নয়াদিল্লিতে অনুষ্ঠিত হয়।",
+      "related": "WHO launched the Traditional Medicine Global Library (1.6 million resources) there; the Delhi Declaration drew commitments from 26 Member States.",
+      "related_bn": "সম্মেলনে ডব্লিউএইচও 16 লক্ষ উপাদানসহ ট্র্যাডিশনাল মেডিসিন গ্লোবাল লাইব্রেরি চালু করে; দিল্লি ঘোষণায় 26টি সদস্য দেশ অঙ্গীকার করে।",
+      "sources": [
+        {
+          "url": "https://www.who.int/news/item/17-12-2025-who-hosts-the-second-global-summit-to-advance-evidence--integration-and-innovation-for-traditional-medicine",
+          "publisher": "WHO",
+          "official": true
+        },
+        {
+          "url": "https://who.int/news/item/22-12-2025-who-global-summit-charts-a-bold-future-for-traditional-medicine",
+          "publisher": "WHO",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-israel-recognises-somaliland",
+      "category": "international",
+      "month": "2025-12",
+      "date": "2025-12-26",
+      "statement_en": "Israel became the first country to formally recognise Somaliland as an independent state on 26 December 2025, agreeing to establish diplomatic relations.",
+      "statement_bn": "2025 সালের 26 ডিসেম্বর ইজরায়েল প্রথম দেশ হিসেবে সোমালিল্যান্ডকে স্বাধীন রাষ্ট্র হিসেবে আনুষ্ঠানিক স্বীকৃতি দেয় এবং কূটনৈতিক সম্পর্ক স্থাপনে সম্মত হয়।",
+      "related": "Somalia and the African Union condemned the move; Somaliland had briefly been independent for five days in 1960 before uniting with Somalia.",
+      "related_bn": "সোমালিয়া ও আফ্রিকান ইউনিয়ন এর নিন্দা করে; 1960 সালে সোমালিয়ার সঙ্গে মেলার আগে সোমালিল্যান্ড পাঁচ দিন স্বাধীন ছিল।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/israel-becomes-1st-country-to-formally-recognise-somaliland-as-independent-nation/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://aljazeera.com/news/2025/12/26/israel-becomes-first-country-to-recognise-somaliland",
+          "publisher": "Al Jazeera",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-rbi-repo-cut-5-25",
+      "category": "economy",
+      "month": "2025-12",
+      "date": "2025-12-05",
+      "statement_en": "On 5 December 2025 the RBI's Monetary Policy Committee, led by Governor Sanjay Malhotra, unanimously cut the repo rate by 25 basis points to 5.25% from 5.50%, keeping a neutral stance.",
+      "statement_bn": "2025 সালের 5 ডিসেম্বর গভর্নর সঞ্জয় মালহোত্রার নেতৃত্বাধীন আরবিআই-এর মুদ্রানীতি কমিটি সর্বসম্মতিক্রমে রেপো রেট 25 বেসিস পয়েন্ট কমিয়ে 5.50% থেকে 5.25% করে এবং নিরপেক্ষ অবস্থান বজায় রাখে।",
+      "related": "SDF rate became 5.00% and MSF/Bank Rate 5.50%; FY2025-26 GDP growth was projected at 7.3%.",
+      "related_bn": "এসডিএফ রেট হয় 5.00% এবং এমএসএফ ও ব্যাংক রেট 5.50%; 2025-26 অর্থবর্ষে জিডিপি বৃদ্ধির পূর্বাভাস 7.3%।",
+      "sources": [
+        {
+          "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61749",
+          "publisher": "Reserve Bank of India",
+          "official": true
+        },
+        {
+          "url": "https://www.business-standard.com/amp/finance/news/rbi-cuts-repo-rate-25-bps-to-5-25-pc-keeps-stance-neutral-announces-omo-125120500284_1.html",
+          "publisher": "Business Standard",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-gita-path-brigade-kolkata",
+      "category": "west-bengal",
+      "month": "2025-12",
+      "date": "2025-12-07",
+      "statement_en": "A mass Bhagavad Gita recitation, 'Panch Lakkho Konthe Gita Path', organised by the Sanatan Sanskriti Sansad, was held at the Brigade Parade Ground, Kolkata, on 7 December 2025 with lakhs of participants.",
+      "statement_bn": "2025 সালের 7 ডিসেম্বর সনাতন সংস্কৃতি সংসদের উদ্যোগে কলকাতার ব্রিগেড প্যারেড গ্রাউন্ডে লক্ষাধিক মানুষের অংশগ্রহণে 'পাঁচ লক্ষ কণ্ঠে গীতা পাঠ' অনুষ্ঠিত হয়।",
+      "related": "Brigade Parade Ground had hosted a similar 'Lakkho Konthe Gita Path' in December 2023; the organisers had targeted five lakh participants.",
+      "related_bn": "2023 সালের ডিসেম্বরেও ব্রিগেডে অনুরূপ 'লক্ষ কণ্ঠে গীতা পাঠ' হয়েছিল; আয়োজকরা পাঁচ লক্ষ অংশগ্রহণকারীর লক্ষ্য রেখেছিলেন।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/kolkata-hosts-mega-gita-recitation",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://theprint.in/india/lakhs-participate-in-mega-gita-recital-in-kolkata/2800460",
+          "publisher": "ThePrint",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-kalyan-chatterjee-death",
+      "category": "west-bengal",
+      "month": "2025-12",
+      "date": "2025-12-07",
+      "statement_en": "Veteran Bengali actor Kalyan Chattopadhyay (Kalyan Chatterjee) died in Kolkata on 7 December 2025.",
+      "statement_bn": "প্রবীণ বাঙালি অভিনেতা কল্যাণ চট্টোপাধ্যায় 2025 সালের 7 ডিসেম্বর কলকাতায় প্রয়াত হন।",
+      "related": "Born in Berhampore, Murshidabad, he made his film debut in Tapan Sinha's 'Apanjan' (1968) and also acted in Satyajit Ray's 'Pratidwandi' and in 'Kahaani'.",
+      "related_bn": "মুর্শিদাবাদের বহরমপুরে জন্ম; তপন সিংহের 'আপনজন' (1968) ছবিতে অভিষেক এবং সত্যজিৎ রায়ের 'প্রতিদ্বন্দ্বী' ও 'কাহানি'-তেও অভিনয় করেন।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/veteran-actor-kalyan-chattopadhyay-passes-away-at-82",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.tribuneindia.com/news/entertainment/veteran-bengali-actor-kalyan-chatterjee-dies-at-81",
+          "publisher": "The Tribune",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-ram-sutar-death",
+      "category": "books-persons",
+      "month": "2025-12",
+      "date": "2025-12-17",
+      "statement_en": "Sculptor Ram Vanji Sutar, designer of the Statue of Unity, died at his home in Noida at the age of 100 on the night of 17 December 2025.",
+      "statement_bn": "স্ট্যাচু অফ ইউনিটির নকশাকার ভাস্কর রাম ভানজি সুতার 2025 সালের 17 ডিসেম্বর রাতে নয়ডার বাড়িতে 100 বছর বয়সে প্রয়াত হন।",
+      "related": "He received the Padma Shri (1999) and Padma Bhushan (2018), and also made the Mahatma Gandhi statue at Parliament; the Statue of Unity stands in Gujarat.",
+      "related_bn": "তিনি পদ্মশ্রী (1999) ও পদ্মভূষণ (2018) পান এবং সংসদ ভবনের মহাত্মা গান্ধীর মূর্তিও গড়েন; স্ট্যাচু অফ ইউনিটি গুজরাটে অবস্থিত।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/renowned-sculptor-ram-vanji-sutar-designer-of-statue-of-unity-passes-away-at-100",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://deccanchronicle.com/nation/sculptor-ram-sutar-designer-of-statue-of-unity-passes-away-1924695",
+          "publisher": "Deccan Chronicle",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-vinod-kumar-shukla-death",
+      "category": "books-persons",
+      "month": "2025-12",
+      "date": "2025-12-23",
+      "statement_en": "Hindi writer and 59th Jnanpith Award winner Vinod Kumar Shukla died in Raipur on 23 December 2025.",
+      "statement_bn": "হিন্দি সাহিত্যিক ও 59তম জ্ঞানপীঠ পুরস্কারজয়ী বিনোদ কুমার শুক্ল 2025 সালের 23 ডিসেম্বর রায়পুরে প্রয়াত হন।",
+      "related": "He was the first writer from Chhattisgarh to receive the Jnanpith Award; he had been admitted to AIIMS Raipur on 2 December.",
+      "related_bn": "তিনি ছত্তিসগড়ের প্রথম সাহিত্যিক যিনি জ্ঞানপীঠ পুরস্কার পান; 2 ডিসেম্বর তাঁকে রায়পুরের এইমসে ভর্তি করা হয়েছিল।",
+      "sources": [
+        {
+          "url": "https://www.pmindia.gov.in/en/news_updates/pm-condoles-passing-of-renowned-writer-vinod-kumar-shukla-ji/",
+          "publisher": "Prime Minister's Office",
+          "official": true
+        },
+        {
+          "url": "https://www.newsonair.gov.in/renowned-litterateur-vinod-kumar-shukla-passes-away-in-raipur",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-human-rights-day-2025-theme",
+      "category": "days",
+      "month": "2025-12",
+      "date": "2025-12-10",
+      "statement_en": "Human Rights Day 2025, observed on 10 December, had the UN theme 'Human Rights: Our Everyday Essentials'.",
+      "statement_bn": "10 ডিসেম্বর পালিত মানবাধিকার দিবস 2025-এর রাষ্ট্রসংঘ-নির্ধারিত প্রতিপাদ্য ছিল 'মানবাধিকার: আমাদের প্রতিদিনের অপরিহার্য'।",
+      "related": "10 December marks the 1948 adoption of the Universal Declaration of Human Rights.",
+      "related_bn": "10 ডিসেম্বর 1948 সালে সর্বজনীন মানবাধিকার ঘোষণাপত্র গৃহীত হওয়ার দিন।",
+      "sources": [
+        {
+          "url": "https://press.un.org/en/2025/sgsm22934",
+          "publisher": "United Nations",
+          "official": true
+        },
+        {
+          "url": "https://www.emro.who.int/media/news/human-rights-day-2025-our-everyday-essentials.html",
+          "publisher": "WHO EMRO",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "f-2025-12-world-meditation-day-second",
+      "category": "days",
+      "month": "2025-12",
+      "date": "2025-12-21",
+      "statement_en": "21 December was observed as World Meditation Day for the second time in 2025, after the UN General Assembly unanimously proclaimed it on 6 December 2024.",
+      "statement_bn": "রাষ্ট্রসংঘ সাধারণ পরিষদ 2024 সালের 6 ডিসেম্বর সর্বসম্মতিক্রমে ঘোষণা করার পর 2025 সালে 21 ডিসেম্বর দ্বিতীয়বার বিশ্ব ধ্যান দিবস পালিত হয়।",
+      "related": "The resolution was sponsored by Liechtenstein and co-sponsored by India, among others.",
+      "related_bn": "প্রস্তাবটি লিখটেনস্টাইন উত্থাপন করে এবং ভারত-সহ অন্যান্য দেশ সহ-প্রস্তাবক ছিল।",
+      "sources": [
+        {
+          "url": "https://digitallibrary.un.org/record/4068243/files/A_79_L.27-EN.pdf",
+          "publisher": "United Nations Digital Library",
+          "official": true
+        },
+        {
+          "url": "https://pminewyork.gov.in/pdf/uploadpdf/pminewyork_7dec2024_press.pdf",
+          "publisher": "Permanent Mission of India to the UN",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30"
+    }
+  ]
+}

@@ -1,0 +1,775 @@
+{
+ "file": "m08-arithmetic.json",
+ "checks": [
+  {
+   "id": "m08a01",
+   "q": "245245, 378378-এর মতো যেকোনো ছয় অঙ্কের সংখ্যা, যার প্রথম তিনটি অঙ্ক একই ক্রমে আবার পুনরাবৃত্ত হয়, সর্বদা নীচের কোন সংখ্যা দ্বারা বিভাজ্য?",
+   "options": [
+    "101",
+    "1001",
+    "111",
+    "10001"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a01",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a02",
+   "q": "1 + 3 + 5 + … + 49-এর মান কত?",
+   "options": [
+    "600",
+    "650",
+    "625",
+    "576"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a02",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a03",
+   "q": "কোনো ভগ্নাংশের লবের সঙ্গে 2 যোগ করলে ভগ্নাংশটি {{frac:1/2}} হয় এবং হর থেকে 1 বিয়োগ করলে ভগ্নাংশটি {{frac:1/3}} হয়। ভগ্নাংশটি কত?",
+   "options": [
+    "{{frac:3/10}}",
+    "{{frac:2/5}}",
+    "{{frac:3/8}}",
+    "{{frac:4/11}}"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a03",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a04",
+   "q": "0.{{bar:27}} ÷ 0.{{dot:3}}-এর মান কত?",
+   "options": [
+    "{{frac:9/10}}",
+    "{{frac:81/100}}",
+    "{{frac:10/11}}",
+    "{{frac:9/11}}"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a04",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a05",
+   "q": "√(248 + √(52 + √144))-এর মান কত?",
+   "options": [
+    "14",
+    "16",
+    "18",
+    "12"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a05",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a06",
+   "q": "(256)^0.16 × (16)^0.18-এর মান কত?",
+   "options": [
+    "4",
+    "16",
+    "2",
+    "8"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a06",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a07",
+   "q": "দুটি সংখ্যার গ.সা.গু. 23 এবং তাদের ল.সা.গু.-এর অপর দুটি উৎপাদক 13 ও 14। সংখ্যা দুটির মধ্যে বড়োটি কত?",
+   "options": [
+    "299",
+    "276",
+    "322",
+    "345"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a07",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a08",
+   "q": "দুটি সংখ্যার গ.সা.গু. 6, ল.সা.গু. 72 এবং সংখ্যা দুটির যোগফল 42। সংখ্যা দুটির মধ্যে বড়োটি কত?",
+   "options": [
+    "18",
+    "36",
+    "30",
+    "24"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a08",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a09",
+   "q": "দুটি পরস্পর মৌলিক (সহমৌলিক) সংখ্যার গুণফল 117। সংখ্যা দুটির ল.সা.গু. কত?",
+   "options": [
+    "117",
+    "1",
+    "13",
+    "39"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a09",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a10",
+   "q": "অয়ন, বিজয় ও চন্দন যথাক্রমে 3 : 4 : 5 অনুপাতে মূলধন দিয়ে একটি ব্যবসা শুরু করলেন। অয়ন 12 মাস, বিজয় 9 মাস এবং চন্দন 6 মাস তাঁদের মূলধন ব্যবসায় খাটালেন। বছরের শেষে মোট লাভ 8500 টাকা হলে চন্দন কত টাকা পাবেন?",
+   "options": [
+    "3000 টাকা",
+    "2500 টাকা",
+    "2125 টাকা",
+    "2800 টাকা"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a10",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a11",
+   "q": "একটি 50 ওভারের ক্রিকেট ম্যাচে প্রথম 10 ওভারে রান রেট (ওভারপ্রতি গড় রান) ছিল 3.2। 282 রানের লক্ষ্যে পৌঁছাতে বাকি 40 ওভারে ওভারপ্রতি গড়ে কত রান করতে হবে?",
+   "options": [
+    "6.5",
+    "7.05",
+    "6",
+    "6.25"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a11",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a12",
+   "q": "এক ব্যক্তির জানুয়ারি থেকে জুন পর্যন্ত মাসিক গড় খরচ 8000 টাকা এবং জুলাই থেকে ডিসেম্বর পর্যন্ত মাসিক গড় খরচ 9500 টাকা। বছরের শেষে তাঁর মোট সঞ্চয় 12000 টাকা হলে তাঁর গড় মাসিক আয় কত?",
+   "options": [
+    "8750 টাকা",
+    "9500 টাকা",
+    "9750 টাকা",
+    "10000 টাকা"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a12",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a13",
+   "q": "2 : 3, 6 : 11 ও 11 : 2 — এই তিনটি অনুপাতের মিশ্র অনুপাত (যৌগিক অনুপাত) কত?",
+   "options": [
+    "2 : 1",
+    "1 : 2",
+    "19 : 16",
+    "11 : 6"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a13",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a14",
+   "q": "একটি বিদ্যালয়ে ছাত্র ও ছাত্রীর সংখ্যার অনুপাত 5 : 3। আরও 20 জন ছাত্রী ভরতি হওয়ায় অনুপাতটি 5 : 4 হল। বিদ্যালয়ে ছাত্রের সংখ্যা কত?",
+   "options": [
+    "60 জন",
+    "100 জন",
+    "80 জন",
+    "120 জন"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a14",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a15",
+   "q": "একটি গ্রামের মোট জনসংখ্যার 55% পুরুষ এবং বাকিরা মহিলা। মহিলার সংখ্যা পুরুষের সংখ্যার চেয়ে 1200 কম হলে গ্রামটির মোট জনসংখ্যা কত?",
+   "options": [
+    "10000",
+    "13200",
+    "12000",
+    "24000"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a15",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a16",
+   "q": "একজন ছাত্র প্রথম তিনটি বিষয়ে যথাক্রমে 64, 72 ও 80 নম্বর পেয়েছে। প্রতিটি বিষয়ের পূর্ণমান 100। চতুর্থ বিষয়ে কত নম্বর পেলে চারটি বিষয় মিলিয়ে তার প্রাপ্ত নম্বর মোট পূর্ণমানের 75% হবে?",
+   "options": [
+    "75",
+    "80",
+    "90",
+    "84"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a16",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a17",
+   "q": "একটি বিদ্যালয়ে গত বছর 600 জন ছাত্র ও 400 জন ছাত্রী ছিল। এ বছর ছাত্রের সংখ্যা 10% এবং ছাত্রীর সংখ্যা 15% বেড়েছে। বিদ্যালয়ের মোট শিক্ষার্থীর সংখ্যা শতকরা কত বেড়েছে?",
+   "options": [
+    "12%",
+    "12.5%",
+    "25%",
+    "13%"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a17",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a18",
+   "q": "বার্ষিক 4% সরল সুদের হারে 1500 টাকার 5 বছরের সুদ, বার্ষিক 5% সরল সুদের হারে কত টাকার 3 বছরের সুদের সমান?",
+   "options": [
+    "1800 টাকা",
+    "2000 টাকা",
+    "2500 টাকা",
+    "1200 টাকা"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a18",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a19",
+   "q": "কোনো আসল প্রথম 2 বছর বার্ষিক 6%, পরের 3 বছর বার্ষিক 9% এবং তার পরের 4 বছর বার্ষিক 14% সরল সুদের হারে ধার দেওয়া হল। 9 বছরে মোট সুদ 11400 টাকা হলে আসল কত?",
+   "options": [
+    "11400 টাকা",
+    "15000 টাকা",
+    "10000 টাকা",
+    "12000 টাকা"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a19",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a20",
+   "q": "বার্ষিক 10% হারে চক্রবৃদ্ধি সুদ দেওয়া হয় (সুদ বছরে একবার আসলের সঙ্গে যোগ হয়)। কোনো আসলের প্রথম বছরের সুদ 500 টাকা হলে দ্বিতীয় বছরের সুদ কত?",
+   "options": [
+    "500 টাকা",
+    "600 টাকা",
+    "550 টাকা",
+    "1050 টাকা"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a20",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a21",
+   "q": "একটি মিক্সার-গ্রাইন্ডারের ধার্যমূল্য 3200 টাকা। দোকানদার ধার্যমূল্যের উপর 10% ছাড় দেন এবং ছাড়ের পরের দামের উপর 5% জিএসটি যোগ করেন। ক্রেতাকে কত টাকা দিতে হবে?",
+   "options": [
+    "3024 টাকা",
+    "3040 টাকা",
+    "2880 টাকা",
+    "3360 টাকা"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a21",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a22",
+   "q": "একজন ব্যবসায়ী একটি জিনিস বিক্রি করে 20% লাভ করেন। যদি তিনি জিনিসটি 20% কম দামে কিনতেন এবং একই দামে বিক্রি করতেন, তবে তাঁর শতকরা লাভ কত হত?",
+   "options": [
+    "40%",
+    "25%",
+    "50%",
+    "44%"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a22",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a23",
+   "q": "একটি ছাতার ধার্যমূল্য 250 টাকা। দোকানদার ছাড় দিয়ে ছাতাটি 215 টাকায় বিক্রি করলেন। তিনি শতকরা কত ছাড় দিলেন?",
+   "options": [
+    "35%",
+    "14%",
+    "{{frac:16 12/43}}%",
+    "15%"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a23",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a24",
+   "q": "একজন ব্যক্তি ঘণ্টায় 5 কিমি. বেগে হেঁটে একটি বর্গক্ষেত্রাকার মাঠের সীমানা বরাবর একবার সম্পূর্ণ ঘুরে আসতে 12 মিনিট সময় নেন। মাঠটির ক্ষেত্রফল কত?",
+   "options": [
+    "250000 বর্গমিটার",
+    "6250 বর্গমিটার",
+    "40000 বর্গমিটার",
+    "62500 বর্গমিটার"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a24",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a25",
+   "q": "একটি গাড়ি তার স্বাভাবিক বেগের চেয়ে ঘণ্টায় 10 কিমি. বেশি বেগে চললে 200 কিমি. পথ যেতে 1 ঘণ্টা কম সময় লাগে। গাড়িটির স্বাভাবিক বেগ কত?",
+   "options": [
+    "40 কিমি/ঘণ্টা",
+    "50 কিমি/ঘণ্টা",
+    "30 কিমি/ঘণ্টা",
+    "45 কিমি/ঘণ্টা"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a25",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a26",
+   "q": "একটি নৌকা কোনো নির্দিষ্ট দূরত্ব স্রোতের প্রতিকূলে যেতে যে সময় নেয়, স্রোতের অনুকূলে ওই দূরত্ব যেতে তার অর্ধেক সময় নেয়। স্থির জলে নৌকার বেগ ও স্রোতের বেগের অনুপাত কত?",
+   "options": [
+    "2 : 1",
+    "1 : 3",
+    "3 : 1",
+    "3 : 2"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a26",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a27",
+   "q": "একটি নল দিয়ে একটি খালি চৌবাচ্চা 12 ঘণ্টায় ভরতি হয়। চৌবাচ্চাটি অর্ধেক ভরতি হওয়ার পর একই রকম আরও 2টি নল খুলে দেওয়া হল। চৌবাচ্চাটি সম্পূর্ণ ভরতি হতে মোট কত সময় লাগল?",
+   "options": [
+    "6 ঘণ্টা",
+    "8 ঘণ্টা",
+    "4 ঘণ্টা",
+    "10 ঘণ্টা"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a27",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a28",
+   "q": "40 জন শ্রমিক একটি কাজ 60 দিনে শেষ করার জন্য কাজ শুরু করল। 20 দিন পরে দেখা গেল, কাজের মাত্র {{frac:1/4}} অংশ শেষ হয়েছে। নির্ধারিত সময়ে কাজটি শেষ করতে আরও কতজন শ্রমিক নিয়োগ করতে হবে?",
+   "options": [
+    "60 জন",
+    "40 জন",
+    "30 জন",
+    "20 জন"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a28",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a29",
+   "q": "একটি বর্গক্ষেত্রাকার মাঠের কর্ণের দৈর্ঘ্য 30 মিটার। মাঠটির ক্ষেত্রফল কত?",
+   "options": [
+    "900 বর্গমিটার",
+    "225 বর্গমিটার",
+    "450 বর্গমিটার",
+    "600 বর্গমিটার"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a29",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a30",
+   "q": "একটি ঘড়ির ঘণ্টার কাঁটা ও মিনিটের কাঁটা 24 ঘণ্টায় মোট কতবার পরস্পর সমকোণে থাকে?",
+   "options": [
+    "44",
+    "48",
+    "22",
+    "24"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m08a30",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a31",
+   "q": "দুটি সংখ্যার গুণফল 4107 এবং তাদের গ.সা.গু. 37। সংখ্যা দুটির মধ্যে বড়োটি কত?",
+   "options": [
+    "74",
+    "111",
+    "148",
+    "185"
+   ],
+   "answer": "B",
+   "spare": true,
+   "checkers": [
+    {
+     "id": "m08a31",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a32",
+   "q": "ক-এর আয় খ-এর আয়ের 80% এবং গ-এর আয় খ-এর আয়ের 120%। ক-এর আয় গ-এর আয়ের শতকরা কত?",
+   "options": [
+    "40%",
+    "60%",
+    "150%",
+    "{{frac:66 2/3}}%"
+   ],
+   "answer": "D",
+   "spare": true,
+   "checkers": [
+    {
+     "id": "m08a32",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a33",
+   "q": "একটি জিনিস বিক্রি করে 15% লাভ হল। জিনিসটির বিক্রয়মূল্য ও ক্রয়মূল্যের অন্তর 240 টাকা হলে বিক্রয়মূল্য কত?",
+   "options": [
+    "1600 টাকা",
+    "2040 টাকা",
+    "1840 টাকা",
+    "1760 টাকা"
+   ],
+   "answer": "C",
+   "spare": true,
+   "checkers": [
+    {
+     "id": "m08a33",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a34",
+   "q": "দুটি ট্রেন একই সময়ে দুটি স্টেশন থেকে পরস্পরের দিকে যথাক্রমে ঘণ্টায় 60 কিমি. ও 40 কিমি. বেগে রওনা দিল। মিলিত হওয়ার সময় দেখা গেল, প্রথম ট্রেনটি দ্বিতীয়টির চেয়ে 120 কিমি. বেশি পথ গেছে। স্টেশন দুটির মধ্যে দূরত্ব কত?",
+   "options": [
+    "600 কিমি.",
+    "500 কিমি.",
+    "720 কিমি.",
+    "480 কিমি."
+   ],
+   "answer": "A",
+   "spare": true,
+   "checkers": [
+    {
+     "id": "m08a34",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  },
+  {
+   "id": "m08a35",
+   "q": "1 কিমি. দৌড় প্রতিযোগিতায় অনিল, বিকাশকে 50 মিটার অথবা 10 সেকেন্ডে হারায়। অনিলের 1 কিমি. দৌড়াতে কত সময় লাগে?",
+   "options": [
+    "200 সেকেন্ড",
+    "180 সেকেন্ড",
+    "210 সেকেন্ড",
+    "190 সেকেন্ড"
+   ],
+   "answer": "D",
+   "spare": true,
+   "checkers": [
+    {
+     "id": "m08a35",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key with confidence 5."
+  }
+ ]
+}

@@ -1,0 +1,705 @@
+{
+  "facts": [
+    {
+      "id": "f-2026-01-padma-2026-counts",
+      "category": "awards",
+      "month": "2026-01",
+      "date": "2026-01-25",
+      "statement_en": "On 25 January 2026, the eve of the 77th Republic Day, President Droupadi Murmu approved 131 Padma Awards for 2026: 5 Padma Vibhushan, 13 Padma Bhushan and 113 Padma Shri.",
+      "statement_bn": "2026 সালের 25 জানুয়ারি, 77তম প্রজাতন্ত্র দিবসের আগের দিন, রাষ্ট্রপতি দ্রৌপদী মুর্মু 2026 সালের জন্য মোট 131টি পদ্ম পুরস্কার অনুমোদন করেন: 5টি পদ্মবিভূষণ, 13টি পদ্মভূষণ ও 113টি পদ্মশ্রী।",
+      "related": "Of the 131 awardees, 16 are posthumous and 19 are women; Padma Vibhushan is the second-highest civilian honour after the Bharat Ratna.",
+      "related_bn": "131 জন প্রাপকের মধ্যে 16 জন মরণোত্তর ও 19 জন মহিলা; ভারতরত্নের পরে পদ্মবিভূষণ দেশের দ্বিতীয় সর্বোচ্চ বেসামরিক সম্মান।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/president-murmu-approves-conferment-of-131-padma-awards-for-year-2026/",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Feb/2nd/English/files/basic-html/page41.html",
+          "publisher": "New India Samachar (PIB)",
+          "official": true
+        },
+        {
+          "url": "https://www.thequint.com/news/breaking-news/padma-awards-2026-dharmendra-singh-gets-padma-vibhushan-full-list-highlights",
+          "publisher": "The Quint",
+          "official": false
+        },
+        {
+          "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Feb/2nd/English/files/basic-html/page39.html",
+          "publisher": "verifier",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-01-padma-vibhushan-2026",
+      "category": "awards",
+      "month": "2026-01",
+      "date": "2026-01-25",
+      "statement_en": "The five Padma Vibhushan awardees for 2026 are Dharmendra (Arts, posthumous), K. T. Thomas (Public Affairs), N. Rajam (Arts), P. Narayanan (Literature and Education) and V. S. Achuthanandan (Public Affairs, posthumous).",
+      "statement_bn": "2026 সালের পাঁচজন পদ্মবিভূষণ প্রাপক হলেন ধর্মেন্দ্র (শিল্প, মরণোত্তর), কে টি টমাস (জনসংযোগ), এন রাজম (শিল্প), পি নারায়ণন (সাহিত্য ও শিক্ষা) এবং ভি এস অচ্যুতানন্দন (জনসংযোগ, মরণোত্তর)।",
+      "related": "V. S. Achuthanandan was a former Chief Minister of Kerala; Dharmendra was a Hindi film actor.",
+      "related_bn": "ভি এস অচ্যুতানন্দন কেরলের প্রাক্তন মুখ্যমন্ত্রী ছিলেন; ধর্মেন্দ্র ছিলেন হিন্দি চলচ্চিত্রের অভিনেতা।",
+      "sources": [
+        {
+          "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Feb/2nd/English/files/basic-html/page39.html",
+          "publisher": "New India Samachar (PIB)",
+          "official": true
+        },
+        {
+          "url": "https://gulfnews.com/world/asia/india/padma-awards-2026-dharmendra-vs-achuthanandan-get-padma-vibhushan-posthumously-1.500420249",
+          "publisher": "Gulf News",
+          "official": false
+        },
+        {
+          "url": "https://www.newsonair.gov.in/president-murmu-approves-conferment-of-131-padma-awards-for-year-2026/",
+          "publisher": "verifier",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-01-padma-bhushan-2026",
+      "category": "awards",
+      "month": "2026-01",
+      "date": "2026-01-25",
+      "statement_en": "Padma Bhushan 2026 went to 13 people, among them singer Alka Yagnik, actor Mammootty, tennis player Vijay Amritraj, banker Uday Kotak and, posthumously, advertising professional Piyush Pandey, Shibu Soren and V. K. Malhotra.",
+      "statement_bn": "2026 সালে পদ্মভূষণ পান 13 জন; তাঁদের মধ্যে গায়িকা আলকা ইয়াগনিক, অভিনেতা মামুটি, টেনিস খেলোয়াড় বিজয় অমৃতরাজ, ব্যাংকার উদয় কোটাক এবং মরণোত্তর বিজ্ঞাপন-ব্যক্তিত্ব পীযূষ পাণ্ডে, শিবু সোরেন ও ভি কে মালহোত্রা।",
+      "related": "Padma Bhushan is India's third-highest civilian honour, ranked below the Bharat Ratna and Padma Vibhushan.",
+      "related_bn": "পদ্মভূষণ ভারতের তৃতীয় সর্বোচ্চ বেসামরিক সম্মান; এর ওপরে ভারতরত্ন ও পদ্মবিভূষণ।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/president-murmu-approves-conferment-of-131-padma-awards-for-year-2026/",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Feb/2nd/English/files/basic-html/page41.html",
+          "publisher": "New India Samachar (PIB)",
+          "official": true
+        },
+        {
+          "url": "https://theprint.in/sport/vijay-amritraj-gets-padma-bhushan-rohit-sharma-harmanpreet-kaur-receive-padma-shri/2836263",
+          "publisher": "ThePrint",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-01-padma-shri-rohit-harmanpreet",
+      "category": "awards",
+      "month": "2026-01",
+      "date": "2026-01-25",
+      "statement_en": "Cricketers Rohit Sharma and Harmanpreet Kaur were among the sportspersons named for the Padma Shri in the Padma Awards 2026 announced on 25 January 2026.",
+      "statement_bn": "2026 সালের 25 জানুয়ারি ঘোষিত পদ্ম পুরস্কারে ক্রিকেটার রোহিত শর্মা ও হরমনপ্রীত কৌর পদ্মশ্রীর জন্য মনোনীত ক্রীড়াবিদদের মধ্যে ছিলেন।",
+      "related": "Savita Punia (hockey) and para-cricketer Praveen Kumar were also among the sports Padma Shri names; Padma Shri is the fourth-highest civilian honour.",
+      "related_bn": "সবিতা পুনিয়া (হকি) ও প্যারা-ক্রিকেটার প্রবীণ কুমারও ক্রীড়া বিভাগে পদ্মশ্রী তালিকায় ছিলেন; পদ্মশ্রী চতুর্থ সর্বোচ্চ বেসামরিক সম্মান।",
+      "sources": [
+        {
+          "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Feb/2nd/English/files/basic-html/page40.html",
+          "publisher": "New India Samachar (PIB)",
+          "official": true
+        },
+        {
+          "url": "https://theprint.in/sport/vijay-amritraj-gets-padma-bhushan-rohit-sharma-harmanpreet-kaur-receive-padma-shri/2836263",
+          "publisher": "ThePrint",
+          "official": false
+        },
+        {
+          "url": "https://www.newsonair.gov.in/president-murmu-approves-conferment-of-131-padma-awards-for-year-2026/",
+          "publisher": "verifier",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-01-ashok-chakra-shubhanshu-shukla",
+      "category": "awards",
+      "month": "2026-01",
+      "date": "2026-01-25",
+      "statement_en": "On the eve of the 77th Republic Day (25 January 2026) the President approved 70 gallantry awards for armed forces personnel, including the Ashok Chakra for IAF Group Captain Shubhanshu Shukla, the astronaut.",
+      "statement_bn": "77তম প্রজাতন্ত্র দিবসের আগের দিন (25 জানুয়ারি 2026) রাষ্ট্রপতি সশস্ত্র বাহিনীর 70 জনের জন্য বীরত্ব পুরস্কার অনুমোদন করেন; এর মধ্যে মহাকাশচারী বায়ুসেনা গ্রুপ ক্যাপ্টেন শুভাংশু শুক্লার জন্য অশোক চক্র।",
+      "related": "The Ashok Chakra is India's highest peacetime gallantry award; the Param Vir Chakra is the highest wartime gallantry award. Six of the 70 awards were posthumous.",
+      "related_bn": "অশোক চক্র শান্তিকালীন সর্বোচ্চ বীরত্ব পুরস্কার; যুদ্ধকালীন সর্বোচ্চ বীরত্ব পুরস্কার পরমবীর চক্র। 70টির মধ্যে ছয়টি মরণোত্তর।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/president-murmu-approves-gallantry-awards-for-70-armed-forces-personnel-on-77th-republic-day-eve",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.businesstoday.in/india/story/republic-day-2026-shubhanshu-shukla-awarded-ashoka-chakra-who-is-he-and-why-has-he-been-awarded-512835-2026-01-25",
+          "publisher": "Business Today",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-01-nitin-nabin-bjp-president",
+      "category": "national",
+      "month": "2026-01",
+      "date": "2026-01-20",
+      "statement_en": "Nitin Nabin, aged 45 and a Bihar minister, was declared the BJP's national president on 20 January 2026 after being the only candidate; he succeeded J. P. Nadda and is the party's youngest president.",
+      "statement_bn": "45 বছর বয়সি বিহারের মন্ত্রী নীতিন নবীন একমাত্র প্রার্থী হিসেবে 2026 সালের 20 জানুয়ারি বিজেপির জাতীয় সভাপতি ঘোষিত হন; তিনি জে পি নাড্ডার উত্তরসূরি এবং দলের সর্বকনিষ্ঠ সভাপতি।",
+      "related": "He had been named national working president on 14 December 2025; he is the first BJP president from Bihar.",
+      "related_bn": "2025 সালের 14 ডিসেম্বর তাঁকে জাতীয় কার্যকরী সভাপতি করা হয়; তিনি বিহার থেকে আসা প্রথম বিজেপি সভাপতি।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/nitin-nabin-becomes-national-president-of-bharatiya-janata-party",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.businesstoday.in/india/story/who-is-nitin-nabin-45-year-old-leader-takes-charge-as-the-youngest-ever-bjp-chief-511687-2026-01-20",
+          "publisher": "Business Today",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-01-vande-bharat-sleeper-malda",
+      "category": "national",
+      "month": "2026-01",
+      "date": "2026-01-17",
+      "statement_en": "On 17 January 2026 Prime Minister Narendra Modi flagged off India's first Vande Bharat sleeper train, running between Howrah and Guwahati (Kamakhya), from Malda Town station in West Bengal.",
+      "statement_bn": "2026 সালের 17 জানুয়ারি প্রধানমন্ত্রী নরেন্দ্র মোদি পশ্চিমবঙ্গের মালদা টাউন স্টেশন থেকে ভারতের প্রথম বন্দে ভারত স্লিপার ট্রেনের সূচনা করেন; ট্রেনটি হাওড়া ও গুয়াহাটি (কামাখ্যা)-র মধ্যে চলে।",
+      "related": "The same event flagged off four new Amrit Bharat Express trains and projects worth over Rs 3,250 crore.",
+      "related_bn": "একই অনুষ্ঠানে চারটি নতুন অমৃত ভারত এক্সপ্রেস ট্রেনের সূচনা ও 3,250 কোটি টাকারও বেশি মূল্যের প্রকল্পের উদ্বোধন হয়।",
+      "sources": [
+        {
+          "url": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-lays-foundation-stone-of-multiple-rail-and-road-infrastructure-projects-worth-more-than-%E2%82%B93250-crore-at-malda-west-bengal/",
+          "publisher": "PMO India",
+          "official": true
+        },
+        {
+          "url": "https://www.thestatesman.com/india/india-gets-its-first-vande-bharat-sleeper-pm-modi-flags-off-howrah-guwahati-train-from-west-bengals-malda-1503542073.html",
+          "publisher": "The Statesman",
+          "official": false
+        },
+        {
+          "url": "https://www.theweek.in/news/biz-tech/2026/01/17/west-bengal-pm-modi-flags-off-4-amrit-bharat-express-trains-amid-rs-3250-crore-road-rail-infra-package-announcement.html",
+          "publisher": "verifier",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-01-republic-day-eu-chief-guests",
+      "category": "national",
+      "month": "2026-01",
+      "date": "2026-01-26",
+      "statement_en": "European Council President Antonio Costa and European Commission President Ursula von der Leyen were the chief guests at India's 77th Republic Day on 26 January 2026, the first time two EU leaders attended jointly.",
+      "statement_bn": "2026 সালের 26 জানুয়ারি ভারতের 77তম প্রজাতন্ত্র দিবসে ইউরোপীয় কাউন্সিলের সভাপতি আন্তোনিও কস্তা ও ইউরোপীয় কমিশনের সভাপতি উর্সুলা ফন ডার লায়েন প্রধান অতিথি ছিলেন; দুই ইইউ নেতা যৌথভাবে এই প্রথম এলেন।",
+      "related": "Their state visit ran 25-27 January 2026 and coincided with the India-EU summit in New Delhi.",
+      "related_bn": "তাঁদের রাষ্ট্রীয় সফর ছিল 25-27 জানুয়ারি 2026 এবং নতুন দিল্লিতে ভারত-ইইউ শীর্ষ বৈঠকের সঙ্গে মিলে যায়।",
+      "sources": [
+        {
+          "url": "https://presidentofindia.nic.in/press_releases/president-india-hosts-president-european-council-and-president-european-commission",
+          "publisher": "President of India",
+          "official": true
+        },
+        {
+          "url": "https://www.thestatesman.com/india/republic-day-2026-chief-guests-eu-leaders-1503546641.html",
+          "publisher": "The Statesman",
+          "official": false
+        },
+        {
+          "url": "https://www.business-standard.com/india-news/world-india-eu-republic-day-von-der-leyen-costa-partnership-126012600771_1.html",
+          "publisher": "verifier",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-01-republic-day-vande-mataram-150",
+      "category": "national",
+      "month": "2026-01",
+      "date": "2026-01-26",
+      "statement_en": "The 77th Republic Day parade at Kartavya Path, New Delhi on 26 January 2026 was themed around the 150th anniversary of Vande Mataram and featured 30 tableaux.",
+      "statement_bn": "2026 সালের 26 জানুয়ারি নয়াদিল্লির কর্তব্য পথে 77তম প্রজাতন্ত্র দিবসের কুচকাওয়াজের মূল ভাবনা ছিল বন্দে মাতরমের 150 বছর পূর্তি; কুচকাওয়াজে 30টি ট্যাবলো অংশ নেয়।",
+      "related": "Vande Mataram was written by Bankim Chandra Chattopadhyay, born at Naihati in West Bengal.",
+      "related_bn": "বন্দে মাতরম রচনা করেন পশ্চিমবঙ্গের নৈহাটিতে জন্মগ্রহণকারী বঙ্কিমচন্দ্র চট্টোপাধ্যায়।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/republic-day-celebrations-to-showcase-150-years-of-vande-mataram",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.businesstoday.in/india/story/150-years-of-vande-mataram-to-define-republic-day-2026-grand-kartavya-path-show-with-2500-artistes-512760-2026-01-24",
+          "publisher": "Business Today",
+          "official": false
+        },
+        {
+          "url": "https://www.newsonair.gov.in/nation-celebrates-77th-republic-day-showcasing-countrys-cultural-diversity-economic-progress-military-strength-at-kartavya-path/",
+          "publisher": "verifier",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed unconfirmed 17/13 tableau split and West Bengal tableau detail."
+    },
+    {
+      "id": "f-2026-01-army-day-78th-jaipur",
+      "category": "days",
+      "month": "2026-01",
+      "date": "2026-01-15",
+      "statement_en": "The 78th Army Day was observed on 15 January 2026 with the parade held on Mahal Road, Jaipur, the first Army Day parade held outside a cantonment area; troops of the newly raised Bhairav battalion took part.",
+      "statement_bn": "2026 সালের 15 জানুয়ারি 78তম সেনা দিবস পালিত হয়; কুচকাওয়াজ হয় জয়পুরের মহল রোডে, যা প্রথমবার ক্যান্টনমেন্ট এলাকার বাইরে আয়োজিত সেনা দিবসের কুচকাওয়াজ; নবগঠিত ভৈরব ব্যাটালিয়নের সেনারাও এতে অংশ নেন।",
+      "related": "Earlier Army Day parades outside Delhi were at Bengaluru (2023), Lucknow (2024) and Pune (2025).",
+      "related_bn": "দিল্লির বাইরে আগের সেনা দিবসের কুচকাওয়াজ হয়েছিল বেঙ্গালুরু (2023), লখনউ (2024) ও পুণে (2025)-তে।",
+      "sources": [
+        {
+          "url": "https://newsonair.gov.in/a-grand-parade-to-mark-78th-army-day-held-in-jaipur/",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://theprint.in/india/military-might-on-display-in-jaipur-as-army-day-parade-held-outside-cantt-area-for-first-time/2827818",
+          "publisher": "ThePrint",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Softened 'parade debut' to 'took part'; added venue Mahal Road per AIR/ThePrint."
+    },
+    {
+      "id": "f-2026-01-national-voters-day-16th",
+      "category": "days",
+      "month": "2026-01",
+      "date": "2026-01-25",
+      "statement_en": "The 16th National Voters' Day was observed on 25 January 2026 in New Delhi with the theme 'My India, My Vote' and tagline 'Citizen at the Heart of Indian Democracy'; President Droupadi Murmu attended.",
+      "statement_bn": "2026 সালের 25 জানুয়ারি নতুন দিল্লিতে 16তম জাতীয় ভোটার দিবস পালিত হয়; প্রতিপাদ্য 'মাই ইন্ডিয়া, মাই ভোট' ও ট্যাগলাইন 'ভারতীয় গণতন্ত্রের কেন্দ্রে নাগরিক'; রাষ্ট্রপতি দ্রৌপদী মুর্মু উপস্থিত ছিলেন।",
+      "related": "National Voters' Day marks the Election Commission of India's foundation day and has been observed on 25 January since 2011.",
+      "related_bn": "জাতীয় ভোটার দিবস ভারতের নির্বাচন কমিশনের প্রতিষ্ঠা দিবস উপলক্ষে 2011 সাল থেকে প্রতি বছর 25 জানুয়ারি পালিত হয়।",
+      "sources": [
+        {
+          "url": "https://presidentofindia.nic.in/press_releases/president-india-graces-16th-national-voters-day-celebrations",
+          "publisher": "President of India",
+          "official": true
+        },
+        {
+          "url": "https://www.thestatesman.com/india/eci-to-celebrate-16th-national-voters-day-on-january-25-with-focus-on-citizen-participation-1503545922.html",
+          "publisher": "The Statesman",
+          "official": false
+        },
+        {
+          "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Feb/2nd/English/files/basic-html/page49.html",
+          "publisher": "verifier",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-01-national-startup-day-10-years",
+      "category": "days",
+      "month": "2026-01",
+      "date": "2026-01-16",
+      "statement_en": "On National Startup Day, 16 January 2026, Prime Minister Modi marked ten years of the Startup India initiative (launched 16 January 2016) at a programme in Bharat Mandapam, New Delhi.",
+      "statement_bn": "2026 সালের 16 জানুয়ারি জাতীয় স্টার্টআপ দিবসে প্রধানমন্ত্রী মোদি নতুন দিল্লির ভারত মণ্ডপমে স্টার্টআপ ইন্ডিয়া উদ্যোগের (সূচনা 16 জানুয়ারি 2016) দশ বছর পূর্তি উপলক্ষে অনুষ্ঠানে ভাষণ দেন।",
+      "related": "National Startup Day is observed every year on 16 January, the date Startup India was launched in 2016.",
+      "related_bn": "প্রতি বছর 16 জানুয়ারি জাতীয় স্টার্টআপ দিবস পালিত হয়; 2016 সালের এই দিনেই স্টার্টআপ ইন্ডিয়া চালু হয়েছিল।",
+      "sources": [
+        {
+          "url": "https://www.pmindia.gov.in/en/news_updates/pm-extends-best-wishes-on-national-startup-day-marks-10-years-of-startup-india",
+          "publisher": "PMO India",
+          "official": true
+        },
+        {
+          "url": "https://www.pmindia.gov.in/?p=16773432",
+          "publisher": "PMO India",
+          "official": true
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Dropped unverified '2 lakh recognised startups' figure."
+    },
+    {
+      "id": "f-2026-01-india-energy-week-2026-goa",
+      "category": "national",
+      "month": "2026-01",
+      "date": "2026-01-27",
+      "statement_en": "Prime Minister Modi inaugurated India Energy Week 2026 by video link on 27 January 2026; the conclave was held in South Goa from 27 to 30 January.",
+      "statement_bn": "2026 সালের 27 জানুয়ারি প্রধানমন্ত্রী মোদি ভিডিও মাধ্যমে ইন্ডিয়া এনার্জি উইক 2026-এর উদ্বোধন করেন; গোয়ার দক্ষিণ অংশে 27 থেকে 30 জানুয়ারি সম্মেলনটি অনুষ্ঠিত হয়।",
+      "related": "Goa Chief Minister Pramod Sawant and Petroleum Minister Hardeep Singh Puri attended; the 2026 theme was 'Transforming Energy, Transforming Our World'.",
+      "related_bn": "গোয়ার মুখ্যমন্ত্রী প্রমোদ সাওয়ান্ত ও পেট্রোলিয়ামমন্ত্রী হরদীপ সিং পুরী উপস্থিত ছিলেন; 2026 সালের থিম ছিল 'Transforming Energy, Transforming Our World'।",
+      "sources": [
+        {
+          "url": "https://www.pmindia.gov.in/en/news_updates/pm-addresses-the-inaugural-ceremony-of-india-energy-week-2026-via-vc/?comment=disable",
+          "publisher": "PMO India",
+          "official": true
+        },
+        {
+          "url": "https://www.autocarpro.in/news/indias-energy-sector-holds-$500-billion-investment-potential-pm-modi-highlights-130770",
+          "publisher": "Autocar Professional",
+          "official": false
+        },
+        {
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2218984",
+          "publisher": "verifier",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed unconfirmed '4th edition' claim; added theme per Goa govt release."
+    },
+    {
+      "id": "f-2026-01-india-eu-fta-concluded",
+      "category": "international",
+      "month": "2026-01",
+      "date": "2026-01-27",
+      "statement_en": "India and the European Union concluded negotiations for a Free Trade Agreement on 27 January 2026, which Commission President Ursula von der Leyen called the 'mother of all deals'.",
+      "statement_bn": "2026 সালের 27 জানুয়ারি ভারত ও ইউরোপীয় ইউনিয়ন মুক্ত বাণিজ্য চুক্তির আলোচনা সম্পন্ন করে; ইউরোপীয় কমিশনের সভাপতি উর্সুলা ফন ডার লায়েন একে 'সব চুক্তির জননী' বলেন।",
+      "related": "Talks had run for nearly two decades; the agreement still needs legal finalisation and approval before entering into force.",
+      "related_bn": "আলোচনা প্রায় দুই দশক ধরে চলেছিল; কার্যকর হওয়ার আগে চুক্তিটির আইনি চূড়ান্তকরণ ও অনুমোদন বাকি।",
+      "sources": [
+        {
+          "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india_en",
+          "publisher": "European Commission (DG Trade)",
+          "official": true
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/1/27/india-eu-agree-on-mother-of-all-trade-deals",
+          "publisher": "Al Jazeera",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-01-economic-survey-2025-26",
+      "category": "economy",
+      "month": "2026-01",
+      "date": "2026-01-29",
+      "statement_en": "Finance Minister Nirmala Sitharaman tabled the Economic Survey 2025-26 in Parliament on 29 January 2026, ahead of the Union Budget 2026-27 on 1 February 2026.",
+      "statement_bn": "2026 সালের 29 জানুয়ারি অর্থমন্ত্রী নির্মলা সীতারামন সংসদে অর্থনৈতিক সমীক্ষা 2025-26 পেশ করেন; 2026-27 সালের কেন্দ্রীয় বাজেট পেশ হয় 1 ফেব্রুয়ারি 2026।",
+      "related": "The 1 February 2026 Budget was her record ninth Union Budget and was presented on a Sunday.",
+      "related_bn": "2026 সালের 1 ফেব্রুয়ারির বাজেট ছিল তাঁর রেকর্ড নবম কেন্দ্রীয় বাজেট, যা রবিবার পেশ করা হয়।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/fm-sitharaman-to-table-economic-survey-2025-26-in-parliament-tomorrow",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.indiatvnews.com/business/budget/parliament-budget-session-2026-fm-sitharaman-tables-economic-survey-2025-26-in-parliament-key-details-2026-01-29-1027966",
+          "publisher": "India TV",
+          "official": false
+        },
+        {
+          "url": "https://www.businesstoday.in/union-budget/story/fm-nirmala-sitharaman-tables-economic-survey-2025-26-gdp-inflation-risks-in-focus-ahead-of-budget-513398-2026-01-29",
+          "publisher": "verifier",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "'ninth consecutive' changed to 'record ninth' as sources state."
+    },
+    {
+      "id": "f-2026-01-gdp-first-advance-estimate-fy26",
+      "category": "economy",
+      "month": "2026-01",
+      "date": "2026-01-07",
+      "statement_en": "The National Statistics Office's first advance estimates released on 7 January 2026 put India's real GDP growth for 2025-26 at 7.4 per cent, up from 6.5 per cent in 2024-25.",
+      "statement_bn": "2026 সালের 7 জানুয়ারি প্রকাশিত জাতীয় পরিসংখ্যান দপ্তরের প্রথম অগ্রিম অনুমান অনুযায়ী 2025-26 সালে ভারতের প্রকৃত জিডিপি বৃদ্ধি 7.4 শতাংশ, যা 2024-25 সালে ছিল 6.5 শতাংশ।",
+      "related": "Advance estimates are released by the NSO under the Ministry of Statistics and Programme Implementation (MoSPI) and are later revised.",
+      "related_bn": "অগ্রিম অনুমান পরিসংখ্যান ও কর্মসূচি রূপায়ণ মন্ত্রকের (MoSPI) অধীন জাতীয় পরিসংখ্যান দপ্তর প্রকাশ করে এবং পরে সংশোধিত হয়।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/indias-gdp-estimated-to-grow-by-7-4-per-cent-in-2025-26/",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.tribuneindia.com/news/business/indias-gdp-estimated-to-grow-at-7-4-per-cent-in-fy26/",
+          "publisher": "The Tribune",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-01-pslv-c62-anomaly",
+      "category": "science-defence",
+      "month": "2026-01",
+      "date": "2026-01-12",
+      "statement_en": "ISRO's PSLV-C62 launched from Sriharikota on 12 January 2026 with the earth observation satellite EOS-N1 but suffered an anomaly at the end of the PS3 stage, so the satellites were not placed in the intended orbit.",
+      "statement_bn": "2026 সালের 12 জানুয়ারি শ্রীহরিকোটা থেকে ইসরোর PSLV-C62 পৃথিবী পর্যবেক্ষণ উপগ্রহ EOS-N1 নিয়ে উৎক্ষেপিত হয়, কিন্তু PS3 পর্যায়ের শেষে ত্রুটি দেখা দেয়, ফলে উপগ্রহগুলি নির্ধারিত কক্ষপথে স্থাপিত হয়নি।",
+      "related": "It was the first Indian space mission of 2026 and the second PSLV setback in about eight months; ISRO launched it from the First Launch Pad of the Satish Dhawan Space Centre.",
+      "related_bn": "এটি 2026 সালের ভারতের প্রথম মহাকাশ অভিযান এবং প্রায় আট মাসে পিএসএলভি-র দ্বিতীয় ব্যর্থতা; ইসরো সতীশ ধাওয়ান মহাকাশ কেন্দ্রের প্রথম উৎক্ষেপণ মঞ্চ থেকে এটি ছাড়ে।",
+      "sources": [
+        {
+          "url": "https://www.isro.gov.in/ISRO_EN/Mission_PSLV_C62.html",
+          "publisher": "ISRO",
+          "official": true
+        },
+        {
+          "url": "https://www.gktoday.in/pslv-c62-fails-to-place-satellites-in-intended-orbit/",
+          "publisher": "GKToday",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-01-nipah-barasat-west-bengal",
+      "category": "west-bengal",
+      "month": "2026-01",
+      "date": "2026-01",
+      "statement_en": "In January 2026 two laboratory-confirmed Nipah virus cases, both nurses at a private hospital in Barasat (North 24 Parganas), were reported in West Bengal; the National Institute of Virology, Pune confirmed them on 13 January and India notified WHO on 26 January.",
+      "statement_bn": "2026 সালের জানুয়ারিতে পশ্চিমবঙ্গের বারাসাতে (উত্তর 24 পরগনা) একটি বেসরকারি হাসপাতালের দুই নার্সের নিপাহ ভাইরাস সংক্রমণ ল্যাবরেটরিতে নিশ্চিত হয়; পুণের জাতীয় ভাইরোলজি ইনস্টিটিউট 13 জানুয়ারি তা নিশ্চিত করে এবং ভারত 26 জানুয়ারি WHO-কে জানায়।",
+      "related": "WHO rated the risk moderate at sub-national level and low nationally and globally; earlier West Bengal Nipah outbreaks were in Siliguri (2001) and Nadia (2007).",
+      "related_bn": "WHO ঝুঁকি রাজ্যস্তরে মাঝারি এবং জাতীয় ও বিশ্বস্তরে কম বলে মূল্যায়ন করে; পশ্চিমবঙ্গে আগের নিপাহ সংক্রমণ হয়েছিল শিলিগুড়িতে (2001) ও নদিয়ায় (2007)।",
+      "sources": [
+        {
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON593",
+          "publisher": "World Health Organization",
+          "official": true
+        },
+        {
+          "url": "https://www.businesstoday.in/india/story/nipah-virus-in-west-bengal-who-sees-low-spread-risk-rules-out-travel-and-trade-restrictions-513669-2026-01-30",
+          "publisher": "Business Today",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-01-kolkata-book-fair-49th-argentina",
+      "category": "west-bengal",
+      "month": "2026-01",
+      "date": "2026-01-22",
+      "statement_en": "Chief Minister Mamata Banerjee inaugurated the 49th International Kolkata Book Fair on 22 January 2026 at Boimela Prangan, Salt Lake, with Argentina as the focal theme country.",
+      "statement_bn": "2026 সালের 22 জানুয়ারি মুখ্যমন্ত্রী মমতা বন্দ্যোপাধ্যায় সল্টলেকের বইমেলা প্রাঙ্গণে 49তম আন্তর্জাতিক কলকাতা বইমেলার উদ্বোধন করেন; এবারের থিম দেশ ছিল আর্জেন্টিনা।",
+      "related": "China returned to the fair after a gap of 15 years.",
+      "related_bn": "15 বছর পর চিন এই বইমেলায় ফিরে আসে।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/49th-international-kolkata-book-fair-begins-at-salt-lake",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.millenniumpost.in/bengal/ukraine-debuts-china-returns-argentina-focal-theme-country-at-kolkata-book-fair-2026-644943",
+          "publisher": "Millennium Post",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed unconfirmed end date and 'first Latin American focal country' claim."
+    },
+    {
+      "id": "f-2026-01-bulgaria-joins-euro",
+      "category": "international",
+      "month": "2026-01",
+      "date": "2026-01-01",
+      "statement_en": "Bulgaria adopted the euro on 1 January 2026, becoming the 21st member of the euro area, at the fixed rate of 1.95583 leva per euro.",
+      "statement_bn": "2026 সালের 1 জানুয়ারি বুলগেরিয়া ইউরো গ্রহণ করে ইউরো এলাকার 21তম সদস্য হয়; স্থির বিনিময় হার প্রতি ইউরোতে 1.95583 লেভ।",
+      "related": "Its currency before the euro was the lev; the euro became sole legal tender for debts from 1 February 2026 after a January dual-currency period.",
+      "related_bn": "ইউরোর আগে এর মুদ্রা ছিল লেভ; জানুয়ারির দ্বৈত-মুদ্রা সময়ের পর 1 ফেব্রুয়ারি 2026 থেকে ইউরো একমাত্র বৈধ মুদ্রা।",
+      "sources": [
+        {
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html",
+          "publisher": "European Central Bank",
+          "official": true
+        },
+        {
+          "url": "https://www.aljazeera.com/economy/2026/1/1/bulgaria-adopts-euro-amid-celebration-and-anxiety-over-inflation",
+          "publisher": "Al Jazeera",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-01-ajit-pawar-baramati-crash",
+      "category": "books-persons",
+      "month": "2026-01",
+      "date": "2026-01-28",
+      "statement_en": "Maharashtra Deputy Chief Minister Ajit Pawar, aged 66, died on 28 January 2026 when a Learjet 45 crash-landed at Baramati airport, killing all five on board.",
+      "statement_bn": "মহারাষ্ট্রের উপমুখ্যমন্ত্রী অজিত পাওয়ার (66) 2026 সালের 28 জানুয়ারি বারামতী বিমানবন্দরে একটি লিয়ারজেট 45 বিমান জরুরি অবতরণে ভেঙে পড়ায় মারা যান; বিমানের পাঁচ আরোহীর সবাই নিহত হন।",
+      "related": "The Aircraft Accident Investigation Bureau (AAIB) took up the investigation; Baramati was his home assembly constituency.",
+      "related_bn": "বিমান দুর্ঘটনা তদন্ত ব্যুরো (AAIB) তদন্তের দায়িত্ব নেয়; বারামতী ছিল তাঁর নিজের বিধানসভা কেন্দ্র।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/maharashtra-deputy-cm-ajit-pawar-dies-in-plane-crash",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/1/28/plane-crash-kills-prominent-indian-politician-ajit-pawar",
+          "publisher": "Al Jazeera",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-01-india-open-2026-singles",
+      "category": "sports",
+      "month": "2026-01",
+      "date": "2026-01-18",
+      "statement_en": "At the India Open Super 750 in New Delhi (Indira Gandhi Indoor Stadium) on 18 January 2026, Taiwan's Lin Chun-yi beat Jonatan Christie 21-10, 21-18 for the men's singles and South Korea's An Se-young beat Wang Zhiyi 21-13, 21-11 for the women's singles.",
+      "statement_bn": "2026 সালের 18 জানুয়ারি নতুন দিল্লির ইন্দিরা গান্ধী ইনডোর স্টেডিয়ামে ইন্ডিয়া ওপেন সুপার 750-এ পুরুষ একক জেতেন তাইওয়ানের লিন চুন-ই (জোনাথন ক্রিস্টিকে 21-10, 21-18) এবং মহিলা একক জেতেন দক্ষিণ কোরিয়ার আন সে-ইয়ং (ওয়াং ঝিইকে 21-13, 21-11)।",
+      "related": "An Se-young retained her title; it was Lin Chun-yi's first BWF World Tour Super 750 title.",
+      "related_bn": "আন সে-ইয়ং খেতাব ধরে রাখেন; এটি লিন চুন-ইয়ের প্রথম BWF ওয়ার্ল্ড ট্যুর সুপার 750 খেতাব।",
+      "sources": [
+        {
+          "url": "https://bwfworldtour.bwfbadminton.com/news-single/2026/01/18/india-open-lin-chun-yi-overcome-with-emotion/",
+          "publisher": "BWF World Tour",
+          "official": true
+        },
+        {
+          "url": "https://morungexpress.com/india-open-badminton-an-se-young-lin-chun-yi-crowned-womens-and-mens-singles-champions",
+          "publisher": "Morung Express",
+          "official": false
+        },
+        {
+          "url": "https://www.republicworld.com/sports/badminton/india-open-2026-lin-chun-yi-crushes-jonatan-christie-to-lift-men-s-singles-title-an-se-young-takes-home-women-s-singles-top-honour",
+          "publisher": "verifier",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-01-australian-open-2026-rybakina",
+      "category": "sports",
+      "month": "2026-01",
+      "date": "2026-01",
+      "statement_en": "Elena Rybakina of Kazakhstan beat top seed Aryna Sabalenka 6-4, 4-6, 6-4 in the 2026 Australian Open women's singles final in Melbourne, winning her first Australian Open title.",
+      "statement_bn": "কাজাখস্তানের এলেনা রিবাকিনা মেলবোর্নে 2026 অস্ট্রেলিয়ান ওপেনের মহিলা একক ফাইনালে শীর্ষ বাছাই আরিনা সাবালেঙ্কাকে 6-4, 4-6, 6-4 গেমে হারিয়ে প্রথম অস্ট্রেলিয়ান ওপেন খেতাব জেতেন।",
+      "related": "It was Rybakina's second Grand Slam singles title; the tournament ran 18 January to 1 February 2026.",
+      "related_bn": "এটি রিবাকিনার দ্বিতীয় গ্র্যান্ড স্ল্যাম একক খেতাব; টুর্নামেন্ট চলে 18 জানুয়ারি থেকে 1 ফেব্রুয়ারি 2026।",
+      "sources": [
+        {
+          "url": "https://www.tennis.com.au/content/dam/tennisaustralia/documents/reports/ao-by-the-numbers/AO26-By-the-Numbers.pdf",
+          "publisher": "Tennis Australia",
+          "official": true
+        },
+        {
+          "url": "https://www.drishtiias.com/state-pcs-current-affairs/australian-open-2026",
+          "publisher": "Drishti IAS",
+          "official": false
+        },
+        {
+          "url": "https://ausopen.com/node/261754",
+          "publisher": "verifier",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-01-khelo-india-winter-games-2026-leh",
+      "category": "sports",
+      "month": "2026-01",
+      "date": "2026-01-20",
+      "statement_en": "The sixth Khelo India Winter Games 2026 began on 20 January 2026 in Leh, Ladakh, with ice sports from 20 to 26 January held at NDS Stadium, Ladakh Scouts Regimental Centre and Gupuk Pond.",
+      "statement_bn": "ষষ্ঠ খেলো ইন্ডিয়া শীতকালীন গেমস 2026 লাদাখের লেহতে 20 জানুয়ারি 2026 শুরু হয়; 20 থেকে 26 জানুয়ারি বরফ-খেলা হয় এনডিএস স্টেডিয়াম, লাদাখ স্কাউটস রেজিমেন্টাল সেন্টার ও গুপুক পন্ডে।",
+      "related": "Khelo India Games are organised by the Union Ministry of Youth Affairs and Sports with the Sports Authority of India.",
+      "related_bn": "খেলো ইন্ডিয়া গেমস কেন্দ্রীয় যুব বিষয়ক ও ক্রীড়া মন্ত্রক এবং স্পোর্টস অথরিটি অফ ইন্ডিয়া আয়োজন করে।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/sixth-edition-of-khelo-india-winter-games-2026-starts-at-nds-stadium-leh",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2227124",
+          "publisher": "PIB",
+          "official": true
+        },
+        {
+          "url": "https://www.outlookindia.com/sports/others/khelo-india-winter-games-2026-leh-preview",
+          "publisher": "Outlook India",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed unconfirmed Gulmarg leg dates."
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "month": "2026-03",
+  "verdicts": [
+    {
+      "id": "f-2026-03-t20wc-india-win",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.icc-cricket.com/tournaments/mens-t20-world-cup-2026/news/live-india-new-zealand-chase-world-cup-glory"
+    },
+    {
+      "id": "f-2026-03-all-england-mens",
+      "verdict": "corrected",
+      "note": "Removed unverified tournament dates/arena from related.",
+      "source": "https://www.thestar.com.my/sport/badminton/2026/03/08/taiwan-pull-off-shock-double-at-all-england"
+    },
+    {
+      "id": "f-2026-03-all-england-womens",
+      "verdict": "corrected",
+      "note": "Replaced unverified men's doubles claim in related.",
+      "source": "https://macaonews.org/life/sports/wang-zhiyi-beats-an-se-young-all-england-2026/"
+    },
+    {
+      "id": "f-2026-03-indian-wells-sinner-sabalenka",
+      "verdict": "corrected",
+      "note": "Removed unverified 'completed hard-court Masters set' claim.",
+      "source": "https://www.nbcsports.com/tennis/news/jannik-sinner-aryna-sabalenka-claim-their-first-titles-at-indian-wells"
+    },
+    {
+      "id": "f-2026-03-australian-gp-russell",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.formula1.com/en/latest/article/russell-wins-action-packed-australian-gp-from-antonelli-as-mercedes-secure-1.4WRxPAtF4dFtrKCsWIiQX2"
+    },
+    {
+      "id": "f-2026-03-winter-paralympics-china",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.paralympic.org/milano-cortina-2026-paralympic-winter-games/results/medalstandings"
+    },
+    {
+      "id": "f-2026-03-ipl-2026-opener",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://africa.espn.com/cricket/story/_/id/48173311/ipl-2026-kick-rcb-vs-srh-game-march-28-m-chinnaswamy-stadium-bengaluru"
+    },
+    {
+      "id": "f-2026-03-world-indoor-2028-bhubaneswar",
+      "verdict": "corrected",
+      "note": "Removed unverified meeting venue (Torun) and 'first time' claim.",
+      "source": "https://thebridge.in/athletics/india-host-2028-world-indoor-cships-56155"
+    },
+    {
+      "id": "f-2026-03-naman-awards-gill",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.bcci.tv/articles/2026/news/55556330/bcci-to-honour-roger-binny-rahul-dravid-and-mithali-raj-with-lifetime-achievement-awards-at-naman-awards-2026"
+    },
+    {
+      "id": "f-2026-03-sahitya-akademi-bengali",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.newsonair.gov.in/sahitya-akademi-announces-winners-of-sahitya-akademi-awards-2025-in-24-indian-languages"
+    },
+    {
+      "id": "f-2026-03-sahitya-akademi-english-hindi",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.newsonair.gov.in/sahitya-akademi-announces-winners-of-sahitya-akademi-awards-2025-in-24-indian-languages"
+    },
+    {
+      "id": "f-2026-03-saraswati-samman-2025",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://newsonair.gov.in/bengali-novel-hara-parbati-katha-by-author-ramkumar-mukhopadhyay-selected-for-saraswati-samman/"
+    },
+    {
+      "id": "f-2026-03-world-food-prize-lelieveld",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://wtop.com/national/2026/03/world-food-prize-goes-to-food-safety-scientist-for-preventing-millions-of-cases-of-foodborne-illness/"
+    },
+    {
+      "id": "f-2026-03-oscars-2026-best-picture",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.pbs.org/newshour/arts/heres-a-full-list-of-2026-academy-awards-winners"
+    },
+    {
+      "id": "f-2026-03-noida-airport-inaugurated",
+      "verdict": "corrected",
+      "note": "Removed unverified 15 June commercial-flight date.",
+      "source": "https://www.businesstoday.in/india/story/pm-modi-inaugurates-noida-international-airport-what-it-means-for-delhi-ncr-flyers-522817-2026-03-28"
+    },
+    {
+      "id": "f-2026-03-sc-first-passive-euthanasia",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.newsonair.gov.in/sc-allows-passive-euthanasia-for-comatose-man-in-first-ever-order-of-its-kind"
+    },
+    {
+      "id": "f-2026-03-wb-election-schedule",
+      "verdict": "corrected",
+      "note": "Exact announcement date (15 March) could not be confirmed; generalised to March 2026.",
+      "source": "https://www.freepressjournal.in/india/election-commission-announces-west-bengal-poll-dates-voting-april-23-29-counting-may-4"
+    },
+    {
+      "id": "f-2026-03-wb-sahitya-bengali-link",
+      "verdict": "rejected",
+      "note": "Duplicate of the Sahitya Akademi Bengali and Saraswati Samman facts.",
+      "source": ""
+    },
+    {
+      "id": "f-2026-03-nepal-election-rsp",
+      "verdict": "corrected",
+      "note": "RSP is not Balen Shah's own party (chaired by Rabi Lamichhane); reworded.",
+      "source": "https://www.aljazeera.com/news/2026/3/27/nepals-youngest-premier-sworn-in-after-releasing-new-rap-song-about-unity"
+    },
+    {
+      "id": "f-2026-03-nepal-pm-balen-shah",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.newsonair.gov.in/balendra-shah-sworn-in-as-nepals-youngest-democratically-elected-prime-minister"
+    },
+    {
+      "id": "f-2026-03-eu-australia-fta",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/australia_en"
+    },
+    {
+      "id": "f-2026-03-archbishop-mullally",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.archbishopofcanterbury.org/"
+    },
+    {
+      "id": "f-2026-03-world-happiness-report-2026",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.deccanherald.com/india/india-ranks-116th-in-world-happiness-report-2026-behind-pakistan-bangladesh-3938004"
+    },
+    {
+      "id": "f-2026-03-iwd-2026-theme",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.unwomen.org/en/news-stories/media-advisory/2026/02/iwd2026-and-csw70"
+    },
+    {
+      "id": "f-2026-03-world-water-day-2026",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.un.org/en/observances/water-day/event"
+    },
+    {
+      "id": "f-2026-03-naxal-deadline-30-mar",
+      "verdict": "corrected",
+      "note": "Deadline was announced in 2024, not 2025; year removed.",
+      "source": "https://www.onmanorama.com/news/india/2026/03/30/naxal-free-india-amit-shah.html"
+    }
+  ]
+}

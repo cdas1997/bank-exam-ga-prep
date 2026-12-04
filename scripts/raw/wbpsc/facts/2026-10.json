@@ -27,7 +27,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-doha-2030-asian-games",
@@ -56,7 +58,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-neeru-dhanda-flag-bearer",
@@ -85,7 +89,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-women-hockey-asian-games-gold",
@@ -111,10 +117,17 @@
           "url": "https://sundayguardianlive.com/sports/asian-games-2026-gold-medal-winners-full-list-of-indias-21-gold-medallists-check-names-and-events-298616/",
           "publisher": "The Sunday Guardian",
           "official": false
+        },
+        {
+          "url": "https://www.theweek.in/news/sports/2026/10/02/asian-games-2026-india-end-44-year-wait-for-women-s-hockey-gold-secure-spot-in-2028-la-olympics.amp.html",
+          "publisher": "The Week",
+          "official": false
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-men-hockey-back-to-back-gold",
@@ -138,7 +151,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-cricket-gold-beat-pakistan",
@@ -162,7 +177,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-pranavi-urs-golf-gold",
@@ -191,7 +208,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-kumkum-mohod-recurve-gold",
@@ -215,7 +234,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-commonwealth-kabaddi-double",
@@ -244,7 +265,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-ballon-dor-harry-kane",
@@ -273,7 +296,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-nobel-medicine-optogenetics",
@@ -302,7 +327,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-nobel-physics-halzen",
@@ -326,7 +353,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-nobel-chemistry-kagan-soai",
@@ -350,7 +379,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-nobel-literature-anne-carson",
@@ -374,7 +405,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-nobel-peace-navi-pillay",
@@ -403,7 +436,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-nobel-economics-hall-woodford",
@@ -427,7 +462,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-ins-samarthak-commissioned",
@@ -451,7 +488,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-simbex-2026-visakhapatnam",
@@ -475,7 +514,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-gslv-f18-nvs-03",
@@ -496,10 +537,17 @@
           "url": "https://newskarnataka.com/science/isro-launches-nvs-03-to-strengthen-navic-system/31102026/",
           "publisher": "News Karnataka",
           "official": false
+        },
+        {
+          "url": "https://newsonair.gov.in/isro-to-launch-navigation-satellite-nvs-03-aboard-gslv-f18-rocket-from-sriharikota/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-iaf-chief-ashutosh-dixit",
@@ -523,7 +571,9 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-pm-viksit-gram-swaraj-yojana",
@@ -547,7 +597,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-nsap-renamed-pm-samajik-sahayata",
@@ -571,7 +623,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-old-age-pension-renamed",
@@ -595,7 +649,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-sankoo-ladakh-eighth-district",
@@ -624,7 +680,9 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-ramsar-103-sites",
@@ -648,7 +706,9 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-sukhna-chandigarh-first-ramsar",
@@ -672,7 +732,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-six-governors-appointed",
@@ -696,7 +758,9 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-cyclone-arnab-landfall",
@@ -725,7 +789,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-india-mobile-congress-10th",
@@ -749,7 +815,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-wb-india-energy-week-2027-kolkata",
@@ -773,7 +841,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-wb-haldia-phenol-acetone-plant",
@@ -802,7 +872,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-wb-erss-112-police-vehicles",
@@ -826,7 +898,9 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-wb-durga-puja-eden-gardens",
@@ -855,7 +929,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-india-new-zealand-fta-in-force",
@@ -879,7 +955,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-swiss-president-state-visit-efta",
@@ -903,7 +981,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-cbd-cop17-yerevan",
@@ -924,10 +1004,17 @@
           "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2328896&reg=48&lang=1",
           "publisher": "Press Information Bureau (Ministry of Environment, Forest and Climate Change)",
           "official": true
+        },
+        {
+          "url": "https://ddnews.gov.in/en/india-calls-for-predictable-finance-technology-transfer-to-implement-global-biodiversity-framework",
+          "publisher": "DD News",
+          "official": true
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-imf-wb-annual-meetings-bangkok",
@@ -951,7 +1038,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-jaxa-mmx-phobos-launch",
@@ -975,7 +1064,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-day-older-persons-theme",
@@ -999,7 +1090,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-day-world-habitat-theme",
@@ -1023,7 +1116,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-day-world-mental-health-theme",
@@ -1047,7 +1142,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-day-world-food-theme",
@@ -1071,7 +1168,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-sudha-yadav-karnataka-governor",
@@ -1095,7 +1194,9 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-rbi-repo-hike-5-50",
@@ -1119,7 +1220,9 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-10-imf-weo-india-growth-7",
@@ -1143,7 +1246,9 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     }
   ]
 }

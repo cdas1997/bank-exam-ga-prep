@@ -1,0 +1,787 @@
+{
+  "facts": [
+    {
+      "id": "f-2026-03-t20wc-india-win",
+      "category": "sports",
+      "month": "2026-03",
+      "date": "2026-03-08",
+      "statement_en": "India beat New Zealand by 96 runs in the final of the ICC Men's T20 World Cup 2026 at Ahmedabad on 8 March 2026 (India 255/5, New Zealand 159 all out), becoming the first team to win a third T20 World Cup title, the first to retain it and the first host to win it.",
+      "statement_bn": "2026 সালের 8 মার্চ আহমেদাবাদে আইসিসি পুরুষদের টি20 বিশ্বকাপ 2026-এর ফাইনালে ভারত নিউজিল্যান্ডকে 96 রানে হারায় (ভারত 255/5, নিউজিল্যান্ড 159 অলআউট); ভারত প্রথম দল হিসেবে তৃতীয়বার টি20 বিশ্বকাপ জেতে, শিরোপা ধরে রাখে এবং প্রথম আয়োজক দেশ হিসেবে চ্যাম্পিয়ন হয়।",
+      "related": "The tournament was co-hosted by India and Sri Lanka; Jasprit Bumrah took 4/15, the first four-wicket haul in a T20 World Cup final.",
+      "related_bn": "টুর্নামেন্টটি ভারত ও শ্রীলঙ্কা যৌথভাবে আয়োজন করে; জসপ্রীত বুমরা 4/15 নেন, যা টি20 বিশ্বকাপ ফাইনালে প্রথম চার উইকেট।",
+      "sources": [
+        {
+          "url": "https://www.icc-cricket.com/tournaments/mens-t20-world-cup-2026/news/live-india-new-zealand-chase-world-cup-glory",
+          "publisher": "ICC",
+          "official": true
+        },
+        {
+          "url": "https://www.aljazeera.com/sports/2026/3/8/t20-world-cup-final-india-defeat-new-zealand-by-96-runs-for-third-title",
+          "publisher": "Al Jazeera",
+          "official": false
+        },
+        {
+          "url": "https://www.icc-cricket.com/tournaments/mens-t20-world-cup-2026/news/live-india-new-zealand-chase-world-cup-glory",
+          "publisher": "ICC (re-checked)",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-03-all-england-mens",
+      "category": "sports",
+      "month": "2026-03",
+      "date": "2026-03-08",
+      "statement_en": "Lin Chun-yi of Chinese Taipei beat India's Lakshya Sen 21-15, 22-20 in the final of the All England Open 2026 at Birmingham on 8 March 2026, becoming Chinese Taipei's first All England men's singles champion.",
+      "statement_bn": "2026 সালের 8 মার্চ বার্মিংহামে অল ইংল্যান্ড ওপেন 2026-এর ফাইনালে চাইনিজ তাইপের লিন চুন-ই ভারতের লক্ষ্য সেনকে 21-15, 22-20 গেমে হারান এবং চাইনিজ তাইপের প্রথম অল ইংল্যান্ড পুরুষ একক চ্যাম্পিয়ন হন।",
+      "related": "Lakshya Sen of India finished runner-up.",
+      "related_bn": "ভারতের লক্ষ্য সেন রানার-আপ হন।",
+      "sources": [
+        {
+          "url": "https://bwfworldtourfinals.bwfbadminton.com/news-single/2026/03/08/all-england-day-to-remember-for-chinese-taipei/",
+          "publisher": "BWF",
+          "official": true
+        },
+        {
+          "url": "https://www.outlookindia.com/sports/badminton/lakshya-sen-vs-lin-chun-yi-match-report-all-england-open-2026-final",
+          "publisher": "Outlook India",
+          "official": false
+        },
+        {
+          "url": "https://www.thestar.com.my/sport/badminton/2026/03/08/taiwan-pull-off-shock-double-at-all-england",
+          "publisher": "The Star",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed unverified tournament dates/arena from related."
+    },
+    {
+      "id": "f-2026-03-all-england-womens",
+      "category": "sports",
+      "month": "2026-03",
+      "date": "2026-03-08",
+      "statement_en": "China's Wang Zhiyi beat world number one An Se-young of South Korea 21-15, 21-19 in the women's singles final of the All England Open 2026, ending An Se-young's 36-match winning streak.",
+      "statement_bn": "অল ইংল্যান্ড ওপেন 2026-এর মহিলা এককের ফাইনালে চীনের ওয়াং ঝিই বিশ্বের এক নম্বর দক্ষিণ কোরিয়ার আন সে-ইয়ংকে 21-15, 21-19 গেমে হারান এবং আন সে-ইয়ংয়ের টানা 36 ম্যাচ জয়ের ধারা থামান।",
+      "related": "Wang Zhiyi had lost to An Se-young in the 2025 All England final.",
+      "related_bn": "2025 সালের অল ইংল্যান্ড ফাইনালে ওয়াং ঝিই আন সে-ইয়ংয়ের কাছে হেরেছিলেন।",
+      "sources": [
+        {
+          "url": "https://bwfworldtourfinals.bwfbadminton.com/news-single/2026/03/08/all-england-day-to-remember-for-chinese-taipei/",
+          "publisher": "BWF",
+          "official": true
+        },
+        {
+          "url": "https://www.thestar.com.my/sport/badminton/2026/03/08/taiwan-pull-off-shock-double-at-all-england",
+          "publisher": "The Star",
+          "official": false
+        },
+        {
+          "url": "https://macaonews.org/life/sports/wang-zhiyi-beats-an-se-young-all-england-2026/",
+          "publisher": "Macao News",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Replaced unverified men's doubles claim in related."
+    },
+    {
+      "id": "f-2026-03-indian-wells-sinner-sabalenka",
+      "category": "sports",
+      "month": "2026-03",
+      "date": "2026-03-15",
+      "statement_en": "Jannik Sinner beat Daniil Medvedev 7-6(6), 7-6(4) to win his first Indian Wells (BNP Paribas Open) title on 15 March 2026, and Aryna Sabalenka beat Elena Rybakina in three sets for her first Indian Wells title.",
+      "statement_bn": "2026 সালের 15 মার্চ ইন্ডিয়ান ওয়েলস (বিএনপি পারিবা ওপেন) ফাইনালে ইয়ানিক সিনার দানিইল মেদভেদেভকে 7-6(6), 7-6(4) হারিয়ে প্রথমবার শিরোপা জেতেন এবং আরিনা সাবালেঙ্কা তিন সেটে এলেনা রিবাকিনাকে হারিয়ে প্রথমবার মহিলা এককের শিরোপা জেতেন।",
+      "related": "Indian Wells is a Masters 1000 tournament held in California, USA.",
+      "related_bn": "ইন্ডিয়ান ওয়েলস যুক্তরাষ্ট্রের ক্যালিফোর্নিয়ায় অনুষ্ঠিত একটি মাস্টার্স 1000 টুর্নামেন্ট।",
+      "sources": [
+        {
+          "url": "https://www.nbcsports.com/tennis/news/jannik-sinner-aryna-sabalenka-claim-their-first-titles-at-indian-wells",
+          "publisher": "NBC Sports",
+          "official": false
+        },
+        {
+          "url": "https://www.newsonair.gov.in/jannik-sinner-beats-daniil-medvedev-to-win-bnp-paribas-open-in-indian-wells",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.nbcsports.com/tennis/news/jannik-sinner-aryna-sabalenka-claim-their-first-titles-at-indian-wells",
+          "publisher": "NBC Sports (re-checked)",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed unverified 'completed hard-court Masters set' claim."
+    },
+    {
+      "id": "f-2026-03-australian-gp-russell",
+      "category": "sports",
+      "month": "2026-03",
+      "date": "2026-03-08",
+      "statement_en": "George Russell (Mercedes) won the season-opening 2026 Australian Grand Prix at Albert Park, Melbourne, on 8 March 2026, with teammate Kimi Antonelli second and Charles Leclerc (Ferrari) third.",
+      "statement_bn": "2026 সালের 8 মার্চ মেলবোর্নের আলবার্ট পার্কে মরসুমের উদ্বোধনী অস্ট্রেলিয়ান গ্র্যান্ড প্রিঁ 2026 জেতেন মার্সিডিজের জর্জ রাসেল; সতীর্থ কিমি আন্তোনেল্লি দ্বিতীয় এবং ফেরারির শার্ল লেক্লের তৃতীয় হন।",
+      "related": "Mercedes took a 1-2 finish; the race opened the 2026 Formula 1 season.",
+      "related_bn": "মার্সিডিজ 1-2 ফিনিশ করে; এই রেস দিয়েই ফর্মুলা ওয়ান 2026 মরসুম শুরু হয়।",
+      "sources": [
+        {
+          "url": "https://www.formula1.com/en/latest/article/russell-wins-action-packed-australian-gp-from-antonelli-as-mercedes-secure-1.4WRxPAtF4dFtrKCsWIiQX2",
+          "publisher": "Formula 1",
+          "official": true
+        },
+        {
+          "url": "https://www.skysports.com/f1/news/12433/13516642/australian-grand-prix-george-russell-wins-f1-2026-season-opener-for-mercedes-after-gripping-early-charles-leclerc-fight",
+          "publisher": "Sky Sports",
+          "official": false
+        },
+        {
+          "url": "https://www.formula1.com/en/latest/article/russell-wins-action-packed-australian-gp-from-antonelli-as-mercedes-secure-1.4WRxPAtF4dFtrKCsWIiQX2",
+          "publisher": "Formula 1 (re-checked)",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-03-winter-paralympics-china",
+      "category": "sports",
+      "month": "2026-03",
+      "date": "2026-03-15",
+      "statement_en": "China topped the medal table of the Milano Cortina 2026 Winter Paralympics (6-15 March 2026) with 15 gold, 13 silver and 16 bronze medals (44 in total); the United States was second and Russia third on gold count.",
+      "statement_bn": "মিলান-কর্তিনা 2026 শীতকালীন প্যারালিম্পিকসে (6-15 মার্চ 2026) চীন 15 স্বর্ণ, 13 রৌপ্য ও 16 ব্রোঞ্জ (মোট 44) পদক নিয়ে পদক তালিকায় শীর্ষে থাকে; স্বর্ণের হিসাবে যুক্তরাষ্ট্র দ্বিতীয় ও রাশিয়া তৃতীয় হয়।",
+      "related": "The Games closed in Cortina d'Ampezzo, Italy; the next Winter Paralympics (2030) will be held in the French Alps.",
+      "related_bn": "গেমসের সমাপ্তি হয় ইতালির কর্তিনা দ্য আমপেৎসোতে; পরবর্তী শীতকালীন প্যারালিম্পিকস (2030) ফরাসি আল্পসে হবে।",
+      "sources": [
+        {
+          "url": "https://www.paralympic.org/milano-cortina-2026-paralympic-winter-games/results/medalstandings",
+          "publisher": "International Paralympic Committee",
+          "official": true
+        },
+        {
+          "url": "https://www.outlookindia.com/sports/others/winter-paralympics-2026-milano-cortina-final-medal-tally",
+          "publisher": "Outlook India",
+          "official": false
+        },
+        {
+          "url": "https://www.paralympic.org/milano-cortina-2026-paralympic-winter-games/results/medalstandings",
+          "publisher": "IPC (re-checked)",
+          "official": true
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-03-ipl-2026-opener",
+      "category": "sports",
+      "month": "2026-03",
+      "date": "2026-03-28",
+      "statement_en": "The IPL 2026 season opened on 28 March 2026 at the M. Chinnaswamy Stadium, Bengaluru, with defending champions Royal Challengers Bengaluru playing Sunrisers Hyderabad.",
+      "statement_bn": "2026 সালের 28 মার্চ বেঙ্গালুরুর এম. চিন্নাস্বামী স্টেডিয়ামে আইপিএল 2026 শুরু হয়; উদ্বোধনী ম্যাচে বর্তমান চ্যাম্পিয়ন রয়্যাল চ্যালেঞ্জার্স বেঙ্গালুরু সানরাইজার্স হায়দরাবাদের মুখোমুখি হয়।",
+      "related": "RCB won their first IPL title in 2025 by beating Punjab Kings in the final.",
+      "related_bn": "আরসিবি 2025 সালে ফাইনালে পাঞ্জাব কিংসকে হারিয়ে প্রথমবার আইপিএল শিরোপা জেতে।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/ipl-2026-to-begin-in-bengaluru-rcb-face-sunrisers-hyderabad-in-opener",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://africa.espn.com/cricket/story/_/id/48173311/ipl-2026-kick-rcb-vs-srh-game-march-28-m-chinnaswamy-stadium-bengaluru",
+          "publisher": "ESPN",
+          "official": false
+        },
+        {
+          "url": "https://africa.espn.com/cricket/story/_/id/48173311/ipl-2026-kick-rcb-vs-srh-game-march-28-m-chinnaswamy-stadium-bengaluru",
+          "publisher": "ESPNcricinfo (re-checked)",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-03-world-indoor-2028-bhubaneswar",
+      "category": "sports",
+      "month": "2026-03",
+      "date": "2026-03-19",
+      "statement_en": "On 19 March 2026 the World Athletics Council awarded India the 2028 World Athletics Indoor Championships, to be held at the Kalinga Stadium complex in Bhubaneswar, Odisha.",
+      "statement_bn": "2026 সালের 19 মার্চ ওয়ার্ল্ড অ্যাথলেটিক্স কাউন্সিল ভারতকে 2028 বিশ্ব অ্যাথলেটিক্স ইনডোর চ্যাম্পিয়নশিপের আয়োজক ঘোষণা করে; প্রতিযোগিতা ওডিশার ভুবনেশ্বরে কলিঙ্গ স্টেডিয়াম চত্বরে হবে।",
+      "related": "The 2030 edition was awarded to Astana, Kazakhstan.",
+      "related_bn": "2030 সালের আসর কাজাখস্তানের আস্তানাকে দেওয়া হয়েছে।",
+      "sources": [
+        {
+          "url": "https://yas.gov.in/sites/default/files/India%20to%20host%20World%20Indoor%20Athletics%20Championships%20in%202028.pdf",
+          "publisher": "Ministry of Youth Affairs and Sports",
+          "official": true
+        },
+        {
+          "url": "https://thebridge.in/athletics/india-host-2028-world-indoor-cships-56155",
+          "publisher": "The Bridge",
+          "official": false
+        },
+        {
+          "url": "https://thebridge.in/athletics/india-host-2028-world-indoor-cships-56155",
+          "publisher": "The Bridge (re-checked)",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed unverified meeting venue (Torun) and 'first time' claim."
+    },
+    {
+      "id": "f-2026-03-naman-awards-gill",
+      "category": "awards",
+      "month": "2026-03",
+      "date": "2026-03-15",
+      "statement_en": "At the BCCI Naman Awards held in New Delhi on 15 March 2026, Roger Binny and Rahul Dravid received the Col. C. K. Nayudu Lifetime Achievement Award, Mithali Raj the BCCI Lifetime Achievement Award for Women, and Shubman Gill the Polly Umrigar Award for Best International Cricketer (Men) for 2024-25.",
+      "statement_bn": "2026 সালের 15 মার্চ নয়াদিল্লিতে বিসিসিআই নমন অ্যাওয়ার্ডসে রজার বিনি ও রাহুল দ্রাবিড় কর্নেল সি. কে. নাইডু আজীবন সম্মাননা, মিতালি রাজ মহিলাদের আজীবন সম্মাননা এবং শুভমান গিল 2024-25 মরসুমের সেরা আন্তর্জাতিক পুরুষ ক্রিকেটার হিসেবে পলি উমরিগড় পুরস্কার পান।",
+      "related": "The Col. C. K. Nayudu Lifetime Achievement Award is the BCCI's highest honour.",
+      "related_bn": "কর্নেল সি. কে. নাইডু আজীবন সম্মাননা বিসিসিআইয়ের সর্বোচ্চ সম্মান।",
+      "sources": [
+        {
+          "url": "https://www.bcci.tv/articles/2026/news/55556330/bcci-to-honour-roger-binny-rahul-dravid-and-mithali-raj-with-lifetime-achievement-awards-at-naman-awards-2026",
+          "publisher": "BCCI",
+          "official": true
+        },
+        {
+          "url": "https://www.outlookindia.com/sports/cricket/bcci-naman-awards-2026-full-list-shubman-gill-smriti-mandhana-rahul-dravid",
+          "publisher": "Outlook India",
+          "official": false
+        },
+        {
+          "url": "https://www.bcci.tv/articles/2026/news/55556330/bcci-to-honour-roger-binny-rahul-dravid-and-mithali-raj-with-lifetime-achievement-awards-at-naman-awards-2026",
+          "publisher": "BCCI (re-checked)",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-03-sahitya-akademi-bengali",
+      "category": "awards",
+      "month": "2026-03",
+      "date": "2026-03-16",
+      "statement_en": "Sahitya Akademi announced its 2025 awards in 24 languages on 16 March 2026; the Bengali award went to Prasun Bandyopadhyay for the poetry collection 'Shrestha Kabita'.",
+      "statement_bn": "2026 সালের 16 মার্চ সাহিত্য অকাদেমি 24টি ভাষায় 2025 সালের পুরস্কার ঘোষণা করে; বাংলায় কাব্যগ্রন্থ 'শ্রেষ্ঠ কবিতা'র জন্য পুরস্কার পান প্রসূন বন্দ্যোপাধ্যায়।",
+      "related": "Each award carries Rs 1 lakh, a shawl and a copper plaque; the awards were presented in New Delhi on 31 March 2026.",
+      "related_bn": "প্রতিটি পুরস্কারে এক লক্ষ টাকা, শাল ও তামার ফলক থাকে; 2026 সালের 31 মার্চ নয়াদিল্লিতে পুরস্কার প্রদান হয়।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/sahitya-akademi-announces-winners-of-sahitya-akademi-awards-2025-in-24-indian-languages",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.millenniumpost.in/bengal/prasun-bandyopadhyay-wins-sahitya-akademi-award-2025-652048",
+          "publisher": "Millennium Post",
+          "official": false
+        },
+        {
+          "url": "https://www.newsonair.gov.in/sahitya-akademi-announces-winners-of-sahitya-akademi-awards-2025-in-24-indian-languages",
+          "publisher": "AIR (re-checked)",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-03-sahitya-akademi-english-hindi",
+      "category": "awards",
+      "month": "2026-03",
+      "date": "2026-03-16",
+      "statement_en": "In the Sahitya Akademi Awards 2025, Navtej Sarna won the English award for 'Crimson Spring' and Mamta Kalia the Hindi award.",
+      "statement_bn": "সাহিত্য অকাদেমি পুরস্কার 2025-এ ইংরেজিতে 'ক্রিমসন স্প্রিং'-এর জন্য নবতেজ সারনা এবং হিন্দিতে মমতা কালিয়া পুরস্কার পান।",
+      "related": "Navtej Sarna is a former diplomat (India's ex-ambassador to the USA).",
+      "related_bn": "নবতেজ সারনা একজন প্রাক্তন কূটনীতিক (যুক্তরাষ্ট্রে ভারতের প্রাক্তন রাষ্ট্রদূত)।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/sahitya-akademi-announces-winners-of-sahitya-akademi-awards-2025-in-24-indian-languages",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.outlookindia.com/national/navtej-sarna-mamta-kalia-among-24-winners-of-sahitya-akademi-awards-2025",
+          "publisher": "Outlook India",
+          "official": false
+        },
+        {
+          "url": "https://www.newsonair.gov.in/sahitya-akademi-announces-winners-of-sahitya-akademi-awards-2025-in-24-indian-languages",
+          "publisher": "AIR (re-checked)",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-03-saraswati-samman-2025",
+      "category": "awards",
+      "month": "2026-03",
+      "date": "2026-03-25",
+      "statement_en": "Bengali writer Ramkumar Mukhopadhyay was selected for the 35th Saraswati Samman (for 2025) for his Bengali novel 'Hara Parbati Katha', as announced on 25 March 2026.",
+      "statement_bn": "বাংলা উপন্যাস 'হরপার্বতী কথা'র জন্য লেখক রামকুমার মুখোপাধ্যায় 2025 সালের 35তম সরস্বতী সম্মানের জন্য মনোনীত হন; ঘোষণা হয় 2026 সালের 25 মার্চ।",
+      "related": "The Saraswati Samman was instituted by the K. K. Birla Foundation in 1991 and carries Rs 15 lakh.",
+      "related_bn": "সরস্বতী সম্মান 1991 সালে কে. কে. বিড়লা ফাউন্ডেশন প্রবর্তন করে; পুরস্কারমূল্য 15 লক্ষ টাকা।",
+      "sources": [
+        {
+          "url": "https://newsonair.gov.in/bengali-novel-hara-parbati-katha-by-author-ramkumar-mukhopadhyay-selected-for-saraswati-samman/",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.drishtiias.com/state-pcs-current-affairs/ramkumar-mukhopadhyay-to-receive-saraswati-samman-2025",
+          "publisher": "Drishti IAS",
+          "official": false
+        },
+        {
+          "url": "https://newsonair.gov.in/bengali-novel-hara-parbati-katha-by-author-ramkumar-mukhopadhyay-selected-for-saraswati-samman/",
+          "publisher": "AIR (re-checked)",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-03-world-food-prize-lelieveld",
+      "category": "awards",
+      "month": "2026-03",
+      "date": "2026-03-25",
+      "statement_en": "Dutch food safety scientist Huub Lelieveld was named the 2026 World Food Prize laureate on 25 March 2026 for building global food safety standards.",
+      "statement_bn": "2026 সালের 25 মার্চ বিশ্বব্যাপী খাদ্য সুরক্ষা মান গড়ে তোলার জন্য নেদারল্যান্ডসের খাদ্য নিরাপত্তা বিজ্ঞানী হুব লেলিভেল্ডকে 2026 সালের বিশ্ব খাদ্য পুরস্কারের বিজয়ী ঘোষণা করা হয়।",
+      "related": "The World Food Prize (USD 500,000) was founded by Nobel laureate Norman Borlaug; M. S. Swaminathan was its first recipient in 1987; Lelieveld founded the Global Harmonization Initiative in 2004.",
+      "related_bn": "বিশ্ব খাদ্য পুরস্কার (পাঁচ লক্ষ মার্কিন ডলার) নোবেলজয়ী নরম্যান বোরলগ প্রতিষ্ঠা করেন; 1987 সালে এম. এস. স্বামীনাথন প্রথম প্রাপক; লেলিভেল্ড 2004 সালে গ্লোবাল হারমোনাইজেশন ইনিশিয়েটিভ গড়েন।",
+      "sources": [
+        {
+          "url": "https://www.worldfoodprize.org/en/laureates/20202026_laureates/2026_lelieveld/",
+          "publisher": "World Food Prize Foundation",
+          "official": true
+        },
+        {
+          "url": "https://www.drishtiias.com/state-pcs-current-affairs/world-food-prize-2026/print_manually",
+          "publisher": "Drishti IAS",
+          "official": false
+        },
+        {
+          "url": "https://wtop.com/national/2026/03/world-food-prize-goes-to-food-safety-scientist-for-preventing-millions-of-cases-of-foodborne-illness/",
+          "publisher": "AP via WTOP",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-03-oscars-2026-best-picture",
+      "category": "awards",
+      "month": "2026-03",
+      "date": "2026-03-15",
+      "statement_en": "At the 98th Academy Awards on 15 March 2026 at the Dolby Theatre, 'One Battle After Another' won Best Picture and Paul Thomas Anderson won Best Director; Michael B. Jordan ('Sinners') won Best Actor and Jessie Buckley ('Hamnet') Best Actress.",
+      "statement_bn": "2026 সালের 15 মার্চ ডলবি থিয়েটারে 98তম একাডেমি অ্যাওয়ার্ডসে 'ওয়ান ব্যাটল আফটার অ্যানাদার' সেরা ছবি এবং পল টমাস অ্যান্ডারসন সেরা পরিচালক হন; 'সিনার্স'-এর জন্য মাইকেল বি. জর্ডন সেরা অভিনেতা এবং 'হ্যামনেট'-এর জন্য জেসি বাকলি সেরা অভিনেত্রী হন।",
+      "related": "'One Battle After Another' won six Oscars; 'Sinners' had a record 16 nominations and won four.",
+      "related_bn": "'ওয়ান ব্যাটল আফটার অ্যানাদার' ছয়টি অস্কার জেতে; 'সিনার্স' রেকর্ড 16টি মনোনয়ন পেয়ে চারটি জেতে।",
+      "sources": [
+        {
+          "url": "https://www.oscars.org/oscars/ceremonies/2026",
+          "publisher": "Academy of Motion Picture Arts and Sciences",
+          "official": true
+        },
+        {
+          "url": "https://www.pbs.org/newshour/arts/heres-a-full-list-of-2026-academy-awards-winners",
+          "publisher": "PBS NewsHour",
+          "official": false
+        },
+        {
+          "url": "https://www.pbs.org/newshour/arts/heres-a-full-list-of-2026-academy-awards-winners",
+          "publisher": "PBS (re-checked)",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-03-noida-airport-inaugurated",
+      "category": "national",
+      "month": "2026-03",
+      "date": "2026-03-28",
+      "statement_en": "Prime Minister Narendra Modi inaugurated Phase I of Noida International Airport at Jewar, Uttar Pradesh, on 28 March 2026; it was developed in a PPP model at an investment of about Rs 11,200 crore.",
+      "statement_bn": "2026 সালের 28 মার্চ প্রধানমন্ত্রী নরেন্দ্র মোদি উত্তরপ্রদেশের জেওয়ারে নয়ডা আন্তর্জাতিক বিমানবন্দরের প্রথম পর্যায়ের উদ্বোধন করেন; পিপিপি মডেলে প্রায় 11,200 কোটি টাকা বিনিয়োগে এটি তৈরি।",
+      "related": "The airport is meant to ease congestion at Delhi's Indira Gandhi International Airport; IndiGo, Air India Express and Akasa Air were named as initial airlines.",
+      "related_bn": "বিমানবন্দরটি দিল্লির ইন্দিরা গান্ধী আন্তর্জাতিক বিমানবন্দরের ভিড় কমাবে; প্রাথমিক বিমান সংস্থা হিসেবে ইন্ডিগো, এয়ার ইন্ডিয়া এক্সপ্রেস ও আকাসা এয়ারের নাম জানানো হয়।",
+      "sources": [
+        {
+          "url": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-phase-i-of-noida-international-airport-developed-with-an-investment-of-around-%e2%82%b911200-crore/",
+          "publisher": "Prime Minister's Office",
+          "official": true
+        },
+        {
+          "url": "https://www.businesstoday.in/india/story/pm-modi-inaugurates-noida-international-airport-what-it-means-for-delhi-ncr-flyers-522817-2026-03-28",
+          "publisher": "Business Today",
+          "official": false
+        },
+        {
+          "url": "https://www.businesstoday.in/india/story/pm-modi-inaugurates-noida-international-airport-what-it-means-for-delhi-ncr-flyers-522817-2026-03-28",
+          "publisher": "Business Today (re-checked)",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed unverified 15 June commercial-flight date."
+    },
+    {
+      "id": "f-2026-03-sc-first-passive-euthanasia",
+      "category": "national",
+      "month": "2026-03",
+      "date": "2026-03-11",
+      "statement_en": "On 11 March 2026 the Supreme Court of India, in the Harish Rana case, allowed withdrawal of life support in what was the first court-approved passive euthanasia of a named individual in India.",
+      "statement_bn": "2026 সালের 11 মার্চ হরিশ রানার মামলায় ভারতের সুপ্রিম কোর্ট জীবনরক্ষাকারী চিকিৎসা প্রত্যাহারের অনুমতি দেয়; এটি ভারতে কোনো নির্দিষ্ট ব্যক্তির ক্ষেত্রে আদালত-অনুমোদিত প্রথম নিষ্ক্রিয় ইচ্ছামৃত্যু।",
+      "related": "The order applied the framework of the 2018 Common Cause judgment, which recognised the right to die with dignity.",
+      "related_bn": "আদেশে 2018 সালের কমন কজ রায়ের কাঠামো প্রয়োগ করা হয়, যা মর্যাদার সঙ্গে মৃত্যুর অধিকারকে স্বীকৃতি দিয়েছিল।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/sc-allows-passive-euthanasia-for-comatose-man-in-first-ever-order-of-its-kind",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.livelaw.in/top-stories/supreme-court-allows-first-passive-euthanasia-permits-withdrawal-of-life-support-for-man-in-vegetative-state-525943",
+          "publisher": "LiveLaw",
+          "official": false
+        },
+        {
+          "url": "https://www.newsonair.gov.in/sc-allows-passive-euthanasia-for-comatose-man-in-first-ever-order-of-its-kind",
+          "publisher": "AIR (re-checked)",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-03-wb-election-schedule",
+      "category": "west-bengal",
+      "month": "2026-03",
+      "date": "2026-03-15",
+      "statement_en": "In March 2026 the Election Commission of India announced that the West Bengal Legislative Assembly election would be held in two phases, on 23 April and 29 April 2026, with counting on 4 May 2026.",
+      "statement_bn": "2026 সালের মার্চে ভারতের নির্বাচন কমিশন ঘোষণা করে যে পশ্চিমবঙ্গ বিধানসভা নির্বাচন দুই দফায় 23 এপ্রিল ও 29 এপ্রিল 2026 অনুষ্ঠিত হবে এবং ভোটগণনা হবে 4 মে 2026।",
+      "related": "The Assembly has 294 seats (majority mark 148); the first phase covers 152 seats and the second 142; the 2021 election had eight phases.",
+      "related_bn": "বিধানসভায় 294টি আসন (সরকার গড়তে 148); প্রথম দফায় 152টি ও দ্বিতীয় দফায় 142টি আসনে ভোট; 2021 সালের নির্বাচন আট দফায় হয়েছিল।",
+      "sources": [
+        {
+          "url": "https://www.eci.gov.in/",
+          "publisher": "Election Commission of India",
+          "official": true
+        },
+        {
+          "url": "https://www.thestatesman.com/india/west-bengal-assembly-elections-2026-complete-poll-schedule-1503570395.html",
+          "publisher": "The Statesman",
+          "official": false
+        },
+        {
+          "url": "https://www.freepressjournal.in/india/election-commission-announces-west-bengal-poll-dates-voting-april-23-29-counting-may-4",
+          "publisher": "Free Press Journal",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Exact announcement date (15 March) could not be confirmed; generalised to March 2026."
+    },
+    {
+      "id": "f-2026-03-nepal-election-rsp",
+      "category": "international",
+      "month": "2026-03",
+      "date": "2026-03-05",
+      "statement_en": "Nepal held its House of Representatives general election on 5 March 2026; the Rastriya Swatantra Party (RSP), with Balendra Shah as its prime-ministerial face, won 182 of the 275 seats, a majority.",
+      "statement_bn": "2026 সালের 5 মার্চ নেপালে প্রতিনিধি সভার সাধারণ নির্বাচন হয়; বালেন্দ্র শাহকে প্রধানমন্ত্রী-মুখ করে লড়া রাষ্ট্রীয় স্বতন্ত্র পার্টি (আরএসপি) 275টির মধ্যে 182টি আসন জিতে সংখ্যাগরিষ্ঠতা পায়।",
+      "related": "It was the first election after the September 2025 Gen Z protests that toppled the K. P. Sharma Oli government.",
+      "related_bn": "2025 সালের সেপ্টেম্বরের জেন-জি বিক্ষোভে কে. পি. শর্মা ওলির সরকারের পতনের পর এটি প্রথম নির্বাচন।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/balendra-shah-sworn-in-as-nepals-youngest-democratically-elected-prime-minister",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://saudigazette.com.sa/article/660051/world/ex-rapper-sworn-in-as-nepals-youngest-pm-after-landslide-election-win",
+          "publisher": "Saudi Gazette (Reuters)",
+          "official": false
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/3/27/nepals-youngest-premier-sworn-in-after-releasing-new-rap-song-about-unity",
+          "publisher": "Al Jazeera",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "RSP is not Balen Shah's own party (chaired by Rabi Lamichhane); reworded."
+    },
+    {
+      "id": "f-2026-03-nepal-pm-balen-shah",
+      "category": "international",
+      "month": "2026-03",
+      "date": "2026-03-27",
+      "statement_en": "Balendra (Balen) Shah, former Kathmandu mayor and ex-rapper, was sworn in as Nepal's Prime Minister on 27 March 2026, with President Ram Chandra Paudel administering the oath.",
+      "statement_bn": "2026 সালের 27 মার্চ কাঠমান্ডুর প্রাক্তন মেয়র ও প্রাক্তন র‍্যাপার বালেন্দ্র (বালেন) শাহ নেপালের প্রধানমন্ত্রী হিসেবে শপথ নেন; রাষ্ট্রপতি রামচন্দ্র পৌডেল শপথ পাঠ করান।",
+      "related": "He succeeded interim Prime Minister Sushila Karki and is Nepal's youngest prime minister (aged 35).",
+      "related_bn": "তিনি অন্তর্বর্তী প্রধানমন্ত্রী সুশীলা কার্কির স্থলাভিষিক্ত হন এবং নেপালের কনিষ্ঠতম প্রধানমন্ত্রী (বয়স 35)।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/balendra-shah-sworn-in-as-nepals-youngest-democratically-elected-prime-minister",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/3/27/nepals-youngest-premier-sworn-in-after-releasing-new-rap-song-about-unity",
+          "publisher": "Al Jazeera",
+          "official": false
+        },
+        {
+          "url": "https://www.newsonair.gov.in/balendra-shah-sworn-in-as-nepals-youngest-democratically-elected-prime-minister",
+          "publisher": "AIR (re-checked)",
+          "official": true
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-03-eu-australia-fta",
+      "category": "international",
+      "month": "2026-03",
+      "date": "2026-03-24",
+      "statement_en": "The European Union and Australia concluded negotiations on a free trade agreement on 24 March 2026 and announced a Security and Defence Partnership the same day.",
+      "statement_bn": "2026 সালের 24 মার্চ ইউরোপীয় ইউনিয়ন ও অস্ট্রেলিয়া মুক্ত বাণিজ্য চুক্তির আলোচনা সম্পন্ন করে এবং একই দিন একটি নিরাপত্তা ও প্রতিরক্ষা অংশীদারিত্ব ঘোষণা করে।",
+      "related": "Negotiations were authorised by the EU Council on 22 May 2018; trade was earlier governed by the 2008 EU-Australia Partnership Framework.",
+      "related_bn": "2018 সালের 22 মে ইউরোপীয় কাউন্সিল আলোচনার অনুমোদন দেয়; এর আগে বাণিজ্য 2008 সালের ইইউ-অস্ট্রেলিয়া অংশীদারিত্ব কাঠামোয় চলত।",
+      "sources": [
+        {
+          "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/australia_en",
+          "publisher": "European Commission",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events/March_2026",
+          "publisher": "Wikipedia Current events",
+          "official": false
+        },
+        {
+          "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/australia_en",
+          "publisher": "European Commission (re-checked)",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-03-archbishop-mullally",
+      "category": "international",
+      "month": "2026-03",
+      "date": "2026-03-25",
+      "statement_en": "Sarah Mullally was installed as the 106th Archbishop of Canterbury on 25 March 2026 at Canterbury Cathedral, the first woman to hold the post.",
+      "statement_bn": "2026 সালের 25 মার্চ ক্যান্টারবেরি ক্যাথিড্রালে সারা মুলালি 106তম আর্চবিশপ অব ক্যান্টারবেরি হিসেবে অধিষ্ঠিত হন; তিনি এই পদে প্রথম নারী।",
+      "related": "She was Bishop of London from 2018 until her appointment as Archbishop.",
+      "related_bn": "আর্চবিশপ হওয়ার আগে তিনি 2018 থেকে লন্ডনের বিশপ ছিলেন।",
+      "sources": [
+        {
+          "url": "https://www.archbishopofcanterbury.org/",
+          "publisher": "Archbishop of Canterbury",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sarah_Mullally",
+          "publisher": "Wikipedia",
+          "official": false
+        },
+        {
+          "url": "https://www.archbishopofcanterbury.org/",
+          "publisher": "Archbishop of Canterbury (re-checked)",
+          "official": true
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-03-world-happiness-report-2026",
+      "category": "international",
+      "month": "2026-03",
+      "date": "2026-03-20",
+      "statement_en": "The World Happiness Report 2026 ranked Finland the happiest country for the ninth year in a row, with India placed 116th of 147 countries.",
+      "statement_bn": "বিশ্ব সুখ প্রতিবেদন 2026-এ টানা নবমবার ফিনল্যান্ড সবচেয়ে সুখী দেশ হয়; 147টি দেশের মধ্যে ভারতের স্থান 116তম।",
+      "related": "The report is published by the Wellbeing Research Centre (University of Oxford) with Gallup and the UN Sustainable Development Solutions Network; Afghanistan ranked last.",
+      "related_bn": "প্রতিবেদনটি অক্সফোর্ড বিশ্ববিদ্যালয়ের ওয়েলবিয়িং রিসার্চ সেন্টার, গ্যালাপ ও জাতিসংঘ টেকসই উন্নয়ন সমাধান নেটওয়ার্ক প্রকাশ করে; আফগানিস্তান সবার শেষে।",
+      "sources": [
+        {
+          "url": "https://worldhappiness.report/ed/2026/",
+          "publisher": "World Happiness Report",
+          "official": true
+        },
+        {
+          "url": "https://telanganatoday.com/india-ranks-116th-in-world-happiness-report-2026",
+          "publisher": "Telangana Today",
+          "official": false
+        },
+        {
+          "url": "https://www.deccanherald.com/india/india-ranks-116th-in-world-happiness-report-2026-behind-pakistan-bangladesh-3938004",
+          "publisher": "Deccan Herald",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-03-iwd-2026-theme",
+      "category": "days",
+      "month": "2026-03",
+      "date": "2026-03-08",
+      "statement_en": "The UN theme for International Women's Day 2026 (8 March) was 'Rights. Justice. Action. For ALL Women and Girls.'",
+      "statement_bn": "আন্তর্জাতিক নারী দিবস 2026-এর (8 মার্চ) জাতিসংঘের প্রতিপাদ্য: 'অধিকার। ন্যায়বিচার। পদক্ষেপ। সব নারী ও কন্যার জন্য।'",
+      "related": "The 70th Commission on the Status of Women (CSW70) met at UN Headquarters, New York, on 9-19 March 2026.",
+      "related_bn": "নারীর মর্যাদা বিষয়ক কমিশনের (সিএসডব্লিউ70) 70তম অধিবেশন 2026 সালের 9-19 মার্চ নিউ ইয়র্কে জাতিসংঘ সদর দপ্তরে বসে।",
+      "sources": [
+        {
+          "url": "https://www.unwomen.org/en/news-stories/media-advisory/2026/02/iwd2026-and-csw70",
+          "publisher": "UN Women",
+          "official": true
+        },
+        {
+          "url": "https://www.un.org/en/observances/womens-day",
+          "publisher": "United Nations",
+          "official": true
+        },
+        {
+          "url": "https://www.unwomen.org/en/news-stories/media-advisory/2026/02/iwd2026-and-csw70",
+          "publisher": "UN Women (re-checked)",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-03-world-water-day-2026",
+      "category": "days",
+      "month": "2026-03",
+      "date": "2026-03-22",
+      "statement_en": "World Water Day 2026 (22 March) carried the UN theme 'Where water flows, equality grows', focusing on water and gender equality.",
+      "statement_bn": "বিশ্ব জল দিবস 2026-এর (22 মার্চ) জাতিসংঘের প্রতিপাদ্য: 'যেখানে জল বয়, সেখানে সমতা বাড়ে' — জল ও লিঙ্গ সমতার ওপর জোর।",
+      "related": "UN-Water coordinates the campaign; the UN World Water Development Report 2026 is titled 'Water for all people: Equal rights and opportunities'.",
+      "related_bn": "ইউএন-ওয়াটার প্রচারাভিযান সমন্বয় করে; জাতিসংঘ বিশ্ব জল উন্নয়ন প্রতিবেদন 2026-এর নাম 'সব মানুষের জন্য জল: সমান অধিকার ও সুযোগ'।",
+      "sources": [
+        {
+          "url": "https://www.un.org/en/observances/water-day",
+          "publisher": "United Nations",
+          "official": true
+        },
+        {
+          "url": "https://www.weforum.org/stories/food-water-and-clean-air/world-water-day-march-2026",
+          "publisher": "World Economic Forum",
+          "official": false
+        },
+        {
+          "url": "https://www.un.org/en/observances/water-day/event",
+          "publisher": "United Nations",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-03-naxal-deadline-30-mar",
+      "category": "national",
+      "month": "2026-03",
+      "date": "2026-03-30",
+      "statement_en": "On 30 March 2026, a day before the 31 March 2026 deadline he had set for ending Naxalism, Union Home Minister Amit Shah told the Lok Sabha that the Maoist top leadership and central structure had been almost completely dismantled and said the target had been met.",
+      "statement_bn": "2026 সালের 30 মার্চ, নকশালবাদ নির্মূলের জন্য নির্ধারিত 31 মার্চ 2026 সময়সীমার একদিন আগে, কেন্দ্রীয় স্বরাষ্ট্রমন্ত্রী অমিত শাহ লোকসভায় জানান মাওবাদীদের শীর্ষ নেতৃত্ব ও কেন্দ্রীয় কাঠামো প্রায় সম্পূর্ণ ভেঙে দেওয়া হয়েছে এবং লক্ষ্যমাত্রা পূরণ হয়েছে বলে দাবি করেন।",
+      "related": "Amit Shah had set 31 March 2026 as the deadline for a Naxal-free India.",
+      "related_bn": "নকশালমুক্ত ভারতের জন্য 31 মার্চ 2026-এর সময়সীমা অমিত শাহ স্থির করেছিলেন।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/union-minister-amit-shah-says-india-will-be-free-from-naxalism-by-end-of-this-month/",
+          "publisher": "All India Radio (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.onmanorama.com/news/india/2026/03/30/naxal-free-india-amit-shah.html",
+          "publisher": "Onmanorama",
+          "official": false
+        },
+        {
+          "url": "https://www.onmanorama.com/news/india/2026/03/30/naxal-free-india-amit-shah.html",
+          "publisher": "Onmanorama (re-checked)",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Deadline was announced in 2024, not 2025; year removed."
+    }
+  ]
+}

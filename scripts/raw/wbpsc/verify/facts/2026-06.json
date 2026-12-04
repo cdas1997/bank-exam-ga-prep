@@ -1,0 +1,221 @@
+{
+  "month": "2026-06",
+  "verdicts": [
+    {
+      "id": "f-2026-06-norway-chess-praggnanandhaa",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://www.fide.com/norway-chess-2026-praggnanandhaa-r-and-bibisara-assaubayeva-win-titles/"
+    },
+    {
+      "id": "f-2026-06-norway-chess-women-assaubayeva",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://www.fide.com/norway-chess-2026-praggnanandhaa-r-and-bibisara-assaubayeva-win-titles/"
+    },
+    {
+      "id": "f-2026-06-french-open-men-zverev",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://www.michiganpublic.org/2026-06-07/alexander-zverev-wins-the-french-open-to-finally-earn-a-1st-grand-slam-title"
+    },
+    {
+      "id": "f-2026-06-french-open-women-andreeva",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://www.rolandgarros.com/en-us/article/2026-edition-final-andreeva-chwalinska"
+    },
+    {
+      "id": "f-2026-06-slovakia-honour-modi",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://theprint.in/world/pm-modi-receives-slovakias-highest-award/2960809/"
+    },
+    {
+      "id": "f-2026-06-coas-dhiraj-seth",
+      "verdict": "corrected",
+      "note": "Dropped unverified 'Khadakwasla' detail; added VCOAS-from-1-April and Armoured Corps note confirmed by reports.",
+      "source": "https://www.outlookindia.com/national/general-dhiraj-seth-takes-over-as-the-new-chief-of-the-army-staff"
+    },
+    {
+      "id": "f-2026-06-karnataka-cm-shivakumar",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://newsonair.gov.in/d-k-shivakumar-sworn-in-as-karnataka-chief-minister/"
+    },
+    {
+      "id": "f-2026-06-noida-airport-commercial-ops",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://www.niairport.in/en/company/news/2026/2026-06-15"
+    },
+    {
+      "id": "f-2026-06-ramsar-100-surha-tal",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://newsonair.gov.in/pm-modi-welcomes-designation-of-surha-tal-as-indias-100th-ramsar-site/"
+    },
+    {
+      "id": "f-2026-06-rudram-ii-test",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://newsonair.gov.in/india-successfully-flight-tests-indigenous-rudram-ii-air-to-surface-missile/"
+    },
+    {
+      "id": "f-2026-06-lrlacm-test",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://telanganatoday.com/india-successfully-tests-long-range-land-attack-cruise-missile-drdo"
+    },
+    {
+      "id": "f-2026-06-bmd-nasm-mr-tests",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://telanganatoday.com/drdo-successfully-tests-multi-layered-missile-defence-system-and-naval-anti-ship-missile"
+    },
+    {
+      "id": "f-2026-06-drdl-advanced-weapon-complex",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://www.rajnathsingh.in/press-release/raksha-mantri-inaugurates-an-advanced-weapon-system-complex-at-drdl-hyderabad/"
+    },
+    {
+      "id": "f-2026-06-ins-dunagiri-p17a",
+      "verdict": "corrected",
+      "note": "Removed unverified claim that all three ships were designed by the Warship Design Bureau.",
+      "source": "https://grse.in/press-releases-2026-27-quarter1/index"
+    },
+    {
+      "id": "f-2026-06-wb-annapurna-yojana",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://newsonair.gov.in/west-bengal-launches-annapurna-yojana-beneficiaries-to-receive-%E2%82%B93000-directly-in-bank-accounts/"
+    },
+    {
+      "id": "f-2026-06-wb-budget-2026-27",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://www.freepressjournal.in/india/west-bengal-budget-2026-27-438-lakh-crore-allocation-1-lakh-jobs-20-da-hike-and-5-new-districts"
+    },
+    {
+      "id": "f-2026-06-wb-kolkata-warships-commissioned",
+      "verdict": "corrected",
+      "note": "Replaced unverified 'over 75% indigenous content' with GRSE's figure (~88% for INS Agray); softened 'first time' to GRSE's own wording.",
+      "source": "https://grse.in/press-releases-2026-27-quarter1/index"
+    },
+    {
+      "id": "f-2026-06-wb-grse-navratna",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://www.indianmandarins.com/news/grse-conferred-navratna-status-becomes-29th-psu-to-achieve-the-feat/32781"
+    },
+    {
+      "id": "f-2026-06-wb-kolkata-iyd-main-event",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://newsonair.gov.in/pm-modi-to-lead-main-international-day-of-yoga-event-at-kolkatas-red-road/"
+    },
+    {
+      "id": "f-2026-06-iyd-theme-healthy-ageing",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://newsonair.gov.in/pm-modi-to-lead-main-international-day-of-yoga-event-at-kolkatas-red-road/"
+    },
+    {
+      "id": "f-2026-06-world-environment-day-azerbaijan",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://www.worldenvironmentday.global/2026/about/theme-and-host"
+    },
+    {
+      "id": "f-2026-06-g7-summit-evian",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://www.elysee.fr/G7evian/2026/06/17/the-outcomes-of-the-evian-g7-summit"
+    },
+    {
+      "id": "f-2026-06-ndb-uzbekistan-member",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://www.ndb.int/news/uzbekistan-officially-joins-new-development-bank-as-new-member-country/"
+    },
+    {
+      "id": "f-2026-06-india-oman-cepa-in-force",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://newsonair.gov.in/india-oman-comprehensive-economic-partnership-agreement-comes-into-force/"
+    },
+    {
+      "id": "f-2026-06-unga-president-khalilur-rahman",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://www.aljazeera.com/news/2026/6/3/bangladeshs-rahman-elected-un-general-assembly-president-in-tight-race"
+    },
+    {
+      "id": "f-2026-06-modi-slovakia-first-visit",
+      "verdict": "corrected",
+      "note": "Removed unconfirmed visit dates (14-16 June); France/Slovakia itinerary overlaps with G7 on 16 June.",
+      "source": "https://theprint.in/world/pm-modi-receives-slovakias-highest-award/2960809/"
+    },
+    {
+      "id": "f-2026-06-seychelles-50th-guest-of-honour",
+      "verdict": "corrected",
+      "note": "Removed specific date 29 June: Seychelles State House says the National Day parade he attended was on 28 June.",
+      "source": "https://statehouse.gov.sc/news/7076/president-herminie-and-pm-modi-elevate-seychelles-india-partnership-through-signing-of-nine-agreements"
+    },
+    {
+      "id": "f-2026-06-imd-competitiveness-singapore",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://www.imd.org/news/strong-institutions-are-economies-greatest-buffer-against-economic-shocks-imd-world-competitiveness-ranking-finds"
+    },
+    {
+      "id": "f-2026-06-alan-greenspan-dies",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/other20260622a.htm"
+    },
+    {
+      "id": "f-2026-06-jaspal-rana-dies",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://www.onmanorama.com/sports/other-sports/2026/06/12/jaspal-rana-dies-at-49-indian-shooting-star.html"
+    },
+    {
+      "id": "f-2026-06-rbi-repo-unchanged",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62974"
+    },
+    {
+      "id": "f-2026-06-rbi-gdp-cpi-projection",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62974"
+    },
+    {
+      "id": "f-2026-06-rbi-digital-fraud-compensation",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0"
+    },
+    {
+      "id": "f-2026-06-rbi-nbfc-upper-layer",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://www.businesstoday.in/industry/banks/story/which-nbfcs-are-classified-in-the-upper-layer-here-what-rbis-final-norms-say-539046-2026-06-24"
+    },
+    {
+      "id": "f-2026-06-rbi-dg-swaminathan-reappointed",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62880"
+    },
+    {
+      "id": "f-2026-06-pfrda-pension-sahayak",
+      "verdict": "confirmed",
+      "note": "All details confirmed against fetched sources",
+      "source": "https://www.pfrda.org.in/"
+    }
+  ]
+}

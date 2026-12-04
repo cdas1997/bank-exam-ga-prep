@@ -1,0 +1,620 @@
+{
+  "facts": [
+    {
+      "id": "f-2026-11-antonelli-f1-champion",
+      "category": "sports",
+      "month": "2026-11",
+      "date": "2026-11-01",
+      "statement_en": "Kimi Antonelli (Italy, Mercedes), aged 20, clinched the 2026 Formula One drivers' title at the Mexico City Grand Prix on 1 November 2026, becoming the youngest World Champion in F1 history.",
+      "statement_bn": "ইতালির কিমি অ্যান্টোনেলি (মার্সিডিজ), বয়স 20, 1 নভেম্বর 2026 মেক্সিকো সিটি গ্র্যান্ড প্রিতে 2026 সালের ফর্মুলা ওয়ান ড্রাইভার্স খেতাব নিশ্চিত করেন এবং ফর্মুলা ওয়ান ইতিহাসের কনিষ্ঠতম বিশ্বচ্যাম্পিয়ন হন।",
+      "related": "Max Verstappen won the Mexico City race and finished runner-up in the championship; Mercedes also won the 2026 constructors' title (its ninth).",
+      "related_bn": "ম্যাক্স ভারস্টাপেন মেক্সিকো সিটির রেস জেতেন এবং চ্যাম্পিয়নশিপে দ্বিতীয় হন; মার্সিডিজ 2026 সালের কনস্ট্রাক্টরস খেতাবও (নবম) জেতে।",
+      "sources": [
+        {
+          "url": "https://newsonair.gov.in/%e2%81%a0italian-kimi-antonelli-becomes-formula-ones-youngest-world-champion-%e2%81%a0at-20-years/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+          "publisher": "Wikipedia",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-11-saff-championship-india-10th",
+      "category": "sports",
+      "month": "2026-11",
+      "date": "2026-11-17",
+      "statement_en": "India beat Pakistan 2-1 in the final at the National Stadium, Dhaka, on 17 November 2026 to win a record 10th SAFF Championship title.",
+      "statement_bn": "17 নভেম্বর 2026 ঢাকার জাতীয় স্টেডিয়ামে ফাইনালে ভারত পাকিস্তানকে 2-1 গোলে হারিয়ে রেকর্ড 10ম সাফ চ্যাম্পিয়নশিপ খেতাব জেতে।",
+      "related": "The 2026 SAFF Championship was hosted by Bangladesh; India's goals came from Suhail Ahmad Bhat and Sandip Mandi.",
+      "related_bn": "2026 সাফ চ্যাম্পিয়নশিপের আয়োজক ছিল বাংলাদেশ; ভারতের গোলদাতা সুহেল আহমেদ ভাট ও সন্দীপ মান্ডি।",
+      "sources": [
+        {
+          "url": "https://newsonair.gov.in/india-defeat-pakistan-2-1-to-win-10th-saff-championship-title/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_SAFF_Championship",
+          "publisher": "Wikipedia",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-11-womens-asian-champions-trophy-india",
+      "category": "sports",
+      "month": "2026-11",
+      "date": "2026-11-28",
+      "statement_en": "India beat China 3-1 in the final at Bhopal on 28 November 2026 to win the Women's Asian Champions Trophy for a record fourth time.",
+      "statement_bn": "28 নভেম্বর 2026 ভোপালে ফাইনালে ভারত চিনকে 3-1 গোলে হারিয়ে রেকর্ড চতুর্থবার মহিলা এশিয়ান চ্যাম্পিয়ন্স ট্রফি জেতে।",
+      "related": "The tournament was played near Bhopal from 19 to 28 November 2026; Deepika scored twice in the final and was the tournament's top scorer; it was India's third straight title, overtaking South Korea (3 titles).",
+      "related_bn": "প্রতিযোগিতাটি 19 থেকে 28 নভেম্বর 2026 ভোপালের কাছে অনুষ্ঠিত হয়; ফাইনালে দীপিকা দুটি গোল করেন এবং তিনি প্রতিযোগিতার সর্বোচ্চ গোলদাতা; এটি ভারতের টানা তৃতীয় খেতাব, ফলে ভারত দক্ষিণ কোরিয়াকে (3টি খেতাব) ছাড়িয়ে যায়।",
+      "sources": [
+        {
+          "url": "https://newsonair.gov.in/india-defeat-china-3-1-to-win-womens-asian-champions-trophy-for-fourth-time/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_Women's_Asian_Champions_Trophy",
+          "publisher": "Wikipedia",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Deepika was the tournament's best player/top scorer; Player of the Match for the final not confirmed."
+    },
+    {
+      "id": "f-2026-11-u19-asia-cup-india-ninth",
+      "category": "sports",
+      "month": "2026-11",
+      "date": "2026-11-14",
+      "statement_en": "India beat Pakistan by one wicket in the Under-19 Asia Cup final at Muscat, Oman, on 14 November 2026 to win a record ninth title.",
+      "statement_bn": "14 নভেম্বর 2026 ওমানের মাস্কটে আন্ডার-19 এশিয়া কাপ ফাইনালে ভারত পাকিস্তানকে 1 উইকেটে হারিয়ে রেকর্ড নবম খেতাব জেতে।",
+      "related": "India chased 338; Mohit Ulva was Player of the Match and Aaryavir Sehwag Player of the Tournament; Pakistan were the defending champions.",
+      "related_bn": "ভারত 338 রানের লক্ষ্য তাড়া করে; মোহিত উলভা ম্যাচের সেরা ও আর্যবীর সেহবাগ টুর্নামেন্টের সেরা; পাকিস্তান ছিল বর্তমান চ্যাম্পিয়ন।",
+      "sources": [
+        {
+          "url": "https://newsonair.gov.in/india-win-under-19-asia-cup-in-thrilling-last-ball-finish/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_ACC_Under-19_Asia_Cup",
+          "publisher": "Wikipedia",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-11-world-chess-championship-geneva",
+      "category": "sports",
+      "month": "2026-11",
+      "date": "2026-11-24",
+      "statement_en": "The FIDE World Chess Championship Match 2026 between defending champion D. Gukesh (India) and challenger Javokhir Sindarov (Uzbekistan) began on 24 November 2026 in Geneva, Switzerland, as a 14-game match scheduled to end on 12 December 2026.",
+      "statement_bn": "ডিফেন্ডিং চ্যাম্পিয়ন ডি. গুকেশ (ভারত) এবং চ্যালেঞ্জার জাভোখির সিন্দারভের (উজবেকিস্তান) মধ্যে ফিডে বিশ্ব দাবা চ্যাম্পিয়নশিপ ম্যাচ 2026 সুইজারল্যান্ডের জেনিভায় 24 নভেম্বর 2026 শুরু হয়; 14 গেমের ম্যাচটি 12 ডিসেম্বর 2026 শেষ হওয়ার কথা।",
+      "related": "The venue is Fondation Martin Bodmer, Cologny, near Geneva; prize fund US$2.5 million; Sindarov won the Candidates Tournament 2026; Gukesh became champion in 2024 (Singapore). Result was not final by 30 November 2026.",
+      "related_bn": "ভেন্যু জেনিভার কাছে কোলোনির ফন্ডেশন মার্টিন বডমার; পুরস্কার মূল্য 2.5 মিলিয়ন মার্কিন ডলার; সিন্দারভ ক্যান্ডিডেটস টুর্নামেন্ট 2026 জেতেন; গুকেশ 2024 সালে (সিঙ্গাপুর) চ্যাম্পিয়ন হন। 30 নভেম্বর 2026 পর্যন্ত ফল চূড়ান্ত হয়নি।",
+      "sources": [
+        {
+          "url": "https://www.fide.com/news",
+          "publisher": "FIDE",
+          "official": true
+        },
+        {
+          "url": "https://newsonair.gov.in/d-gukesh-settles-for-draw-in-second-game-at-fide-world-chess-championship-in-geneva/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026",
+          "publisher": "Wikipedia",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-11-youth-olympics-dakar-close",
+      "category": "sports",
+      "month": "2026-11",
+      "date": "2026-11-13",
+      "statement_en": "The 4th Summer Youth Olympic Games, held in Dakar, Senegal from 31 October to 13 November 2026, closed on 13 November 2026; it was the first Olympic event ever held in Africa.",
+      "statement_bn": "সেনেগালের ডাকারে 31 অক্টোবর থেকে 13 নভেম্বর 2026 অনুষ্ঠিত চতুর্থ গ্রীষ্মকালীন যুব অলিম্পিক 13 নভেম্বর 2026 শেষ হয়; আফ্রিকায় এটিই প্রথম অলিম্পিক আসর।",
+      "related": "The previous Summer Youth Olympics was held in Buenos Aires (2018).",
+      "related_bn": "এর আগের গ্রীষ্মকালীন যুব অলিম্পিক হয়েছিল বুয়েনস আইরেসে (2018)।",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_Summer_Youth_Olympics",
+          "publisher": "Wikipedia",
+          "official": false
+        },
+        {
+          "url": "https://newsonair.gov.in/2026-summer-youth-olympic-games-india-clinches-10-medals-with-2-gold-3-silver-5-bronze/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed unverified Kirsty Coventry claim."
+    },
+    {
+      "id": "f-2026-11-youth-olympics-india-10-medals",
+      "category": "sports",
+      "month": "2026-11",
+      "date": "2026-11-13",
+      "statement_en": "India won 10 medals (2 gold, 3 silver, 5 bronze) at the 2026 Summer Youth Olympics in Dakar, with boxers Gunjan and Lairenlakpam Meetei winning India's first Youth Olympic boxing golds.",
+      "statement_bn": "ডাকারে 2026 গ্রীষ্মকালীন যুব অলিম্পিকে ভারত 10টি পদক (2টি সোনা, 3টি রুপো, 5টি ব্রোঞ্জ) জেতে; বক্সার গুঞ্জন ও লাইরেনলাকপাম মেইতেই যুব অলিম্পিকে ভারতের প্রথম বক্সিং সোনা জেতেন।",
+      "related": "India's best Youth Olympics tally remains 13 medals (Buenos Aires 2018); this was the second best.",
+      "related_bn": "যুব অলিম্পিকে ভারতের সর্বোচ্চ পদক এখনও 13টি (বুয়েনস আইরেস 2018); এবারের সংখ্যা দ্বিতীয় সর্বোচ্চ।",
+      "sources": [
+        {
+          "url": "https://newsonair.gov.in/2026-summer-youth-olympic-games-india-clinches-10-medals-with-2-gold-3-silver-5-bronze/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_Summer_Youth_Olympics",
+          "publisher": "Wikipedia",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Boxer's name given as in official source (Lairenlakpam Meetei)."
+    },
+    {
+      "id": "f-2026-11-booker-prize-2026-harrison",
+      "category": "awards",
+      "month": "2026-11",
+      "date": "2026-11-09",
+      "statement_en": "British author M. John Harrison, aged 81, won the 2026 Booker Prize for the novel 'The End of Everything' at a ceremony at Old Billingsgate, London, on 9 November 2026.",
+      "statement_bn": "81 বছর বয়সী ব্রিটিশ লেখক এম. জন হ্যারিসন 9 নভেম্বর 2026 লন্ডনের ওল্ড বিলিংসগেটে 'দ্য এন্ড অফ এভরিথিং' উপন্যাসের জন্য 2026 সালের বুকার পুরস্কার জেতেন।",
+      "related": "He is the oldest Booker winner and the first science fiction writer to win; prize money is 50,000 pounds; the 2025 winner was David Szalay for 'Flesh'.",
+      "related_bn": "তিনি বুকার পুরস্কারের প্রবীণতম বিজয়ী ও প্রথম সায়েন্স ফিকশন লেখক বিজয়ী; পুরস্কারমূল্য 50,000 পাউন্ড; 2025 সালের বিজয়ী ডেভিড সালাই ('ফ্লেশ')।",
+      "sources": [
+        {
+          "url": "https://newsonair.gov.in/british-author-m-john-harrison-wins-booker-prize-2026-for-the-end-of-everything/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_Booker_Prize",
+          "publisher": "Wikipedia",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-11-national-sports-awards-2025",
+      "category": "awards",
+      "month": "2026-11",
+      "date": "2026-11-13",
+      "statement_en": "President Droupadi Murmu presented the National Sports Awards 2025 at Rashtrapati Bhavan on 13 November 2026: 17 regular Arjuna Awards were given and no Major Dhyan Chand Khel Ratna was awarded for 2025.",
+      "statement_bn": "13 নভেম্বর 2026 রাষ্ট্রপতি ভবনে রাষ্ট্রপতি দ্রৌপদী মুর্মু জাতীয় ক্রীড়া পুরস্কার 2025 প্রদান করেন: 17টি নিয়মিত অর্জুন পুরস্কার দেওয়া হয় এবং 2025 সালের জন্য কোনো মেজর ধ্যানচাঁদ খেলরত্ন দেওয়া হয়নি।",
+      "related": "Dronacharya Awards (regular): Parveer Singh (athletics), Chhote Lal Yadav (boxing), Neha Nandkumar Chavan (shooting); lifetime: Dharmendra Singh Yadav (boxing), Virender Kumar (wrestling). The Arjuna Award list includes chess players Divya Deshmukh and Vidit Gujrathi.",
+      "related_bn": "দ্রোণাচার্য পুরস্কার (নিয়মিত): পারভীর সিং (অ্যাথলেটিক্স), ছোটেলাল যাদব (বক্সিং), নেহা নন্দকুমার চাভান (শুটিং); আজীবন: ধর্মেন্দ্র সিং যাদব (বক্সিং), বীরেন্দ্র কুমার (কুস্তি)। অর্জুন তালিকায় দাবাড়ু দিব্যা দেশমুখ ও বিদিত গুজরাথি আছেন।",
+      "sources": [
+        {
+          "url": "https://newsonair.gov.in/president-droupadi-murmu-to-confer-national-sports-awards-2025-at-rashtrapati-bhavan-today/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://currentaffairs.adda247.com/president-droupadi-murmu-presents-national-sports-awards-tejaswin-shankar-divya-deshmukh-win-arjuna-award/",
+          "publisher": "Adda247",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Clarified 17 regular Arjuna Awards (plus one lifetime Arjuna award)."
+    },
+    {
+      "id": "f-2026-11-swachh-survekshan-2025-26",
+      "category": "awards",
+      "month": "2026-11",
+      "date": "2026-11-11",
+      "statement_en": "President Droupadi Murmu presented the Swachh Survekshan Awards 2025-26 at Vigyan Bhawan, New Delhi, on 11 November 2026; Navi Mumbai ranked first in the Super Swachh League, followed by Surat and Vijayawada.",
+      "statement_bn": "রাষ্ট্রপতি দ্রৌপদী মুর্মু 11 নভেম্বর 2026 নয়াদিল্লির বিজ্ঞান ভবনে স্বচ্ছ সর্বেক্ষণ পুরস্কার 2025-26 প্রদান করেন; সুপার স্বচ্ছ লিগে নবি মুম্বই প্রথম, তারপর সুরাট ও বিজয়ওয়াড়া।",
+      "related": "The survey is run by the Ministry of Housing and Urban Affairs and covered 4,751 cities; 60 national awards were announced.",
+      "related_bn": "সমীক্ষাটি কেন্দ্রীয় আবাসন ও নগর বিষয়ক মন্ত্রক পরিচালনা করে এবং এতে 4,751টি শহর অন্তর্ভুক্ত ছিল; মোট 60টি জাতীয় পুরস্কার ঘোষণা করা হয়।",
+      "sources": [
+        {
+          "url": "https://ddindia.co.in/2026/11/president-droupadi-murmu-honours-indias-cleanest-cities-at-swachh-survekshan-awards-2025-26/",
+          "publisher": "DD India (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/swachh-survekshan-awards-2025-26-1",
+          "publisher": "Drishti IAS",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed unverified Indore eight-year claim."
+    },
+    {
+      "id": "f-2026-11-cabinet-grid-energy-storage-vgf",
+      "category": "national",
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "statement_en": "The Union Cabinet on 4 November 2026 approved a Rs 14,500 crore Viability Gap Funding scheme to develop 92 GWh of grid-scale energy storage (30 GWh battery, 60 GWh pumped storage, 2 GWh emerging technologies).",
+      "statement_bn": "4 নভেম্বর 2026 কেন্দ্রীয় মন্ত্রিসভা 92 গিগাওয়াট-ঘণ্টা গ্রিড-স্কেল এনার্জি স্টোরেজ (30 গিগাওয়াট-ঘণ্টা ব্যাটারি, 60 গিগাওয়াট-ঘণ্টা পাম্পড স্টোরেজ, 2 গিগাওয়াট-ঘণ্টা নতুন প্রযুক্তি) গড়তে 14,500 কোটি টাকার ভায়াবিলিটি গ্যাপ ফান্ডিং প্রকল্প অনুমোদন করে।",
+      "related": "The support covers FY 2026-27 to FY 2030-31; the Union Cabinet is chaired by the Prime Minister.",
+      "related_bn": "সহায়তার মেয়াদ 2026-27 থেকে 2030-31 অর্থবর্ষ; কেন্দ্রীয় মন্ত্রিসভার সভাপতি প্রধানমন্ত্রী।",
+      "sources": [
+        {
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2332474&lang=1&reg=3",
+          "publisher": "PIB",
+          "official": true
+        },
+        {
+          "url": "https://newsonair.gov.in/cabinet-approves-92-gigawatt-hour-energy-storage-scheme-to-strengthen-indias-clean-energy-programme/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.pv-magazine-india.com/2026/11/05/cabinet-approves-inr-14500-crore-viability-gap-funding-scheme-for-development-of-92-gwh-grid-scale-energy-storage-systems/",
+          "publisher": "pv magazine India",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-11-cabinet-yuge-yugeen-bharat-museum",
+      "category": "national",
+      "month": "2026-11",
+      "date": "2026-11-11",
+      "statement_en": "On 11 November 2026 the Cabinet Committee on Economic Affairs approved the Yuge Yugeen Bharat Museum, to be built at an estimated Rs 3,230 crore in the historic North and South Block complex, New Delhi.",
+      "statement_bn": "11 নভেম্বর 2026 অর্থনৈতিক বিষয়ক মন্ত্রিসভা কমিটি নয়াদিল্লির ঐতিহাসিক নর্থ ও সাউথ ব্লক চত্বরে আনুমানিক 3,230 কোটি টাকায় যুগে যুগীন ভারত জাদুঘর নির্মাণ অনুমোদন করে।",
+      "related": "Prime Minister Narendra Modi first announced the museum on 18 May 2023.",
+      "related_bn": "প্রধানমন্ত্রী নরেন্দ্র মোদি 18 মে 2023 প্রথম এই জাদুঘরের ঘোষণা করেন।",
+      "sources": [
+        {
+          "url": "https://newsonair.gov.in/cabinet-approves-development-of-yuge-yugeen-bharat-museum-to-showcase-indias-rich-cultural-heritage/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://newsonair.gov.in/cabinets-decision-will-give-impetus-to-transformation-of-historic-north-south-block-buildings-pm-modi/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-11-cabinet-cie-manufacturing-scheme",
+      "category": "national",
+      "month": "2026-11",
+      "date": "2026-11-25",
+      "statement_en": "On 25 November 2026 the Union Cabinet approved a Rs 11,000 crore Scheme for Enhancement of Construction and Infrastructure Equipment (CIE) Manufacturing Ecosystem, administered by the Ministry of Heavy Industries.",
+      "statement_bn": "25 নভেম্বর 2026 কেন্দ্রীয় মন্ত্রিসভা ভারী শিল্প মন্ত্রকের অধীনে 11,000 কোটি টাকার কনস্ট্রাকশন ও ইনফ্রাস্ট্রাকচার ইকুইপমেন্ট (সিআইই) ম্যানুফ্যাকচারিং ইকোসিস্টেম বৃদ্ধি প্রকল্প অনুমোদন করে।",
+      "related": "The scheme runs for eight years, FY 2026-27 to FY 2033-34, with a sales-linked incentive and a grant for a CIE testing facility.",
+      "related_bn": "প্রকল্পটির মেয়াদ আট বছর, 2026-27 থেকে 2033-34 অর্থবর্ষ; এতে বিক্রয়-সংযুক্ত প্রণোদনা এবং একটি CIE পরীক্ষাগার স্থাপনের অনুদান রয়েছে।",
+      "sources": [
+        {
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341171&reg=3&lang=1",
+          "publisher": "PIB",
+          "official": true
+        },
+        {
+          "url": "https://newsonair.gov.in/cabinet-approves-%e2%82%b911000-crore-scheme-to-boost-construction-equipment-manufacturing/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Unverified incentive percentages replaced with confirmed duration and components."
+    },
+    {
+      "id": "f-2026-11-pralay-flight-test",
+      "category": "science-defence",
+      "month": "2026-11",
+      "date": "2026-11-05",
+      "statement_en": "DRDO successfully flight-tested the indigenous quasi-ballistic missile Pralay on 5 November 2026 off the Odisha coast (Dr APJ Abdul Kalam Island) as a user evaluation trial; all test objectives were met.",
+      "statement_bn": "5 নভেম্বর 2026 ডিআরডিও ওড়িশা উপকূলে (ডঃ এপিজে আবদুল কালাম দ্বীপ) ব্যবহারকারী মূল্যায়ন পরীক্ষা হিসেবে দেশীয় কোয়াসি-ব্যালিস্টিক ক্ষেপণাস্ত্র প্রলয়ের সফল উড়ান পরীক্ষা করে; সব পরীক্ষার লক্ষ্য পূরণ হয়।",
+      "related": "Pralay was developed by Research Centre Imarat (RCI), Hyderabad; the Defence Ministry said it will soon be inducted into the armed forces.",
+      "related_bn": "প্রলয় তৈরি করেছে হায়দরাবাদের রিসার্চ সেন্টার ইমারত (আরসিআই); প্রতিরক্ষা মন্ত্রক জানায় শীঘ্রই এটি সশস্ত্র বাহিনীতে যুক্ত হবে।",
+      "sources": [
+        {
+          "url": "https://newsonair.gov.in/drdo-successfully-tests-indigenously-developed-pralay-missile/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pralay_(missile)",
+          "publisher": "Wikipedia",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-11-haj-agreement-2027",
+      "category": "national",
+      "month": "2026-11",
+      "date": "2026-11-09",
+      "statement_en": "India and Saudi Arabia signed the bilateral Haj Agreement for 2027 in Jeddah on 9 November 2026, during Union Minority Affairs Minister Kiren Rijiju's visit; India's quota is 1,75,025 pilgrims.",
+      "statement_bn": "9 নভেম্বর 2026 জেদ্দায় ভারত ও সৌদি আরব 2027 সালের দ্বিপাক্ষিক হজ চুক্তি স্বাক্ষর করে, কেন্দ্রীয় সংখ্যালঘু বিষয়ক মন্ত্রী কিরেন রিজিজুর সফরকালে; ভারতের কোটা 1,75,025 জন হজযাত্রী।",
+      "related": "India's Haj quota was 1,36,020 in 2014 and has stood at 1,75,025 in recent years.",
+      "related_bn": "2014 সালে ভারতের হজ কোটা ছিল 1,36,020; সাম্প্রতিক বছরগুলিতে তা 1,75,025।",
+      "sources": [
+        {
+          "url": "https://newsonair.gov.in/india-saudi-arabia-sign-bilateral-haj-agreement-for-2027/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.theweek.in/wire-updates/international/2026/11/09/india-gets-quota-of-1-75-lakh-pilgrims-under-saudi-arabia-s-haj-2027-agreement.html",
+          "publisher": "The Week (PTI)",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Sources do not explicitly name the signatories; rephrased."
+    },
+    {
+      "id": "f-2026-11-mudra-credit-guarantee-extended",
+      "category": "economy",
+      "month": "2026-11",
+      "date": "2026-11-11",
+      "statement_en": "On 11 November 2026 the Union Cabinet approved continuing the Credit Guarantee Fund for Micro Units under PM Mudra Yojana for five years till 31 March 2031, with an outlay of Rs 5,000 crore; the Stand-Up India scheme was extended to the same date.",
+      "statement_bn": "11 নভেম্বর 2026 কেন্দ্রীয় মন্ত্রিসভা 5,000 কোটি টাকা ব্যয়ে প্রধানমন্ত্রী মুদ্রা যোজনার অধীন মাইক্রো ইউনিটের ক্রেডিট গ্যারান্টি ফান্ড 31 মার্চ 2031 পর্যন্ত পাঁচ বছর চালিয়ে যাওয়ার অনুমোদন দেয়; স্ট্যান্ড-আপ ইন্ডিয়া প্রকল্পও একই তারিখ পর্যন্ত বাড়ানো হয়।",
+      "related": "Stand-Up India supports entrepreneurship among women, Scheduled Castes and Scheduled Tribes; the fund is expected to back about Rs 12.60 lakh crore of Mudra loans.",
+      "related_bn": "স্ট্যান্ড-আপ ইন্ডিয়া মহিলা, তফসিলি জাতি ও তফসিলি উপজাতির উদ্যোক্তাদের সহায়তা করে; তহবিলটি প্রায় 12.60 লক্ষ কোটি টাকার মুদ্রা ঋণে সহায়তা করবে বলে আশা।",
+      "sources": [
+        {
+          "url": "https://newsonair.gov.in/union-cabinet-approves-continuation-of-credit-guarantee-fund-for-micro-units-under-pm-mudra-yojana-till-march-2031/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341171&reg=3&lang=1",
+          "publisher": "PIB (cabinet listing)",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-11-wb-investment-promotion-policy-2026",
+      "category": "west-bengal",
+      "month": "2026-11",
+      "date": "2026-11-05",
+      "statement_en": "West Bengal Chief Minister Suvendu Adhikari unveiled the West Bengal Investment Promotion Policy, 2026 on 5 November 2026, with a Rs 5,000 crore incentive fund and capital assistance of up to 120% of eligible investment in thrust sectors in priority areas.",
+      "statement_bn": "পশ্চিমবঙ্গের মুখ্যমন্ত্রী শুভেন্দু অধিকারী 5 নভেম্বর 2026 পশ্চিমবঙ্গ বিনিয়োগ উৎসাহ নীতি, 2026 প্রকাশ করেন; এতে 5,000 কোটি টাকার প্রণোদনা তহবিল এবং অগ্রাধিকার এলাকার থ্রাস্ট সেক্টরে যোগ্য বিনিয়োগের সর্বোচ্চ 120% পর্যন্ত সহায়তা রয়েছে।",
+      "related": "Priority sectors include semiconductors, electronics, electric vehicles, green hydrogen, defence production, textiles, food processing, biotechnology and pharmaceuticals; it applies to investments made on or after 9 May 2026.",
+      "related_bn": "অগ্রাধিকার ক্ষেত্রের মধ্যে সেমিকন্ডাক্টর, ইলেকট্রনিক্স, বৈদ্যুতিক যান, গ্রিন হাইড্রোজেন, প্রতিরক্ষা উৎপাদন, বস্ত্র, খাদ্য প্রক্রিয়াকরণ, জৈবপ্রযুক্তি ও ওষুধ; নীতিটি 9 মে 2026 বা তার পরের বিনিয়োগে প্রযোজ্য।",
+      "sources": [
+        {
+          "url": "https://newsonair.gov.in/west-bengal-unveils-investment-promotion-policy-2026/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.drishtiias.com/state-pcs-current-affairs/west-bengal-investment-promotion-policy-2026",
+          "publisher": "Drishti IAS",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-11-wb-exam-fee-waiver-announced",
+      "category": "west-bengal",
+      "month": "2026-11",
+      "date": "2026-11-16",
+      "statement_en": "West Bengal Chief Minister Suvendu Adhikari announced on 16 November 2026 that application fees for state government recruitment exams will be waived, the upper age limit relaxed by two years from 2027, and one lakh jobs filled through competitive exams in five years.",
+      "statement_bn": "16 নভেম্বর 2026 পশ্চিমবঙ্গের মুখ্যমন্ত্রী শুভেন্দু অধিকারী ঘোষণা করেন যে রাজ্য সরকারি নিয়োগ পরীক্ষার আবেদন ফি মকুব হবে, 2027 থেকে সর্বোচ্চ বয়সসীমা দুই বছর শিথিল হবে এবং পাঁচ বছরে প্রতিযোগিতামূলক পরীক্ষার মাধ্যমে এক লক্ষ চাকরি দেওয়া হবে।",
+      "related": "He spoke at a Paschim Medinipur District Police programme; the fee waiver was to come 'at the appropriate time'.",
+      "related_bn": "তিনি পশ্চিম মেদিনীপুর জেলা পুলিশের একটি অনুষ্ঠানে বলেন; ফি মকুব 'যথাসময়ে' কার্যকর হবে।",
+      "sources": [
+        {
+          "url": "https://newsonair.gov.in/west-bengal-cm-announces-waiver-of-application-fees-for-government-job-examinations/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.siasat.com/application-fee-for-govt-job-exams-will-be-waived-says-bengal-cm-3579177/",
+          "publisher": "Siasat",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-11-cop31-antalya-no-cover-decision",
+      "category": "international",
+      "month": "2026-11",
+      "date": "2026-11-22",
+      "statement_en": "COP31, the UN climate conference held in Antalya, Turkiye from 9 November 2026, ended on 22 November 2026 without a cover decision, the first such outcome since 2009, after the EU and others rejected a text that did not mention fossil fuels.",
+      "statement_bn": "তুরস্কের আন্তালিয়ায় 9 নভেম্বর 2026 শুরু হওয়া জাতিসংঘ জলবায়ু সম্মেলন COP31 22 নভেম্বর 2026 কোনো কভার সিদ্ধান্ত ছাড়াই শেষ হয়, যা 2009 সালের পর প্রথম; জীবাশ্ম জ্বালানির উল্লেখ না থাকায় ইউরোপীয় ইউনিয়ন ও অন্যরা খসড়া প্রত্যাখ্যান করে।",
+      "related": "Turkiye held the COP presidency (Murat Kurum) and Australia (Chris Bowen) led negotiations; COP32 will be in Addis Ababa, Ethiopia, in 2027; COP30 was in Belem, Brazil.",
+      "related_bn": "তুরস্কের মুরাত কুরুম COP সভাপতি ও অস্ট্রেলিয়ার ক্রিস বোয়েন আলোচনার নেতৃত্বে ছিলেন; COP32 হবে 2027 সালে ইথিওপিয়ার আদ্দিস আবাবায়; COP30 হয়েছিল ব্রাজিলের বেলেমে।",
+      "sources": [
+        {
+          "url": "https://newsonair.gov.in/cop31-climate-talks-collapse-after-member-states-reject-deal-for-not-mentioning-fossil-fuels/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_United_Nations_Climate_Change_Conference",
+          "publisher": "Wikipedia",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-11-chogm-2026-antigua",
+      "category": "international",
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "statement_en": "The Commonwealth Heads of Government Meeting (CHOGM) 2026 was held in St John's, Antigua and Barbuda, from 1 to 4 November 2026.",
+      "statement_bn": "কমনওয়েলথ সরকারপ্রধানদের সম্মেলন (CHOGM) 2026 অ্যান্টিগা ও বার্বুডার সেন্ট জনসে 1 থেকে 4 নভেম্বর 2026 অনুষ্ঠিত হয়।",
+      "related": "The Commonwealth Secretary-General is Shirley Ayorkor Botchwey (Ghana); the previous CHOGM was in Samoa (2024); the Commonwealth Secretariat is at Marlborough House, London.",
+      "related_bn": "কমনওয়েলথ মহাসচিব শার্লি আয়র্কর বচওয়ে (ঘানা); আগের CHOGM হয়েছিল সামোয়ায় (2024); কমনওয়েলথ সচিবালয় লন্ডনের মার্লবরো হাউসে।",
+      "sources": [
+        {
+          "url": "https://chogm26.gov.ag",
+          "publisher": "CHOGM 2026 (Government of Antigua and Barbuda)",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting",
+          "publisher": "Wikipedia",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-11-paraguay-alliana-president",
+      "category": "international",
+      "month": "2026-11",
+      "date": "2026-11-06",
+      "statement_en": "Pedro Alliana was sworn in as President of Paraguay on 6 November 2026 after the Senate impeached and removed President Santiago Pena over the Ueno Bank collapse.",
+      "statement_bn": "ইউয়েনো ব্যাংক বিপর্যয়ের জেরে সেনেট রাষ্ট্রপতি সান্তিয়াগো পেনাকে অভিশংসন করে অপসারণ করার পর 6 নভেম্বর 2026 পেদ্রো আলিয়ানা প্যারাগুয়ের রাষ্ট্রপতি হিসেবে শপথ নেন।",
+      "related": "The Senate vote was 44 to 1; Alliana had been Vice-President since 15 August 2023; Paraguay's capital is Asuncion.",
+      "related_bn": "সেনেটের ভোট ছিল 44-1; আলিয়ানা 15 আগস্ট 2023 থেকে উপরাষ্ট্রপতি ছিলেন; প্যারাগুয়ের রাজধানী আসুনসিওন।",
+      "sources": [
+        {
+          "url": "https://newsonair.gov.in/paraguay-president-pena-faces-impeachment-over-bank-crisis/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pedro_Alliana",
+          "publisher": "Wikipedia",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-11-bulgaria-iotova-president",
+      "category": "international",
+      "month": "2026-11",
+      "date": "2026-11-01",
+      "statement_en": "Iliana Iotova won Bulgaria's presidential run-off on 1 November 2026 with about 57.6% of the vote against Andrey Gurov, becoming the first woman elected President of Bulgaria.",
+      "statement_bn": "1 নভেম্বর 2026 বুলগেরিয়ার রাষ্ট্রপতি নির্বাচনের দ্বিতীয় পর্যায়ে ইলিয়ানা ইওতোভা আন্দ্রে গুরোভের বিরুদ্ধে প্রায় 57.6% ভোট পেয়ে জয়ী হন এবং বুলগেরিয়ার প্রথম নির্বাচিত মহিলা রাষ্ট্রপতি হন।",
+      "related": "The first round was held on 25 October 2026; Bulgaria's capital is Sofia.",
+      "related_bn": "প্রথম পর্যায়ের ভোট হয়েছিল 25 অক্টোবর 2026; বুলগেরিয়ার রাজধানী সোফিয়া।",
+      "sources": [
+        {
+          "url": "https://newsonair.gov.in/bulgaria-low-voter-turnout-leads-to-runoff-elections-for-president/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_Bulgarian_presidential_election",
+          "publisher": "Wikipedia",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-11-asean-india-summit-manila",
+      "category": "international",
+      "month": "2026-11",
+      "date": "2026-11-17",
+      "statement_en": "The 23rd ASEAN-India Summit was held in Manila, Philippines, on 17 November 2026, hosted by President Ferdinand Marcos Jr.; Prime Minister Narendra Modi proposed a long-term ASEAN-India Maritime Cooperation Plan and free e-visas for ASEAN tourists.",
+      "statement_bn": "17 নভেম্বর 2026 ফিলিপাইনের ম্যানিলায় প্রেসিডেন্ট ফার্দিনান্দ মার্কোস জুনিয়রের আয়োজনে 23তম আসিয়ান-ভারত শীর্ষ সম্মেলন হয়; প্রধানমন্ত্রী নরেন্দ্র মোদি দীর্ঘমেয়াদি আসিয়ান-ভারত সামুদ্রিক সহযোগিতা পরিকল্পনা এবং আসিয়ান পর্যটকদের জন্য বিনামূল্যে ই-ভিসার প্রস্তাব দেন।",
+      "related": "The Philippines chairs ASEAN in 2026, with Singapore taking over next; the ASEAN Secretariat is in Jakarta.",
+      "related_bn": "2026 সালে আসিয়ানের সভাপতি ফিলিপিনস, এর পরে দায়িত্ব নেবে সিঙ্গাপুর; আসিয়ান সচিবালয় জাকার্তায়।",
+      "sources": [
+        {
+          "url": "https://ddindia.co.in/2026/11/pm-modi-calls-for-stronger-india-asean-cooperation-at-23rd-summit-in-manila/",
+          "publisher": "DD India (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://newsonair.gov.in/pm-modi-to-attend-23rd-asean-india-summit-and-21st-east-asia-summit-in-manila-today/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed unverified East Asia Summit edition number."
+    }
+  ]
+}

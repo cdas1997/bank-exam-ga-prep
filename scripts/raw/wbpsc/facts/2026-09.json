@@ -10,11 +10,21 @@
       "related": "No American man has won a Grand Slam singles title since Andy Roddick won the 2003 US Open.",
       "related_bn": "2003 সালে অ্যান্ডি রডিকের ইউএস ওপেন জয়ের পর আর কোনও আমেরিকান পুরুষ গ্র্যান্ড স্ল্যাম সিঙ্গলস খেতাব জেতেননি।",
       "sources": [
-        {"url": "https://www.atptour.com/en/news/zverev-shelton-us-open-2026-final-report", "publisher": "ATP Tour", "official": true},
-        {"url": "https://www.adn.com/sports/national-sports/2026/09/13/alexander-zverev-beats-ben-shelton-to-win-the-us-open-title-and-extend-a-drought-by-american-men/", "publisher": "Anchorage Daily News (Associated Press)", "official": false}
+        {
+          "url": "https://www.atptour.com/en/news/zverev-shelton-us-open-2026-final-report",
+          "publisher": "ATP Tour",
+          "official": true
+        },
+        {
+          "url": "https://www.adn.com/sports/national-sports/2026/09/13/alexander-zverev-beats-ben-shelton-to-win-the-us-open-title-and-extend-a-drought-by-american-men/",
+          "publisher": "Anchorage Daily News (Associated Press)",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-us-open-women-rybakina",
@@ -26,11 +36,21 @@
       "related": "Rybakina's rise to No. 1 ended Aryna Sabalenka's 99-week run at the top of the WTA rankings.",
       "related_bn": "রিবাকিনা এক নম্বরে ওঠায় ডব্লিউটিএ ক্রমতালিকার শীর্ষে আরিনা সাবালেঙ্কার টানা 99 সপ্তাহের রাজত্ব শেষ হয়।",
       "sources": [
-        {"url": "https://www.wtatennis.com/news/4575707/rybakina-halts-sabalenkas-three-peat-bid-to-capture-first-us-open-title", "publisher": "WTA", "official": true},
-        {"url": "https://www.aljazeera.com/sports/2026/9/12/elena-rybakina-defeats-aryna-sabalenka-in-us-open-womens-singles-final", "publisher": "Al Jazeera", "official": false}
+        {
+          "url": "https://www.wtatennis.com/news/4575707/rybakina-halts-sabalenkas-three-peat-bid-to-capture-first-us-open-title",
+          "publisher": "WTA",
+          "official": true
+        },
+        {
+          "url": "https://www.aljazeera.com/sports/2026/9/12/elena-rybakina-defeats-aryna-sabalenka-in-us-open-womens-singles-final",
+          "publisher": "Al Jazeera",
+          "official": false
+        }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-asian-games-opening-flag-bearers",
@@ -42,11 +62,21 @@
       "related": "Pawan Sehrawat replaced shot-putter Tajinderpal Singh Toor, who had been named first but did not receive his ceremonial kit in time; India's contingent had 501 members.",
       "related_bn": "প্রথমে নাম ঘোষিত শটপাট খেলোয়াড় তাজিন্দরপাল সিং তুর সময়মতো অনুষ্ঠানের পোশাক না পাওয়ায় তাঁর জায়গায় পতাকা বহন করেন পবন সেহরাওয়াত; ভারতীয় দলে ছিলেন 501 জন।",
       "sources": [
-        {"url": "https://newsonair.gov.in/20th-asian-games-officially-opened-at-mizuho-park-athletic-stadium-in-japan/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
-        {"url": "https://www.outlookindia.com/sports/others/asian-games-2026-opening-ceremony-aichi-nagoya-report", "publisher": "Outlook India", "official": false}
+        {
+          "url": "https://newsonair.gov.in/20th-asian-games-officially-opened-at-mizuho-park-athletic-stadium-in-japan/",
+          "publisher": "All India Radio News (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.outlookindia.com/sports/others/asian-games-2026-opening-ceremony-aichi-nagoya-report",
+          "publisher": "Outlook India",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-asian-games-host-mascot",
@@ -58,11 +88,21 @@
       "related": "The motto of the Aichi-Nagoya Games was 'Imagine One Asia'; 469 medal events were held in 43 sports.",
       "related_bn": "আইচি-নাগোয়া গেমসের মূলমন্ত্র ছিল 'ইমাজিন ওয়ান এশিয়া'; 43টি খেলায় 469টি পদক-ইভেন্ট হয়।",
       "sources": [
-        {"url": "https://oca.asia/news/5211-meet-honohon-the-mascot-of-the-20th-asian-games-2026.html", "publisher": "Olympic Council of Asia", "official": true},
-        {"url": "https://en.wikipedia.org/wiki/2026_Asian_Games", "publisher": "Wikipedia", "official": false}
+        {
+          "url": "https://oca.asia/news/5211-meet-honohon-the-mascot-of-the-20th-asian-games-2026.html",
+          "publisher": "Olympic Council of Asia",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_Asian_Games",
+          "publisher": "Wikipedia",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-asian-games-women-cricket-first-gold",
@@ -74,12 +114,26 @@
       "related": "Led by Harmanpreet Kaur, it was India's second successive Asian Games gold in women's cricket.",
       "related_bn": "হরমনপ্রীত কৌরের নেতৃত্বে এটি ছিল এশিয়ান গেমসে মহিলা ক্রিকেটে ভারতের পরপর দ্বিতীয় সোনা।",
       "sources": [
-        {"url": "https://www.icc-cricket.com/news/india-beat-sri-lanka-to-claim-asian-games-gold", "publisher": "International Cricket Council", "official": true},
-        {"url": "https://newsonair.gov.in/indias-womens-cricket-team-wins-first-asian-games-gold-beats-sri-lanka-by-147-runs/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
-        {"url": "https://www.newkerala.com/news/a/asian-games-womens-cricket-team-wins-first-gold-678.htm", "publisher": "NewKerala (IANS)", "official": false}
+        {
+          "url": "https://www.icc-cricket.com/news/india-beat-sri-lanka-to-claim-asian-games-gold",
+          "publisher": "International Cricket Council",
+          "official": true
+        },
+        {
+          "url": "https://newsonair.gov.in/indias-womens-cricket-team-wins-first-asian-games-gold-beats-sri-lanka-by-147-runs/",
+          "publisher": "All India Radio News (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.newkerala.com/news/a/asian-games-womens-cricket-team-wins-first-gold-678.htm",
+          "publisher": "NewKerala (IANS)",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-asian-games-neeru-dhanda-trap-gold",
@@ -91,11 +145,21 @@
       "related": "Earlier the same day Neeru Dhanda helped India win silver in the women's trap team event; China won the team gold.",
       "related_bn": "সেদিনই আগে মহিলাদের ট্র্যাপ দলগত ইভেন্টে ভারতকে রুপো জেতাতে সাহায্য করেন নীরু ধান্ডা; দলগত সোনা জেতে চিন।",
       "sources": [
-        {"url": "https://newsonair.gov.in/president-murmu-congratulates-neeru-dhanda-on-winning-indias-first-individual-gold-at-asian-games/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
-        {"url": "https://newsonair.gov.in/india-wins-silver-in-womens-trap-team-event-at-asian-games-2026/", "publisher": "All India Radio News (Prasar Bharati)", "official": true}
+        {
+          "url": "https://newsonair.gov.in/president-murmu-congratulates-neeru-dhanda-on-winning-indias-first-individual-gold-at-asian-games/",
+          "publisher": "All India Radio News (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://newsonair.gov.in/india-wins-silver-in-womens-trap-team-event-at-asian-games-2026/",
+          "publisher": "All India Radio News (Prasar Bharati)",
+          "official": true
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-asian-games-women-4x400-relay-gold",
@@ -107,11 +171,21 @@
       "related": "India's men's 4x400m relay team won bronze on the same day.",
       "related_bn": "সেদিনই পুরুষদের 4x400 মিটার রিলেতে ভারত ব্রোঞ্জ জেতে।",
       "sources": [
-        {"url": "https://newsonair.gov.in/india-wins-gold-in-womens-4x400m-relay-bronze-in-mens-event-at-asian-games/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
-        {"url": "https://www.qatar-tribune.com/article/256728/sports/womens-4x400m-relay-team-clinch-indias-first-athletics-gold-at-asiad", "publisher": "Qatar Tribune", "official": false}
+        {
+          "url": "https://newsonair.gov.in/india-wins-gold-in-womens-4x400m-relay-bronze-in-mens-event-at-asian-games/",
+          "publisher": "All India Radio News (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.qatar-tribune.com/article/256728/sports/womens-4x400m-relay-team-clinch-indias-first-athletics-gold-at-asiad",
+          "publisher": "Qatar Tribune",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-chess-olympiad-india-medals",
@@ -123,12 +197,26 @@
       "related": "India has won the Nona Gaprindashvili Trophy at three straight Olympiads: 2022 (at home), 2024 (Budapest) and 2026 (Samarkand).",
       "related_bn": "পরপর তিনটি অলিম্পিয়াডে নোনা গাপ্রিন্দাশভিলি ট্রফি জিতেছে ভারত: 2022 (দেশের মাটিতে), 2024 (বুদাপেস্ট) ও 2026 (সমরখন্দ)।",
       "sources": [
-        {"url": "https://newsonair.gov.in/india-retains-nona-gaprindashvili-trophy-at-chess-olympiad-with-open-silver-womens-bronze/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
-        {"url": "https://www.fide.com/uzbekistans-dream-finish-olympiad-gold-in-samarkand/", "publisher": "FIDE", "official": true},
-        {"url": "https://affairscloud.com/current-affairs-29-september-2026/", "publisher": "AffairsCloud", "official": false}
+        {
+          "url": "https://newsonair.gov.in/india-retains-nona-gaprindashvili-trophy-at-chess-olympiad-with-open-silver-womens-bronze/",
+          "publisher": "All India Radio News (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.fide.com/uzbekistans-dream-finish-olympiad-gold-in-samarkand/",
+          "publisher": "FIDE",
+          "official": true
+        },
+        {
+          "url": "https://affairscloud.com/current-affairs-29-september-2026/",
+          "publisher": "AffairsCloud",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-chess-olympiad-gold-uzbekistan-china",
@@ -140,11 +228,21 @@
       "related": "Germany won bronze in the Open section, and Kazakhstan won silver in the Women's section.",
       "related_bn": "ওপেন বিভাগে ব্রোঞ্জ পায় জার্মানি, মহিলা বিভাগে রুপো পায় কাজাখস্তান।",
       "sources": [
-        {"url": "https://www.fide.com/uzbekistans-dream-finish-olympiad-gold-in-samarkand/", "publisher": "FIDE", "official": true},
-        {"url": "https://newsonair.gov.in/india-retains-nona-gaprindashvili-trophy-at-chess-olympiad-with-open-silver-womens-bronze/", "publisher": "All India Radio News (Prasar Bharati)", "official": true}
+        {
+          "url": "https://www.fide.com/uzbekistans-dream-finish-olympiad-gold-in-samarkand/",
+          "publisher": "FIDE",
+          "official": true
+        },
+        {
+          "url": "https://newsonair.gov.in/india-retains-nona-gaprindashvili-trophy-at-chess-olympiad-with-open-silver-womens-bronze/",
+          "publisher": "All India Radio News (Prasar Bharati)",
+          "official": true
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-fide-president-turlov",
@@ -156,11 +254,21 @@
       "related": "India's Viswanathan Anand was elected FIDE Deputy President at the same General Assembly, on Turlov's ticket.",
       "related_bn": "একই সাধারণ সভায় তুরলভের প্যানেল থেকে ভারতের বিশ্বনাথন আনন্দ ফিডে-র ডেপুটি প্রেসিডেন্ট নির্বাচিত হন।",
       "sources": [
-        {"url": "https://fide.com/timur-turlov-elected-president-of-fide", "publisher": "FIDE", "official": true},
-        {"url": "https://www.thestar.com.my/sport/others/2026/09/26/chess-kazakh-turlov-named-as-fide-president", "publisher": "The Star (Reuters)", "official": false}
+        {
+          "url": "https://fide.com/timur-turlov-elected-president-of-fide",
+          "publisher": "FIDE",
+          "official": true
+        },
+        {
+          "url": "https://www.thestar.com.my/sport/others/2026/09/26/chess-kazakh-turlov-named-as-fide-president",
+          "publisher": "The Star (Reuters)",
+          "official": false
+        }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-world-athletics-ultimate-championship",
@@ -172,11 +280,21 @@
       "related": "Sri Lanka's Rumesh Pathirage won the men's javelin there with 91.09 m; India's Neeraj Chopra did not compete because of injury.",
       "related_bn": "সেখানে পুরুষদের জ্যাভেলিনে 91.09 মিটার ছুড়ে জেতেন শ্রীলঙ্কার রুমেশ পাথিরাগে; চোটের জন্য ভারতের নীরজ চোপড়া অংশ নেননি।",
       "sources": [
-        {"url": "https://worldathletics.org/competitions/world-athletics-ultimate-championship/2026/news/report/successful-ultimate-championship-debut-budapest", "publisher": "World Athletics", "official": true},
-        {"url": "https://khelnow.com/athletics/rumesh-pathirage-gold-world-athletics-ultimate-championship-202609", "publisher": "Khel Now", "official": false}
+        {
+          "url": "https://worldathletics.org/competitions/world-athletics-ultimate-championship/2026/news/report/successful-ultimate-championship-debut-budapest",
+          "publisher": "World Athletics",
+          "official": true
+        },
+        {
+          "url": "https://khelnow.com/athletics/rumesh-pathirage-gold-world-athletics-ultimate-championship-202609",
+          "publisher": "Khel Now",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-womens-asia-cup-india",
@@ -188,12 +306,26 @@
       "related": "The 2026 tournament was hosted by the United Arab Emirates; Shafali Verma was Player of the Final and Harmanpreet Kaur captained India.",
       "related_bn": "2026-এর প্রতিযোগিতার আয়োজক ছিল সংযুক্ত আরব আমিরশাহি; ফাইনালের সেরা খেলোয়াড় শেফালি বর্মা, ভারতের অধিনায়ক হরমনপ্রীত কৌর।",
       "sources": [
-        {"url": "https://www.icc-cricket.com/news/india-cruise-to-record-extending-eighth-women-s-asia-cup-title", "publisher": "International Cricket Council", "official": true},
-        {"url": "https://en.wikipedia.org/wiki/2026_Women%27s_T20_Asia_Cup", "publisher": "Wikipedia", "official": false},
-        {"url": "https://affairscloud.com/current-affairs-17-september-2026/", "publisher": "AffairsCloud", "official": false}
+        {
+          "url": "https://www.icc-cricket.com/news/india-cruise-to-record-extending-eighth-women-s-asia-cup-title",
+          "publisher": "International Cricket Council",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_Women%27s_T20_Asia_Cup",
+          "publisher": "Wikipedia",
+          "official": false
+        },
+        {
+          "url": "https://affairscloud.com/current-affairs-17-september-2026/",
+          "publisher": "AffairsCloud",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-nairobi-2029-world-athletics",
@@ -205,12 +337,26 @@
       "related": "The 2027 World Athletics Championships will be held in Beijing, China, from 10 to 19 September 2027.",
       "related_bn": "2027 বিশ্ব অ্যাথলেটিক্স চ্যাম্পিয়নশিপ হবে চিনের বেজিংয়ে, 10 থেকে 19 সেপ্টেম্বর 2027।",
       "sources": [
-        {"url": "https://worldathletics.org/news/press-releases/nairobi-munich-2029-2031-world-athletics-championships", "publisher": "World Athletics", "official": true},
-        {"url": "https://en.wikipedia.org/wiki/2029_World_Athletics_Championships", "publisher": "Wikipedia", "official": false},
-        {"url": "https://affairscloud.com/current-affairs-17-september-2026/", "publisher": "AffairsCloud", "official": false}
+        {
+          "url": "https://worldathletics.org/news/press-releases/nairobi-munich-2029-2031-world-athletics-championships",
+          "publisher": "World Athletics",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2029_World_Athletics_Championships",
+          "publisher": "Wikipedia",
+          "official": false
+        },
+        {
+          "url": "https://affairscloud.com/current-affairs-17-september-2026/",
+          "publisher": "AffairsCloud",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-dadasaheb-phalke-anant-nag",
@@ -222,12 +368,31 @@
       "related": "Anant Nag is the 56th recipient of the award and the second Kannada artist to receive it, after Rajkumar (1995).",
       "related_bn": "অনন্ত নাগ এই পুরস্কারের 56তম প্রাপক এবং রাজকুমারের (1995) পর দ্বিতীয় কন্নড় শিল্পী হিসেবে এটি পেলেন।",
       "sources": [
-        {"url": "https://newsonair.gov.in/president-murmu-presents-72nd-national-film-awards-at-ekta-nagar-in-gujarat/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
-        {"url": "https://en.wikipedia.org/wiki/72nd_National_Film_Awards", "publisher": "Wikipedia", "official": false},
-        {"url": "https://affairscloud.com/current-affairs-18-september-2026/", "publisher": "AffairsCloud", "official": false}
+        {
+          "url": "https://newsonair.gov.in/president-murmu-presents-72nd-national-film-awards-at-ekta-nagar-in-gujarat/",
+          "publisher": "All India Radio News (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/72nd_National_Film_Awards",
+          "publisher": "Wikipedia",
+          "official": false
+        },
+        {
+          "url": "https://affairscloud.com/current-affairs-18-september-2026/",
+          "publisher": "AffairsCloud",
+          "official": false
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Dadasaheb_Phalke_Award",
+          "publisher": "additional check",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-national-film-awards-best-film",
@@ -239,12 +404,26 @@
       "related": "The 72nd National Film Awards were announced in New Delhi on 18 July 2026; 'Kalki 2898 AD' won the award for the best film providing wholesome entertainment.",
       "related_bn": "72তম জাতীয় চলচ্চিত্র পুরস্কার ঘোষিত হয়েছিল 18 জুলাই 2026 নয়াদিল্লিতে; সুস্থ বিনোদনের সেরা ছবির পুরস্কার পায় 'কল্কি 2898 এডি'।",
       "sources": [
-        {"url": "https://newsonair.gov.in/president-murmu-presents-72nd-national-film-awards-at-ekta-nagar-in-gujarat/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
-        {"url": "https://newsonair.gov.in/hindi-film-article-370-wins-best-film-award-in-72nd-national-film-awards/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
-        {"url": "https://en.wikipedia.org/wiki/72nd_National_Film_Awards", "publisher": "Wikipedia", "official": false}
+        {
+          "url": "https://newsonair.gov.in/president-murmu-presents-72nd-national-film-awards-at-ekta-nagar-in-gujarat/",
+          "publisher": "All India Radio News (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://newsonair.gov.in/hindi-film-article-370-wins-best-film-award-in-72nd-national-film-awards/",
+          "publisher": "All India Radio News (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/72nd_National_Film_Awards",
+          "publisher": "Wikipedia",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-national-film-awards-best-actor",
@@ -256,11 +435,21 @@
       "related": "Yami Gautam won the Best Actress award for 'Article 370'.",
       "related_bn": "'আর্টিকল 370'-এর জন্য সেরা অভিনেত্রীর পুরস্কার পান ইয়ামি গৌতম।",
       "sources": [
-        {"url": "https://newsonair.gov.in/president-murmu-presents-72nd-national-film-awards-at-ekta-nagar-in-gujarat/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
-        {"url": "https://en.wikipedia.org/wiki/72nd_National_Film_Awards", "publisher": "Wikipedia", "official": false}
+        {
+          "url": "https://newsonair.gov.in/president-murmu-presents-72nd-national-film-awards-at-ekta-nagar-in-gujarat/",
+          "publisher": "All India Radio News (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/72nd_National_Film_Awards",
+          "publisher": "Wikipedia",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-national-film-awards-best-director",
@@ -272,11 +461,21 @@
       "related": "In the non-feature section, Aanand L. Rai won Best Direction for 'Statue of Unity - Ekta Ka Prateek'.",
       "related_bn": "তথ্যচিত্র (নন-ফিচার) বিভাগে 'স্ট্যাচু অফ ইউনিটি - একতা কা প্রতীক'-এর জন্য সেরা পরিচালক হন আনন্দ এল. রাই।",
       "sources": [
-        {"url": "https://newsonair.gov.in/president-murmu-presents-72nd-national-film-awards-at-ekta-nagar-in-gujarat/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
-        {"url": "https://en.wikipedia.org/wiki/72nd_National_Film_Awards", "publisher": "Wikipedia", "official": false}
+        {
+          "url": "https://newsonair.gov.in/president-murmu-presents-72nd-national-film-awards-at-ekta-nagar-in-gujarat/",
+          "publisher": "All India Radio News (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/72nd_National_Film_Awards",
+          "publisher": "Wikipedia",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-venice-golden-lion",
@@ -288,11 +487,21 @@
       "related": "The Silver Lion Grand Jury Prize went to South Korean director Lee Chang-dong's 'Possible Love'; the Volpi Cups went to Mathilde Arcel and John Malkovich.",
       "related_bn": "সিলভার লায়ন গ্র্যান্ড জুরি পুরস্কার পায় দক্ষিণ কোরিয়ার পরিচালক লি চ্যাং-ডং-এর 'পসিবল লাভ'; ভলপি কাপ পান ম্যাথিল্ড আর্সেল ও জন মালকোভিচ।",
       "sources": [
-        {"url": "https://www.labiennale.org/en/news/official-awards-83rd-venice-international-film-festival", "publisher": "La Biennale di Venezia", "official": true},
-        {"url": "https://www.euronews.com/culture/2026/09/12/venice-film-festival-2026-woman-unknown-of-may-el-toukhy-wins-the-golden-lion", "publisher": "Euronews", "official": false}
+        {
+          "url": "https://www.labiennale.org/en/news/official-awards-83rd-venice-international-film-festival",
+          "publisher": "La Biennale di Venezia",
+          "official": true
+        },
+        {
+          "url": "https://www.euronews.com/culture/2026/09/12/venice-film-festival-2026-woman-unknown-of-may-el-toukhy-wins-the-golden-lion",
+          "publisher": "Euronews",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-teachers-day-national-awards",
@@ -304,12 +513,26 @@
       "related": "Teachers' Day (5 September) marks the birth anniversary of Dr Sarvepalli Radhakrishnan; the 48 awardees came from 27 states, 7 union territories and 6 central organisations.",
       "related_bn": "শিক্ষক দিবস (5 সেপ্টেম্বর) ড. সর্বপল্লী রাধাকৃষ্ণনের জন্মদিন; 48 জন প্রাপক এসেছিলেন 27টি রাজ্য, 7টি কেন্দ্রশাসিত অঞ্চল ও 6টি কেন্দ্রীয় সংস্থা থেকে।",
       "sources": [
-        {"url": "https://newsonair.gov.in/president-droupadi-murmu-to-confer-national-teachers-awards-on-september-5/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
-        {"url": "https://nationalawardstoteachers.education.gov.in/", "publisher": "Ministry of Education, Government of India", "official": true},
-        {"url": "https://affairscloud.com/current-affairs-6-7-september-2026/", "publisher": "AffairsCloud", "official": false}
+        {
+          "url": "https://newsonair.gov.in/president-droupadi-murmu-to-confer-national-teachers-awards-on-september-5/",
+          "publisher": "All India Radio News (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://nationalawardstoteachers.education.gov.in/",
+          "publisher": "Ministry of Education, Government of India",
+          "official": true
+        },
+        {
+          "url": "https://affairscloud.com/current-affairs-6-7-september-2026/",
+          "publisher": "AffairsCloud",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-ayurveda-day-nagpur",
@@ -321,11 +544,21 @@
       "related": "Since 2025 Ayurveda Day has been observed on a fixed date, 23 September, instead of on Dhanteras; it was first observed on 28 October 2016.",
       "related_bn": "2025 থেকে ধনতেরাসের বদলে নির্দিষ্ট তারিখ 23 সেপ্টেম্বর আয়ুর্বেদ দিবস পালিত হয়; প্রথম পালিত হয়েছিল 28 অক্টোবর 2016।",
       "sources": [
-        {"url": "https://newsonair.gov.in/11th-ayurveda-day-to-be-celebrated-in-nagpur-tomorrow/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
-        {"url": "https://en.wikipedia.org/wiki/Ayurveda_Day", "publisher": "Wikipedia", "official": false}
+        {
+          "url": "https://newsonair.gov.in/11th-ayurveda-day-to-be-celebrated-in-nagpur-tomorrow/",
+          "publisher": "All India Radio News (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ayurveda_Day",
+          "publisher": "Wikipedia",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-world-ozone-day-theme",
@@ -337,11 +570,21 @@
       "related": "The day marks the Montreal Protocol of 1987; the Kigali Amendment deals with phasing down HFCs.",
       "related_bn": "দিনটি 1987 সালের মন্ট্রিয়ল প্রোটোকলের স্মরণে পালিত হয়; কিগালি সংশোধনী এইচএফসি-র ব্যবহার ধাপে ধাপে কমানো নিয়ে।",
       "sources": [
-        {"url": "https://ozone.unep.org/ozone-day/global-action-cooler-planet", "publisher": "UNEP Ozone Secretariat", "official": true},
-        {"url": "https://affairscloud.com/current-affairs-17-september-2026/", "publisher": "AffairsCloud", "official": false}
+        {
+          "url": "https://ozone.unep.org/ozone-day/global-action-cooler-planet",
+          "publisher": "UNEP Ozone Secretariat",
+          "official": true
+        },
+        {
+          "url": "https://affairscloud.com/current-affairs-17-september-2026/",
+          "publisher": "AffairsCloud",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-brics-summit-new-delhi",
@@ -353,13 +596,31 @@
       "related": "It was India's fourth BRICS chairship, after 2012, 2016 and 2021.",
       "related_bn": "এটি ছিল ভারতের চতুর্থ ব্রিকস সভাপতিত্ব — আগের তিনটি 2012, 2016 ও 2021 সালে।",
       "sources": [
-        {"url": "https://www.sanews.gov.za/node/84282", "publisher": "SAnews (South African Government News Agency)", "official": true},
-        {"url": "https://www.mea.gov.in/bilateral-documents?dtl/41776", "publisher": "Ministry of External Affairs, India", "official": true},
-        {"url": "https://en.wikipedia.org/wiki/18th_BRICS_summit", "publisher": "Wikipedia", "official": false},
-        {"url": "https://affairscloud.com/current-affairs-17-september-2026/", "publisher": "AffairsCloud", "official": false}
+        {
+          "url": "https://www.sanews.gov.za/node/84282",
+          "publisher": "SAnews (South African Government News Agency)",
+          "official": true
+        },
+        {
+          "url": "https://www.mea.gov.in/bilateral-documents?dtl/41776",
+          "publisher": "Ministry of External Affairs, India",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/18th_BRICS_summit",
+          "publisher": "Wikipedia",
+          "official": false
+        },
+        {
+          "url": "https://affairscloud.com/current-affairs-17-september-2026/",
+          "publisher": "AffairsCloud",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-brics-new-delhi-declaration",
@@ -371,12 +632,26 @@
       "related": "India's BRICS chairship began on 1 January 2026, taking over from Brazil.",
       "related_bn": "ব্রাজিলের কাছ থেকে দায়িত্ব নিয়ে 1 জানুয়ারি 2026 ভারতের ব্রিকস সভাপতিত্ব শুরু হয়।",
       "sources": [
-        {"url": "https://www.mea.gov.in/bilateral-documents?dtl/41776", "publisher": "Ministry of External Affairs, India", "official": true},
-        {"url": "https://www.sanews.gov.za/node/84282", "publisher": "SAnews (South African Government News Agency)", "official": true},
-        {"url": "https://en.wikipedia.org/wiki/18th_BRICS_summit", "publisher": "Wikipedia", "official": false}
+        {
+          "url": "https://www.mea.gov.in/bilateral-documents?dtl/41776",
+          "publisher": "Ministry of External Affairs, India",
+          "official": true
+        },
+        {
+          "url": "https://www.sanews.gov.za/node/84282",
+          "publisher": "SAnews (South African Government News Agency)",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/18th_BRICS_summit",
+          "publisher": "Wikipedia",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-kishau-dam-agreement",
@@ -388,12 +663,26 @@
       "related": "The Kishau Dam is planned on the Tons River, a tributary of the Yamuna, on the Himachal Pradesh-Uttarakhand border.",
       "related_bn": "কিশাউ বাঁধ তৈরি হবে যমুনার উপনদী টনস নদীর উপর, হিমাচল প্রদেশ-উত্তরাখণ্ড সীমানায়।",
       "sources": [
-        {"url": "https://newsonair.gov.in/six-states-sign-agreement-for-rejuvenation-of-yamuna-river/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
-        {"url": "https://en.wikipedia.org/wiki/Kishau_Dam", "publisher": "Wikipedia", "official": false},
-        {"url": "https://affairscloud.com/current-affairs-18-september-2026/", "publisher": "AffairsCloud", "official": false}
+        {
+          "url": "https://newsonair.gov.in/six-states-sign-agreement-for-rejuvenation-of-yamuna-river/",
+          "publisher": "All India Radio News (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Kishau_Dam",
+          "publisher": "Wikipedia",
+          "official": false
+        },
+        {
+          "url": "https://affairscloud.com/current-affairs-18-september-2026/",
+          "publisher": "AffairsCloud",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-semicon-india-2026",
@@ -405,12 +694,26 @@
       "related": "It was the 5th edition of SEMICON India, organised by the Ministry of Electronics and Information Technology (MeitY) with SEMI.",
       "related_bn": "এটি ছিল সেমিকন ইন্ডিয়ার পঞ্চম সংস্করণ; আয়োজক ইলেকট্রনিক্স ও তথ্যপ্রযুক্তি মন্ত্রক (MeitY) ও SEMI।",
       "sources": [
-        {"url": "https://newsonair.gov.in/pm-modi-to-inaugurate-5th-edition-of-semicon-india-2026-at-yashobhoomi-in-new-delhi-tomorrow/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
-        {"url": "https://www.semiconindia.org/", "publisher": "SEMICON India (SEMI)", "official": true},
-        {"url": "https://affairscloud.com/current-affairs-23-september-2026/", "publisher": "AffairsCloud", "official": false}
+        {
+          "url": "https://newsonair.gov.in/pm-modi-to-inaugurate-5th-edition-of-semicon-india-2026-at-yashobhoomi-in-new-delhi-tomorrow/",
+          "publisher": "All India Radio News (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.semiconindia.org/",
+          "publisher": "SEMICON India (SEMI)",
+          "official": true
+        },
+        {
+          "url": "https://affairscloud.com/current-affairs-23-september-2026/",
+          "publisher": "AffairsCloud",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-eos-05-gslv-f17",
@@ -422,11 +725,26 @@
       "related": "GSLV-F17 was the 19th flight of the GSLV; the 2,367-kg satellite was first placed in a sub-geosynchronous transfer orbit.",
       "related_bn": "জিএসএলভি-এফ17 ছিল জিএসএলভি-র 19তম উড়ান; 2,367 কেজির উপগ্রহটিকে প্রথমে সাব-জিওসিনক্রোনাস ট্রান্সফার কক্ষপথে স্থাপন করা হয়।",
       "sources": [
-        {"url": "https://www.isro.gov.in/ISRO_EN/Mission_GSLVF17.html", "publisher": "Indian Space Research Organisation", "official": true},
-        {"url": "https://www.onmanorama.com/news/india/2026/09/04/eos-05-earth-observation-satellite-launch-isro-geosynchronous-orbit-success.amp.html", "publisher": "Onmanorama", "official": false}
+        {
+          "url": "https://www.isro.gov.in/ISRO_EN/Mission_GSLVF17.html",
+          "publisher": "Indian Space Research Organisation",
+          "official": true
+        },
+        {
+          "url": "https://www.onmanorama.com/news/india/2026/09/04/eos-05-earth-observation-satellite-launch-isro-geosynchronous-orbit-success.amp.html",
+          "publisher": "Onmanorama",
+          "official": false
+        },
+        {
+          "url": "https://www.business-standard.com/india-news/isro-eos-05-launch-gslv-f17-geosynchronous-imaging-satellite-126090400257_1.html",
+          "publisher": "additional check",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-yudh-abhyas",
@@ -438,11 +756,21 @@
       "related": "The previous (21st) edition of Yudh Abhyas was held in Alaska, USA.",
       "related_bn": "যুদ্ধ অভ্যাসের আগের (21তম) সংস্করণ হয়েছিল আমেরিকার আলাস্কায়।",
       "sources": [
-        {"url": "https://newsonair.gov.in/india-us-joint-military-exercise-yudh-abhyas-begins-at-auli-in-uttarakhand-mahajan-field-firing-range-in-rajasthan/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
-        {"url": "https://theprint.in/defence/india-us-hold-22nd-edition-of-joint-military-exercise-yudh-abhyaas-with-focus-on-tech-infusion/3043555/", "publisher": "ThePrint", "official": false}
+        {
+          "url": "https://newsonair.gov.in/india-us-joint-military-exercise-yudh-abhyas-begins-at-auli-in-uttarakhand-mahajan-field-firing-range-in-rajasthan/",
+          "publisher": "All India Radio News (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://theprint.in/defence/india-us-hold-22nd-edition-of-joint-military-exercise-yudh-abhyaas-with-focus-on-tech-infusion/3043555/",
+          "publisher": "ThePrint",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-nomadic-elephant",
@@ -454,12 +782,26 @@
       "related": "The 17th edition of Nomadic Elephant was held in Ulaanbaatar, Mongolia, in May-June 2025.",
       "related_bn": "নোম্যাডিক এলিফ্যান্টের 17তম সংস্করণ হয়েছিল মে-জুন 2025-এ মঙ্গোলিয়ার উলানবাটরে।",
       "sources": [
-        {"url": "https://newsonair.gov.in/18th-india-mongolia-joint-military-exercise-nomadic-elephant-begins-in-pithoragarh/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
-        {"url": "https://www.gktoday.in/india-mongolia-exercise-nomadic-elephant-begins-in-pithoragarh/", "publisher": "GKToday", "official": false},
-        {"url": "https://affairscloud.com/current-affairs-23-september-2026/", "publisher": "AffairsCloud", "official": false}
+        {
+          "url": "https://newsonair.gov.in/18th-india-mongolia-joint-military-exercise-nomadic-elephant-begins-in-pithoragarh/",
+          "publisher": "All India Radio News (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.gktoday.in/india-mongolia-exercise-nomadic-elephant-begins-in-pithoragarh/",
+          "publisher": "GKToday",
+          "official": false
+        },
+        {
+          "url": "https://affairscloud.com/current-affairs-23-september-2026/",
+          "publisher": "AffairsCloud",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-tarang-shakti",
@@ -471,12 +813,26 @@
       "related": "The first edition of Tarang Shakti was held in 2024.",
       "related_bn": "তরঙ্গ শক্তির প্রথম সংস্করণ হয়েছিল 2024 সালে।",
       "sources": [
-        {"url": "https://newsonair.gov.in/tarang-shakti-2026-multinational-air-exercise-to-begin-on-26th-september-in-jodhpur/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
-        {"url": "https://www.republicworld.com/defence/iaf-kicks-off-tarang-shakti-2026-at-jodhpur-7-nations-bring-f-35-rafale-f-16-fleet-with-power-in-partnership-theme-2026-09-28-137821", "publisher": "Republic World", "official": false},
-        {"url": "https://affairscloud.com/current-affairs-27-28-september-2026/", "publisher": "AffairsCloud", "official": false}
+        {
+          "url": "https://newsonair.gov.in/tarang-shakti-2026-multinational-air-exercise-to-begin-on-26th-september-in-jodhpur/",
+          "publisher": "All India Radio News (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.republicworld.com/defence/iaf-kicks-off-tarang-shakti-2026-at-jodhpur-7-nations-bring-f-35-rafale-f-16-fleet-with-power-in-partnership-theme-2026-09-28-137821",
+          "publisher": "Republic World",
+          "official": false
+        },
+        {
+          "url": "https://affairscloud.com/current-affairs-27-28-september-2026/",
+          "publisher": "AffairsCloud",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-wb-swami-vivekananda-merit-scholarship",
@@ -488,11 +844,21 @@
       "related": "The scheme is run by the state Higher Education Department; students admitted to universities in the QS World University Rankings overall top 100 get 100% of approved tuition fees and health insurance.",
       "related_bn": "প্রকল্পটি চালায় রাজ্যের উচ্চশিক্ষা দফতর; কিউএস বিশ্ব বিশ্ববিদ্যালয় র‍্যাঙ্কিংয়ের প্রথম 100-র মধ্যে থাকা বিশ্ববিদ্যালয়ে ভর্তি হলে অনুমোদিত টিউশন ফি-র 100% ও স্বাস্থ্যবিমা মেলে।",
       "sources": [
-        {"url": "https://banglaruchchashiksha.wb.gov.in/svms/", "publisher": "Higher Education Department, Government of West Bengal", "official": true},
-        {"url": "https://www.newkerala.com/news/a/new-chapter-empowering-meritorious-youth-cm-adhikari-launch-775.htm", "publisher": "NewKerala (IANS)", "official": false}
+        {
+          "url": "https://banglaruchchashiksha.wb.gov.in/svms/",
+          "publisher": "Higher Education Department, Government of West Bengal",
+          "official": true
+        },
+        {
+          "url": "https://www.newkerala.com/news/a/new-chapter-empowering-meritorious-youth-cm-adhikari-launch-775.htm",
+          "publisher": "NewKerala (IANS)",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-wb-national-teachers-award-winners",
@@ -504,11 +870,21 @@
       "related": "The awards were presented by President Droupadi Murmu at Vigyan Bhawan, New Delhi, on Teachers' Day.",
       "related_bn": "শিক্ষক দিবসে নয়াদিল্লির বিজ্ঞান ভবনে রাষ্ট্রপতি দ্রৌপদী মুর্মু এই পুরস্কার দেন।",
       "sources": [
-        {"url": "https://nationalawardstoteachers.education.gov.in/", "publisher": "Ministry of Education, Government of India", "official": true},
-        {"url": "https://www.uniindia.com/east-india/award-wb-national-teacher/169420", "publisher": "United News of India", "official": false}
+        {
+          "url": "https://nationalawardstoteachers.education.gov.in/",
+          "publisher": "Ministry of Education, Government of India",
+          "official": true
+        },
+        {
+          "url": "https://www.uniindia.com/east-india/award-wb-national-teacher/169420",
+          "publisher": "United News of India",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-wb-annapurna-divas",
@@ -520,11 +896,21 @@
       "related": "The Annapurna Yojana was launched at Nabanna on 3 June 2026 for women aged 25 to 60 by minister Agnimitra Paul in the presence of Chief Minister Suvendu Adhikari.",
       "related_bn": "25 থেকে 60 বছর বয়সি মহিলাদের জন্য অন্নপূর্ণা যোজনার সূচনা হয় 3 জুন 2026 নবান্নে; উদ্বোধন করেন মন্ত্রী অগ্নিমিত্রা পাল, উপস্থিত ছিলেন মুখ্যমন্ত্রী শুভেন্দু অধিকারী।",
       "sources": [
-        {"url": "https://newsonair.gov.in/west-bengal-observes-pm-modis-birthday-as-annapurna-divas/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
-        {"url": "https://newsonair.gov.in/west-bengal-launches-annapurna-yojana-beneficiaries-to-receive-%E2%82%B93000-directly-in-bank-accounts/", "publisher": "All India Radio News (Prasar Bharati)", "official": true}
+        {
+          "url": "https://newsonair.gov.in/west-bengal-observes-pm-modis-birthday-as-annapurna-divas/",
+          "publisher": "All India Radio News (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://newsonair.gov.in/west-bengal-launches-annapurna-yojana-beneficiaries-to-receive-%E2%82%B93000-directly-in-bank-accounts/",
+          "publisher": "All India Radio News (Prasar Bharati)",
+          "official": true
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-wb-pm-vishwakarma-kolkata",
@@ -536,11 +922,21 @@
       "related": "PM Vishwakarma, launched in 2023, supports traditional artisans in 18 trades with skill training, a toolkit incentive and collateral-free loans of up to Rs 3 lakh.",
       "related_bn": "2023 সালে চালু পিএম বিশ্বকর্মা প্রকল্প 18টি প্রথাগত পেশার কারিগরদের দক্ষতা প্রশিক্ষণ, যন্ত্রপাতি কেনার সহায়তা ও জামানত ছাড়া 3 লক্ষ টাকা পর্যন্ত ঋণ দেয়।",
       "sources": [
-        {"url": "https://newsonair.gov.in/pm-vishwakarma-scheme-completes-three-years-with-30-lakh-beneficiaries-registered/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
-        {"url": "https://affairscloud.com/current-affairs-18-september-2026/", "publisher": "AffairsCloud", "official": false}
+        {
+          "url": "https://newsonair.gov.in/pm-vishwakarma-scheme-completes-three-years-with-30-lakh-beneficiaries-registered/",
+          "publisher": "All India Radio News (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://affairscloud.com/current-affairs-18-september-2026/",
+          "publisher": "AffairsCloud",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-sco-summit-bishkek",
@@ -552,12 +948,26 @@
       "related": "The SCO Secretariat is in Beijing and its Regional Anti-Terrorist Structure (RATS) is in Tashkent; the SCO was founded on 15 June 2001 and has ten member states.",
       "related_bn": "SCO-র সচিবালয় বেজিংয়ে এবং আঞ্চলিক সন্ত্রাসবিরোধী কাঠামো (RATS) তাসখন্দে; SCO প্রতিষ্ঠিত হয় 15 জুন 2001, সদস্য দেশ দশটি।",
       "sources": [
-        {"url": "https://eng.sectsco.org/20260901/2493609.html", "publisher": "SCO Secretariat", "official": true},
-        {"url": "https://affairscloud.com/current-affairs-6-7-september-2026/", "publisher": "AffairsCloud", "official": false},
-        {"url": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation", "publisher": "Wikipedia", "official": false}
+        {
+          "url": "https://eng.sectsco.org/20260901/2493609.html",
+          "publisher": "SCO Secretariat",
+          "official": true
+        },
+        {
+          "url": "https://affairscloud.com/current-affairs-6-7-september-2026/",
+          "publisher": "AffairsCloud",
+          "official": false
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation",
+          "publisher": "Wikipedia",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-unga-81-president",
@@ -569,12 +979,26 @@
       "related": "He succeeded Germany's Annalena Baerbock (80th session); Bangladesh last held the post when Humayun Rashid Choudhury presided over the 41st session in 1986.",
       "related_bn": "তিনি জার্মানির আনালেনা বেয়ারবকের (80তম অধিবেশন) স্থলাভিষিক্ত; এর আগে বাংলাদেশ এই পদ পেয়েছিল 1986 সালে, 41তম অধিবেশনে হুমায়ুন রশীদ চৌধুরীর মাধ্যমে।",
       "sources": [
-        {"url": "https://transcripts.un.org/en/ga/80/85", "publisher": "United Nations (General Assembly verbatim record)", "official": true},
-        {"url": "https://www.aljazeera.com/amp/news/2026/6/3/bangladeshs-rahman-elected-un-general-assembly-president-in-tight-race", "publisher": "Al Jazeera", "official": false},
-        {"url": "https://en.prothomalo.com/amp/story/bangladesh/cofbnhctoy", "publisher": "Prothom Alo", "official": false}
+        {
+          "url": "https://transcripts.un.org/en/ga/80/85",
+          "publisher": "United Nations (General Assembly verbatim record)",
+          "official": true
+        },
+        {
+          "url": "https://www.aljazeera.com/amp/news/2026/6/3/bangladeshs-rahman-elected-un-general-assembly-president-in-tight-race",
+          "publisher": "Al Jazeera",
+          "official": false
+        },
+        {
+          "url": "https://en.prothomalo.com/amp/story/bangladesh/cofbnhctoy",
+          "publisher": "Prothom Alo",
+          "official": false
+        }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-unga-81-theme",
@@ -586,11 +1010,21 @@
       "related": "The 81st session of the UN General Assembly opened on 8 September 2026.",
       "related_bn": "রাষ্ট্রসংঘ সাধারণ সভার 81তম অধিবেশন শুরু হয় 8 সেপ্টেম্বর 2026।",
       "sources": [
-        {"url": "https://unric.org/en/key-facts-un-general-assembly/", "publisher": "United Nations Regional Information Centre (UNRIC)", "official": true},
-        {"url": "https://www.thehansindia.com/news/international/global-crises-frame-indias-unga-agenda-1124763", "publisher": "The Hans India", "official": false}
+        {
+          "url": "https://unric.org/en/key-facts-un-general-assembly/",
+          "publisher": "United Nations Regional Information Centre (UNRIC)",
+          "official": true
+        },
+        {
+          "url": "https://www.thehansindia.com/news/international/global-crises-frame-indias-unga-agenda-1124763",
+          "publisher": "The Hans India",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-unga-correct-the-map-resolution",
@@ -602,11 +1036,21 @@
       "related": "The Equal Earth projection was created in 2018; the Mercator map makes Africa look similar in size to Greenland although Africa is about 14 times larger.",
       "related_bn": "ইকুয়াল আর্থ প্রক্ষেপ তৈরি হয় 2018 সালে; মার্কেটর মানচিত্রে আফ্রিকাকে গ্রিনল্যান্ডের সমান দেখায়, যদিও আফ্রিকা প্রায় 14 গুণ বড়।",
       "sources": [
-        {"url": "https://newsonair.gov.in/african-union-welcomes-uns-adoption-of-maps-that-show-accurate-size-of-africa/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
-        {"url": "https://affairscloud.com/current-affairs-6-7-september-2026/", "publisher": "AffairsCloud", "official": false}
+        {
+          "url": "https://newsonair.gov.in/african-union-welcomes-uns-adoption-of-maps-that-show-accurate-size-of-africa/",
+          "publisher": "All India Radio News (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://affairscloud.com/current-affairs-6-7-september-2026/",
+          "publisher": "AffairsCloud",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-world-bank-chief-economist-kremer",
@@ -618,11 +1062,21 @@
       "related": "Kremer shared the 2019 Nobel Memorial Prize in Economic Sciences with Abhijit Banerjee and Esther Duflo.",
       "related_bn": "ক্রেমার 2019 সালে অভিজিৎ বিনায়ক বন্দ্যোপাধ্যায় ও এস্থার দুফলোর সঙ্গে যৌথভাবে অর্থনীতিতে নোবেল পুরস্কার পান।",
       "sources": [
-        {"url": "https://www.worldbank.org/en/news/press-release/2026/09/16/michael-kremer-appointed-as-world-bank-group-chief-economist", "publisher": "World Bank", "official": true},
-        {"url": "https://en.wikipedia.org/wiki/Michael_Kremer", "publisher": "Wikipedia", "official": false}
+        {
+          "url": "https://www.worldbank.org/en/news/press-release/2026/09/16/michael-kremer-appointed-as-world-bank-group-chief-economist",
+          "publisher": "World Bank",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_Kremer",
+          "publisher": "Wikipedia",
+          "official": false
+        }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-wfp-executive-director-lindberg",
@@ -634,12 +1088,26 @@
       "related": "Cindy McCain led WFP from April 2023 to May 2026 and stepped down for health reasons; Lindberg was the US Department of Agriculture's Under Secretary for Trade and Foreign Agricultural Affairs.",
       "related_bn": "সিন্ডি ম্যাককেন এপ্রিল 2023 থেকে মে 2026 পর্যন্ত WFP-র প্রধান ছিলেন এবং অসুস্থতার কারণে সরে দাঁড়ান; লিন্ডবার্গ ছিলেন মার্কিন কৃষি দফতরের বাণিজ্য ও বৈদেশিক কৃষি বিষয়ক আন্ডার সেক্রেটারি।",
       "sources": [
-        {"url": "https://www.wfp.org/news/statement-by-world-food-programme-executive-board-president-on-appointment-of-new-executive-director", "publisher": "World Food Programme", "official": true},
-        {"url": "https://www.thestar.com.my/news/world/2026/09/19/un-appoints-trump-nominee-lindberg-to-head-world-food-programme", "publisher": "The Star (Reuters)", "official": false},
-        {"url": "https://affairscloud.com/current-affairs-23-september-2026/", "publisher": "AffairsCloud", "official": false}
+        {
+          "url": "https://www.wfp.org/news/statement-by-world-food-programme-executive-board-president-on-appointment-of-new-executive-director",
+          "publisher": "World Food Programme",
+          "official": true
+        },
+        {
+          "url": "https://www.thestar.com.my/news/world/2026/09/19/un-appoints-trump-nominee-lindberg-to-head-world-food-programme",
+          "publisher": "The Star (Reuters)",
+          "official": false
+        },
+        {
+          "url": "https://affairscloud.com/current-affairs-23-september-2026/",
+          "publisher": "AffairsCloud",
+          "official": false
+        }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-global-innovation-index-2026",
@@ -651,12 +1119,26 @@
       "related": "The Global Innovation Index is published by the World Intellectual Property Organization (WIPO), based in Geneva; 2026 was its 19th edition, and India leads the Central and Southern Asia region.",
       "related_bn": "গ্লোবাল ইনোভেশন ইনডেক্স প্রকাশ করে জেনিভা-ভিত্তিক বিশ্ব মেধাসম্পদ সংস্থা (WIPO); 2026 ছিল এর 19তম সংস্করণ, এবং মধ্য ও দক্ষিণ এশিয়া অঞ্চলে ভারত শীর্ষে।",
       "sources": [
-        {"url": "https://www.wipo.int/pressroom/en/articles/2026/article_0014.html", "publisher": "World Intellectual Property Organization", "official": true},
-        {"url": "https://www.wipo.int/web-publications/global-innovation-index-2026/en/gii-2026-results.html", "publisher": "World Intellectual Property Organization", "official": true},
-        {"url": "https://currentaffairs.adda247.com/global-innovation-index-2026-india-ranks-38th-switzerland-retains-top-position/", "publisher": "Adda247", "official": false}
+        {
+          "url": "https://www.wipo.int/pressroom/en/articles/2026/article_0014.html",
+          "publisher": "World Intellectual Property Organization",
+          "official": true
+        },
+        {
+          "url": "https://www.wipo.int/web-publications/global-innovation-index-2026/en/gii-2026-results.html",
+          "publisher": "World Intellectual Property Organization",
+          "official": true
+        },
+        {
+          "url": "https://currentaffairs.adda247.com/global-innovation-index-2026-india-ranks-38th-switzerland-retains-top-position/",
+          "publisher": "Adda247",
+          "official": false
+        }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-oecd-india-growth-forecast",
@@ -665,30 +1147,52 @@
       "date": "2026-09",
       "statement_en": "The OECD's Interim Economic Outlook of September 2026 projected India's GDP growth at 7.1% for FY2026-27, up 0.8 percentage point from its June forecast, and 6.5% for FY2027-28.",
       "statement_bn": "সেপ্টেম্বর 2026-এর অন্তর্বর্তী অর্থনৈতিক পূর্বাভাসে ওইসিডি 2026-27 অর্থবর্ষে ভারতের জিডিপি বৃদ্ধির হার 7.1% (জুনের পূর্বাভাসের চেয়ে 0.8 শতাংশ-বিন্দু বেশি) এবং 2027-28-এ 6.5% অনুমান করে।",
-      "related": "The OECD estimated India's growth at 7.8% in FY2025-26 and projected India's headline inflation to ease from 4.7% in 2026 to 4.2% in 2027.",
-      "related_bn": "ওইসিডি-র হিসেবে 2025-26-এ ভারতের বৃদ্ধি 7.8%; ভারতের মূল মূল্যস্ফীতি 2026-এর 4.7% থেকে 2027-এ 4.2%-এ নামবে বলে অনুমান।",
+      "related": "The OECD projected India's inflation to average 4.7% in FY2026-27 and ease to 4.2% in FY2027-28.",
+      "related_bn": "ওইসিডি-র অনুমান, ভারতে গড় মূল্যস্ফীতি 2026-27 অর্থবর্ষে 4.7% থাকবে এবং 2027-28-এ কমে 4.2% হবে।",
       "sources": [
-        {"url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/09/oecd-economic-outlook-interim-report-september-2026_8312492f/f751d02b-en.pdf", "publisher": "OECD", "official": true},
-        {"url": "https://affairscloud.com/current-affairs-27-28-september-2026/", "publisher": "AffairsCloud", "official": false}
+        {
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/09/oecd-economic-outlook-interim-report-september-2026_8312492f/f751d02b-en.pdf",
+          "publisher": "OECD",
+          "official": true
+        },
+        {
+          "url": "https://affairscloud.com/current-affairs-27-28-september-2026/",
+          "publisher": "AffairsCloud",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed unconfirmed FY2025-26 7.8% estimate; inflation figures are for FY2026-27/FY2027-28, not calendar 2026/2027."
     },
     {
       "id": "f-2026-09-global-fintech-fest-2026",
       "category": "economy",
       "month": "2026-09",
       "date": "2026-09-08",
-      "statement_en": "The 7th Global Fintech Fest (GFF 2026) was held from 8 to 11 September 2026 at the Jio World Centre, Mumbai, with the theme 'Potential to Impact'.",
-      "statement_bn": "8 থেকে 11 সেপ্টেম্বর 2026 মুম্বইয়ের জিও ওয়ার্ল্ড সেন্টারে 'পোটেনশিয়াল টু ইমপ্যাক্ট' থিমে সপ্তম গ্লোবাল ফিনটেক ফেস্ট (GFF 2026) অনুষ্ঠিত হয়।",
+      "statement_en": "The 7th Global Fintech Fest (GFF 2026) was held from 8 to 11 September 2026 at the Jio World Centre, Mumbai.",
+      "statement_bn": "8 থেকে 11 সেপ্টেম্বর 2026 মুম্বইয়ের জিও ওয়ার্ল্ড সেন্টারে সপ্তম গ্লোবাল ফিনটেক ফেস্ট (GFF 2026) অনুষ্ঠিত হয়।",
       "related": "At GFF 2026 the National Payments Corporation of India (NPCI) launched 'FiMI Banking', a sovereign AI model for retail banking; GFF is organised by PCI, NPCI and FCC.",
       "related_bn": "GFF 2026-এ ন্যাশনাল পেমেন্টস কর্পোরেশন অফ ইন্ডিয়া (NPCI) খুচরো ব্যাংকিংয়ের জন্য দেশীয় এআই মডেল 'ফিমি ব্যাংকিং' চালু করে; GFF-এর আয়োজক PCI, NPCI ও FCC।",
       "sources": [
-        {"url": "https://www.globalfintechfest.com/", "publisher": "Global Fintech Fest (organisers)", "official": true},
-        {"url": "https://affairscloud.com/current-affairs-16-september-2026/", "publisher": "AffairsCloud", "official": false}
+        {
+          "url": "https://www.globalfintechfest.com/",
+          "publisher": "Global Fintech Fest (organisers)",
+          "official": true
+        },
+        {
+          "url": "https://affairscloud.com/current-affairs-16-september-2026/",
+          "publisher": "AffairsCloud",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed theme 'Potential to Impact': not supported by the official GFF site or AffairsCloud."
     },
     {
       "id": "f-2026-09-plfs-august-unemployment",
@@ -700,11 +1204,21 @@
       "related": "The figures come from the monthly bulletin of the Periodic Labour Force Survey (PLFS); the labour force participation rate in August 2026 was 55.6%.",
       "related_bn": "এই তথ্য পর্যায়ক্রমিক শ্রমশক্তি সমীক্ষার (PLFS) মাসিক বুলেটিনের; অগস্ট 2026-এ শ্রমশক্তিতে অংশগ্রহণের হার ছিল 55.6%।",
       "sources": [
-        {"url": "https://newsonair.gov.in/unemployment-data-for-15yrs-and-above-declined-marginally-in-august-as-compared-to-july/", "publisher": "All India Radio News (Prasar Bharati)", "official": true},
-        {"url": "https://affairscloud.com/current-affairs-17-september-2026/", "publisher": "AffairsCloud", "official": false}
+        {
+          "url": "https://newsonair.gov.in/unemployment-data-for-15yrs-and-above-declined-marginally-in-august-as-compared-to-july/",
+          "publisher": "All India Radio News (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://affairscloud.com/current-affairs-17-september-2026/",
+          "publisher": "AffairsCloud",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-tung-chee-hwa-death",
@@ -716,11 +1230,21 @@
       "related": "He served as Chief Executive from 1 July 1997 to 12 March 2005 and was succeeded by Donald Tsang; he later was Vice-Chairman of China's CPPCC National Committee (2005-2023).",
       "related_bn": "তিনি 1 জুলাই 1997 থেকে 12 মার্চ 2005 পর্যন্ত চিফ এগজিকিউটিভ ছিলেন, তাঁর উত্তরসূরি ডোনাল্ড সাং; পরে তিনি চিনের CPPCC জাতীয় কমিটির ভাইস-চেয়ারম্যান (2005-2023) ছিলেন।",
       "sources": [
-        {"url": "https://www.info.gov.hk/gia/general/202609/09/P2026090900069.htm", "publisher": "Government of the Hong Kong SAR (press release)", "official": true},
-        {"url": "https://en.wikipedia.org/wiki/Tung_Chee-hwa", "publisher": "Wikipedia", "official": false}
+        {
+          "url": "https://www.info.gov.hk/gia/general/202609/09/P2026090900069.htm",
+          "publisher": "Government of the Hong Kong SAR (press release)",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tung_Chee-hwa",
+          "publisher": "Wikipedia",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-09-fide-deputy-president-anand",
@@ -732,11 +1256,21 @@
       "related": "The same General Assembly approved a FIDE rating system for Chess960 (Fischer Random Chess), to be introduced by 1 June 2027.",
       "related_bn": "একই সাধারণ সভায় চেস960 (ফিশার র‍্যান্ডম চেস)-এর জন্য ফিডে রেটিং ব্যবস্থা অনুমোদিত হয়, যা 1 জুন 2027-এর মধ্যে চালু হবে।",
       "sources": [
-        {"url": "https://www.fide.com/main-decisions-of-the-fide-general-assembly-2026/", "publisher": "FIDE", "official": true},
-        {"url": "https://www.thestar.com.my/sport/others/2026/09/26/chess-kazakh-turlov-named-as-fide-president", "publisher": "The Star (Reuters)", "official": false}
+        {
+          "url": "https://www.fide.com/main-decisions-of-the-fide-general-assembly-2026/",
+          "publisher": "FIDE",
+          "official": true
+        },
+        {
+          "url": "https://www.thestar.com.my/sport/others/2026/09/26/chess-kazakh-turlov-named-as-fide-president",
+          "publisher": "The Star (Reuters)",
+          "official": false
+        }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     }
   ]
 }

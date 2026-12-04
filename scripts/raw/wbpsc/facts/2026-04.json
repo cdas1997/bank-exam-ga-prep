@@ -1,0 +1,463 @@
+{
+  "facts": [
+    {
+      "id": "f-2026-04-artemis2-launch",
+      "category": "science-defence",
+      "month": "2026-04",
+      "date": "2026-04-01",
+      "statement_en": "NASA launched Artemis II, the first crewed flight of its Artemis programme, on 1 April 2026 from Kennedy Space Center, Florida, on the Space Launch System rocket with astronauts Reid Wiseman, Victor Glover, Christina Koch and Canada's Jeremy Hansen aboard the Orion spacecraft.",
+      "statement_bn": "2026 সালের 1 এপ্রিল নাসা ফ্লোরিডার কেনেডি স্পেস সেন্টার থেকে স্পেস লঞ্চ সিস্টেম রকেটে আর্টেমিস-2 উৎক্ষেপণ করে; এটি আর্টেমিস কর্মসূচির প্রথম মনুষ্যবাহী উড়ান, ওরিয়ন মহাকাশযানে ছিলেন রিড ওয়াইজম্যান, ভিক্টর গ্লোভার, ক্রিস্টিনা কখ এবং কানাডার জেরেমি হ্যানসেন।",
+      "related": "It was a crewed lunar flyby and the first crewed mission beyond low Earth orbit since Apollo 17 in 1972; Jeremy Hansen represents the Canadian Space Agency.",
+      "related_bn": "এটি ছিল চাঁদের পাশ দিয়ে মনুষ্যবাহী উড়ান এবং 1972 সালের অ্যাপোলো-17-এর পর পৃথিবীর নিম্ন কক্ষপথের বাইরে প্রথম মনুষ্যবাহী অভিযান; জেরেমি হ্যানসেন কানাডিয়ান স্পেস এজেন্সির প্রতিনিধি।",
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/mission/artemis-ii/",
+          "publisher": "NASA",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Artemis_II",
+          "publisher": "Wikipedia",
+          "official": false
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Artemis_II",
+          "publisher": "Wikipedia",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Related rephrased: sources say it was the first crewed mission beyond low Earth orbit since Apollo 17 (1972); '50 years' wording unsupported."
+    },
+    {
+      "id": "f-2026-04-artemis2-splashdown",
+      "category": "science-defence",
+      "month": "2026-04",
+      "date": "2026-04-10",
+      "statement_en": "NASA's Artemis II crew splashed down in the Pacific Ocean off San Diego, California, on 10 April 2026, ending a mission that lasted 9 days, 1 hour and 32 minutes.",
+      "statement_bn": "2026 সালের 10 এপ্রিল নাসার আর্টেমিস-2 নভশ্চরেরা ক্যালিফোর্নিয়ার সান দিয়েগোর কাছে প্রশান্ত মহাসাগরে অবতরণ করেন; অভিযানের মেয়াদ ছিল 9 দিন 1 ঘণ্টা 32 মিনিট।",
+      "related": "The Space Launch System rocket launched the Orion spacecraft; the crew were Reid Wiseman, Victor Glover, Christina Koch (NASA) and Jeremy Hansen (Canadian Space Agency).",
+      "related_bn": "স্পেস লঞ্চ সিস্টেম রকেট ওরিয়ন মহাকাশযানকে উৎক্ষেপণ করে; নভশ্চর ছিলেন রিড ওয়াইজম্যান, ভিক্টর গ্লোভার, ক্রিস্টিনা কখ (নাসা) ও জেরেমি হ্যানসেন (কানাডিয়ান স্পেস এজেন্সি)।",
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/missions/artemis/artemis-2/",
+          "publisher": "NASA",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Artemis_II",
+          "publisher": "Wikipedia",
+          "official": false
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Artemis_II",
+          "publisher": "Wikipedia",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-04-pfbr-criticality",
+      "category": "science-defence",
+      "month": "2026-04",
+      "date": "2026-04-06",
+      "statement_en": "India's 500 MWe Prototype Fast Breeder Reactor at Kalpakkam, Tamil Nadu, attained first criticality on 6 April 2026 at 8:25 pm, as announced by the Department of Atomic Energy.",
+      "statement_bn": "2026 সালের 6 এপ্রিল রাত 8:25 মিনিটে তামিলনাড়ুর কালপাক্কামে ভারতের 500 মেগাওয়াট ক্ষমতার প্রোটোটাইপ ফাস্ট ব্রিডার রিঅ্যাক্টর (PFBR) প্রথমবার ক্রিটিক্যালিটি অর্জন করে; পরমাণু শক্তি দপ্তর (DAE) এ কথা ঘোষণা করে।",
+      "related": "The reactor was designed by IGCAR and built by BHAVINI; it uses MOX fuel with liquid sodium coolant and marks the second stage of India's three-stage nuclear power programme.",
+      "related_bn": "রিঅ্যাক্টরটির নকশা করেছে IGCAR এবং নির্মাণ করেছে ভবিনী (BHAVINI); এতে MOX জ্বালানি ও তরল সোডিয়াম শীতলকারী ব্যবহৃত হয় এবং এটি ভারতের তিন ধাপের পারমাণবিক বিদ্যুৎ কর্মসূচির দ্বিতীয় ধাপ।",
+      "sources": [
+        {
+          "url": "https://dae.gov.in/prototype-fast-breeder-reactor-at-kalpakkam-tamil-nadu-attains-first-criticality/",
+          "publisher": "Department of Atomic Energy, Government of India",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Prototype_Fast_Breeder_Reactor",
+          "publisher": "Wikipedia",
+          "official": false
+        },
+        {
+          "url": "https://currentaffairs.bankexamstoday.com/2026/04/indias-indigenously-built-prototype.html",
+          "publisher": "BankExamsToday",
+          "official": false
+        },
+        {
+          "url": "https://dae.gov.in/prototype-fast-breeder-reactor-at-kalpakkam-tamil-nadu-attains-first-criticality/",
+          "publisher": "DAE",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-04-rbi-repo-5-25",
+      "category": "economy",
+      "month": "2026-04",
+      "date": "2026-04-08",
+      "statement_en": "The RBI's Monetary Policy Committee, meeting on 6-8 April 2026, kept the repo rate unchanged at 5.25% with a neutral stance, by a unanimous vote, and projected FY27 GDP growth at 6.9% and CPI inflation at 4.6%.",
+      "statement_bn": "2026 সালের 6-8 এপ্রিলের বৈঠকে আরবিআই-এর মনিটারি পলিসি কমিটি সর্বসম্মতিক্রমে রেপো রেট 5.25% অপরিবর্তিত রাখে, নীতির অবস্থান নিরপেক্ষ থাকে; 2026-27 অর্থবর্ষে জিডিপি বৃদ্ধি 6.9% ও খুচরা মূল্যস্ফীতি 4.6% অনুমান করা হয়।",
+      "related": "SDF rate stayed at 5.00% and the MSF rate and Bank Rate at 5.50%; this was the first bi-monthly policy of FY27.",
+      "related_bn": "SDF হার 5.00% এবং MSF হার ও ব্যাংক রেট 5.50% থাকে; এটি 2026-27 অর্থবর্ষের প্রথম দ্বিমাসিক মুদ্রানীতি।",
+      "sources": [
+        {
+          "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62514",
+          "publisher": "Reserve Bank of India",
+          "official": true
+        },
+        {
+          "url": "https://currentaffairs.bankexamstoday.com/2026/04/highlights-of-rbis-1st-bi-monthly.html",
+          "publisher": "BankExamsToday",
+          "official": false
+        },
+        {
+          "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62514",
+          "publisher": "RBI",
+          "official": true
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-04-vaishali-womens-candidates",
+      "category": "sports",
+      "month": "2026-04",
+      "date": "2026-04-15",
+      "statement_en": "Indian Grandmaster R. Vaishali won the FIDE Women's Candidates Tournament 2026 in Cyprus with 8.5 points out of 14, earning the right to challenge China's Ju Wenjun for the Women's World Championship.",
+      "statement_bn": "ভারতের গ্র্যান্ডমাস্টার আর. বৈশালী সাইপ্রাসে অনুষ্ঠিত 2026 সালের ফিডে উইমেন্স ক্যান্ডিডেটস টুর্নামেন্টে 14 রাউন্ডে 8.5 পয়েন্ট নিয়ে চ্যাম্পিয়ন হন এবং মহিলা বিশ্বচ্যাম্পিয়নশিপে চীনের জু ওয়েনজুনকে চ্যালেঞ্জ জানানোর অধিকার অর্জন করেন।",
+      "related": "She clinched the title in the final round by beating Russia's Kateryna Lagno; if she wins the world title she would be the first Indian woman world champion.",
+      "related_bn": "শেষ রাউন্ডে রাশিয়ার কাতেরিনা লাগনোকে হারিয়ে তিনি শিরোপা নিশ্চিত করেন; বিশ্বখেতাব জিতলে তিনি হবেন প্রথম ভারতীয় মহিলা বিশ্বচ্যাম্পিয়ন।",
+      "sources": [
+        {
+          "url": "https://www.fide.com/vaishali-conquers-womens-candidates-to-set-up-world-title-showdown-against-ju-wenjun/",
+          "publisher": "FIDE",
+          "official": true
+        },
+        {
+          "url": "https://newsonair.gov.in/indias-grandmaster-r-vaishali-wins-fide-womens-candidates-2026-in-cyprus/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.chess.com/news/view/sindarov-vaishali-win-7-fide-candidates-2026-conclusions",
+          "publisher": "Chess.com",
+          "official": false
+        },
+        {
+          "url": "https://www.fide.com/vaishali-conquers-womens-candidates-to-set-up-world-title-showdown-against-ju-wenjun/",
+          "publisher": "FIDE",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Date corrected to 15 April 2026 (final round per FIDE)."
+    },
+    {
+      "id": "f-2026-04-sindarov-candidates",
+      "category": "sports",
+      "month": "2026-04",
+      "date": "2026-04-15",
+      "statement_en": "Uzbekistan's Javokhir Sindarov won the 2026 FIDE Candidates Tournament (Open) in Cyprus with a round to spare, earning a match against reigning world champion D. Gukesh.",
+      "statement_bn": "উজবেকিস্তানের জাভোখির সিন্দারভ সাইপ্রাসে 2026 সালের ফিডে ক্যান্ডিডেটস টুর্নামেন্টের (ওপেন) এক রাউন্ড বাকি থাকতেই শিরোপা জেতেন এবং বর্তমান বিশ্বচ্যাম্পিয়ন ডি. গুকেশের বিরুদ্ধে খেলার যোগ্যতা অর্জন করেন।",
+      "related": "Sindarov drew his final-round game with China's Wei Yi after already securing the title; Gukesh is the reigning world champion.",
+      "related_bn": "শিরোপা নিশ্চিত করার পর শেষ রাউন্ডে সিন্দারভ চীনের ওয়েই ই-র সঙ্গে ড্র করেন; গুকেশ বর্তমান বিশ্বচ্যাম্পিয়ন।",
+      "sources": [
+        {
+          "url": "https://www.fide.com/vaishali-conquers-womens-candidates-to-set-up-world-title-showdown-against-ju-wenjun/",
+          "publisher": "FIDE",
+          "official": true
+        },
+        {
+          "url": "https://newsonair.gov.in/indias-grandmaster-r-vaishali-wins-fide-womens-candidates-2026-in-cyprus/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.chess.com/news/view/sindarov-vaishali-win-7-fide-candidates-2026-conclusions",
+          "publisher": "Chess.com",
+          "official": false
+        },
+        {
+          "url": "https://www.fide.com/vaishali-conquers-womens-candidates-to-set-up-world-title-showdown-against-ju-wenjun/",
+          "publisher": "FIDE",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Date corrected to 15 April 2026; Giri's second place not explicitly confirmed, related rephrased."
+    },
+    {
+      "id": "f-2026-04-asian-boxing-16-medals",
+      "category": "sports",
+      "month": "2026-04",
+      "date": "2026-04-10",
+      "statement_en": "India finished the 2026 Asian Boxing Championships in Ulaanbaatar, Mongolia, with 16 medals (5 gold, 3 silver, 8 bronze); the gold medallists were Vishvanath Suresh (50 kg), Minakshi (48 kg), Preeti (54 kg), Priya (60 kg) and Arundhati (70 kg).",
+      "statement_bn": "মঙ্গোলিয়ার উলানবাটারে 2026 সালের এশিয়ান বক্সিং চ্যাম্পিয়নশিপে ভারত 5টি সোনা, 3টি রুপো ও 8টি ব্রোঞ্জ-সহ মোট 16টি পদক জেতে; সোনাজয়ীরা হলেন বিশ্বনাথ সুরেশ (50 কেজি), মীনাক্ষী (48 কেজি), প্রীতি (54 কেজি), প্রিয়া (60 কেজি) ও অরুন্ধতী (70 কেজি)।",
+      "related": "The Indian women's team won 10 of the 16 medals (4 gold, 2 silver, 4 bronze); the championship venue was Ulaanbaatar, capital of Mongolia.",
+      "related_bn": "ভারতের মহিলা দল 16টির মধ্যে 10টি পদক (4 সোনা, 2 রুপো, 4 ব্রোঞ্জ) জেতে; প্রতিযোগিতার স্থান উলানবাটার, মঙ্গোলিয়ার রাজধানী।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/india-wins-16-medals-at-2026-asian-boxing-championships",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://ianslive.in/asian-boxing-cships-vishvanath-strikes-gold-as-india-conclude-campaign-with-16-medals--20260410161843",
+          "publisher": "IANS",
+          "official": false
+        },
+        {
+          "url": "https://ianslive.in/asian-boxing-cships-vishvanath-strikes-gold-as-india-conclude-campaign-with-16-medals--20260410161843",
+          "publisher": "IANS",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-04-palak-mukesh-granada-gold",
+      "category": "sports",
+      "month": "2026-04",
+      "date": "2026-04",
+      "statement_en": "Indian shooters Palak Gulia and Mukesh Nelavalli won gold in the 10m air pistol mixed team event at the ISSF World Cup in Granada, Spain, with a total of 487.7 points.",
+      "statement_bn": "স্পেনের গ্রানাডায় আইএসএসএফ বিশ্বকাপে ভারতীয় শুটার পালক গুলিয়া ও মুকেশ নেলাভাল্লি 10 মিটার এয়ার পিস্তল মিক্সড টিম ইভেন্টে মোট 487.7 পয়েন্ট নিয়ে সোনা জেতেন।",
+      "related": "Palak scored 243.0 and Mukesh 244.7 in the final; China won silver with 484.8.",
+      "related_bn": "ফাইনালে পালক করেন 243.0 ও মুকেশ 244.7; চীন 484.8 পয়েন্ট নিয়ে রুপো জেতে।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/issf-world-cup-indian-shooters-palak-mukesh-win-gold-medal-in-10-metre-air-pistol-mixed-team-event",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://currentaffairs.bankexamstoday.com/2026/04/issf-world-cup-2026-granada-india-wins.html",
+          "publisher": "BankExamsToday",
+          "official": false
+        },
+        {
+          "url": "https://currentaffairs.bankexamstoday.com/2026/04/issf-world-cup-2026-granada-india-wins.html",
+          "publisher": "BankExamsToday",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Sources disagree on record type; record claim removed from related."
+    },
+    {
+      "id": "f-2026-04-london-marathon-sawe",
+      "category": "sports",
+      "month": "2026-04",
+      "date": "2026-04-26",
+      "statement_en": "Kenya's Sabastian Sawe won the 2026 TCS London Marathon on 26 April 2026 in 1:59:30, the first time a man has run a marathon in under two hours in an official race, subject to ratification.",
+      "statement_bn": "2026 সালের 26 এপ্রিল কেনিয়ার সাবাস্তিয়ান সাওয়ে লন্ডন ম্যারাথন 1 ঘণ্টা 59 মিনিট 30 সেকেন্ডে জেতেন; অফিসিয়াল দৌড়ে এই প্রথম কোনও পুরুষ দুই ঘণ্টার কম সময়ে ম্যারাথন শেষ করলেন (অনুমোদন সাপেক্ষে)।",
+      "related": "The time took 65 seconds off Kelvin Kiptum's previous record set in Chicago in 2023; Ethiopia's Yomif Kejelcha also broke two hours (1:59:41).",
+      "related_bn": "এই সময় 2023 সালে শিকাগোতে কেলভিন কিপটুমের গড়া আগের রেকর্ডের চেয়ে 65 সেকেন্ড কম; ইথিওপিয়ার ইয়োমিফ কেজেলচাও দুই ঘণ্টার কম সময়ে (1:59:41) শেষ করেন।",
+      "sources": [
+        {
+          "url": "https://worldathletics.org/competitions/world-athletics-label-road-races/news/sawe-two-hour-assefa-world-record-london-marathon",
+          "publisher": "World Athletics",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_London_Marathon",
+          "publisher": "Wikipedia",
+          "official": false
+        },
+        {
+          "url": "https://worldathletics.org/competitions/world-athletics-label-road-races/news/sawe-two-hour-assefa-world-record-london-marathon",
+          "publisher": "World Athletics",
+          "official": true
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-04-london-marathon-assefa",
+      "category": "sports",
+      "month": "2026-04",
+      "date": "2026-04-26",
+      "statement_en": "Ethiopia's Tigst Assefa won the 2026 London Marathon women's race in 2:15:41, a new women-only marathon world record, nine seconds faster than her own 2:15:50 from 2025.",
+      "statement_bn": "2026 সালের লন্ডন ম্যারাথনের মহিলা বিভাগে ইথিওপিয়ার টিগস্ট আসেফা 2 ঘণ্টা 15 মিনিট 41 সেকেন্ডে জিতে মহিলাদের-একক-দৌড়ে নতুন বিশ্ব রেকর্ড গড়েন; এটি 2025 সালের তাঁর নিজের 2:15:50-এর চেয়ে 9 সেকেন্ড কম।",
+      "related": "She successfully defended her London title; Jacob Kiplimo of Uganda finished third in the men's race in 2:00:28.",
+      "related_bn": "তিনি লন্ডনে নিজের শিরোপা ধরে রাখেন; পুরুষদের দৌড়ে উগান্ডার জ্যাকব কিপলিমো 2:00:28 সময়ে তৃতীয় হন।",
+      "sources": [
+        {
+          "url": "https://worldathletics.org/competitions/world-athletics-label-road-races/news/sawe-two-hour-assefa-world-record-london-marathon",
+          "publisher": "World Athletics",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_London_Marathon",
+          "publisher": "Wikipedia",
+          "official": false
+        },
+        {
+          "url": "https://worldathletics.org/competitions/world-athletics-label-road-races/news/sawe-two-hour-assefa-world-record-london-marathon",
+          "publisher": "World Athletics",
+          "official": true
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-04-laureus-2026-main",
+      "category": "awards",
+      "month": "2026-04",
+      "date": "2026-04-20",
+      "statement_en": "At the 2026 Laureus World Sports Awards held at Cibeles Palace, Madrid, on 20 April 2026, Carlos Alcaraz was named Sportsman of the Year and Aryna Sabalenka Sportswoman of the Year, with Paris Saint-Germain Team of the Year.",
+      "statement_bn": "2026 সালের 20 এপ্রিল মাদ্রিদের সিবেলেস প্রাসাদে অনুষ্ঠিত লরিয়াস ওয়ার্ল্ড স্পোর্টস অ্যাওয়ার্ডসে কার্লোস আলকারাজ বর্ষসেরা পুরুষ খেলোয়াড়, আরিনা সাবালেঙ্কা বর্ষসেরা মহিলা খেলোয়াড় এবং প্যারি সাঁ-জেরমাঁ বর্ষসেরা দল নির্বাচিত হয়।",
+      "related": "Lando Norris won Breakthrough of the Year and Rory McIlroy Comeback of the Year; Alcaraz and Sabalenka are both tennis players.",
+      "related_bn": "ল্যান্ডো নরিস বর্ষসেরা ব্রেকথ্রু ও রোরি ম্যাকিলরয় বর্ষসেরা কামব্যাক পুরস্কার পান; আলকারাজ ও সাবালেঙ্কা দুজনেই টেনিস খেলোয়াড়।",
+      "sources": [
+        {
+          "url": "https://www.laureus.com/world-sports-awards/2026",
+          "publisher": "Laureus World Sports Awards",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Laureus_World_Sports_Awards",
+          "publisher": "Wikipedia",
+          "official": false
+        },
+        {
+          "url": "https://www.laureus.com/world-sports-awards/2026",
+          "publisher": "Laureus",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-04-goldman-prize-2026",
+      "category": "awards",
+      "month": "2026-04",
+      "date": "2026-04-20",
+      "statement_en": "The 2026 Goldman Environmental Prize was awarded on 20 April 2026 to six winners: Sarah Finch (UK), Alannah Acaq Hurley (USA), Borim Kim (South Korea), Yuvelis Morales Blanco (Colombia), Theonila Roka Matbob (Papua New Guinea) and Iroro Tanshi (Nigeria).",
+      "statement_bn": "2026 সালের 20 এপ্রিল গোল্ডম্যান এনভায়রনমেন্টাল প্রাইজ ছয়জনকে দেওয়া হয়: সারা ফিঞ্চ (যুক্তরাজ্য), অ্যালানা আকাক হার্লি (যুক্তরাষ্ট্র), বোরিম কিম (দক্ষিণ কোরিয়া), ইউভেলিস মোরালেস ব্লাঙ্কো (কলম্বিয়া), থিওনিলা রোকা মাতবব (পাপুয়া নিউ গিনি) ও ইরোরো তানশি (নাইজেরিয়া)।",
+      "related": "2026 was the first year in which all six Goldman Prize winners were women; the prize is often called the \"Green Nobel\".",
+      "related_bn": "2026 সালেই প্রথমবার গোল্ডম্যান প্রাইজের ছয়জন বিজয়ীই মহিলা; এই পুরস্কারকে প্রায়ই \"গ্রিন নোবেল\" বলা হয়।",
+      "sources": [
+        {
+          "url": "https://www.goldmanprize.org/",
+          "publisher": "Goldman Environmental Prize",
+          "official": true
+        },
+        {
+          "url": "https://currentaffairs.bankexamstoday.com/2026/04/goldman-environmental-prize-2026.html",
+          "publisher": "BankExamsToday",
+          "official": false
+        },
+        {
+          "url": "https://www.goldmanprize.org/press_releases/2026-press-release/",
+          "publisher": "Goldman Environmental Prize",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Borim Kim case claim unverified; related replaced with confirmed fact (all six winners women, a first)."
+    },
+    {
+      "id": "f-2026-04-whitley-parveen-shaikh",
+      "category": "awards",
+      "month": "2026-04",
+      "date": "2026-04",
+      "statement_en": "Indian conservationist Parveen Shaikh won a 2026 Whitley Award for her work protecting the Indian Skimmer and other riverine birds along the Chambal River.",
+      "statement_bn": "ভারতীয় সংরক্ষণকর্মী পারভীন শেখ চম্বল নদী বরাবর ইন্ডিয়ান স্কিমার ও অন্যান্য নদীতীরবর্তী পাখি রক্ষার কাজের জন্য 2026 সালের হুইটলি অ্যাওয়ার্ড জেতেন।",
+      "related": "The Whitley Award is often called the \"Green Oscar\"; her project is titled \"Skimmer guardians: protecting riverine birds and their habitats\".",
+      "related_bn": "হুইটলি অ্যাওয়ার্ডকে প্রায়ই \"গ্রিন অস্কার\" বলা হয়; তাঁর প্রকল্পের নাম \"স্কিমার গার্ডিয়ান্স: নদীতীরবর্তী পাখি ও তাদের আবাস রক্ষা\"।",
+      "sources": [
+        {
+          "url": "https://whitleyaward.org/",
+          "publisher": "Whitley Fund for Nature",
+          "official": true
+        },
+        {
+          "url": "https://currentaffairs.bankexamstoday.com/2026/04/indian-scientist-parveen-shaikh-wins.html",
+          "publisher": "BankExamsToday",
+          "official": false
+        },
+        {
+          "url": "https://whitleyaward.org/2026/04/30/parveen-shaikh-wins-2026-whitley-award-to-expand-community-led-riverine-protection-for-the-indian-skimmer-to-prayagraj-on-ganga/",
+          "publisher": "Whitley Fund for Nature",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2026-04-wb-assembly-polls-two-phases",
+      "category": "west-bengal",
+      "month": "2026-04",
+      "date": "2026-04-23",
+      "statement_en": "West Bengal's 294-seat Assembly election was held in two phases: Phase I on 23 April 2026 in 152 constituencies and Phase II on 29 April 2026 in 142 constituencies, with votes counted on 4 May 2026.",
+      "statement_bn": "পশ্চিমবঙ্গের 294 আসনের বিধানসভা নির্বাচন দুই দফায় হয়: প্রথম দফা 2026 সালের 23 এপ্রিল 152টি কেন্দ্রে এবং দ্বিতীয় দফা 29 এপ্রিল 142টি কেন্দ্রে; ভোটগণনা হয় 4 মে।",
+      "related": "The Election Commission announced the schedule on 15 March 2026; the BJP won and Suvendu Adhikari became the state's first BJP Chief Minister in May 2026.",
+      "related_bn": "নির্বাচন কমিশন 15 মার্চ 2026 তারিখে সূচি ঘোষণা করে; বিজেপি জয়ী হয় এবং 2026 সালের মে মাসে শুভেন্দু অধিকারী রাজ্যের প্রথম বিজেপি মুখ্যমন্ত্রী হন।",
+      "sources": [
+        {
+          "url": "https://www.eci.gov.in/",
+          "publisher": "Election Commission of India",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_West_Bengal_Legislative_Assembly_election",
+          "publisher": "Wikipedia",
+          "official": false
+        },
+        {
+          "url": "https://www.oneindia.com/india/west-bengal-assembly-elections-phase-2-live-updates-142-seats-go-to-polls-all-eyes-on-tmc-stronghol-8072565.html",
+          "publisher": "OneIndia",
+          "official": false
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_West_Bengal_Legislative_Assembly_election",
+          "publisher": "Wikipedia",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    }
+  ]
+}

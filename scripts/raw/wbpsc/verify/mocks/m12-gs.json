@@ -1,0 +1,1391 @@
+{
+  "file": "m12-gs.json",
+  "checks": [
+    {
+      "id": "m12g01",
+      "q": "2025 সালের 24 নভেম্বর কে ভারতের 53তম প্রধান বিচারপতি হিসেবে শপথ নেন?",
+      "options": [
+        "বিচারপতি সূর্য কান্ত",
+        "বিচারপতি বি আর গাভাই",
+        "বিচারপতি ডি ওয়াই চন্দ্রচূড়",
+        "বিচারপতি সঞ্জীব খান্না"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g01",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Surya Kant sworn in as 53rd CJI on 24 Nov 2025"
+        },
+        {
+          "id": "m12g01",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Surya Kant sworn in 24 Nov 2025 (pib.gov.in)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g02",
+      "q": "2025 সালের নভেম্বরে ইসরো যোগাযোগ উপগ্রহ সিএমএস-03 উৎক্ষেপণে কোন রকেট ব্যবহার করে?",
+      "options": [
+        "পিএসএলভি-সি61",
+        "এলভিএম3-এম5",
+        "জিএসএলভি-এফ16",
+        "এসএসএলভি-ডি3"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g02",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "CMS-03 launched on LVM3-M5 on 2 Nov 2025"
+        },
+        {
+          "id": "m12g02",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "LVM3-M5/CMS-03, 2 Nov 2025 (isro.gov.in)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g03",
+      "q": "2025 সালের 21 নভেম্বর ভারত সরকার কয়টি শ্রম কোড কার্যকর করে?",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "29"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g03",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "4 labour codes notified on 21 Nov 2025"
+        },
+        {
+          "id": "m12g03",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Four labour codes effective 21 Nov 2025 (pib.gov.in)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g04",
+      "q": "2025 সালের 24 নভেম্বর ভারতীয় নৌসেনায় কমিশন করা আইএনএস মাহে কোন ধরনের যুদ্ধজাহাজ?",
+      "options": [
+        "গাইডেড-মিসাইল ডেস্ট্রয়ার",
+        "বিমানবাহী রণতরী",
+        "পরমাণু চালিত ডুবোজাহাজ",
+        "অ্যান্টি-সাবমেরিন ওয়ারফেয়ার শ্যালো ওয়াটার ক্র্যাফ্ট"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g04",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "INS Mahe is the first of the Mahe-class ASW shallow water craft"
+        },
+        {
+          "id": "m12g04",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "INS Mahe, first Mahe-class ASW-SWC (indiannavy.gov.in / PIB)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g05",
+      "q": "2025 সালের COP30 জলবায়ু সম্মেলন কোন শহরে অনুষ্ঠিত হয়?",
+      "options": [
+        "রিও দি জেনেইরো",
+        "বেলেম",
+        "সাও পাউলো",
+        "ব্রাসিলিয়া"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g05",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "COP30 was held in Belém, Brazil"
+        },
+        {
+          "id": "m12g05",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "COP30 Belem, Brazil (unfccc.int)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g06",
+      "q": "2025 সালের নভেম্বরে আফ্রিকা মহাদেশে প্রথমবার জি20 নেতাদের শীর্ষ সম্মেলন কোন দেশে অনুষ্ঠিত হয়?",
+      "options": [
+        "মিশর",
+        "নাইজেরিয়া",
+        "দক্ষিণ আফ্রিকা",
+        "কেনিয়া"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g06",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "The summit was in Johannesburg, South Africa"
+        },
+        {
+          "id": "m12g06",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "G20 Johannesburg summit 22-23 Nov 2025 (g20.org)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g07",
+      "q": "2025 সালে ইউনেস্কোর মহাপরিচালক নির্বাচিত খালেদ এল-এনানি কোন দেশের নাগরিক?",
+      "options": [
+        "ফ্রান্স",
+        "মরক্কো",
+        "দক্ষিণ আফ্রিকা",
+        "মিশর"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g07",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Khaled El-Enany is Egyptian"
+        },
+        {
+          "id": "m12g07",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Khaled El-Enany, Egypt (unesco.org)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g08",
+      "q": "2025 সালের আইসিসি মহিলা ক্রিকেট বিশ্বকাপের ফাইনালে ভারত কোন দলকে হারিয়ে প্রথমবার শিরোপা জেতে?",
+      "options": [
+        "দক্ষিণ আফ্রিকা",
+        "ইংল্যান্ড",
+        "অস্ট্রেলিয়া",
+        "নিউজিল্যান্ড"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g08",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "India beat South Africa in the final at Navi Mumbai"
+        },
+        {
+          "id": "m12g08",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "India beat South Africa, Navi Mumbai 2 Nov 2025 (icc-cricket.com)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g09",
+      "q": "2025 সালে গোয়ায় অনুষ্ঠিত ফিডে বিশ্বকাপ দাবায় চ্যাম্পিয়ন কে হন?",
+      "options": [
+        "ওয়েই ই",
+        "আন্দ্রেই এসিপেঙ্কো",
+        "জাভোখির সিন্দারভ",
+        "ডি গুকেশ"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g09",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Sindarov beat Wei Yi in the final"
+        },
+        {
+          "id": "m12g09",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Javokhir Sindarov won FIDE World Cup 2025 Goa (fide.com)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g10",
+      "q": "2025 সালের টোকিও ডেফলিম্পিক্সে ভারত মোট কয়টি পদক জেতে?",
+      "options": [
+        "16",
+        "9",
+        "12",
+        "20"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m12g10",
+          "answer": "D",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "Medal tally should be checked against an official source",
+          "working": "I recall India won 20 medals in Tokyo, a record"
+        },
+        {
+          "id": "m12g10",
+          "answer": "D",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "unsourced - not web-verified; recall India 20 medals (9G,7S,4B)",
+          "working": "Tokyo 2025 Deaflympics medal tally (deaflympics.com) from memory"
+        }
+      ],
+      "verdict": "replaced",
+      "note": "Both checkers conf 3 (unsourced tally); moved to spares, replaced by m12g44."
+    },
+    {
+      "id": "m12g11",
+      "q": "2025 সালের মহিলা কবাডি বিশ্বকাপের ফাইনালে ভারত কোন দলকে হারিয়ে টানা দ্বিতীয়বার শিরোপা জেতে?",
+      "options": [
+        "চাইনিজ তাইপেই",
+        "ইরান",
+        "বাংলাদেশ",
+        "থাইল্যান্ড"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g11",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "India beat Chinese Taipei in the final in Dhaka"
+        },
+        {
+          "id": "m12g11",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Women's Kabaddi WC Dhaka Nov 2025, India beat Chinese Taipei (from memory)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g12",
+      "q": "'ফ্লেশ' উপন্যাসের জন্য 2025 সালের বুকার পুরস্কার কে জেতেন?",
+      "options": [
+        "কিরণ দেশাই",
+        "ডেভিড সালে",
+        "সালমান রুশদি",
+        "অরুন্ধতী রায়"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g12",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "David Szalay won for Flesh"
+        },
+        {
+          "id": "m12g12",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "David Szalay, Flesh (thebookerprizes.com)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g13",
+      "q": "56তম আইএফএফআইতে সেরা ফিচার ফিল্মের 'গোল্ডেন পিকক' পাওয়া 'স্কিন অব ইয়ুথ' ছবিটি কোন দেশের?",
+      "options": [
+        "দক্ষিণ কোরিয়া",
+        "ইরান",
+        "ফ্রান্স",
+        "ভিয়েতনাম"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g13",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Skin of Youth is a Vietnamese film by Ash Mayfair"
+        },
+        {
+          "id": "m12g13",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Skin of Youth (Vietnam), Golden Peacock IFFI 56 (pib.gov.in)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g14",
+      "q": "56তম আইএফএফআইতে মারাঠি ছবি 'গোন্ধল'-এর জন্য সেরা পরিচালকের 'সিলভার পিকক' কে পান?",
+      "options": [
+        "সন্তোষ দাভাখার",
+        "রাজকুমার হিরানি",
+        "অনুরাগ কশ্যপ",
+        "সঞ্জয় লীলা বনসালি"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g14",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Santosh Davakhar directed Gondhal"
+        },
+        {
+          "id": "m12g14",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Santosh Davakhar, Gondhal, Silver Peacock best director (pib.gov.in)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g15",
+      "q": "2025 সালের 24 নভেম্বর প্রয়াত প্রবীণ অভিনেতা ধর্মেন্দ্র কোন ছবির জন্য বিশেষভাবে পরিচিত?",
+      "options": [
+        "মাদার ইন্ডিয়া",
+        "শোলে",
+        "আনন্দ",
+        "মুঘল-এ-আজম"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g15",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Dharmendra played Veeru in Sholay"
+        },
+        {
+          "id": "m12g15",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Dharmendra (Veeru in Sholay), died 24 Nov 2025"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g16",
+      "q": "আয়তনের বিচারে বিশ্বের বৃহত্তম দেশ কোনটি?",
+      "options": [
+        "কানাডা",
+        "চিন",
+        "রাশিয়া",
+        "যুক্তরাষ্ট্র"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g16",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Russia is the largest country by area"
+        },
+        {
+          "id": "m12g16",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Russia, standard"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g17",
+      "q": "বিশ্ব স্বাস্থ্য সংস্থার (WHO) সদর দপ্তর কোন শহরে অবস্থিত?",
+      "options": [
+        "জেনেভা",
+        "নিউইয়র্ক",
+        "প্যারিস",
+        "ভিয়েনা"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g17",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "WHO is headquartered in Geneva"
+        },
+        {
+          "id": "m12g17",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "who.int - Geneva"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g18",
+      "q": "বিশ্বের বৃহত্তম মহাসাগর কোনটি?",
+      "options": [
+        "আটলান্টিক মহাসাগর",
+        "প্রশান্ত মহাসাগর",
+        "ভারত মহাসাগর",
+        "উত্তর মহাসাগর"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m12g18",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "'উত্তর মহাসাগর' is unnatural Bengali; the usual term is 'সুমেরু মহাসাগর'",
+          "working": "The Pacific is the largest ocean"
+        },
+        {
+          "id": "m12g18",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Pacific, NCERT"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Key correct; checker issue is Bengali style only, not ambiguity."
+    },
+    {
+      "id": "m12g19",
+      "q": "জাপানের মুদ্রার নাম কী?",
+      "options": [
+        "ইউয়ান",
+        "উওন",
+        "ইয়েন",
+        "রিংগিত"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g19",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "'উওন' is an odd spelling; the usual form is 'ওন'",
+          "working": "Japan's currency is the yen"
+        },
+        {
+          "id": "m12g19",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Yen"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Key correct; checker issue is Bengali style only, not ambiguity."
+    },
+    {
+      "id": "m12g20",
+      "q": "বিশ্বের দীর্ঘতম স্থলভাগের পর্বতশ্রেণি কোনটি?",
+      "options": [
+        "রকি",
+        "হিমালয়",
+        "আল্পস",
+        "আন্দিজ"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g20",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "The Andes are the longest continental mountain range"
+        },
+        {
+          "id": "m12g20",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Andes longest continental range"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g21",
+      "q": "'আফ্রিকা' মহাদেশের বৃহত্তম উষ্ণ মরুভূমি কোনটি?",
+      "options": [
+        "কালাহারি",
+        "সাহারা",
+        "গোবি",
+        "আটাকামা"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g21",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "Quotes around 'আফ্রিকা' are unnecessary",
+          "working": "The Sahara is Africa's largest hot desert"
+        },
+        {
+          "id": "m12g21",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Sahara"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Key correct; checker issue is Bengali style only, not ambiguity."
+    },
+    {
+      "id": "m12g22",
+      "q": "মৌর্য সাম্রাজ্যের প্রতিষ্ঠাতা কে?",
+      "options": [
+        "অশোক",
+        "বিন্দুসার",
+        "চন্দ্রগুপ্ত মৌর্য",
+        "বৃহদ্রথ"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g22",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Chandragupta Maurya founded the empire"
+        },
+        {
+          "id": "m12g22",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT - Chandragupta Maurya"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g23",
+      "q": "এলাহাবাদ স্তম্ভলিপি (প্রয়াগ প্রশস্তি)-র রচয়িতা হরিষেণ কোন গুপ্ত সম্রাটের সভাকবি ছিলেন?",
+      "options": [
+        "দ্বিতীয় চন্দ্রগুপ্ত",
+        "কুমারগুপ্ত",
+        "স্কন্দগুপ্ত",
+        "সমুদ্রগুপ্ত"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g23",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Harisena was Samudragupta's court poet"
+        },
+        {
+          "id": "m12g23",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT - Harishena, Samudragupta"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g24",
+      "q": "1885 সালে ভারতীয় জাতীয় কংগ্রেসের প্রথম অধিবেশনে কে সভাপতিত্ব করেন?",
+      "options": [
+        "উমেশচন্দ্র বন্দ্যোপাধ্যায়",
+        "দাদাভাই নওরোজি",
+        "সুরেন্দ্রনাথ বন্দ্যোপাধ্যায়",
+        "গোপালকৃষ্ণ গোখলে"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g24",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "W.C. Bonnerjee presided in 1885"
+        },
+        {
+          "id": "m12g24",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "W.C. Bonnerjee, Bombay 1885 (inc.in)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g25",
+      "q": "1922 সালের চৌরিচৌরা ঘটনার পর গান্ধিজি কোন আন্দোলন প্রত্যাহার করে নেন?",
+      "options": [
+        "আইন অমান্য আন্দোলন",
+        "ভারত ছাড়ো আন্দোলন",
+        "অসহযোগ আন্দোলন",
+        "স্বদেশি আন্দোলন"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g25",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "The Non-Cooperation Movement was withdrawn"
+        },
+        {
+          "id": "m12g25",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Non-Cooperation withdrawn Feb 1922"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g26",
+      "q": "1930 সালের লবণ সত্যাগ্রহে গান্ধিজি কোথা থেকে ডান্ডি অভিযান শুরু করেন?",
+      "options": [
+        "সেবাগ্রাম আশ্রম",
+        "টলস্টয় ফার্ম",
+        "শান্তিনিকেতন",
+        "সবরমতী আশ্রম"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g26",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "The march started from Sabarmati Ashram"
+        },
+        {
+          "id": "m12g26",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Sabarmati Ashram 12 Mar 1930"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g27",
+      "q": "ভারতের উপদ্বীপীয় অঞ্চলের দীর্ঘতম নদী কোনটি?",
+      "options": [
+        "গোদাবরী",
+        "কৃষ্ণা",
+        "কাবেরী",
+        "মহানদী"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g27",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "The Godavari is the longest peninsular river"
+        },
+        {
+          "id": "m12g27",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT - Godavari"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g28",
+      "q": "কর্কটক্রান্তি রেখা ভারতের নিচের কোন রাজ্যের উপর দিয়ে যায় না?",
+      "options": [
+        "গুজরাট",
+        "ওড়িশা",
+        "রাজস্থান",
+        "ঝাড়খণ্ড"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g28",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "The Tropic of Cancer does not pass through Odisha"
+        },
+        {
+          "id": "m12g28",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Tropic of Cancer states list excludes Odisha (NCERT)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g29",
+      "q": "গ্রীষ্মকালে উত্তর ভারতের সমভূমিতে প্রবাহিত গরম ও শুষ্ক স্থানীয় বায়ুকে কী বলে?",
+      "options": [
+        "কালবৈশাখী",
+        "চিনুক",
+        "আমের বৃষ্টি",
+        "লু"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g29",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "This wind is the Loo"
+        },
+        {
+          "id": "m12g29",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Loo, NCERT"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g30",
+      "q": "থর মরুভূমি ভারতের কোন রাজ্যে সবচেয়ে বেশি বিস্তৃত?",
+      "options": [
+        "রাজস্থান",
+        "গুজরাট",
+        "হরিয়ানা",
+        "পাঞ্জাব"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g30",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Most of the Thar lies in Rajasthan"
+        },
+        {
+          "id": "m12g30",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Rajasthan"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g31",
+      "q": "পশ্চিমবঙ্গের রাজ্য পাখি কোনটি?",
+      "options": [
+        "ময়ূর",
+        "সাদা-গলা মাছরাঙা",
+        "দুধরাজ",
+        "নীলকণ্ঠ"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g31",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "The state bird is the white-throated kingfisher"
+        },
+        {
+          "id": "m12g31",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "WB state bird White-throated kingfisher (wb.gov.in)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g32",
+      "q": "সুন্দরবন কোন ধরনের বনভূমির জন্য বিখ্যাত?",
+      "options": [
+        "ক্রান্তীয় চিরহরিৎ বন",
+        "পর্ণমোচী মৌসুমি বন",
+        "ম্যানগ্রোভ বন",
+        "শঙ্কুমূলী বন"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g32",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "The Sundarbans are a mangrove forest"
+        },
+        {
+          "id": "m12g32",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Mangrove"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g33",
+      "q": "রবীন্দ্রনাথ ঠাকুর প্রতিষ্ঠিত বিশ্বভারতী পশ্চিমবঙ্গের কোন জেলায় অবস্থিত?",
+      "options": [
+        "বীরভূম",
+        "পূর্ব বর্ধমান",
+        "বাঁকুড়া",
+        "নদিয়া"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g33",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Santiniketan is in Birbhum"
+        },
+        {
+          "id": "m12g33",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Santiniketan, Birbhum (visvabharati.ac.in)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g34",
+      "q": "জলদাপাড়া জাতীয় উদ্যান পশ্চিমবঙ্গে কোন প্রাণীর জন্য সবচেয়ে বিখ্যাত?",
+      "options": [
+        "রয়্যাল বেঙ্গল টাইগার",
+        "একশৃঙ্গ গন্ডার",
+        "লাল পান্ডা",
+        "গাঙ্গেয় শুশুক"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g34",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Jaldapara is known for the one-horned rhino"
+        },
+        {
+          "id": "m12g34",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "One-horned rhino"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g35",
+      "q": "রাজ্যসভার পদাধিকারবলে সভাপতি কে?",
+      "options": [
+        "রাষ্ট্রপতি",
+        "প্রধানমন্ত্রী",
+        "উপরাষ্ট্রপতি",
+        "লোকসভার অধ্যক্ষ"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g35",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "The Vice-President is ex-officio Chairman"
+        },
+        {
+          "id": "m12g35",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Article 64"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g36",
+      "q": "লোকসভার সদস্য হতে ন্যূনতম বয়স কত?",
+      "options": [
+        "21 বছর",
+        "30 বছর",
+        "35 বছর",
+        "25 বছর"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g36",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Article 84 sets the minimum age at 25"
+        },
+        {
+          "id": "m12g36",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Article 84 - 25 years"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g37",
+      "q": "সংসদের যৌথ অধিবেশনে সভাপতিত্ব করেন কে?",
+      "options": [
+        "রাষ্ট্রপতি",
+        "লোকসভার অধ্যক্ষ",
+        "উপরাষ্ট্রপতি",
+        "প্রধান বিচারপতি"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g37",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Article 118: the Lok Sabha Speaker presides"
+        },
+        {
+          "id": "m12g37",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Article 118(4) - Speaker"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g38",
+      "q": "ভারতীয় রিজার্ভ ব্যাঙ্ক (RBI) কোন সালে প্রতিষ্ঠিত হয়?",
+      "options": [
+        "1949",
+        "1947",
+        "1935",
+        "1955"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g38",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "RBI was set up on 1 April 1935"
+        },
+        {
+          "id": "m12g38",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "rbi.org.in - 1 April 1935"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g39",
+      "q": "কোন ভিটামিনের অভাবে স্কার্ভি রোগ হয়?",
+      "options": [
+        "ভিটামিন A",
+        "ভিটামিন D",
+        "ভিটামিন K",
+        "ভিটামিন C"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m12g39",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Scurvy is caused by lack of vitamin C"
+        },
+        {
+          "id": "m12g39",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Vitamin C"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g40",
+      "q": "ম্যালেরিয়া রোগ কোন ধরনের জীবের সংক্রমণে হয়?",
+      "options": [
+        "প্রোটোজোয়া",
+        "ব্যাকটেরিয়া",
+        "ভাইরাস",
+        "ছত্রাক"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g40",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Malaria is caused by the protozoan Plasmodium"
+        },
+        {
+          "id": "m12g40",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Plasmodium protozoa"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g41",
+      "q": "2025 সালের নভেম্বরে রেকর্ড দশমবারের জন্য কে বিহারের মুখ্যমন্ত্রী হিসেবে শপথ নেন?",
+      "options": [
+        "তেজস্বী যাদব",
+        "সম্রাট চৌধুরী",
+        "নীতীশ কুমার",
+        "লালু প্রসাদ যাদব"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m12g41",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Nitish Kumar was sworn in on 20 Nov 2025"
+        },
+        {
+          "id": "m12g41",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Nitish Kumar sworn 20 Nov 2025"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g42",
+      "q": "2025 সালের নভেম্বরে প্রধানমন্ত্রী মোদী ভুটান সফরে কোন জলবিদ্যুৎ প্রকল্পের উদ্বোধন করেন?",
+      "options": [
+        "তালা",
+        "চুখা",
+        "মাঙ্গদেছু",
+        "পুনাৎসাংছু-II"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m12g42",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Punatsangchhu-II, 1020 MW, inaugurated on 11 Nov 2025"
+        },
+        {
+          "id": "m12g42",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Punatsangchhu-II inaugurated 11 Nov 2025 (mea.gov.in)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g43",
+      "q": "কানাডার রাজধানী কোনটি?",
+      "options": [
+        "অটোয়া",
+        "টরন্টো",
+        "ভ্যাঙ্কুভার",
+        "মন্ট্রিয়াল"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g43",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Ottawa is Canada's capital"
+        },
+        {
+          "id": "m12g43",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Ottawa"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g44",
+      "q": "2025 সালের নিটো এটিপি ফাইনালসের ফাইনালে কে জেতেন?",
+      "options": [
+        "কার্লোস আলকারাজ",
+        "ইয়ানিক সিনার",
+        "নোভাক জকোভিচ",
+        "আলেকজান্ডার জেভেরেভ"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g44",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "'ফাইনালসের ফাইনালে' reads awkwardly",
+          "working": "Sinner beat Alcaraz in Turin"
+        },
+        {
+          "id": "m12g44",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Sinner beat Alcaraz, Turin 2025 (atptour.com)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Promoted spare replacing m12g10; both checkers B conf 5; issue is phrasing only."
+    },
+    {
+      "id": "m12g45",
+      "q": "পশ্চিমী ঝঞ্ঝা শীতকালে উত্তর-পশ্চিম ভারতে সাধারণত কী নিয়ে আসে?",
+      "options": [
+        "গ্রীষ্মকালীন বৃষ্টি",
+        "তীব্র গরম",
+        "সামুদ্রিক ঘূর্ণিঝড়",
+        "শীতকালীন বৃষ্টি"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12g45",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Western disturbances bring winter rain"
+        },
+        {
+          "id": "m12g45",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT - winter rain"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    },
+    {
+      "id": "m12g46",
+      "q": "পোড়ামাটির মন্দিরের জন্য বিখ্যাত বিষ্ণুপুর পশ্চিমবঙ্গের কোন জেলায় অবস্থিত?",
+      "options": [
+        "বাঁকুড়া",
+        "পুরুলিয়া",
+        "মুর্শিদাবাদ",
+        "হাওড়া"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m12g46",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Bishnupur is in Bankura"
+        },
+        {
+          "id": "m12g46",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Bishnupur, Bankura"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key with confidence >=4."
+    }
+  ]
+}

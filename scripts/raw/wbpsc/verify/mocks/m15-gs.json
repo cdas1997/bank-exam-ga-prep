@@ -1,0 +1,1439 @@
+{
+  "file": "m15-gs.json",
+  "checks": [
+    {
+      "id": "m15g01",
+      "q": "নভেম্বর 2026-এ অনুমোদিত 'যুগে যুগীন ভারত' জাদুঘর নয়াদিল্লির কোন ঐতিহাসিক চত্বরে গড়া হবে?",
+      "options": [
+        "রাষ্ট্রপতি ভবন",
+        "লাল কেল্লা",
+        "নর্থ ও সাউথ ব্লক",
+        "পুরোনো সংসদ ভবন"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g01",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Yuge Yugeen Bharat National Museum is planned in North and South Block."
+        },
+        {
+          "id": "m15g01",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Yuge Yugeen Bharat museum is planned for the North and South Block complex (PIB/Ministry of Culture); not re-fetched for the Nov 2026 approval",
+          "issue": "unsourced"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "low-confidence/unsourced checker; second checker sourced or standard fact confirms key"
+    },
+    {
+      "id": "m15g02",
+      "q": "নভেম্বর 2026-এ ডিআরডিও দেশীয় কোয়াসি-ব্যালিস্টিক ক্ষেপণাস্ত্র 'প্রলয়'-এর সফল উড়ান পরীক্ষা কোন রাজ্যের উপকূলে করে?",
+      "options": [
+        "ওড়িশা",
+        "অন্ধ্রপ্রদেশ",
+        "তামিলনাড়ু",
+        "গুজরাট"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g02",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Pralay tests are run from Dr APJ Abdul Kalam Island off the Odisha coast."
+        },
+        {
+          "id": "m15g02",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Pralay tests are run from Dr APJ Abdul Kalam Island off the Odisha coast (PIB DRDO releases); the Nov 2026 test was not re-fetched",
+          "issue": "unsourced"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "low-confidence/unsourced checker; second checker sourced or standard fact confirms key"
+    },
+    {
+      "id": "m15g03",
+      "q": "ভারত ও সৌদি আরবের মধ্যে 2027 সালের হজ চুক্তি অনুযায়ী ভারতের হজযাত্রী কোটা কত?",
+      "options": [
+        "1,36,020",
+        "1,75,025",
+        "1,65,025",
+        "1,85,025"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m15g03",
+          "answer": "B",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "Not verified for 2027",
+          "working": "India's quota has been 1,75,025 in recent Haj agreements."
+        },
+        {
+          "id": "m15g03",
+          "answer": "B",
+          "confidence": 3,
+          "second_defensible": false,
+          "working": "The India-Saudi Hajj agreements for 2025 and 2026 set the quota at 1,75,025 (PIB, Ministry of Minority Affairs); the 2027 figure was not verified",
+          "issue": "unsourced"
+        }
+      ],
+      "verdict": "replaced",
+      "note": "2027 quota not verifiable by either checker; replaced by m15g45"
+    },
+    {
+      "id": "m15g04",
+      "q": "2026 সালের জাতিসংঘ জলবায়ু সম্মেলন COP31 তুরস্কের কোন শহরে অনুষ্ঠিত হয়?",
+      "options": [
+        "আঙ্কারা",
+        "ইস্তাম্বুল",
+        "আন্তালিয়া",
+        "ইজমির"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g04",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "COP31 is in Antalya, Turkey."
+        },
+        {
+          "id": "m15g04",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "COP31 was hosted in Antalya, Turkey (UNFCCC decision at COP30)"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g05",
+      "q": "নভেম্বর 2026-এ বুলগেরিয়ার প্রথম নির্বাচিত মহিলা রাষ্ট্রপতি হিসেবে কে জয়ী হন?",
+      "options": [
+        "আন্দ্রে গুরোভ",
+        "রুমেন রাদেভ",
+        "রোজেন প্লেভনেলিভ",
+        "ইলিয়ানা ইওতোভা"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g05",
+          "answer": "D",
+          "confidence": 2,
+          "second_defensible": false,
+          "issue": "Not verified; event is after my cutoff",
+          "working": "Iliana Iotova is the only woman among the options."
+        },
+        {
+          "id": "m15g05",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://bnr.bg/en/post/418123/iliana-iotova-becomes-bulgarias-first-female-president"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "low-confidence/unsourced checker; second checker sourced or standard fact confirms key"
+    },
+    {
+      "id": "m15g06",
+      "q": "5 নভেম্বর 2026 পশ্চিমবঙ্গ বিনিয়োগ উৎসাহ নীতি, 2026 কোন মুখ্যমন্ত্রী প্রকাশ করেন?",
+      "options": [
+        "মমতা বন্দ্যোপাধ্যায়",
+        "শুভেন্দু অধিকারী",
+        "সুকান্ত মজুমদার",
+        "দিলীপ ঘোষ"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g06",
+          "answer": "B",
+          "confidence": 2,
+          "second_defensible": true,
+          "issue": "Depends on the 2026 WB election result; not verified",
+          "working": "The question implies a new CM, and Suvendu Adhikari is the likely BJP CM."
+        },
+        {
+          "id": "m15g06",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://newsonair.gov.in/west-bengal-unveils-investment-promotion-policy-2026/ (CM Suvendu Adhikari)"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "low-confidence/unsourced checker; second checker sourced or standard fact confirms key"
+    },
+    {
+      "id": "m15g07",
+      "q": "কমনওয়েলথ সরকারপ্রধানদের সম্মেলন (CHOGM) 2026 কোথায় অনুষ্ঠিত হয়?",
+      "options": [
+        "অ্যাপিয়া, সামোয়া",
+        "আক্রা, ঘানা",
+        "সুভা, ফিজি",
+        "সেন্ট জনস, অ্যান্টিগা ও বার্বুডা"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g07",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "",
+          "working": "CHOGM 2026 is in Antigua and Barbuda."
+        },
+        {
+          "id": "m15g07",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "CHOGM 2026 host is Antigua and Barbuda, as decided at CHOGM 2024 in Samoa (thecommonwealth.org)"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g08",
+      "q": "2026 সালের ফর্মুলা ওয়ান ড্রাইভার্স খেতাব জিতে ইতিহাসের কনিষ্ঠতম বিশ্বচ্যাম্পিয়ন কে হন?",
+      "options": [
+        "ম্যাক্স ভারস্টাপেন",
+        "কিমি অ্যান্টোনেলি",
+        "ল্যান্ডো নরিস",
+        "জর্জ রাসেল"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g08",
+          "answer": "B",
+          "confidence": 2,
+          "second_defensible": false,
+          "issue": "Not verified",
+          "working": "Antonelli, born 2006, is the only one who could be the youngest champion."
+        },
+        {
+          "id": "m15g08",
+          "answer": "B",
+          "confidence": 3,
+          "second_defensible": false,
+          "working": "Not verified because the search budget ran out. Antonelli, born in 2006, is the only option who could be the youngest champion.",
+          "issue": "unsourced"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: Antonelli clinched 2026 title at 20y68d, youngest ever (formula1.com)"
+    },
+    {
+      "id": "m15g09",
+      "q": "2026 সাফ চ্যাম্পিয়নশিপের ফাইনালে ভারত কোন দলকে হারিয়ে রেকর্ড 10ম খেতাব জেতে?",
+      "options": [
+        "পাকিস্তান",
+        "বাংলাদেশ",
+        "নেপাল",
+        "মালদ্বীপ"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g09",
+          "answer": "B",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "Not verified",
+          "working": "Guess."
+        },
+        {
+          "id": "m15g09",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://newsonair.gov.in/india-defeat-pakistan-2-1-to-win-10th-saff-championship-title/"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Checker 1 guessed; sourced checker (newsonair) confirms Pakistan"
+    },
+    {
+      "id": "m15g10",
+      "q": "2026 মহিলা এশিয়ান চ্যাম্পিয়ন্স ট্রফি (হকি) ফাইনালে ভোপালে ভারত কোন দেশকে হারিয়ে রেকর্ড চতুর্থবার খেতাব জেতে?",
+      "options": [
+        "চিন",
+        "জাপান",
+        "দক্ষিণ কোরিয়া",
+        "থাইল্যান্ড"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g10",
+          "answer": "A",
+          "confidence": 2,
+          "second_defensible": true,
+          "issue": "Not verified",
+          "working": "Guess; India previously won in 2016, 2023 and 2024."
+        },
+        {
+          "id": "m15g10",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://newsonair.gov.in/india-defeat-china-3-1-to-win-womens-asian-champions-trophy-for-fourth-time/"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "low-confidence/unsourced checker; second checker sourced or standard fact confirms key"
+    },
+    {
+      "id": "m15g11",
+      "q": "আফ্রিকায় প্রথম অলিম্পিক আসর হিসেবে 2026 সালের গ্রীষ্মকালীন যুব অলিম্পিক কোথায় অনুষ্ঠিত হয়?",
+      "options": [
+        "কায়রো",
+        "নাইরোবি",
+        "জোহানেসবার্গ",
+        "ডাকার"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g11",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The 2026 Youth Olympics are in Dakar."
+        },
+        {
+          "id": "m15g11",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Dakar 2026 Youth Olympic Games (olympics.com). Note: the stem says the event was held in 2026, but Dakar 2026 is scheduled for 31 Oct to 13 Nov 2026.",
+          "issue": "ambiguous"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Dakar YOG ended 13 Nov 2026; already held"
+    },
+    {
+      "id": "m15g12",
+      "q": "2026 সালের বুকার পুরস্কার এম. জন হ্যারিসন কোন উপন্যাসের জন্য পান?",
+      "options": [
+        "দ্য এন্ড অফ এভরিথিং",
+        "ফ্লেশ",
+        "অরবিটাল",
+        "প্রফেট সং"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g12",
+          "answer": "A",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "Not verified",
+          "working": "By elimination: the other options won in 2023 to 2025."
+        },
+        {
+          "id": "m15g12",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://thebookerprizes.com/media-centre/press-releases/the-end-of-everything-by-m-john-harrison-wins-the-booker-prize-2026"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "low-confidence/unsourced checker; second checker sourced or standard fact confirms key"
+    },
+    {
+      "id": "m15g13",
+      "q": "2025 সালের বুকার পুরস্কার বিজয়ী 'ফ্লেশ' উপন্যাসের লেখক কে?",
+      "options": [
+        "সামান্থা হার্ভে",
+        "শেহান করুণাতিলকা",
+        "ডেভিড সালাই",
+        "পল লিঞ্চ"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g13",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "David Szalay wrote Flesh."
+        },
+        {
+          "id": "m15g13",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "thebookerprizes.com: Flesh by David Szalay, Booker 2025"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g14",
+      "q": "13 নভেম্বর 2026 রাষ্ট্রপতি ভবনে জাতীয় ক্রীড়া পুরস্কার 2025 কে প্রদান করেন?",
+      "options": [
+        "প্রধানমন্ত্রী নরেন্দ্র মোদি",
+        "রাষ্ট্রপতি দ্রৌপদী মুর্মু",
+        "উপরাষ্ট্রপতি",
+        "কেন্দ্রীয় ক্রীড়ামন্ত্রী"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g14",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The President presents the national sports awards."
+        },
+        {
+          "id": "m15g14",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "The President presents the National Sports Awards at Rashtrapati Bhavan (PIB MYAS); the 13 Nov date was not checked",
+          "issue": "unsourced"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "low-confidence/unsourced checker; second checker sourced or standard fact confirms key"
+    },
+    {
+      "id": "m15g15",
+      "q": "স্বচ্ছ সর্বেক্ষণ পুরস্কার 2025-26-এ সুপার স্বচ্ছ লিগে প্রথম স্থান পায় কোন শহর?",
+      "options": [
+        "নবি মুম্বই",
+        "সুরাট",
+        "বিজয়ওয়াড়া",
+        "ভোপাল"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g15",
+          "answer": "A",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "Not verified",
+          "working": "Guess."
+        },
+        {
+          "id": "m15g15",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2336057"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "low-confidence/unsourced checker; second checker sourced or standard fact confirms key"
+    },
+    {
+      "id": "m15g16",
+      "q": "ইউনেস্কো (UNESCO)-র সদর দপ্তর কোন শহরে অবস্থিত?",
+      "options": [
+        "জেনিভা",
+        "নিউইয়র্ক",
+        "প্যারিস",
+        "ভিয়েনা"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g16",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Paris."
+        },
+        {
+          "id": "m15g16",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "unesco.org: Paris"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g17",
+      "q": "আয়তনে বিশ্বের সবচেয়ে ছোট স্বাধীন দেশ কোনটি?",
+      "options": [
+        "মোনাকো",
+        "সান মারিনো",
+        "ভ্যাটিকান সিটি",
+        "মাল্টা"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g17",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Vatican City."
+        },
+        {
+          "id": "m15g17",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Vatican City, standard reference"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g18",
+      "q": "আন্তর্জাতিক বিচারালয় (ICJ)-এর সদর দপ্তর কোথায়?",
+      "options": [
+        "জেনিভা",
+        "ব্রাসেলস",
+        "হেগ",
+        "নিউইয়র্ক"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g18",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The Hague."
+        },
+        {
+          "id": "m15g18",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "icj-cij.org: Peace Palace, The Hague"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g19",
+      "q": "আফ্রিকার সর্বোচ্চ শৃঙ্গ কিলিমাঞ্জারো কোন দেশে অবস্থিত?",
+      "options": [
+        "কেনিয়া",
+        "উগান্ডা",
+        "ইথিওপিয়া",
+        "তানজানিয়া"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g19",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Tanzania."
+        },
+        {
+          "id": "m15g19",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Tanzania, NCERT geography"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g20",
+      "q": "সুয়েজ খাল কোন দুটি জলভাগকে যুক্ত করেছে?",
+      "options": [
+        "কৃষ্ণ সাগর ও ভূমধ্যসাগর",
+        "ভূমধ্যসাগর ও লোহিত সাগর",
+        "লোহিত সাগর ও আরব সাগর",
+        "আটলান্টিক ও প্রশান্ত মহাসাগর"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g20",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "It links the Mediterranean and the Red Sea."
+        },
+        {
+          "id": "m15g20",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Mediterranean Sea and Red Sea, NCERT"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g21",
+      "q": "বিশ্ব স্বাস্থ্য সংস্থা (WHO)-র সদর দপ্তর কোথায়?",
+      "options": [
+        "জেনিভা",
+        "প্যারিস",
+        "নিউইয়র্ক",
+        "রোম"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g21",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Geneva."
+        },
+        {
+          "id": "m15g21",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "who.int: Geneva"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g22",
+      "q": "'হর্ষচরিত' গ্রন্থের রচয়িতা কে?",
+      "options": [
+        "বাণভট্ট",
+        "কালিদাস",
+        "বিশাখদত্ত",
+        "কলহন"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g22",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Banabhatta."
+        },
+        {
+          "id": "m15g22",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Banabhatta, NCERT"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g23",
+      "q": "দিল্লি সালতানাতের দাস (মামলুক) বংশের প্রতিষ্ঠাতা কে?",
+      "options": [
+        "কুতুবউদ্দিন আইবক",
+        "ইলতুতমিশ",
+        "গিয়াসউদ্দিন বলবন",
+        "রাজিয়া সুলতানা"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g23",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Qutbuddin Aibak."
+        },
+        {
+          "id": "m15g23",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Qutbuddin Aibak, 1206, NCERT"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g24",
+      "q": "বক্সারের যুদ্ধ কোন সালে হয়েছিল?",
+      "options": [
+        "1757",
+        "1764",
+        "1761",
+        "1775"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g24",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "1764."
+        },
+        {
+          "id": "m15g24",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "1764, NCERT"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g25",
+      "q": "1905 সালে বঙ্গভঙ্গ কার্যকর হয় কোন ভাইসরয়ের আমলে?",
+      "options": [
+        "লর্ড মিন্টো",
+        "লর্ড ডালহৌসি",
+        "লর্ড কার্জন",
+        "লর্ড রিপন"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g25",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Lord Curzon."
+        },
+        {
+          "id": "m15g25",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Lord Curzon, NCERT"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g26",
+      "q": "লবণ সত্যাগ্রহে গান্ধিজি ডান্ডি অভিযান কোথা থেকে শুরু করেন?",
+      "options": [
+        "সেবাগ্রাম আশ্রম",
+        "চম্পারন",
+        "পোরবন্দর",
+        "সবরমতী আশ্রম"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g26",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Sabarmati Ashram."
+        },
+        {
+          "id": "m15g26",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Sabarmati Ashram, 12 March 1930, NCERT"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g27",
+      "q": "ভারতের সর্বোচ্চ পর্বতশৃঙ্গ কোনটি?",
+      "options": [
+        "কাঞ্চনজঙ্ঘা",
+        "আনামুদি",
+        "গুরু শিখর",
+        "ধৌলাগিরি"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m15g27",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "Officially K2 is India's highest peak; it is not among the options",
+          "working": "Kangchenjunga."
+        },
+        {
+          "id": "m15g27",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": true,
+          "working": "Kanchenjunga is the highest peak within India's administered territory. India officially claims K2 (Godwin-Austen), which is not among the options, so the answer is defensible only under the commonly used framing.",
+          "issue": "ambiguous"
+        }
+      ],
+      "verdict": "replaced",
+      "note": "K2 vs Kanchenjunga ambiguity; replaced by m15g46"
+    },
+    {
+      "id": "m15g28",
+      "q": "চিল্কা হ্রদ ভারতের কোন রাজ্যে অবস্থিত?",
+      "options": [
+        "অন্ধ্রপ্রদেশ",
+        "তামিলনাড়ু",
+        "কেরল",
+        "ওড়িশা"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g28",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Odisha."
+        },
+        {
+          "id": "m15g28",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Odisha, NCERT"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g29",
+      "q": "থর মরুভূমি ভারতের প্রধানত কোন রাজ্যে বিস্তৃত?",
+      "options": [
+        "গুজরাট",
+        "হরিয়ানা",
+        "পাঞ্জাব",
+        "রাজস্থান"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g29",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Rajasthan."
+        },
+        {
+          "id": "m15g29",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Rajasthan, NCERT"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g30",
+      "q": "কর্কটক্রান্তি রেখা ভারতের কয়টি রাজ্যের উপর দিয়ে গেছে?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g30",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "It crosses 8 states."
+        },
+        {
+          "id": "m15g30",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "8 states, NCERT Class 9 Contemporary India"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g31",
+      "q": "ব্রাহ্ম সমাজ প্রতিষ্ঠা করেন কে?",
+      "options": [
+        "দেবেন্দ্রনাথ ঠাকুর",
+        "কেশবচন্দ্র সেন",
+        "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+        "রাজা রামমোহন রায়"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g31",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "Under gs-west-bengal topic; fine",
+          "working": "Rammohun Roy founded the Brahmo Sabha in 1828."
+        },
+        {
+          "id": "m15g31",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Raja Rammohan Roy, 1828, WBBSE"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "low-confidence/unsourced checker; second checker sourced or standard fact confirms key"
+    },
+    {
+      "id": "m15g32",
+      "q": "কোন নদীকে 'বাংলার দুঃখ' বলা হত?",
+      "options": [
+        "অজয়",
+        "দামোদর",
+        "রূপনারায়ণ",
+        "ময়ূরাক্ষী"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g32",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Damodar."
+        },
+        {
+          "id": "m15g32",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Damodar, WBBSE geography"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g33",
+      "q": "ফারাক্কা ব্যারেজ পশ্চিমবঙ্গের কোন জেলায় অবস্থিত?",
+      "options": [
+        "মালদহ",
+        "নদিয়া",
+        "বীরভূম",
+        "মুর্শিদাবাদ"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g33",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Murshidabad."
+        },
+        {
+          "id": "m15g33",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Murshidabad district, fbp.gov.in"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g34",
+      "q": "রবীন্দ্রনাথ ঠাকুর প্রতিষ্ঠিত বিশ্বভারতী পশ্চিমবঙ্গের কোন জেলায়?",
+      "options": [
+        "বর্ধমান",
+        "বীরভূম",
+        "বাঁকুড়া",
+        "পুরুলিয়া"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g34",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Birbhum."
+        },
+        {
+          "id": "m15g34",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Birbhum (Santiniketan), visvabharati.ac.in"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g35",
+      "q": "সংবিধানের প্রস্তাবনায় 'সমাজতান্ত্রিক' ও 'ধর্মনিরপেক্ষ' শব্দ দুটি কোন সংশোধনীতে যুক্ত হয়?",
+      "options": [
+        "24তম",
+        "44তম",
+        "52তম",
+        "42তম"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g35",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "42nd Amendment."
+        },
+        {
+          "id": "m15g35",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "42nd Amendment 1976, legislative.gov.in"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g36",
+      "q": "ভোটাধিকারের বয়স 21 থেকে কমিয়ে 18 করা হয় কোন সংবিধান সংশোধনীতে?",
+      "options": [
+        "42তম",
+        "44তম",
+        "61তম",
+        "73তম"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g36",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "61st Amendment."
+        },
+        {
+          "id": "m15g36",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "61st Amendment 1988"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g37",
+      "q": "6 থেকে 14 বছর বয়সীদের শিক্ষার অধিকারকে মৌলিক অধিকার করা হয় কোন সংশোধনীতে?",
+      "options": [
+        "76তম",
+        "91তম",
+        "86তম",
+        "97তম"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g37",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "86th Amendment."
+        },
+        {
+          "id": "m15g37",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "86th Amendment 2002, Art 21A"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g38",
+      "q": "ভারতীয় রিজার্ভ ব্যাঙ্ক কোন সালে প্রতিষ্ঠিত হয়?",
+      "options": [
+        "1921",
+        "1935",
+        "1949",
+        "1955"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g38",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "1935."
+        },
+        {
+          "id": "m15g38",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "rbi.org.in: 1 April 1935"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g39",
+      "q": "ভিনেগারের প্রধান অম্লীয় উপাদান কোনটি?",
+      "options": [
+        "অ্যাসিটিক অ্যাসিড",
+        "সাইট্রিক অ্যাসিড",
+        "ল্যাকটিক অ্যাসিড",
+        "ট্যারটারিক অ্যাসিড"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g39",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Acetic acid."
+        },
+        {
+          "id": "m15g39",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Acetic acid, NCERT science"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g40",
+      "q": "প্লাস্টার অব প্যারিস তৈরি হয় কোন পদার্থকে উত্তপ্ত করে?",
+      "options": [
+        "চুনাপাথর",
+        "জিপসাম",
+        "ম্যাগনেসাইট",
+        "বক্সাইট"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g40",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Heating gypsum."
+        },
+        {
+          "id": "m15g40",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Gypsum, NCERT Class 10 chemistry"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m15g41",
+      "q": "25 নভেম্বর 2026 কেন্দ্রীয় মন্ত্রিসভা 11,000 কোটি টাকার কনস্ট্রাকশন ও ইনফ্রাস্ট্রাকচার ইকুইপমেন্ট (CIE) ম্যানুফ্যাকচারিং ইকোসিস্টেম প্রকল্প অনুমোদন করে, এটি কোন মন্ত্রকের অধীনে?",
+      "options": [
+        "ভারী শিল্প মন্ত্রক",
+        "সড়ক পরিবহণ ও জাতীয় সড়ক মন্ত্রক",
+        "বাণিজ্য ও শিল্প মন্ত্রক",
+        "আবাসন ও নগর বিষয়ক মন্ত্রক"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m15g41",
+          "answer": "A",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "Not verified",
+          "working": "Capital goods schemes come under the Ministry of Heavy Industries."
+        },
+        {
+          "id": "m15g41",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://www.drishtiias.com/daily-updates/daily-news-analysis/cabinet-approves-11000-crore-cie-manufacturing-scheme (Ministry of Heavy Industries)"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "spare unused"
+    },
+    {
+      "id": "m15g42",
+      "q": "4 নভেম্বর 2026 কেন্দ্রীয় মন্ত্রিসভা 92 গিগাওয়াট-ঘণ্টা গ্রিড-স্কেল এনার্জি স্টোরেজ গড়তে কত কোটি টাকার ভায়াবিলিটি গ্যাপ ফান্ডিং অনুমোদন করে?",
+      "options": [
+        "11,000",
+        "14,500",
+        "5,000",
+        "3,230"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m15g42",
+          "answer": "B",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "Not verified",
+          "working": "Guess."
+        },
+        {
+          "id": "m15g42",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "https://www.pv-magazine-india.com/2026/11/05/cabinet-approves-inr-14500-crore-viability-gap-funding-scheme-for-development-of-92-gwh-grid-scale-energy-storage-systems/ Most outlets report Rs 14,500 crore; one (Swarajya) reports Rs 17,500 crore. I did not find the PIB release.",
+          "issue": "ambiguous"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "spare unused; sources conflict 14,500 vs 17,500"
+    },
+    {
+      "id": "m15g43",
+      "q": "2026 আন্ডার-19 এশিয়া কাপের ফাইনাল (যেখানে ভারত রেকর্ড নবম খেতাব জেতে) কোন শহরে অনুষ্ঠিত হয়?",
+      "options": [
+        "দুবাই",
+        "মাস্কট",
+        "কলম্বো",
+        "ঢাকা"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m15g43",
+          "answer": "A",
+          "confidence": 2,
+          "second_defensible": true,
+          "issue": "Not verified",
+          "working": "Recent editions were held in Dubai."
+        },
+        {
+          "id": "m15g43",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "https://www.khaleejtimes.com/cricket/india-beat-pakistan-u19-asia-cup-2026-final-oman The final was at Al Amerat (Muscat), Oman; Al Amerat is outside Muscat city proper."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "spare unused; checkers disagree"
+    },
+    {
+      "id": "m15g44",
+      "q": "জাতীয় ক্রীড়া পুরস্কার 2025-এ কয়টি নিয়মিত অর্জুন পুরস্কার দেওয়া হয়?",
+      "options": [
+        "15",
+        "20",
+        "17",
+        "25"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m15g44",
+          "answer": "C",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "Not verified",
+          "working": "Guess."
+        },
+        {
+          "id": "m15g44",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://pib.gov.in/PressReleasePage.aspx?PRID=2300762 (17 Arjuna awards)"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "spare unused"
+    },
+    {
+      "id": "m15g45",
+      "q": "অস্ট্রেলিয়ার রাজধানী কোন শহর?",
+      "options": [
+        "ক্যানবেরা",
+        "সিডনি",
+        "মেলবোর্ন",
+        "পার্থ"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g45",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Canberra."
+        },
+        {
+          "id": "m15g45",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Canberra"
+        }
+      ],
+      "verdict": "replaced",
+      "note": "clean spare moved in for m15g03"
+    },
+    {
+      "id": "m15g46",
+      "q": "পশ্চিমঘাট পর্বতমালার সর্বোচ্চ শৃঙ্গ কোনটি?",
+      "options": [
+        "দোদাবেত্তা",
+        "মহেন্দ্রগিরি",
+        "কাঞ্চনজঙ্ঘা",
+        "আনামুদি"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15g46",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Anamudi."
+        },
+        {
+          "id": "m15g46",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Anamudi, NCERT"
+        }
+      ],
+      "verdict": "replaced",
+      "note": "clean spare moved in for m15g27"
+    }
+  ]
+}

@@ -10,12 +10,26 @@
       "related": "Australia topped the medal table with 70 gold and 171 medals in all; England was second and Canada third. Glasgow 2026 had only 10 sports.",
       "related_bn": "70টি সোনা-সহ মোট 171টি পদক জিতে অস্ট্রেলিয়া শীর্ষে ছিল; ইংল্যান্ড দ্বিতীয় ও কানাডা তৃতীয় হয়েছে। গ্লাসগো 2026-এ মাত্র 10টি খেলা ছিল।",
       "sources": [
-        {"url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/2nd/English/files/basic-html/page36.html", "publisher": "New India Samachar (PIB), 16-31 Aug 2026", "official": true},
-        {"url": "https://theprint.in/sport/india-finish-fourth-on-medals-table-as-australia-top-chart-yet-again/3003744/", "publisher": "ThePrint (PTI)", "official": false},
-        {"url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Games", "publisher": "Wikipedia", "official": false}
+        {
+          "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/2nd/English/files/basic-html/page36.html",
+          "publisher": "New India Samachar (PIB), 16-31 Aug 2026",
+          "official": true
+        },
+        {
+          "url": "https://theprint.in/sport/india-finish-fourth-on-medals-table-as-australia-top-chart-yet-again/3003744/",
+          "publisher": "ThePrint (PTI)",
+          "official": false
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Games",
+          "publisher": "Wikipedia",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-cwg-2030-ahmedabad",
@@ -27,28 +41,53 @@
       "related": "India has hosted the Commonwealth Games once before, at New Delhi in 2010; the first Games (British Empire Games) were held at Hamilton, Canada, in 1930.",
       "related_bn": "এর আগে ভারত একবারই কমনওয়েলথ গেমস আয়োজন করেছে, 2010 সালে নয়াদিল্লিতে; প্রথম গেমস (ব্রিটিশ এম্পায়ার গেমস) হয়েছিল 1930 সালে কানাডার হ্যামিলটনে।",
       "sources": [
-        {"url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/2nd/English/files/basic-html/page37.html", "publisher": "New India Samachar (PIB), 16-31 Aug 2026", "official": true},
-        {"url": "https://www.etvbharat.com/en/sports/commonwealth-games-2026-ends-neeraj-chopra-and-pt-usha-receive-cwg-flag-ahmedabad-to-host-cwg-2030-enn26080300701", "publisher": "ETV Bharat", "official": false}
+        {
+          "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/2nd/English/files/basic-html/page37.html",
+          "publisher": "New India Samachar (PIB), 16-31 Aug 2026",
+          "official": true
+        },
+        {
+          "url": "https://www.etvbharat.com/en/sports/commonwealth-games-2026-ends-neeraj-chopra-and-pt-usha-receive-cwg-flag-ahmedabad-to-host-cwg-2030-enn26080300701",
+          "publisher": "ETV Bharat",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-cwg-boxing-seven-gold",
       "category": "sports",
       "month": "2026-08",
       "date": "2026-08-02",
-      "statement_en": "Indian boxers won 10 medals (7 gold and 3 silver) at the Glasgow 2026 Commonwealth Games, India's most successful boxing campaign in Commonwealth Games history and its biggest gold haul from any sport at these Games.",
-      "statement_bn": "গ্লাসগো 2026 কমনওয়েলথ গেমসে ভারতীয় বক্সাররা 10টি পদক (7টি সোনা ও 3টি রুপো) জিতেছেন; কমনওয়েলথ গেমসের ইতিহাসে বক্সিংয়ে এটাই ভারতের সেরা সাফল্য এবং এই গেমসে কোনও একটি খেলায় ভারতের সর্বাধিক সোনা।",
+      "statement_en": "Indian boxers won 10 medals (7 gold and 3 silver) at the Glasgow 2026 Commonwealth Games, India's most successful boxing campaign in Commonwealth Games history.",
+      "statement_bn": "গ্লাসগো 2026 কমনওয়েলথ গেমসে ভারতীয় বক্সাররা 10টি পদক (7টি সোনা ও 3টি রুপো) জিতেছেন; কমনওয়েলথ গেমসের ইতিহাসে বক্সিংয়ে এটাই ভারতের সেরা সাফল্য।",
       "related": "Glasgow 2026 was a scaled-down Games of 10 sports; wrestling and shooting, traditional Indian medal sports, were not on the programme.",
       "related_bn": "গ্লাসগো 2026 ছিল মাত্র 10টি খেলার ছোট আকারের গেমস; ভারতের চিরাচরিত পদকের খেলা কুস্তি ও শুটিং এতে ছিল না।",
       "sources": [
-        {"url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/2nd/English/files/basic-html/page37.html", "publisher": "New India Samachar (PIB), 16-31 Aug 2026", "official": true},
-        {"url": "https://theprint.in/sport/india-finish-fourth-on-medals-table-as-australia-top-chart-yet-again/3003744/", "publisher": "ThePrint (PTI)", "official": false},
-        {"url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Games", "publisher": "Wikipedia", "official": false}
+        {
+          "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/2nd/English/files/basic-html/page37.html",
+          "publisher": "New India Samachar (PIB), 16-31 Aug 2026",
+          "official": true
+        },
+        {
+          "url": "https://theprint.in/sport/india-finish-fourth-on-medals-table-as-australia-top-chart-yet-again/3003744/",
+          "publisher": "ThePrint (PTI)",
+          "official": false
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Games",
+          "publisher": "Wikipedia",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed unverified claim 'biggest gold haul from any sport'."
     },
     {
       "id": "f-2026-08-fih-mens-world-cup-germany",
@@ -60,12 +99,26 @@
       "related": "The 2026 World Cup was co-hosted by Belgium and the Netherlands (Wavre and Amstelveen); Germany were defending champions, having won the 2023 edition at Bhubaneswar. India's only men's World Cup title came in 1975.",
       "related_bn": "2026 বিশ্বকাপের যৌথ আয়োজক ছিল বেলজিয়াম ও নেদারল্যান্ডস (ওয়াভর ও আমস্টেলভিন); জার্মানি ছিল গতবারের চ্যাম্পিয়ন, 2023 সালে ভুবনেশ্বরে তারা খেতাব জিতেছিল। পুরুষ হকি বিশ্বকাপে ভারতের একমাত্র খেতাব 1975 সালে।",
       "sources": [
-        {"url": "https://newsonair.gov.in/germany-retain-fih-mens-hockey-world-cup-title-with-1-0-win-over-spain/", "publisher": "News On AIR (Prasar Bharati)", "official": true},
-        {"url": "https://www.outlookindia.com/sports/hockey/germany-vs-spain-fih-mens-world-cup-2026-match-report-wavre", "publisher": "Outlook India", "official": false},
-        {"url": "https://en.wikipedia.org/wiki/2026_Men%27s_FIH_Hockey_World_Cup", "publisher": "Wikipedia", "official": false}
+        {
+          "url": "https://newsonair.gov.in/germany-retain-fih-mens-hockey-world-cup-title-with-1-0-win-over-spain/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.outlookindia.com/sports/hockey/germany-vs-spain-fih-mens-world-cup-2026-match-report-wavre",
+          "publisher": "Outlook India",
+          "official": false
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_Men%27s_FIH_Hockey_World_Cup",
+          "publisher": "Wikipedia",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-bwf-world-championships-new-delhi",
@@ -77,12 +130,26 @@
       "related": "India's only medal was a women's doubles bronze by Treesa Jolly and Gayatri Gopichand; P.V. Sindhu became India's first badminton world champion at Basel in 2019.",
       "related_bn": "ভারতের একমাত্র পদক মহিলাদের ডাবলসে ট্রিসা জলি ও গায়ত্রী গোপীচাঁদের ব্রোঞ্জ; 2019 সালে বাসেলে পি. ভি. সিন্ধু ভারতের প্রথম ব্যাডমিন্টন বিশ্বচ্যাম্পিয়ন হন।",
       "sources": [
-        {"url": "https://oca.asia/news/7763-koreas-an-wins-second-world-badminton-title.html", "publisher": "Olympic Council of Asia", "official": true},
-        {"url": "https://en.wikipedia.org/wiki/2026_BWF_World_Championships", "publisher": "Wikipedia", "official": false},
-        {"url": "https://www.outlookindia.com/sports/badminton/bwf-world-championships-2026-wrap-winners-treesa-jolly-gayatri-gopichand-bronze-french-dominance-alex-lanier-an-se-young-highlights", "publisher": "Outlook India", "official": false}
+        {
+          "url": "https://oca.asia/news/7763-koreas-an-wins-second-world-badminton-title.html",
+          "publisher": "Olympic Council of Asia",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_BWF_World_Championships",
+          "publisher": "Wikipedia",
+          "official": false
+        },
+        {
+          "url": "https://www.outlookindia.com/sports/badminton/bwf-world-championships-2026-wrap-winners-treesa-jolly-gayatri-gopichand-bronze-french-dominance-alex-lanier-an-se-young-highlights",
+          "publisher": "Outlook India",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-treesa-gayatri-worlds-bronze",
@@ -94,12 +161,31 @@
       "related": "The previous Indian women's doubles medal at the Worlds was a bronze by Jwala Gutta and Ashwini Ponnappa in 2011.",
       "related_bn": "এর আগে বিশ্ব চ্যাম্পিয়নশিপে মহিলাদের ডাবলসে ভারতের পদক ছিল 2011 সালে জ্বালা গুট্টা ও অশ্বিনী পোনাপ্পার ব্রোঞ্জ।",
       "sources": [
-        {"url": "https://newsonair.gov.in/government-announced-national-sports-awards-2025/", "publisher": "News On AIR (Prasar Bharati)", "official": true},
-        {"url": "https://en.wikipedia.org/wiki/2026_BWF_World_Championships", "publisher": "Wikipedia", "official": false},
-        {"url": "https://www.outlookindia.com/sports/badminton/bwf-world-championships-2026-wrap-winners-treesa-jolly-gayatri-gopichand-bronze-french-dominance-alex-lanier-an-se-young-highlights", "publisher": "Outlook India", "official": false}
+        {
+          "url": "https://newsonair.gov.in/government-announced-national-sports-awards-2025/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_BWF_World_Championships",
+          "publisher": "Wikipedia",
+          "official": false
+        },
+        {
+          "url": "https://www.outlookindia.com/sports/badminton/bwf-world-championships-2026-wrap-winners-treesa-jolly-gayatri-gopichand-bronze-french-dominance-alex-lanier-an-se-young-highlights",
+          "publisher": "Outlook India",
+          "official": false
+        },
+        {
+          "url": "https://thebridge.in/others/national-sports-awards-2025-khel-ratna-57289",
+          "publisher": "verifier",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-praggnanandhaa-grand-chess-tour",
@@ -111,13 +197,31 @@
       "related": "Praggnanandhaa is from Chennai, Tamil Nadu; Viswanathan Anand became India's first Grandmaster in 1988.",
       "related_bn": "প্রজ্ঞানন্দ তামিলনাড়ুর চেন্নাইয়ের বাসিন্দা; 1988 সালে বিশ্বনাথন আনন্দ ভারতের প্রথম গ্র্যান্ডমাস্টার হন।",
       "sources": [
-        {"url": "https://grandchesstour.org/news/grandmaster-praggnanandhaa-rameshbabu-crowned-winner-of-2026-gct-finals-and-overall-gct-champion/", "publisher": "Grand Chess Tour (organiser)", "official": true},
-        {"url": "https://www.fide.com/praggnanandhaa-rameshbabu-wins-grand-chess-tour-2026/", "publisher": "FIDE", "official": true},
-        {"url": "https://newsonair.gov.in/r-praggnanandhaa-creates-history-becomes-1st-indian-to-win-grand-chess-tour/", "publisher": "News On AIR (Prasar Bharati)", "official": true},
-        {"url": "https://thebridge.in/chess/praggnanandhaa-first-idnian-grand-chess-tour-win-57388", "publisher": "The Bridge", "official": false}
+        {
+          "url": "https://grandchesstour.org/news/grandmaster-praggnanandhaa-rameshbabu-crowned-winner-of-2026-gct-finals-and-overall-gct-champion/",
+          "publisher": "Grand Chess Tour (organiser)",
+          "official": true
+        },
+        {
+          "url": "https://www.fide.com/praggnanandhaa-rameshbabu-wins-grand-chess-tour-2026/",
+          "publisher": "FIDE",
+          "official": true
+        },
+        {
+          "url": "https://newsonair.gov.in/r-praggnanandhaa-creates-history-becomes-1st-indian-to-win-grand-chess-tour/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://thebridge.in/chess/praggnanandhaa-first-idnian-grand-chess-tour-win-57388",
+          "publisher": "The Bridge",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-praggnanandhaa-saint-louis-rapid-blitz",
@@ -129,11 +233,21 @@
       "related": "The Saint Louis Rapid & Blitz is played at the Saint Louis Chess Club in Missouri, USA, which also hosts the Grand Chess Tour Finals.",
       "related_bn": "সেন্ট লুইস র‍্যাপিড অ্যান্ড ব্লিৎজ খেলা হয় আমেরিকার মিসৌরির সেন্ট লুইস চেস ক্লাবে, যেখানে গ্র্যান্ড চেস ট্যুর ফাইনালসও হয়।",
       "sources": [
-        {"url": "https://www.fide.com/praggnanandhaa-triumphs-at-saint-louis-rapid-blitz-2026/", "publisher": "FIDE", "official": true},
-        {"url": "https://newsonair.gov.in/indian-grandmaster-r-praggnanandhaa-clinches-grand-chess-tour-st-louis-rapid-blitz-title/", "publisher": "News On AIR (Prasar Bharati)", "official": true}
+        {
+          "url": "https://www.fide.com/praggnanandhaa-triumphs-at-saint-louis-rapid-blitz-2026/",
+          "publisher": "FIDE",
+          "official": true
+        },
+        {
+          "url": "https://newsonair.gov.in/indian-grandmaster-r-praggnanandhaa-clinches-grand-chess-tour-st-louis-rapid-blitz-title/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-u20-athletics-basant-meghwal",
@@ -145,11 +259,21 @@
       "related": "Shahnavaz Khan won the long jump bronze (7.84 m); Neeraj Chopra won javelin gold at the 2016 World U20 Championships in Bydgoszcz, Poland.",
       "related_bn": "লং জাম্পে শাহনওয়াজ খান ব্রোঞ্জ (7.84 মিটার) পেয়েছেন; 2016 সালে পোল্যান্ডের বিডগোশচে বিশ্ব অনূর্ধ্ব-20 চ্যাম্পিয়নশিপে নীরজ চোপড়া জ্যাভলিনে সোনা জিতেছিলেন।",
       "sources": [
-        {"url": "https://newsonair.gov.in/indias-medal-tally-rises-to-3-at-world-athletics-under-20-championships/", "publisher": "News On AIR (Prasar Bharati)", "official": true},
-        {"url": "https://thebridge.in/athletics/list-of-indian-medalists-world-u20-cships-2026-57231", "publisher": "The Bridge", "official": false}
+        {
+          "url": "https://newsonair.gov.in/indias-medal-tally-rises-to-3-at-world-athletics-under-20-championships/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://thebridge.in/athletics/list-of-indian-medalists-world-u20-cships-2026-57231",
+          "publisher": "The Bridge",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-u20-athletics-ashish-yadav",
@@ -161,43 +285,75 @@
       "related": "World Athletics, the global governing body of athletics, is headquartered in Monaco.",
       "related_bn": "অ্যাথলেটিক্সের আন্তর্জাতিক নিয়ামক সংস্থা ওয়ার্ল্ড অ্যাথলেটিক্সের সদর দফতর মোনাকোয়।",
       "sources": [
-        {"url": "https://newsonair.gov.in/ashish-yadav-wins-silver-in-mens-javelin-throw-at-world-athletics-u20-championships-in-us/", "publisher": "News On AIR (Prasar Bharati)", "official": true},
-        {"url": "https://thebridge.in/athletics/list-of-indian-medalists-world-u20-cships-2026-57231", "publisher": "The Bridge", "official": false}
+        {
+          "url": "https://newsonair.gov.in/ashish-yadav-wins-silver-in-mens-javelin-throw-at-world-athletics-u20-championships-in-us/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://thebridge.in/athletics/list-of-indian-medalists-world-u20-cships-2026-57231",
+          "publisher": "The Bridge",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-neeraj-lausanne-diamond-league",
       "category": "sports",
       "month": "2026-08",
       "date": "2026-08-21",
-      "statement_en": "Neeraj Chopra finished second at the Lausanne Diamond League on 21 August 2026 with a season-best throw of 88.05 m; Sri Lanka's Rumesh Pathirage won with 88.14 m.",
-      "statement_bn": "21 আগস্ট 2026 লোজান ডায়মন্ড লিগে মরসুমের সেরা 88.05 মিটার ছুড়ে নীরজ চোপড়া দ্বিতীয় হয়েছেন; 88.14 মিটার ছুড়ে জিতেছেন শ্রীলঙ্কার রুমেশ পাথিরাগে।",
+      "statement_en": "Neeraj Chopra finished second at the Lausanne Diamond League in August 2026 with a season-best throw of 88.05 m; Sri Lanka's Rumesh Pathirage won with 88.14 m.",
+      "statement_bn": "আগস্ট 2026-এ লোজান ডায়মন্ড লিগে মরসুমের সেরা 88.05 মিটার ছুড়ে নীরজ চোপড়া দ্বিতীয় হয়েছেন; 88.14 মিটার ছুড়ে জিতেছেন শ্রীলঙ্কার রুমেশ পাথিরাগে।",
       "related": "Neeraj Chopra won javelin gold at the Tokyo 2020 Olympics and silver at Paris 2024; Lausanne is in Switzerland.",
       "related_bn": "নীরজ চোপড়া টোকিও 2020 অলিম্পিকে জ্যাভলিনে সোনা ও প্যারিস 2024-এ রুপো জিতেছিলেন; লোজান সুইৎজারল্যান্ডে।",
       "sources": [
-        {"url": "https://newsonair.gov.in/neeraj-chopra-finishes-second-at-lausanne-diamond-league-with-season-best-throw/", "publisher": "News On AIR (Prasar Bharati)", "official": true},
-        {"url": "https://www.oneindia.com/sports/neeraj-chopra-impresses-with-88-05m-throw-at-lausanne-diamond-league-8183843.html", "publisher": "OneIndia", "official": false}
+        {
+          "url": "https://newsonair.gov.in/neeraj-chopra-finishes-second-at-lausanne-diamond-league-with-season-best-throw/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.oneindia.com/sports/neeraj-chopra-impresses-with-88-05m-throw-at-lausanne-diamond-league-8183843.html",
+          "publisher": "OneIndia",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Exact meet date not established (AIR/OneIndia reports dated 22 August); date removed."
     },
     {
       "id": "f-2026-08-federer-tennis-hall-of-fame",
       "category": "sports",
       "month": "2026-08",
       "date": "2026-08-29",
-      "statement_en": "Swiss tennis great Roger Federer was inducted into the International Tennis Hall of Fame at Newport, USA, in August 2026 (29 August), with broadcaster Mary Carillo inducted as a contributor.",
-      "statement_bn": "আগস্ট 2026-এ (29 আগস্ট) সুইস টেনিস কিংবদন্তি রজার ফেডেরারকে আমেরিকার নিউপোর্টে আন্তর্জাতিক টেনিস হল অফ ফেমে অন্তর্ভুক্ত করা হয়; সম্প্রচারক মেরি ক্যারিলো অন্তর্ভুক্ত হন অবদানকারী হিসেবে।",
+      "statement_en": "Swiss tennis great Roger Federer was inducted into the International Tennis Hall of Fame at Newport, USA, in August 2026, with broadcaster Mary Carillo inducted as a contributor.",
+      "statement_bn": "আগস্ট 2026-এ সুইস টেনিস কিংবদন্তি রজার ফেডেরারকে আমেরিকার নিউপোর্টে আন্তর্জাতিক টেনিস হল অফ ফেমে অন্তর্ভুক্ত করা হয়; সম্প্রচারক মেরি ক্যারিলো অন্তর্ভুক্ত হন অবদানকারী হিসেবে।",
       "related": "Federer won 20 Grand Slam singles titles, including 8 Wimbledon men's singles titles, a record.",
       "related_bn": "ফেডেরার 20টি গ্র্যান্ড স্ল্যাম সিঙ্গলস খেতাব জিতেছেন, যার মধ্যে রেকর্ড 8টি উইম্বলডন পুরুষ সিঙ্গলস।",
       "sources": [
-        {"url": "https://www.tennisfame.com/", "publisher": "International Tennis Hall of Fame", "official": true},
-        {"url": "https://en.wikipedia.org/wiki/Portal:Current_events/August_2026", "publisher": "Wikipedia (Current events, August 2026)", "official": false}
+        {
+          "url": "https://www.tennisfame.com/",
+          "publisher": "International Tennis Hall of Fame",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events/August_2026",
+          "publisher": "Wikipedia (Current events, August 2026)",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Exact induction date not confirmed (ITHF news post dated 30 Aug); specific date removed."
     },
     {
       "id": "f-2026-08-national-sports-awards-2025-no-khel-ratna",
@@ -209,11 +365,21 @@
       "related": "The selection committee was chaired by former Supreme Court judge Justice (retd.) Arun Kumar Mishra; the Khel Ratna was renamed after Major Dhyan Chand in 2021.",
       "related_bn": "নির্বাচক কমিটির চেয়ারম্যান ছিলেন সুপ্রিম কোর্টের প্রাক্তন বিচারপতি অরুণ কুমার মিশ্র; 2021 সালে খেলরত্নের নামকরণ হয় মেজর ধ্যানচাঁদের নামে।",
       "sources": [
-        {"url": "https://newsonair.gov.in/government-announced-national-sports-awards-2025/", "publisher": "News On AIR (Prasar Bharati)", "official": true},
-        {"url": "https://thebridge.in/others/national-sports-awards-2025-khel-ratna-57289", "publisher": "The Bridge", "official": false}
+        {
+          "url": "https://newsonair.gov.in/government-announced-national-sports-awards-2025/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://thebridge.in/others/national-sports-awards-2025-khel-ratna-57289",
+          "publisher": "The Bridge",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-dronacharya-award-2025",
@@ -225,11 +391,21 @@
       "related": "The Dronacharya Award honours sports coaches; Dharmendra Singh Yadav and Virender Kumar received the Dronacharya (Lifetime) for 2025.",
       "related_bn": "দ্রোণাচার্য পুরস্কার দেওয়া হয় ক্রীড়া প্রশিক্ষকদের; 2025-এর দ্রোণাচার্য (আজীবন) পেয়েছেন ধর্মেন্দ্র সিং যাদব ও বীরেন্দ্র কুমার।",
       "sources": [
-        {"url": "https://newsonair.gov.in/government-announced-national-sports-awards-2025/", "publisher": "News On AIR (Prasar Bharati)", "official": true},
-        {"url": "https://thebridge.in/others/national-sports-awards-2025-khel-ratna-57289", "publisher": "The Bridge", "official": false}
+        {
+          "url": "https://newsonair.gov.in/government-announced-national-sports-awards-2025/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://thebridge.in/others/national-sports-awards-2025-khel-ratna-57289",
+          "publisher": "The Bridge",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-dirac-medal-deepak-dhar",
@@ -241,11 +417,21 @@
       "related": "The Dirac Medal is given by ICTP (the Abdus Salam International Centre for Theoretical Physics), Trieste, Italy, and is announced every year on 8 August, Paul Dirac's birthday.",
       "related_bn": "ডিরাক পদক দেয় ইতালির ত্রিয়েস্তের আইসিটিপি (আবদুস সালাম ইন্টারন্যাশনাল সেন্টার ফর থিওরেটিক্যাল ফিজিক্স); প্রতি বছর পল ডিরাকের জন্মদিন 8 আগস্ট এটি ঘোষিত হয়।",
       "sources": [
-        {"url": "https://www.ictp.it/news/2026/8/ictp-announces-2026-dirac-medal-recipients", "publisher": "ICTP (awarding body)", "official": true},
-        {"url": "https://currentaffairs.adda247.com/indian-physicist-deepak-dhar-wins-2026-dirac-medal/", "publisher": "Adda247", "official": false}
+        {
+          "url": "https://www.ictp.it/news/2026/8/ictp-announces-2026-dirac-medal-recipients",
+          "publisher": "ICTP (awarding body)",
+          "official": true
+        },
+        {
+          "url": "https://currentaffairs.adda247.com/indian-physicist-deepak-dhar-wins-2026-dirac-medal/",
+          "publisher": "Adda247",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-modi-oliy-darajali-dustlik",
@@ -257,11 +443,21 @@
       "related": "Tashkent is the capital of Uzbekistan and its currency is the som; Prime Minister Lal Bahadur Shastri died in Tashkent in 1966 after signing the Tashkent Declaration.",
       "related_bn": "উজবেকিস্তানের রাজধানী তাসখন্দ, মুদ্রা সোম; 1966 সালে তাসখন্দ চুক্তি স্বাক্ষরের পর প্রধানমন্ত্রী লালবাহাদুর শাস্ত্রী তাসখন্দেই প্রয়াত হন।",
       "sources": [
-        {"url": "https://newsonair.gov.in/pm-modi-conferred-with-uzbekistans-supreme-state-award-order-of-oliy-darajali-dustlik/", "publisher": "News On AIR (Prasar Bharati)", "official": true},
-        {"url": "https://www.deccanherald.com/india/pm-modi-conferred-with-uzbekistans-prestigious-order-of-oliy-darajali-dostlik-4129023", "publisher": "Deccan Herald (PTI)", "official": false}
+        {
+          "url": "https://newsonair.gov.in/pm-modi-conferred-with-uzbekistans-supreme-state-award-order-of-oliy-darajali-dustlik/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.deccanherald.com/india/pm-modi-conferred-with-uzbekistans-prestigious-order-of-oliy-darajali-dostlik-4129023",
+          "publisher": "Deccan Herald (PTI)",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-kerala-renamed-keralam",
@@ -273,12 +469,31 @@
       "related": "Article 3 of the Constitution empowers Parliament to alter the name of a State, which is changed in the First Schedule; Orissa was renamed Odisha in 2011.",
       "related_bn": "সংবিধানের 3 নং অনুচ্ছেদ অনুযায়ী সংসদ কোনও রাজ্যের নাম বদলাতে পারে, যা প্রথম তফসিলে সংশোধিত হয়; 2011 সালে উড়িষ্যার নাম বদলে ওড়িশা করা হয়েছিল।",
       "sources": [
-        {"url": "https://www.onmanorama.com/news/kerala/2026/08/26/its-official-kerala-is-now-keralam-as-centre-notifies-name-change.html", "publisher": "Onmanorama", "official": false},
-        {"url": "https://en.wikipedia.org/wiki/Keralam", "publisher": "Wikipedia", "official": false},
-        {"url": "https://newsonair.gov.in/prez-murmu-appoints-six-governors-rajendra-vishwanath-arlekar-moved-to-tamil-nadu-op-mathur-to-keralam/", "publisher": "News On AIR (Prasar Bharati), official use of 'Governor of Keralam', Oct 2026", "official": true}
+        {
+          "url": "https://www.onmanorama.com/news/kerala/2026/08/26/its-official-kerala-is-now-keralam-as-centre-notifies-name-change.html",
+          "publisher": "Onmanorama",
+          "official": false
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Keralam",
+          "publisher": "Wikipedia",
+          "official": false
+        },
+        {
+          "url": "https://newsonair.gov.in/prez-murmu-appoints-six-governors-rajendra-vishwanath-arlekar-moved-to-tamil-nadu-op-mathur-to-keralam/",
+          "publisher": "News On AIR (Prasar Bharati), official use of 'Governor of Keralam', Oct 2026",
+          "official": true
+        },
+        {
+          "url": "https://prsindia.org/sessiontrack/monsoon-session-2026/session-wrap",
+          "publisher": "verifier",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-supreme-court-judges-38",
@@ -290,11 +505,26 @@
       "related": "The parent law is the Supreme Court (Number of Judges) Act, 1956; Article 124 of the Constitution establishes the Supreme Court, and Article 123 lets the President promulgate Ordinances.",
       "related_bn": "মূল আইনটি সুপ্রিম কোর্ট (বিচারপতির সংখ্যা) আইন, 1956; সংবিধানের 124 নং অনুচ্ছেদে সুপ্রিম কোর্ট গঠিত, আর 123 নং অনুচ্ছেদে রাষ্ট্রপতি অধ্যাদেশ জারি করেন।",
       "sources": [
-        {"url": "https://www.livelaw.in/top-stories/president-grants-assent-to-law-increasing-strength-of-supreme-court-judges-to-38-545405", "publisher": "LiveLaw", "official": false},
-        {"url": "https://www.newsonair.gov.in/president-approves-increase-in-sanctioned-strength-of-judges-in-supreme-court-from-33-to-37/", "publisher": "News On AIR (Prasar Bharati), May 2026 Ordinance", "official": true}
+        {
+          "url": "https://www.livelaw.in/top-stories/president-grants-assent-to-law-increasing-strength-of-supreme-court-judges-to-38-545405",
+          "publisher": "LiveLaw",
+          "official": false
+        },
+        {
+          "url": "https://www.newsonair.gov.in/president-approves-increase-in-sanctioned-strength-of-judges-in-supreme-court-from-33-to-37/",
+          "publisher": "News On AIR (Prasar Bharati), May 2026 Ordinance",
+          "official": true
+        },
+        {
+          "url": "https://prsindia.org/sessiontrack/monsoon-session-2026/session-wrap",
+          "publisher": "verifier",
+          "official": false
+        }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-vande-mataram-national-honour-act",
@@ -306,11 +536,21 @@
       "related": "It amends the Prevention of Insults to National Honour Act, 1971; 'Vande Mataram' was written by Bankim Chandra Chattopadhyay and appears in his novel 'Anandamath' (1882).",
       "related_bn": "এটি জাতীয় সম্মান অবমাননা প্রতিরোধ আইন, 1971-এর সংশোধন; 'বন্দে মাতরম্' বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের রচনা, যা তাঁর 'আনন্দমঠ' (1882) উপন্যাসে আছে।",
       "sources": [
-        {"url": "https://newsonair.gov.in/president-murmu-gives-assent-to-national-honour-amendment-bill-2026/", "publisher": "News On AIR (Prasar Bharati)", "official": true},
-        {"url": "https://prsindia.org/sessiontrack/monsoon-session-2026/session-wrap", "publisher": "PRS Legislative Research", "official": false}
+        {
+          "url": "https://newsonair.gov.in/president-murmu-gives-assent-to-national-honour-amendment-bill-2026/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://prsindia.org/sessiontrack/monsoon-session-2026/session-wrap",
+          "publisher": "PRS Legislative Research",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-glaw-lake-ramsar",
@@ -322,11 +562,21 @@
       "related": "The Ramsar Convention on wetlands was signed at Ramsar, Iran, in 1971; India had 26 Ramsar sites in 2014.",
       "related_bn": "জলাভূমি সংক্রান্ত রামসার কনভেনশন 1971 সালে ইরানের রামসারে স্বাক্ষরিত হয়; 2014 সালে ভারতে রামসার সাইট ছিল 26টি।",
       "sources": [
-        {"url": "https://newsonair.gov.in/glaw-lake-of-arunachal-pradesh-designated-as-101st-ramsar-site-first-in-the-state/", "publisher": "News On AIR (Prasar Bharati)", "official": true},
-        {"url": "https://south-asia.wetlands.org/101-and-counting-glaw-lake-brings-arunachal-pradesh-its-first-ramsar-site/", "publisher": "Wetlands International South Asia", "official": false}
+        {
+          "url": "https://newsonair.gov.in/glaw-lake-of-arunachal-pradesh-designated-as-101st-ramsar-site-first-in-the-state/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://south-asia.wetlands.org/101-and-counting-glaw-lake-brings-arunachal-pradesh-its-first-ramsar-site/",
+          "publisher": "Wetlands International South Asia",
+          "official": false
+        }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-anurag-jain-niti-aayog-ceo",
@@ -338,11 +588,21 @@
       "related": "NITI Aayog replaced the Planning Commission on 1 January 2015; the Prime Minister is its ex-officio Chairperson.",
       "related_bn": "1 জানুয়ারি 2015 যোজনা কমিশনের জায়গায় নীতি আয়োগ গঠিত হয়; প্রধানমন্ত্রী পদাধিকারবলে এর চেয়ারপার্সন।",
       "sources": [
-        {"url": "https://www.niti.gov.in/about-us/whos-who/leadership/ceo-niti-aayog", "publisher": "NITI Aayog", "official": true},
-        {"url": "https://www.businesstoday.in/jobs/story/anurag-jain-takes-helm-at-niti-aayog-as-new-ceo-who-is-he-549580-2026-08-17", "publisher": "Business Today", "official": false}
+        {
+          "url": "https://www.niti.gov.in/about-us/whos-who/leadership/ceo-niti-aayog",
+          "publisher": "NITI Aayog",
+          "official": true
+        },
+        {
+          "url": "https://www.businesstoday.in/jobs/story/anurag-jain-takes-helm-at-niti-aayog-as-new-ceo-who-is-he-549580-2026-08-17",
+          "publisher": "Business Today",
+          "official": false
+        }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-gobardhan-cbg-scheme",
@@ -354,11 +614,21 @@
       "related": "GOBARdhan stands for Galvanizing Organic Bio-Agro Resources Dhan and was first launched in 2018; CBG is made from cattle dung, crop residue, press mud and municipal organic waste.",
       "related_bn": "গোবরধন-এর পুরো নাম Galvanizing Organic Bio-Agro Resources Dhan, প্রথম চালু হয় 2018 সালে; গোবর, ফসলের অবশেষ, প্রেস মাড ও পুর-জৈব বর্জ্য থেকে সিবিজি তৈরি হয়।",
       "sources": [
-        {"url": "https://newsonair.gov.in/cabinet-approves-gobardhan-scheme-marking-defining-moment-in-indias-clean-energy-journey/", "publisher": "News On AIR (Prasar Bharati)", "official": true},
-        {"url": "https://prsindia.org/policy/monthly-policy-review/august-2026", "publisher": "PRS Legislative Research", "official": false}
+        {
+          "url": "https://newsonair.gov.in/cabinet-approves-gobardhan-scheme-marking-defining-moment-in-indias-clean-energy-journey/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://prsindia.org/policy/monthly-policy-review/august-2026",
+          "publisher": "PRS Legislative Research",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-bhavya-rasayan-chemical-parks",
@@ -370,27 +640,48 @@
       "related": "The scheme was announced in the Union Budget 2026-27; central support is capped at Rs 1,000 crore per park.",
       "related_bn": "প্রকল্পটি কেন্দ্রীয় বাজেট 2026-27-এ ঘোষিত হয়েছিল; প্রতিটি পার্কে কেন্দ্রীয় সহায়তার ঊর্ধ্বসীমা 1,000 কোটি টাকা।",
       "sources": [
-        {"url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/2nd/English/files/basic-html/page8.html", "publisher": "New India Samachar (PIB), 16-31 Aug 2026", "official": true},
-        {"url": "https://prsindia.org/policy/monthly-policy-review/august-2026", "publisher": "PRS Legislative Research", "official": false}
+        {
+          "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/2nd/English/files/basic-html/page8.html",
+          "publisher": "New India Samachar (PIB), 16-31 Aug 2026",
+          "official": true
+        },
+        {
+          "url": "https://prsindia.org/policy/monthly-policy-review/august-2026",
+          "publisher": "PRS Legislative Research",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-independence-day-80th-sapta-dhara",
       "category": "national",
       "month": "2026-08",
       "date": "2026-08-15",
-      "statement_en": "On India's 80th Independence Day (15 August 2026), PM Narendra Modi gave his 13th Red Fort address, setting out 'Shakti ki Sapta Dhara' (seven streams of strength) for a developed India by 2047; 'Vande Mataram' was sung in full at the Red Fort for the first time.",
-      "statement_bn": "ভারতের 80তম স্বাধীনতা দিবসে (15 আগস্ট 2026) প্রধানমন্ত্রী নরেন্দ্র মোদী লালকেল্লা থেকে তাঁর 13তম ভাষণে 2047-এর মধ্যে উন্নত ভারতের জন্য 'শক্তির সপ্তধারা'-র রূপরেখা দেন; এই প্রথম লালকেল্লায় সম্পূর্ণ 'বন্দে মাতরম্' গাওয়া হয়।",
+      "statement_en": "On India's 80th Independence Day (15 August 2026), PM Narendra Modi gave his 13th Red Fort address, setting out 'Shakti ki Sapta Dhara' (seven streams of strength) for a developed India by 2047.",
+      "statement_bn": "ভারতের 80তম স্বাধীনতা দিবসে (15 আগস্ট 2026) প্রধানমন্ত্রী নরেন্দ্র মোদী লালকেল্লা থেকে তাঁর 13তম ভাষণে 2047-এর মধ্যে উন্নত ভারতের জন্য 'শক্তির সপ্তধারা'-র রূপরেখা দেন।",
       "related": "The seven streams are manufacturing, agriculture and food, technology and innovation, Gati Shakti, defence strength, the green and blue economy, and soft power; India became independent on 15 August 1947.",
       "related_bn": "সাতটি ধারা হল উৎপাদন, কৃষি ও খাদ্য, প্রযুক্তি ও উদ্ভাবন, গতি শক্তি, প্রতিরক্ষা শক্তি, সবুজ ও নীল অর্থনীতি এবং সফট পাওয়ার; ভারত স্বাধীন হয় 15 আগস্ট 1947।",
       "sources": [
-        {"url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Sep/1st/English/files/basic-html/page4.html", "publisher": "New India Samachar (PIB), 1-15 Sep 2026", "official": true},
-        {"url": "https://www.dailypioneer.com/news/pm-modi-independence-day-speech-2026-10-key-takeaways", "publisher": "The Pioneer (PTI)", "official": false}
+        {
+          "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Sep/1st/English/files/basic-html/page4.html",
+          "publisher": "New India Samachar (PIB), 1-15 Sep 2026",
+          "official": true
+        },
+        {
+          "url": "https://www.dailypioneer.com/news/pm-modi-independence-day-speech-2026-10-key-takeaways",
+          "publisher": "The Pioneer (PTI)",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed claim that Vande Mataram was sung in full for the first time (PIB says only that it was chanted at the Red Fort first time; not confirmed)."
     },
     {
       "id": "f-2026-08-red-fort-ai-skilling-nuclear-target",
@@ -402,11 +693,21 @@
       "related": "India's first nuclear power station is Tarapur, Maharashtra (1969); the Department of Atomic Energy reports directly to the Prime Minister.",
       "related_bn": "ভারতের প্রথম পরমাণু বিদ্যুৎকেন্দ্র মহারাষ্ট্রের তারাপুর (1969); পরমাণু শক্তি দফতর সরাসরি প্রধানমন্ত্রীর অধীনে।",
       "sources": [
-        {"url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Sep/1st/English/files/basic-html/page4.html", "publisher": "New India Samachar (PIB), 1-15 Sep 2026", "official": true},
-        {"url": "https://www.dailypioneer.com/news/pm-modi-independence-day-speech-2026-10-key-takeaways", "publisher": "The Pioneer (PTI)", "official": false}
+        {
+          "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Sep/1st/English/files/basic-html/page4.html",
+          "publisher": "New India Samachar (PIB), 1-15 Sep 2026",
+          "official": true
+        },
+        {
+          "url": "https://www.dailypioneer.com/news/pm-modi-independence-day-speech-2026-10-key-takeaways",
+          "publisher": "The Pioneer (PTI)",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-alluri-sitarama-raju-airport",
@@ -418,11 +719,21 @@
       "related": "The airport is near Visakhapatnam and is developed by the GMR Group; Alluri Sitarama Raju led the Rampa Rebellion (1922-24) against British rule.",
       "related_bn": "বিমানবন্দরটি বিশাখাপত্তনমের কাছে, নির্মাণ করেছে জিএমআর গোষ্ঠী; আল্লুরি সীতারাম রাজু ব্রিটিশ শাসনের বিরুদ্ধে রাম্পা বিদ্রোহের (1922-24) নেতা ছিলেন।",
       "sources": [
-        {"url": "https://newsonair.gov.in/pm-modi-inaugurates-alluri-sitarama-raju-international-airport-in-andhra-pradesh/", "publisher": "News On AIR (Prasar Bharati)", "official": true},
-        {"url": "https://en.wikipedia.org/wiki/Alluri_Sitarama_Raju_International_Airport", "publisher": "Wikipedia", "official": false}
+        {
+          "url": "https://newsonair.gov.in/pm-modi-inaugurates-alluri-sitarama-raju-international-airport-in-andhra-pradesh/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Alluri_Sitarama_Raju_International_Airport",
+          "publisher": "Wikipedia",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-agni-4-test",
@@ -434,11 +745,21 @@
       "related": "Agni missiles are developed by DRDO; Chandipur is in Balasore district, Odisha.",
       "related_bn": "অগ্নি ক্ষেপণাস্ত্র তৈরি করেছে ডিআরডিও; চাঁদিপুর ওড়িশার বালেশ্বর জেলায়।",
       "sources": [
-        {"url": "https://newsonair.gov.in/india-successfully-test-fires-medium-range-agni-4-ballistic-missile-in-odisha/", "publisher": "News On AIR (Prasar Bharati)", "official": true},
-        {"url": "https://theprint.in/india/india-demonstrates-strategic-might-with-successful-agni-4-missile-test/3007788/", "publisher": "ThePrint", "official": false}
+        {
+          "url": "https://newsonair.gov.in/india-successfully-test-fires-medium-range-agni-4-ballistic-missile-in-odisha/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://theprint.in/india/india-demonstrates-strategic-might-with-successful-agni-4-missile-test/3007788/",
+          "publisher": "ThePrint",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-ins-nipun-commissioned",
@@ -450,11 +771,21 @@
       "related": "Its sister ship INS Nistar, the first of the class, was commissioned in July 2025; the Indian Navy's Western Naval Command is headquartered at Mumbai.",
       "related_bn": "এই শ্রেণির প্রথম জাহাজ আইএনএস নিস্তার জুলাই 2025-এ কমিশন হয়েছিল; নৌসেনার পশ্চিমাঞ্চলীয় কমান্ডের সদর দফতর মুম্বইয়ে।",
       "sources": [
-        {"url": "https://newsonair.gov.in/indian-navy-commissions-ins-nipun-at-naval-dockyard-mumbai/", "publisher": "News On AIR (Prasar Bharati)", "official": true},
-        {"url": "https://www.theweek.in/news/defence/2026/08/31/deep-sea-diving-to-submarine-rescue-what-ins-nipun-brings-to-indian-navy.amp.html", "publisher": "The Week", "official": false}
+        {
+          "url": "https://newsonair.gov.in/indian-navy-commissions-ins-nipun-at-naval-dockyard-mumbai/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.theweek.in/news/defence/2026/08/31/deep-sea-diving-to-submarine-rescue-what-ins-nipun-brings-to-indian-navy.amp.html",
+          "publisher": "The Week",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-nasa-roman-space-telescope",
@@ -466,11 +797,21 @@
       "related": "It is named after Nancy Grace Roman, NASA's first chief astronomer, called the 'mother of the Hubble Space Telescope'; the James Webb Space Telescope also orbits near L2.",
       "related_bn": "নাসার প্রথম প্রধান জ্যোতির্বিজ্ঞানী, 'হাবল স্পেস টেলিস্কোপের জননী' ন্যান্সি গ্রেস রোমানের নামে এর নাম; জেমস ওয়েব স্পেস টেলিস্কোপও এল2-এর কাছে কক্ষপথে আছে।",
       "sources": [
-        {"url": "https://science.nasa.gov/mission/roman-space-telescope/", "publisher": "NASA", "official": true},
-        {"url": "https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope", "publisher": "Wikipedia", "official": false}
+        {
+          "url": "https://science.nasa.gov/mission/roman-space-telescope/",
+          "publisher": "NASA",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope",
+          "publisher": "Wikipedia",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-wb-ayushman-bharat-launch",
@@ -482,11 +823,21 @@
       "related": "Ayushman Bharat PM-JAY, launched in 2018, gives cashless cover of up to Rs 5 lakh per family per year; in West Bengal it covers about 1.5 crore families (about 6 crore people).",
       "related_bn": "2018 সালে চালু আয়ুষ্মান ভারত পিএম-জেএওয়াই প্রকল্পে পরিবারপিছু বছরে 5 লক্ষ টাকা পর্যন্ত নগদহীন চিকিৎসা মেলে; পশ্চিমবঙ্গে এর আওতায় প্রায় 1.5 কোটি পরিবার (প্রায় 6 কোটি মানুষ)।",
       "sources": [
-        {"url": "https://newsonair.gov.in/ayushman-bharat-health-insurance-scheme-formally-launched-in-west-bengal/", "publisher": "News On AIR (Prasar Bharati)", "official": true},
-        {"url": "https://wb.gov.in/", "publisher": "Government of West Bengal (Ayushman Diwas and CM's Health Insurance Scheme launch)", "official": true}
+        {
+          "url": "https://newsonair.gov.in/ayushman-bharat-health-insurance-scheme-formally-launched-in-west-bengal/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://wb.gov.in/",
+          "publisher": "Government of West Bengal (Ayushman Diwas and CM's Health Insurance Scheme launch)",
+          "official": true
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-wb-kanyaratna-scheme",
@@ -498,12 +849,26 @@
       "related": "Kanyashree Prakalpa was launched by West Bengal in 2013 and won the UN Public Service Award in 2017; 14 August was earlier observed as Kanyashree Divas.",
       "related_bn": "কন্যাশ্রী প্রকল্প পশ্চিমবঙ্গে চালু হয় 2013 সালে এবং 2017 সালে রাষ্ট্রপুঞ্জের পাবলিক সার্ভিস পুরস্কার পায়; আগে 14 আগস্ট কন্যাশ্রী দিবস পালিত হত।",
       "sources": [
-        {"url": "https://newsonair.gov.in/beti-bachao-beti-padhao-scheme-to-be-implemented-in-west-bengal/", "publisher": "News On AIR (Prasar Bharati)", "official": true},
-        {"url": "https://dailypioneer.com/news/beti-bachao-beti-padhao-officially-comes-to-west-bengal", "publisher": "The Pioneer", "official": false},
-        {"url": "https://wb.gov.in/", "publisher": "Government of West Bengal (Kanyaratna Diwas programme)", "official": true}
+        {
+          "url": "https://newsonair.gov.in/beti-bachao-beti-padhao-scheme-to-be-implemented-in-west-bengal/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://dailypioneer.com/news/beti-bachao-beti-padhao-officially-comes-to-west-bengal",
+          "publisher": "The Pioneer",
+          "official": false
+        },
+        {
+          "url": "https://wb.gov.in/",
+          "publisher": "Government of West Bengal (Kanyaratna Diwas programme)",
+          "official": true
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-wb-beti-bachao-beti-padhao",
@@ -515,11 +880,26 @@
       "related": "Beti Bachao Beti Padhao was launched by PM Narendra Modi on 22 January 2015 at Panipat, Haryana.",
       "related_bn": "বেটি বচাও বেটি পড়াও প্রকল্পের সূচনা করেন প্রধানমন্ত্রী নরেন্দ্র মোদী, 22 জানুয়ারি 2015, হরিয়ানার পানিপতে।",
       "sources": [
-        {"url": "https://newsonair.gov.in/west-bengal-cm-suvendu-adhikari-announces-implementation-of-beti-bachao-beti-padhao-scheme/", "publisher": "News On AIR (Prasar Bharati)", "official": true},
-        {"url": "https://dailypioneer.com/news/beti-bachao-beti-padhao-officially-comes-to-west-bengal", "publisher": "The Pioneer", "official": false}
+        {
+          "url": "https://newsonair.gov.in/west-bengal-cm-suvendu-adhikari-announces-implementation-of-beti-bachao-beti-padhao-scheme/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://dailypioneer.com/news/beti-bachao-beti-padhao-officially-comes-to-west-bengal",
+          "publisher": "The Pioneer",
+          "official": false
+        },
+        {
+          "url": "https://newsonair.gov.in/beti-bachao-beti-padhao-scheme-to-be-implemented-in-west-bengal/",
+          "publisher": "verifier",
+          "official": true
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-wb-annapurna-yojana-payouts",
@@ -531,11 +911,21 @@
       "related": "The Annapurna Yojana was rolled out on 1 June 2026; Nabanna in Howrah is the West Bengal state secretariat.",
       "related_bn": "অন্নপূর্ণা যোজনা চালু হয় 1 জুন 2026; হাওড়ার নবান্ন পশ্চিমবঙ্গের রাজ্য সচিবালয়।",
       "sources": [
-        {"url": "https://theprint.in/india/bengal-govt-to-start-verified-annapurna-yojana-payouts-from-aug-17-suvendu/3007688/", "publisher": "ThePrint (PTI)", "official": false},
-        {"url": "https://wb.gov.in/", "publisher": "Government of West Bengal (Annapurna Yojana beneficiaries programme)", "official": true}
+        {
+          "url": "https://theprint.in/india/bengal-govt-to-start-verified-annapurna-yojana-payouts-from-aug-17-suvendu/3007688/",
+          "publisher": "ThePrint (PTI)",
+          "official": false
+        },
+        {
+          "url": "https://wb.gov.in/",
+          "publisher": "Government of West Bengal (Annapurna Yojana beneficiaries programme)",
+          "official": true
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-durand-cup-east-bengal",
@@ -547,12 +937,26 @@
       "related": "The Durand Cup, first held in 1888, is Asia's oldest football tournament; Mohun Bagan also has 17 titles.",
       "related_bn": "1888 সালে শুরু হওয়া ডুরান্ড কাপ এশিয়ার প্রাচীনতম ফুটবল প্রতিযোগিতা; মোহনবাগানেরও 17টি খেতাব।",
       "sources": [
-        {"url": "https://newsonair.gov.in/east-bengal-lift-durand-cup-for-record-17th-time-defeating-arch-rivals-mohun-bagan/", "publisher": "News On AIR (Prasar Bharati)", "official": true},
-        {"url": "https://en.wikipedia.org/wiki/2026_Durand_Cup", "publisher": "Wikipedia", "official": false},
-        {"url": "https://thebridge.in/football/east-bengal-durand-cup-2026-title-57354", "publisher": "The Bridge", "official": false}
+        {
+          "url": "https://newsonair.gov.in/east-bengal-lift-durand-cup-for-record-17th-time-defeating-arch-rivals-mohun-bagan/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_Durand_Cup",
+          "publisher": "Wikipedia",
+          "official": false
+        },
+        {
+          "url": "https://thebridge.in/football/east-bengal-durand-cup-2026-title-57354",
+          "publisher": "The Bridge",
+          "official": false
+        }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-bangladesh-president-alamgir",
@@ -564,12 +968,26 @@
       "related": "Bangladesh's capital is Dhaka and its currency is the taka; its President is elected by the Jatiya Sangsad (Parliament).",
       "related_bn": "বাংলাদেশের রাজধানী ঢাকা, মুদ্রা টাকা; সেখানে রাষ্ট্রপতিকে নির্বাচন করে জাতীয় সংসদ।",
       "sources": [
-        {"url": "https://newsonair.gov.in/mirza-fakhrul-islam-alamgir-takes-oath-as-23rd-president-of-bangladesh/", "publisher": "News On AIR (Prasar Bharati)", "official": true},
-        {"url": "https://affairscloud.com/current-affairs-22-august-2026/", "publisher": "AffairsCloud", "official": false},
-        {"url": "https://en.wikipedia.org/wiki/Portal:Current_events/August_2026", "publisher": "Wikipedia (Current events, August 2026)", "official": false}
+        {
+          "url": "https://newsonair.gov.in/mirza-fakhrul-islam-alamgir-takes-oath-as-23rd-president-of-bangladesh/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://affairscloud.com/current-affairs-22-august-2026/",
+          "publisher": "AffairsCloud",
+          "official": false
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events/August_2026",
+          "publisher": "Wikipedia (Current events, August 2026)",
+          "official": false
+        }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-unccd-cop17-ulaanbaatar",
@@ -581,11 +999,21 @@
       "related": "UNCCD COP16 was held in Riyadh, Saudi Arabia, in 2024; the UNCCD secretariat is in Bonn, Germany.",
       "related_bn": "ইউএনসিসিডি কপ16 হয়েছিল 2024 সালে সৌদি আরবের রিয়াধে; ইউএনসিসিডি-র সচিবালয় জার্মানির বনে।",
       "sources": [
-        {"url": "https://www.unccd.int/cop17", "publisher": "UNCCD", "official": true},
-        {"url": "https://unric.org/en/unccd-cop17-to-be-held-in-ulaanbaatar-mongolia-from-17-28-august-2026/", "publisher": "UN Regional Information Centre (UNRIC)", "official": true}
+        {
+          "url": "https://www.unccd.int/cop17",
+          "publisher": "UNCCD",
+          "official": true
+        },
+        {
+          "url": "https://unric.org/en/unccd-cop17-to-be-held-in-ulaanbaatar-mongolia-from-17-28-august-2026/",
+          "publisher": "UN Regional Information Centre (UNRIC)",
+          "official": true
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-zambia-hichilema-re-elected",
@@ -597,12 +1025,26 @@
       "related": "Zambia's capital is Lusaka and its currency is the kwacha.",
       "related_bn": "জাম্বিয়ার রাজধানী লুসাকা, মুদ্রা কোয়াচা।",
       "sources": [
-        {"url": "https://www.elections.org.zm/", "publisher": "Electoral Commission of Zambia (poll date 13 August 2026)", "official": true},
-        {"url": "https://en.wikipedia.org/wiki/2026_Zambian_general_election", "publisher": "Wikipedia", "official": false},
-        {"url": "https://en.wikipedia.org/wiki/Portal:Current_events/August_2026", "publisher": "Wikipedia (Current events, August 2026)", "official": false}
+        {
+          "url": "https://www.elections.org.zm/",
+          "publisher": "Electoral Commission of Zambia (poll date 13 August 2026)",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_Zambian_general_election",
+          "publisher": "Wikipedia",
+          "official": false
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events/August_2026",
+          "publisher": "Wikipedia (Current events, August 2026)",
+          "official": false
+        }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-modi-uzbekistan-state-visit",
@@ -614,11 +1056,21 @@
       "related": "The SCO was founded in 2001 at Shanghai and its Secretariat is in Beijing; India became a full member in 2017. Bishkek is the capital of Kyrgyzstan.",
       "related_bn": "এসসিও প্রতিষ্ঠিত হয় 2001 সালে সাংহাইয়ে, সচিবালয় বেজিংয়ে; ভারত পূর্ণ সদস্য হয় 2017 সালে। বিশকেক কিরঘিজস্তানের রাজধানী।",
       "sources": [
-        {"url": "https://newsonair.gov.in/pm-modi-to-visit-uzbekistan-and-kyrgyz-republic-for-bilateral-talks-and-sco-summit/", "publisher": "News On AIR (Prasar Bharati)", "official": true},
-        {"url": "https://newsonair.gov.in/pm-modi-conferred-with-uzbekistans-supreme-state-award-order-of-oliy-darajali-dustlik/", "publisher": "News On AIR (Prasar Bharati)", "official": true}
+        {
+          "url": "https://newsonair.gov.in/pm-modi-to-visit-uzbekistan-and-kyrgyz-republic-for-bilateral-talks-and-sco-summit/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://newsonair.gov.in/pm-modi-conferred-with-uzbekistans-supreme-state-award-order-of-oliy-darajali-dustlik/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-national-space-day",
@@ -630,11 +1082,21 @@
       "related": "With Chandrayaan-3, India became the fourth country to land on the Moon; National Space Day was first observed in 2024.",
       "related_bn": "চন্দ্রযান-3-এর সাফল্যে ভারত চাঁদে অবতরণকারী চতুর্থ দেশ হয়; জাতীয় মহাকাশ দিবস প্রথম পালিত হয় 2024 সালে।",
       "sources": [
-        {"url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/2nd/English/files/basic-html/page4.html", "publisher": "New India Samachar (PIB), 16-31 Aug 2026", "official": true},
-        {"url": "https://en.wikipedia.org/wiki/National_Space_Day_(India)", "publisher": "Wikipedia", "official": false}
+        {
+          "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/2nd/English/files/basic-html/page4.html",
+          "publisher": "New India Samachar (PIB), 16-31 Aug 2026",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/National_Space_Day_(India)",
+          "publisher": "Wikipedia",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-national-sports-day",
@@ -646,11 +1108,21 @@
       "related": "Dhyan Chand won Olympic hockey gold with India in 1928, 1932 and 1936; India's highest sports honour, the Khel Ratna, is named after him.",
       "related_bn": "ধ্যানচাঁদ ভারতের হয়ে 1928, 1932 ও 1936 সালে অলিম্পিক হকিতে সোনা জেতেন; দেশের সর্বোচ্চ ক্রীড়া সম্মান খেলরত্ন তাঁর নামে।",
       "sources": [
-        {"url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/2nd/English/files/basic-html/page4.html", "publisher": "New India Samachar (PIB), 16-31 Aug 2026", "official": true},
-        {"url": "https://en.wikipedia.org/wiki/National_Sports_Day", "publisher": "Wikipedia", "official": false}
+        {
+          "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/2nd/English/files/basic-html/page4.html",
+          "publisher": "New India Samachar (PIB), 16-31 Aug 2026",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/National_Sports_Day",
+          "publisher": "Wikipedia",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-kovind-autobiography",
@@ -662,11 +1134,21 @@
       "related": "Ram Nath Kovind was India's 14th President (2017-2022) and chaired the High-Level Committee on 'One Nation, One Election'.",
       "related_bn": "রামনাথ কোবিন্দ ছিলেন ভারতের 14তম রাষ্ট্রপতি (2017-2022) এবং 'এক দেশ, এক নির্বাচন' সংক্রান্ত উচ্চপর্যায়ের কমিটির চেয়ারম্যান।",
       "sources": [
-        {"url": "https://newsonair.gov.in/pm-modi-to-release-autobiography-of-former-president-ram-nath-kovind-in-new-delhi-today/", "publisher": "News On AIR (Prasar Bharati)", "official": true},
-        {"url": "https://currentaffairs.adda247.com/pm-modi-releases-ram-nath-kovinds-autobiography/", "publisher": "Adda247", "official": false}
+        {
+          "url": "https://newsonair.gov.in/pm-modi-to-release-autobiography-of-former-president-ram-nath-kovind-in-new-delhi-today/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://currentaffairs.adda247.com/pm-modi-releases-ram-nath-kovinds-autobiography/",
+          "publisher": "Adda247",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-rbi-mpc-repo-unchanged",
@@ -678,11 +1160,26 @@
       "related": "The six-member MPC is chaired by the RBI Governor; the SDF rate stayed at 5.00% and the MSF rate and Bank Rate at 5.50%. In October 2026 the repo rate was raised to 5.50%.",
       "related_bn": "ছয় সদস্যের মুদ্রানীতি কমিটির চেয়ারম্যান আরবিআই গভর্নর; এসডিএফ হার 5.00% এবং এমএসএফ হার ও ব্যাঙ্ক রেট 5.50%-এ ছিল। অক্টোবর 2026-এ রেপো রেট বাড়িয়ে 5.50% করা হয়।",
       "sources": [
-        {"url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63288", "publisher": "Reserve Bank of India (Governor's Statement, 5 Aug 2026)", "official": true},
-        {"url": "https://prsindia.org/policy/monthly-policy-review/august-2026", "publisher": "PRS Legislative Research", "official": false}
+        {
+          "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63288",
+          "publisher": "Reserve Bank of India (Governor's Statement, 5 Aug 2026)",
+          "official": true
+        },
+        {
+          "url": "https://prsindia.org/policy/monthly-policy-review/august-2026",
+          "publisher": "PRS Legislative Research",
+          "official": false
+        },
+        {
+          "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742",
+          "publisher": "verifier",
+          "official": true
+        }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-gdp-q1-2026-27",
@@ -694,11 +1191,21 @@
       "related": "GDP estimates are released by the National Statistics Office (NSO) under the Ministry of Statistics and Programme Implementation; 2022-23 is the new base year.",
       "related_bn": "জিডিপি-র হিসাব প্রকাশ করে পরিসংখ্যান ও কর্মসূচি রূপায়ণ মন্ত্রকের অধীন জাতীয় পরিসংখ্যান দফতর (এনএসও); নতুন ভিত্তিবর্ষ 2022-23।",
       "sources": [
-        {"url": "https://prsindia.org/policy/monthly-policy-review/august-2026", "publisher": "PRS Legislative Research (MoSPI press note, 31 Aug 2026)", "official": false},
-        {"url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742", "publisher": "Reserve Bank of India (MPC resolution, 7 Oct 2026)", "official": true}
+        {
+          "url": "https://prsindia.org/policy/monthly-policy-review/august-2026",
+          "publisher": "PRS Legislative Research (MoSPI press note, 31 Aug 2026)",
+          "official": false
+        },
+        {
+          "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742",
+          "publisher": "Reserve Bank of India (MPC resolution, 7 Oct 2026)",
+          "official": true
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-rbi-ucb-on-tap-licensing",
@@ -710,11 +1217,21 @@
       "related": "'On tap' licensing means applications can be made at any time rather than in fixed windows; the RBI is headquartered in Mumbai and was established on 1 April 1935.",
       "related_bn": "'অন ট্যাপ' লাইসেন্সিং মানে নির্দিষ্ট সময়সীমা ছাড়াই যে কোনও সময় আবেদন করা যায়; রিজার্ভ ব্যাঙ্কের সদর দফতর মুম্বইয়ে, প্রতিষ্ঠা 1 এপ্রিল 1935।",
       "sources": [
-        {"url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63294", "publisher": "Reserve Bank of India (press release 2026-2027/816)", "official": true},
-        {"url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63288", "publisher": "Reserve Bank of India (Governor's Statement, 5 Aug 2026)", "official": true}
+        {
+          "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63294",
+          "publisher": "Reserve Bank of India (press release 2026-2027/816)",
+          "official": true
+        },
+        {
+          "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63288",
+          "publisher": "Reserve Bank of India (Governor's Statement, 5 Aug 2026)",
+          "official": true
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-pmjdy-12-years",
@@ -726,11 +1243,21 @@
       "related": "PMJDY was launched on 28 August 2014 and is run by the Department of Financial Services, Ministry of Finance.",
       "related_bn": "প্রধানমন্ত্রী জন ধন যোজনা চালু হয় 28 আগস্ট 2014; এটি অর্থ মন্ত্রকের আর্থিক পরিষেবা দফতরের প্রকল্প।",
       "sources": [
-        {"url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/2nd/English/files/basic-html/page4.html", "publisher": "New India Samachar (PIB), 16-31 Aug 2026", "official": true},
-        {"url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Jan_Dhan_Yojana", "publisher": "Wikipedia", "official": false}
+        {
+          "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/2nd/English/files/basic-html/page4.html",
+          "publisher": "New India Samachar (PIB), 16-31 Aug 2026",
+          "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Jan_Dhan_Yojana",
+          "publisher": "Wikipedia",
+          "official": false
+        }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-08-rbi-ed-monisha-chakraborty",
@@ -739,14 +1266,25 @@
       "date": "2026-08-03",
       "statement_en": "The RBI appointed Monisha Chakraborty as an Executive Director from 3 August 2026, in charge of the Foreign Exchange Department and the Financial Markets Regulation Department.",
       "statement_bn": "রিজার্ভ ব্যাঙ্ক 3 আগস্ট 2026 থেকে মনীষা চক্রবর্তীকে এগজিকিউটিভ ডিরেক্টর নিয়োগ করে; তিনি বৈদেশিক মুদ্রা বিভাগ ও আর্থিক বাজার নিয়ন্ত্রণ বিভাগের দায়িত্বে।",
-      "related": "Before this she was Chief General Manager-in-Charge of the RBI's Department of Supervision and has also served as Banking Ombudsman.",
-      "related_bn": "এর আগে তিনি রিজার্ভ ব্যাঙ্কের তত্ত্বাবধান বিভাগের চিফ জেনারেল ম্যানেজার-ইন-চার্জ ছিলেন এবং ব্যাঙ্কিং ওম্বাডসম্যান হিসেবেও কাজ করেছেন।",
+      "related": "Before this she was Chief General Manager-in-Charge of the RBI's Department of Supervision.",
+      "related_bn": "এর আগে তিনি রিজার্ভ ব্যাঙ্কের তত্ত্বাবধান বিভাগের চিফ জেনারেল ম্যানেজার-ইন-চার্জ ছিলেন।",
       "sources": [
-        {"url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63279", "publisher": "Reserve Bank of India (press release 2026-2027/801)", "official": true},
-        {"url": "https://www.rbi.org.in/Scripts/AboutusDisplay.aspx?pg=ExecutiveDirectors.htm", "publisher": "Reserve Bank of India (Executive Directors list)", "official": true}
+        {
+          "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63279",
+          "publisher": "Reserve Bank of India (press release 2026-2027/801)",
+          "official": true
+        },
+        {
+          "url": "https://www.rbi.org.in/Scripts/AboutusDisplay.aspx?pg=ExecutiveDirectors.htm",
+          "publisher": "Reserve Bank of India (Executive Directors list)",
+          "official": true
+        }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed unverified Banking Ombudsman claim from related."
     }
   ]
 }

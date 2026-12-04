@@ -14,7 +14,8 @@
       ],
       "answer": "A",
       "explanation": "One congratulates a person 'on' an achievement. 'Congratulate for' is a common slip but is not the standard form.",
-      "difficulty": 1
+      "difficulty": 1,
+      "spare": true
     },
     {
       "id": "m13e02",
@@ -434,8 +435,7 @@
       ],
       "answer": "A",
       "explanation": "'Talent' takes 'for': a talent for music. The other prepositions are not idiomatic here.",
-      "difficulty": 1,
-      "spare": true
+      "difficulty": 1
     },
     {
       "id": "m13e32",

@@ -10,11 +10,21 @@
       "related": "Norway Chess Women 2026 was won by Bibisara Assaubayeva of Kazakhstan; world champion D. Gukesh finished sixth in the open event.",
       "related_bn": "নরওয়ে চেস মহিলা বিভাগ 2026-এ চ্যাম্পিয়ন কাজাখস্তানের বিবিসারা আসাউবায়েভা; বিশ্বচ্যাম্পিয়ন ডি. গুকেশ ওপেন বিভাগে ষষ্ঠ হন।",
       "sources": [
-        {"url": "https://norwaychess.no/2026/06/05/norway-chess-2026-concludes-with-praggnanandhaa-and-assaubayeva-as-champions/", "publisher": "Norway Chess (organiser)", "official": true},
-        {"url": "https://www.fide.com/norway-chess-2026-praggnanandhaa-r-and-bibisara-assaubayeva-win-titles/", "publisher": "FIDE", "official": true}
+        {
+          "url": "https://norwaychess.no/2026/06/05/norway-chess-2026-concludes-with-praggnanandhaa-and-assaubayeva-as-champions/",
+          "publisher": "Norway Chess (organiser)",
+          "official": true
+        },
+        {
+          "url": "https://www.fide.com/norway-chess-2026-praggnanandhaa-r-and-bibisara-assaubayeva-win-titles/",
+          "publisher": "FIDE",
+          "official": true
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-norway-chess-women-assaubayeva",
@@ -26,11 +36,21 @@
       "related": "The open section of Norway Chess 2026 was won by India's R. Praggnanandhaa; reigning Women's World Champion Ju Wenjun also played in the women's event.",
       "related_bn": "নরওয়ে চেস 2026-এর ওপেন বিভাগে জেতেন ভারতের আর. প্রজ্ঞানন্দ; বর্তমান মহিলা বিশ্বচ্যাম্পিয়ন জু ওয়েনজুনও মহিলা বিভাগে খেলেছিলেন।",
       "sources": [
-        {"url": "https://www.fide.com/norway-chess-2026-praggnanandhaa-r-and-bibisara-assaubayeva-win-titles/", "publisher": "FIDE", "official": true},
-        {"url": "https://norwaychess.no/2026/06/05/norway-chess-2026-concludes-with-praggnanandhaa-and-assaubayeva-as-champions/", "publisher": "Norway Chess (organiser)", "official": true}
+        {
+          "url": "https://www.fide.com/norway-chess-2026-praggnanandhaa-r-and-bibisara-assaubayeva-win-titles/",
+          "publisher": "FIDE",
+          "official": true
+        },
+        {
+          "url": "https://norwaychess.no/2026/06/05/norway-chess-2026-concludes-with-praggnanandhaa-and-assaubayeva-as-champions/",
+          "publisher": "Norway Chess (organiser)",
+          "official": true
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-french-open-men-zverev",
@@ -42,11 +62,21 @@
       "related": "Zverev became the first German man to win a Grand Slam singles title since Boris Becker won at Melbourne (Australian Open) three decades earlier; the French Open is played on red clay at Roland-Garros, Paris.",
       "related_bn": "বরিস বেকারের মেলবোর্ন (অস্ট্রেলিয়ান ওপেন) জয়ের প্রায় তিন দশক পর জেরেভই প্রথম জার্মান পুরুষ যিনি গ্র্যান্ড স্ল্যাম সিঙ্গলস জিতলেন; ফরাসি ওপেন প্যারিসের রোলাঁ গারোসে লাল সুরকির (ক্লে) কোর্টে খেলা হয়।",
       "sources": [
-        {"url": "https://www.rolandgarros.com/en-us/article/2026-edition-zverev-cobolli-final-report", "publisher": "Roland-Garros (French Tennis Federation)", "official": true},
-        {"url": "https://www.michiganpublic.org/2026-06-07/alexander-zverev-wins-the-french-open-to-finally-earn-a-1st-grand-slam-title", "publisher": "Associated Press via Michigan Public", "official": false}
+        {
+          "url": "https://www.rolandgarros.com/en-us/article/2026-edition-zverev-cobolli-final-report",
+          "publisher": "Roland-Garros (French Tennis Federation)",
+          "official": true
+        },
+        {
+          "url": "https://www.michiganpublic.org/2026-06-07/alexander-zverev-wins-the-french-open-to-finally-earn-a-1st-grand-slam-title",
+          "publisher": "Associated Press via Michigan Public",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-french-open-women-andreeva",
@@ -58,11 +88,21 @@
       "related": "She became the youngest women's singles champion in Paris since Monica Seles in 1992; the women's singles trophy at Roland-Garros is the Coupe Suzanne-Lenglen.",
       "related_bn": "1992 সালে মনিকা সেলেসের পর তিনিই প্যারিসে সর্বকনিষ্ঠ মহিলা সিঙ্গলস চ্যাম্পিয়ন; রোলাঁ গারোসের মহিলা সিঙ্গলস ট্রফির নাম কুপ সুজান লেংলেন।",
       "sources": [
-        {"url": "https://www.rolandgarros.com/en-us/article/2026-edition-final-andreeva-chwalinska", "publisher": "Roland-Garros (French Tennis Federation)", "official": true},
-        {"url": "https://www.nbcsports.com/tennis/news/russian-teenager-mirra-andreeva-wins-french-open-to-claim-first-grand-slam-tennis-title", "publisher": "NBC Sports", "official": false}
+        {
+          "url": "https://www.rolandgarros.com/en-us/article/2026-edition-final-andreeva-chwalinska",
+          "publisher": "Roland-Garros (French Tennis Federation)",
+          "official": true
+        },
+        {
+          "url": "https://www.nbcsports.com/tennis/news/russian-teenager-mirra-andreeva-wins-french-open-to-claim-first-grand-slam-tennis-title",
+          "publisher": "NBC Sports",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-slovakia-honour-modi",
@@ -74,11 +114,26 @@
       "related": "It was reported as Modi's 33rd international honour from a foreign country; he dedicated it to the 140 crore people of India.",
       "related_bn": "এটি কোনো বিদেশি রাষ্ট্রের দেওয়া মোদীর 33তম আন্তর্জাতিক সম্মান বলে জানানো হয়; তিনি সম্মানটি ভারতের 140 কোটি মানুষকে উৎসর্গ করেন।",
       "sources": [
-        {"url": "https://www.pmindia.gov.in/en/news_updates/pm-conferred-with-the-highest-national-honour-of-the-slovak-republic-order-of-the-white-double-cross-1st-class/", "publisher": "Prime Minister's Office, Government of India", "official": true},
-        {"url": "https://www.newkerala.com/news/a/recognition-indias-growing-stature-bjps-naveen-jindal-congratulates-676.htm", "publisher": "NewKerala (IANS)", "official": false}
+        {
+          "url": "https://www.pmindia.gov.in/en/news_updates/pm-conferred-with-the-highest-national-honour-of-the-slovak-republic-order-of-the-white-double-cross-1st-class/",
+          "publisher": "Prime Minister's Office, Government of India",
+          "official": true
+        },
+        {
+          "url": "https://www.newkerala.com/news/a/recognition-indias-growing-stature-bjps-naveen-jindal-congratulates-676.htm",
+          "publisher": "NewKerala (IANS)",
+          "official": false
+        },
+        {
+          "url": "https://theprint.in/world/pm-modi-receives-slovakias-highest-award/2960809/",
+          "publisher": "ThePrint/PTI",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-coas-dhiraj-seth",
@@ -87,15 +142,35 @@
       "date": "2026-06-30",
       "statement_en": "General Dhiraj Seth took over as the 31st Chief of the Army Staff on 30 June 2026, succeeding General Upendra Dwivedi.",
       "statement_bn": "জেনারেল ধীরজ শেঠ 30 জুন 2026-এ ভারতীয় সেনাবাহিনীর 31তম সেনাপ্রধান (চিফ অফ দ্য আর্মি স্টাফ) হিসেবে দায়িত্ব নেন; তিনি জেনারেল উপেন্দ্র দ্বিবেদীর স্থলাভিষিক্ত হন।",
-      "related": "He was commissioned into the Armoured Corps in December 1986, is an alumnus of the National Defence Academy, Khadakwasla, and was Vice Chief of the Army Staff before his appointment.",
-      "related_bn": "তিনি 1986 সালের ডিসেম্বরে আর্মার্ড কোরে কমিশন পান, খড়কওয়াসলার ন্যাশনাল ডিফেন্স অ্যাকাডেমির প্রাক্তনী এবং নিয়োগের আগে উপ-সেনাপ্রধান ছিলেন।",
+      "related": "He was commissioned into the Armoured Corps in December 1986, is an alumnus of the National Defence Academy, and was Vice Chief of the Army Staff (from 1 April 2026) after heading the Southern Command; he is the first Armoured Corps officer to head the Army since 1997.",
+      "related_bn": "তিনি 1986 সালের ডিসেম্বরে আর্মার্ড কোরে কমিশন পান, ন্যাশনাল ডিফেন্স অ্যাকাডেমির প্রাক্তনী, এবং সাউদার্ন কমান্ডের প্রধান থাকার পর 1 এপ্রিল 2026 থেকে উপ-সেনাপ্রধান ছিলেন; 1997-এর পর তিনিই প্রথম আর্মার্ড কোরের অফিসার যিনি সেনাপ্রধান হলেন।",
       "sources": [
-        {"url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2279326", "publisher": "PIB, Ministry of Defence", "official": true},
-        {"url": "https://www.freepressjournal.in/india/general-dhiraj-seth-takes-over-as-indian-army-chief-marking-armoured-corps-leadership-return-after-nearly-3-decades", "publisher": "Free Press Journal", "official": false},
-        {"url": "https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-June-2026.pdf", "publisher": "MP-IDSA Defence Newsletter, June 2026", "official": false}
+        {
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2279326",
+          "publisher": "PIB, Ministry of Defence",
+          "official": true
+        },
+        {
+          "url": "https://www.freepressjournal.in/india/general-dhiraj-seth-takes-over-as-indian-army-chief-marking-armoured-corps-leadership-return-after-nearly-3-decades",
+          "publisher": "Free Press Journal",
+          "official": false
+        },
+        {
+          "url": "https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-June-2026.pdf",
+          "publisher": "MP-IDSA Defence Newsletter, June 2026",
+          "official": false
+        },
+        {
+          "url": "https://www.outlookindia.com/national/general-dhiraj-seth-takes-over-as-the-new-chief-of-the-army-staff",
+          "publisher": "Outlook",
+          "official": false
+        }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Dropped unverified 'Khadakwasla' detail; added VCOAS-from-1-April and Armoured Corps note confirmed by reports."
     },
     {
       "id": "f-2026-06-karnataka-cm-shivakumar",
@@ -107,11 +182,21 @@
       "related": "G. Parameshwara was sworn in along with him and became Deputy Chief Minister; Shivakumar was the Karnataka Pradesh Congress Committee (KPCC) president.",
       "related_bn": "তাঁর সঙ্গে জি. পরমেশ্বর শপথ নিয়ে উপমুখ্যমন্ত্রী হন; শিবকুমার ছিলেন কর্নাটক প্রদেশ কংগ্রেস কমিটির (কেপিসিসি) সভাপতি।",
       "sources": [
-        {"url": "https://newsonair.gov.in/d-k-shivakumar-sworn-in-as-karnataka-chief-minister/", "publisher": "News On AIR (Prasar Bharati)", "official": true},
-        {"url": "https://www.onmanorama.com/news/india/2026/06/03/dk-shivakumar-sworn-in-as-karnataka-chief-minister.html", "publisher": "Onmanorama", "official": false}
+        {
+          "url": "https://newsonair.gov.in/d-k-shivakumar-sworn-in-as-karnataka-chief-minister/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.onmanorama.com/news/india/2026/06/03/dk-shivakumar-sworn-in-as-karnataka-chief-minister.html",
+          "publisher": "Onmanorama",
+          "official": false
+        }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-noida-airport-commercial-ops",
@@ -123,11 +208,21 @@
       "related": "The airport was inaugurated by the Prime Minister on 28 March 2026; it began with domestic routes, with international operations planned later.",
       "related_bn": "28 মার্চ 2026-এ প্রধানমন্ত্রী বিমানবন্দরটির উদ্বোধন করেন; শুরুতে শুধু অভ্যন্তরীণ উড়ান, আন্তর্জাতিক উড়ান পরে চালুর পরিকল্পনা।",
       "sources": [
-        {"url": "https://www.niairport.in/en/company/news/2026/2026-06-15", "publisher": "Noida International Airport Ltd", "official": true},
-        {"url": "https://www.businesstoday.in/amp/india/story/inaugural-flight-from-lucknow-lands-at-jewar-airport-indigo-kickstarts-ops-akasa-air-to-begin-soon-536804-2026-06-15", "publisher": "Business Today", "official": false}
+        {
+          "url": "https://www.niairport.in/en/company/news/2026/2026-06-15",
+          "publisher": "Noida International Airport Ltd",
+          "official": true
+        },
+        {
+          "url": "https://www.businesstoday.in/amp/india/story/inaugural-flight-from-lucknow-lands-at-jewar-airport-indigo-kickstarts-ops-akasa-air-to-begin-soon-536804-2026-06-15",
+          "publisher": "Business Today",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-ramsar-100-surha-tal",
@@ -139,11 +234,26 @@
       "related": "The Ramsar Convention on wetlands was signed at Ramsar, Iran, in 1971 and India became a party on 1 February 1982; Surha Tal is Uttar Pradesh's 13th Ramsar site.",
       "related_bn": "জলাভূমি সংক্রান্ত রামসার কনভেনশন 1971 সালে ইরানের রামসারে স্বাক্ষরিত হয় এবং ভারত 1 ফেব্রুয়ারি 1982-এ এতে যোগ দেয়; সুরহা তাল উত্তরপ্রদেশের 13তম রামসার সাইট।",
       "sources": [
-        {"url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Jul/1st/English/files/basic-html/page42.html", "publisher": "New India Samachar (PIB), 1-15 July 2026", "official": true},
-        {"url": "https://www.onmanorama.com/upsc/current-affairs/2026/06/06/jai-prakash-narayan-bird-sanctuary-becomes-100th-ramsar-site-of-india.html", "publisher": "Onmanorama", "official": false}
+        {
+          "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Jul/1st/English/files/basic-html/page42.html",
+          "publisher": "New India Samachar (PIB), 1-15 July 2026",
+          "official": true
+        },
+        {
+          "url": "https://www.onmanorama.com/upsc/current-affairs/2026/06/06/jai-prakash-narayan-bird-sanctuary-becomes-100th-ramsar-site-of-india.html",
+          "publisher": "Onmanorama",
+          "official": false
+        },
+        {
+          "url": "https://newsonair.gov.in/pm-modi-welcomes-designation-of-surha-tal-as-indias-100th-ramsar-site/",
+          "publisher": "AIR",
+          "official": true
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-rudram-ii-test",
@@ -155,11 +265,26 @@
       "related": "RudraM-II was developed by Research Centre Imarat (RCI), Hyderabad, as the nodal DRDO laboratory; test data were captured by the Integrated Test Range (ITR), Chandipur.",
       "related_bn": "রুদ্রম-II-এর মূল (নোডাল) গবেষণাগার হায়দরাবাদের রিসার্চ সেন্টার ইমারত (আরসিআই); পরীক্ষার তথ্য সংগ্রহ করে চাঁদিপুরের ইন্টিগ্রেটেড টেস্ট রেঞ্জ।",
       "sources": [
-        {"url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2268099", "publisher": "PIB, Ministry of Defence", "official": true},
-        {"url": "https://www.indiatvnews.com/news/india/india-successfully-flight-tests-rudram-ii-air-to-surface-missile-from-airborne-platform-drdo-indian-air-force-latest-updates-2026-06-02-1043393", "publisher": "India TV News", "official": false}
+        {
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2268099",
+          "publisher": "PIB, Ministry of Defence",
+          "official": true
+        },
+        {
+          "url": "https://www.indiatvnews.com/news/india/india-successfully-flight-tests-rudram-ii-air-to-surface-missile-from-airborne-platform-drdo-indian-air-force-latest-updates-2026-06-02-1043393",
+          "publisher": "India TV News",
+          "official": false
+        },
+        {
+          "url": "https://newsonair.gov.in/india-successfully-flight-tests-indigenous-rudram-ii-air-to-surface-missile/",
+          "publisher": "AIR",
+          "official": true
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-lrlacm-test",
@@ -171,11 +296,21 @@
       "related": "The nodal laboratory for the LRLACM is the Aeronautical Development Establishment (ADE), Bengaluru; the launch was witnessed by representatives of the Indian Navy and the Indian Air Force.",
       "related_bn": "এলআরএলএসিএম-এর নোডাল গবেষণাগার বেঙ্গালুরুর অ্যারোনটিক্যাল ডেভেলপমেন্ট এস্টাব্লিশমেন্ট (এডিই); উৎক্ষেপণের সময় নৌবাহিনী ও বায়ুসেনার প্রতিনিধিরা উপস্থিত ছিলেন।",
       "sources": [
-        {"url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2273160", "publisher": "PIB, Ministry of Defence", "official": true},
-        {"url": "https://telanganatoday.com/india-successfully-tests-long-range-land-attack-cruise-missile-drdo", "publisher": "Telangana Today (IANS)", "official": false}
+        {
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2273160",
+          "publisher": "PIB, Ministry of Defence",
+          "official": true
+        },
+        {
+          "url": "https://telanganatoday.com/india-successfully-tests-long-range-land-attack-cruise-missile-drdo",
+          "publisher": "Telangana Today (IANS)",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-bmd-nasm-mr-tests",
@@ -187,12 +322,26 @@
       "related": "According to DRDO, these tests put India in the elite group of nations with BMD capability to engage threats up to intercontinental ballistic missiles (ICBMs).",
       "related_bn": "ডিআরডিও-র মতে, এই পরীক্ষার ফলে ভারত আন্তঃমহাদেশীয় ব্যালিস্টিক ক্ষেপণাস্ত্র (আইসিবিএম) পর্যন্ত হুমকি প্রতিরোধে সক্ষম বিএমডি-সম্পন্ন বাছাই করা দেশগুলির দলে ঢুকল।",
       "sources": [
-        {"url": "https://drdo.gov.in/drdo/sites/default/files/publication-document/NL_July2026.pdf", "publisher": "DRDO Newsletter, July 2026", "official": true},
-        {"url": "https://telanganatoday.com/drdo-successfully-tests-multi-layered-missile-defence-system-and-naval-anti-ship-missile", "publisher": "Telangana Today", "official": false},
-        {"url": "https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-June-2026.pdf", "publisher": "MP-IDSA Defence Newsletter, June 2026", "official": false}
+        {
+          "url": "https://drdo.gov.in/drdo/sites/default/files/publication-document/NL_July2026.pdf",
+          "publisher": "DRDO Newsletter, July 2026",
+          "official": true
+        },
+        {
+          "url": "https://telanganatoday.com/drdo-successfully-tests-multi-layered-missile-defence-system-and-naval-anti-ship-missile",
+          "publisher": "Telangana Today",
+          "official": false
+        },
+        {
+          "url": "https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-June-2026.pdf",
+          "publisher": "MP-IDSA Defence Newsletter, June 2026",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-drdl-advanced-weapon-complex",
@@ -204,11 +353,26 @@
       "related": "DRDL is part of DRDO's Missile and Strategic Systems cluster in Hyderabad; DRDO's Research Centre Imarat (RCI), Hyderabad, developed the RudraM-II missile tested earlier that month.",
       "related_bn": "ডিআরডিএল হায়দরাবাদে ডিআরডিও-র মিসাইল অ্যান্ড স্ট্র্যাটেজিক সিস্টেমস ক্লাস্টারের অংশ; ওই মাসেই পরীক্ষিত রুদ্রম-II ক্ষেপণাস্ত্র তৈরি করেছে হায়দরাবাদের রিসার্চ সেন্টার ইমারত (আরসিআই)।",
       "sources": [
-        {"url": "https://drdo.gov.in/drdo/sites/default/files/publication-document/NL_July2026.pdf", "publisher": "DRDO Newsletter, July 2026", "official": true},
-        {"url": "https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-June-2026.pdf", "publisher": "MP-IDSA Defence Newsletter, June 2026", "official": false}
+        {
+          "url": "https://drdo.gov.in/drdo/sites/default/files/publication-document/NL_July2026.pdf",
+          "publisher": "DRDO Newsletter, July 2026",
+          "official": true
+        },
+        {
+          "url": "https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-June-2026.pdf",
+          "publisher": "MP-IDSA Defence Newsletter, June 2026",
+          "official": false
+        },
+        {
+          "url": "https://www.rajnathsingh.in/press-release/raksha-mantri-inaugurates-an-advanced-weapon-system-complex-at-drdl-hyderabad/",
+          "publisher": "Raksha Mantri office",
+          "official": true
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-ins-dunagiri-p17a",
@@ -217,14 +381,25 @@
       "date": "2026-06-21",
       "statement_en": "INS Dunagiri, commissioned on 21 June 2026, is an advanced stealth frigate of Project 17A (Nilgiri class) and the second Project 17A frigate built by GRSE, Kolkata.",
       "statement_bn": "21 জুন 2026-এ কমিশন হওয়া আইএনএস দুনাগিরি প্রজেক্ট 17A (নীলগিরি শ্রেণি)-র একটি অত্যাধুনিক স্টেলথ ফ্রিগেট; এটি কলকাতার জিআরএসই-র তৈরি দ্বিতীয় প্রজেক্ট 17A ফ্রিগেট।",
-      "related": "Commissioned with it were INS Sanshodhak, the last of four Survey Vessels (Large), and INS Agray, an Anti-Submarine Warfare Shallow Water Craft; all three were designed by the Navy's Warship Design Bureau.",
-      "related_bn": "এর সঙ্গে কমিশন হয় চারটি বড় সার্ভে ভেসেলের শেষটি আইএনএস সংশোধক এবং অ্যান্টি-সাবমেরিন ওয়ারফেয়ার শ্যালো ওয়াটার ক্রাফট আইএনএস অগ্রয়; তিনটিরই নকশা নৌবাহিনীর ওয়ারশিপ ডিজাইন ব্যুরোর।",
+      "related": "Commissioned with it were INS Sanshodhak, the last of four Survey Vessels (Large), and INS Agray, an Anti-Submarine Warfare Shallow Water Craft.",
+      "related_bn": "এর সঙ্গে কমিশন করা হয় চারটি সার্ভে ভেসেল (লার্জ)-এর শেষটি আইএনএস সংশোধক এবং অ্যান্টি-সাবমেরিন ওয়ারফেয়ার শ্যালো ওয়াটার ক্রাফট আইএনএস অগ্রয়।",
       "sources": [
-        {"url": "https://grse.in/press-releases-2026-27-quarter1/index", "publisher": "Garden Reach Shipbuilders & Engineers Ltd", "official": true},
-        {"url": "https://www.navalnews.com/naval-news/2026/06/indian-navy-commissions-nilgiri-class-frigate-asw-vessel-and-survey-vessel/", "publisher": "Naval News", "official": false}
+        {
+          "url": "https://grse.in/press-releases-2026-27-quarter1/index",
+          "publisher": "Garden Reach Shipbuilders & Engineers Ltd",
+          "official": true
+        },
+        {
+          "url": "https://www.navalnews.com/naval-news/2026/06/indian-navy-commissions-nilgiri-class-frigate-asw-vessel-and-survey-vessel/",
+          "publisher": "Naval News",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed unverified claim that all three ships were designed by the Warship Design Bureau."
     },
     {
       "id": "f-2026-06-wb-annapurna-yojana",
@@ -236,12 +411,26 @@
       "related": "In the first phase about 28.25 lakh women received the money by direct bank transfer; Women & Child Development Minister Agnimitra Paul inaugurated it in the presence of Chief Minister Suvendu Adhikari.",
       "related_bn": "প্রথম দফায় প্রায় 28.25 লক্ষ মহিলার ব্যাংক অ্যাকাউন্টে সরাসরি টাকা যায়; মুখ্যমন্ত্রী শুভেন্দু অধিকারীর উপস্থিতিতে নারী ও শিশু উন্নয়ন মন্ত্রী অগ্নিমিত্রা পল প্রকল্পের উদ্বোধন করেন।",
       "sources": [
-        {"url": "https://wb.gov.in/government-schemes-details-annaapurna-yojana.aspx", "publisher": "Government of West Bengal (wb.gov.in)", "official": true},
-        {"url": "https://newsonair.gov.in/west-bengal-launches-annapurna-yojana-beneficiaries-to-receive-%E2%82%B93000-directly-in-bank-accounts/", "publisher": "News On AIR (Prasar Bharati)", "official": true},
-        {"url": "https://telanganatoday.com/bengal-cm-launches-annapurna-yojana-28-25-lakh-women-to-receive-rs-3000-monthly-aid-in-first-phase", "publisher": "Telangana Today (PTI)", "official": false}
+        {
+          "url": "https://wb.gov.in/government-schemes-details-annaapurna-yojana.aspx",
+          "publisher": "Government of West Bengal (wb.gov.in)",
+          "official": true
+        },
+        {
+          "url": "https://newsonair.gov.in/west-bengal-launches-annapurna-yojana-beneficiaries-to-receive-%E2%82%B93000-directly-in-bank-accounts/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://telanganatoday.com/bengal-cm-launches-annapurna-yojana-28-25-lakh-women-to-receive-rs-3000-monthly-aid-in-first-phase",
+          "publisher": "Telangana Today (PTI)",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-wb-budget-2026-27",
@@ -253,12 +442,26 @@
       "related": "The budget announced a new greenfield airport near Kalyani, an extra 20% dearness allowance for state employees, and a state holiday on 6 July, Syama Prasad Mookerjee's birth anniversary.",
       "related_bn": "বাজেটে কল্যাণীর কাছে নতুন গ্রিনফিল্ড বিমানবন্দর, রাজ্য সরকারি কর্মীদের জন্য অতিরিক্ত 20% মহার্ঘ ভাতা এবং শ্যামাপ্রসাদ মুখোপাধ্যায়ের জন্মদিন 6 জুলাই রাজ্য ছুটি ঘোষণা করা হয়।",
       "sources": [
-        {"url": "https://finance.wb.gov.in/writereaddata/Budget_Speech/2026_English.pdf", "publisher": "Finance Department, Government of West Bengal (Budget Speech 2026-27)", "official": true},
-        {"url": "https://www.freepressjournal.in/india/west-bengal-budget-2026-27-438-lakh-crore-allocation-1-lakh-jobs-20-da-hike-and-5-new-districts", "publisher": "Free Press Journal", "official": false},
-        {"url": "https://newsable.asianetnews.com/india/west-bengal-budget-2026-new-greenfield-airport-announced-near-kalyani-articleshow-60tmapz", "publisher": "Asianet Newsable (ANI)", "official": false}
+        {
+          "url": "https://finance.wb.gov.in/writereaddata/Budget_Speech/2026_English.pdf",
+          "publisher": "Finance Department, Government of West Bengal (Budget Speech 2026-27)",
+          "official": true
+        },
+        {
+          "url": "https://www.freepressjournal.in/india/west-bengal-budget-2026-27-438-lakh-crore-allocation-1-lakh-jobs-20-da-hike-and-5-new-districts",
+          "publisher": "Free Press Journal",
+          "official": false
+        },
+        {
+          "url": "https://newsable.asianetnews.com/india/west-bengal-budget-2026-new-greenfield-airport-announced-near-kalyani-articleshow-60tmapz",
+          "publisher": "Asianet Newsable (ANI)",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-wb-kolkata-warships-commissioned",
@@ -267,15 +470,30 @@
       "date": "2026-06-21",
       "statement_en": "On 21 June 2026 Prime Minister Narendra Modi commissioned three GRSE-built naval ships, INS Dunagiri, INS Sanshodhak and INS Agray, at Syama Prasad Mookerjee Port, Kolkata.",
       "statement_bn": "21 জুন 2026-এ প্রধানমন্ত্রী নরেন্দ্র মোদী কলকাতার শ্যামাপ্রসাদ মুখোপাধ্যায় বন্দরে জিআরএসই-নির্মিত তিনটি নৌ-জাহাজ — আইএনএস দুনাগিরি, আইএনএস সংশোধক ও আইএনএস অগ্রয় — কমিশন করেন।",
-      "related": "GRSE said it was the first time any Indian shipyard had three major warships commissioned on one day; 21 June is also World Hydrography Day, and the ships have over 75% indigenous content.",
-      "related_bn": "জিআরএসই জানায়, কোনো ভারতীয় জাহাজনির্মাণ কেন্দ্রের তৈরি তিনটি বড় যুদ্ধজাহাজ একই দিনে কমিশন হওয়া এই প্রথম; 21 জুন বিশ্ব হাইড্রোগ্রাফি দিবসও, আর জাহাজগুলিতে দেশীয় উপাদান 75 শতাংশের বেশি।",
+      "related": "GRSE called it a first-of-its-kind achievement for any shipyard in India; 21 June is also World Hydrography Day, and INS Agray has about 88% indigenous content.",
+      "related_bn": "জিআরএসই একে ভারতের কোনো শিপইয়ার্ডের পক্ষে প্রথম এই ধরনের সাফল্য বলে উল্লেখ করে; 21 জুন বিশ্ব হাইড্রোগ্রাফি দিবসও, এবং আইএনএস অগ্রয়-এ প্রায় 88% দেশীয় উপাদান রয়েছে।",
       "sources": [
-        {"url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2276015&reg=3&lang=1", "publisher": "PIB, Prime Minister's Office", "official": true},
-        {"url": "https://grse.in/press-releases-2026-27-quarter1/index", "publisher": "Garden Reach Shipbuilders & Engineers Ltd", "official": true},
-        {"url": "https://www.navalnews.com/naval-news/2026/06/indian-navy-commissions-nilgiri-class-frigate-asw-vessel-and-survey-vessel/", "publisher": "Naval News", "official": false}
+        {
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2276015&reg=3&lang=1",
+          "publisher": "PIB, Prime Minister's Office",
+          "official": true
+        },
+        {
+          "url": "https://grse.in/press-releases-2026-27-quarter1/index",
+          "publisher": "Garden Reach Shipbuilders & Engineers Ltd",
+          "official": true
+        },
+        {
+          "url": "https://www.navalnews.com/naval-news/2026/06/indian-navy-commissions-nilgiri-class-frigate-asw-vessel-and-survey-vessel/",
+          "publisher": "Naval News",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Replaced unverified 'over 75% indigenous content' with GRSE's figure (~88% for INS Agray); softened 'first time' to GRSE's own wording."
     },
     {
       "id": "f-2026-06-wb-grse-navratna",
@@ -287,11 +505,21 @@
       "related": "GRSE is a defence shipyard under the Ministry of Defence that was earlier a Schedule 'A' Miniratna Category-I company; the Department of Public Enterprises is under the Ministry of Finance.",
       "related_bn": "জিআরএসই প্রতিরক্ষা মন্ত্রকের অধীন জাহাজনির্মাণ সংস্থা, আগে এটি শিডিউল 'এ' মিনিরত্ন ক্যাটেগরি-I ছিল; পাবলিক এন্টারপ্রাইজেস দফতর অর্থ মন্ত্রকের অধীন।",
       "sources": [
-        {"url": "https://grse.in/press-releases-2026-27-quarter1/index", "publisher": "Garden Reach Shipbuilders & Engineers Ltd", "official": true},
-        {"url": "https://www.indianmandarins.com/news/grse-conferred-navratna-status-becomes-29th-psu-to-achieve-the-feat/32781", "publisher": "Indian Mandarins", "official": false}
+        {
+          "url": "https://grse.in/press-releases-2026-27-quarter1/index",
+          "publisher": "Garden Reach Shipbuilders & Engineers Ltd",
+          "official": true
+        },
+        {
+          "url": "https://www.indianmandarins.com/news/grse-conferred-navratna-status-becomes-29th-psu-to-achieve-the-feat/32781",
+          "publisher": "Indian Mandarins",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-wb-kolkata-iyd-main-event",
@@ -303,12 +531,26 @@
       "related": "The first main event in 2015 was at Rajpath, New Delhi; later host cities include Chandigarh, Lucknow, Dehradun, Ranchi, Mysuru, Jabalpur, Srinagar and Visakhapatnam (2025).",
       "related_bn": "2015 সালে প্রথম প্রধান অনুষ্ঠান হয় নয়াদিল্লির রাজপথে; পরে আয়োজক শহর চণ্ডীগড়, লখনউ, দেহরাদুন, রাঁচি, মাইসুরু, জবলপুর, শ্রীনগর ও বিশাখাপত্তনম (2025)।",
       "sources": [
-        {"url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026620897801.pdf", "publisher": "PIB backgrounder, 20 June 2026", "official": true},
-        {"url": "https://newsonair.gov.in/pm-modi-to-lead-main-international-day-of-yoga-event-at-kolkatas-red-road/", "publisher": "News On AIR (Prasar Bharati)", "official": true},
-        {"url": "https://www.outlookindia.com/healthcare-spotlight/kolkata-to-host-main-international-day-of-yoga-event-on-june-21-as-focus-shifts-to-healthy-ageing", "publisher": "Outlook India", "official": false}
+        {
+          "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026620897801.pdf",
+          "publisher": "PIB backgrounder, 20 June 2026",
+          "official": true
+        },
+        {
+          "url": "https://newsonair.gov.in/pm-modi-to-lead-main-international-day-of-yoga-event-at-kolkatas-red-road/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.outlookindia.com/healthcare-spotlight/kolkata-to-host-main-international-day-of-yoga-event-on-june-21-as-focus-shifts-to-healthy-ageing",
+          "publisher": "Outlook India",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-iyd-theme-healthy-ageing",
@@ -320,11 +562,26 @@
       "related": "The United Nations proclaimed 21 June as International Day of Yoga, first observed in 2015; the 45-minute Common Yoga Protocol was developed in 2015 by the Ministry of Ayush.",
       "related_bn": "রাষ্ট্রপুঞ্জ 21 জুনকে আন্তর্জাতিক যোগ দিবস ঘোষণা করে, প্রথম পালিত হয় 2015 সালে; 45 মিনিটের কমন যোগ প্রোটোকল 2015 সালে আয়ুষ মন্ত্রক তৈরি করে।",
       "sources": [
-        {"url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026620897801.pdf", "publisher": "PIB backgrounder, 20 June 2026", "official": true},
-        {"url": "https://www.outlookindia.com/healthcare-spotlight/kolkata-to-host-main-international-day-of-yoga-event-on-june-21-as-focus-shifts-to-healthy-ageing", "publisher": "Outlook India", "official": false}
+        {
+          "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026620897801.pdf",
+          "publisher": "PIB backgrounder, 20 June 2026",
+          "official": true
+        },
+        {
+          "url": "https://www.outlookindia.com/healthcare-spotlight/kolkata-to-host-main-international-day-of-yoga-event-on-june-21-as-focus-shifts-to-healthy-ageing",
+          "publisher": "Outlook India",
+          "official": false
+        },
+        {
+          "url": "https://newsonair.gov.in/pm-modi-to-lead-main-international-day-of-yoga-event-at-kolkatas-red-road/",
+          "publisher": "AIR",
+          "official": true
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-world-environment-day-azerbaijan",
@@ -336,11 +593,21 @@
       "related": "World Environment Day is led by the UN Environment Programme (UNEP); Azerbaijan had earlier hosted the COP29 climate conference.",
       "related_bn": "বিশ্ব পরিবেশ দিবসের নেতৃত্ব দেয় রাষ্ট্রপুঞ্জের পরিবেশ কর্মসূচি (ইউএনইপি); আজারবাইজান এর আগে জলবায়ু সম্মেলন কপ29-এর আয়োজক ছিল।",
       "sources": [
-        {"url": "https://www.worldenvironmentday.global/2026/about/theme-and-host", "publisher": "UN Environment Programme (World Environment Day site)", "official": true},
-        {"url": "https://www.drishtiias.com/state-pcs-current-affairs/world-environment-day-2026/print_manually", "publisher": "Drishti IAS", "official": false}
+        {
+          "url": "https://www.worldenvironmentday.global/2026/about/theme-and-host",
+          "publisher": "UN Environment Programme (World Environment Day site)",
+          "official": true
+        },
+        {
+          "url": "https://www.drishtiias.com/state-pcs-current-affairs/world-environment-day-2026/print_manually",
+          "publisher": "Drishti IAS",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-g7-summit-evian",
@@ -352,13 +619,31 @@
       "related": "India attended as an invited partner country; summit sessions included one on a safe, rapid and efficient rollout of AI, and India held the BRICS chairship in 2026.",
       "related_bn": "ভারত আমন্ত্রিত অংশীদার দেশ হিসেবে যোগ দেয়; সম্মেলনের একটি অধিবেশন ছিল নিরাপদ ও দ্রুত কৃত্রিম বুদ্ধিমত্তা প্রয়োগ নিয়ে, আর 2026 সালে ব্রিকস-এর সভাপতি দেশ ভারত।",
       "sources": [
-        {"url": "https://www.elysee.fr/G7evian/2026/06/17/the-outcomes-of-the-evian-g7-summit", "publisher": "Élysée (French Presidency), G7 Évian 2026", "official": true},
-        {"url": "https://www.pmindia.gov.in/en/news_updates/visit-of-pm-to-france-and-slovakia/", "publisher": "Prime Minister's Office, Government of India", "official": true},
-        {"url": "https://www.tribuneindia.com/news/france-visit/india-to-participate-in-g7-summit-for-13th-time-pm-modis-7th-consecutive-participation-mea", "publisher": "The Tribune", "official": false},
-        {"url": "https://www.tribuneindia.com/news/india/pm-modi-to-attend-g7-summit-in-france-from-june-15-to-17/", "publisher": "The Tribune", "official": false}
+        {
+          "url": "https://www.elysee.fr/G7evian/2026/06/17/the-outcomes-of-the-evian-g7-summit",
+          "publisher": "Élysée (French Presidency), G7 Évian 2026",
+          "official": true
+        },
+        {
+          "url": "https://www.pmindia.gov.in/en/news_updates/visit-of-pm-to-france-and-slovakia/",
+          "publisher": "Prime Minister's Office, Government of India",
+          "official": true
+        },
+        {
+          "url": "https://www.tribuneindia.com/news/france-visit/india-to-participate-in-g7-summit-for-13th-time-pm-modis-7th-consecutive-participation-mea",
+          "publisher": "The Tribune",
+          "official": false
+        },
+        {
+          "url": "https://www.tribuneindia.com/news/india/pm-modi-to-attend-g7-summit-in-france-from-june-15-to-17/",
+          "publisher": "The Tribune",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-ndb-uzbekistan-member",
@@ -370,11 +655,21 @@
       "related": "The NDB was set up in 2015 by the BRICS countries (Brazil, Russia, India, China, South Africa); its President is Dilma Rousseff.",
       "related_bn": "এনডিবি 2015 সালে ব্রিকস দেশগুলি (ব্রাজিল, রাশিয়া, ভারত, চিন, দক্ষিণ আফ্রিকা) গঠন করে; এর প্রেসিডেন্ট দিলমা রুসেফ।",
       "sources": [
-        {"url": "https://www.ndb.int/news/uzbekistan-officially-joins-new-development-bank-as-new-member-country/", "publisher": "New Development Bank", "official": true},
-        {"url": "https://www.ndb.int/about-ndb/members/", "publisher": "New Development Bank (members list)", "official": true}
+        {
+          "url": "https://www.ndb.int/news/uzbekistan-officially-joins-new-development-bank-as-new-member-country/",
+          "publisher": "New Development Bank",
+          "official": true
+        },
+        {
+          "url": "https://www.ndb.int/about-ndb/members/",
+          "publisher": "New Development Bank (members list)",
+          "official": true
+        }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-india-oman-cepa-in-force",
@@ -386,11 +681,26 @@
       "related": "Under the CEPA, 98% of Oman's tariff lines, covering 99.38% of India's exports to Oman, get immediate duty-free access; nearly 7 lakh Indians live in Oman.",
       "related_bn": "এই চুক্তিতে ওমানের 98% শুল্ক-লাইনে, যা ভারতের ওমানে রপ্তানির 99.38% জুড়ে, সঙ্গে সঙ্গে শুল্কমুক্ত প্রবেশাধিকার মেলে; ওমানে প্রায় 7 লক্ষ ভারতীয় থাকেন।",
       "sources": [
-        {"url": "https://www.pib.gov.in/blogs/blogsdescr.aspx?feaaid=518", "publisher": "PIB blog by Commerce Minister Piyush Goyal", "official": true},
-        {"url": "https://www.business-standard.com/economy/news/india-oman-free-trade-pact-comes-into-force-126060101366_1.html", "publisher": "Business Standard", "official": false}
+        {
+          "url": "https://www.pib.gov.in/blogs/blogsdescr.aspx?feaaid=518",
+          "publisher": "PIB blog by Commerce Minister Piyush Goyal",
+          "official": true
+        },
+        {
+          "url": "https://www.business-standard.com/economy/news/india-oman-free-trade-pact-comes-into-force-126060101366_1.html",
+          "publisher": "Business Standard",
+          "official": false
+        },
+        {
+          "url": "https://newsonair.gov.in/india-oman-comprehensive-economic-partnership-agreement-comes-into-force/",
+          "publisher": "AIR",
+          "official": true
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-unga-president-khalilur-rahman",
@@ -402,45 +712,95 @@
       "related": "He succeeded Germany's Annalena Baerbock, President of the 80th session, and was sworn in when the 81st session opened in September 2026.",
       "related_bn": "তিনি 80তম অধিবেশনের সভাপতি জার্মানির আনালেনা বেয়ারবকের উত্তরসূরি; সেপ্টেম্বর 2026-এ 81তম অধিবেশন শুরু হলে শপথ নেন।",
       "sources": [
-        {"url": "https://www.un.org/en/node/247639", "publisher": "United Nations", "official": true},
-        {"url": "https://www.aljazeera.com/news/2026/6/3/bangladeshs-rahman-elected-un-general-assembly-president-in-tight-race", "publisher": "Al Jazeera", "official": false}
+        {
+          "url": "https://www.un.org/en/node/247639",
+          "publisher": "United Nations",
+          "official": true
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/6/3/bangladeshs-rahman-elected-un-general-assembly-president-in-tight-race",
+          "publisher": "Al Jazeera",
+          "official": false
+        }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-modi-slovakia-first-visit",
       "category": "international",
       "month": "2026-06",
       "date": "2026-06",
-      "statement_en": "Prime Minister Narendra Modi's State Visit to Slovakia in June 2026 (14-16 June) was the first-ever visit by an Indian Prime Minister to Slovakia since its independence in 1993.",
-      "statement_bn": "জুন 2026-এ (14-16 জুন) প্রধানমন্ত্রী নরেন্দ্র মোদীর স্লোভাকিয়া সফর 1993 সালে দেশটির স্বাধীনতার পর কোনো ভারতীয় প্রধানমন্ত্রীর প্রথম সফর।",
+      "statement_en": "Prime Minister Narendra Modi's State Visit to Slovakia in June 2026 was the first-ever visit by an Indian Prime Minister to Slovakia.",
+      "statement_bn": "জুন 2026-এ প্রধানমন্ত্রী নরেন্দ্র মোদীর স্লোভাকিয়া রাষ্ট্রীয় সফর ছিল কোনো ভারতীয় প্রধানমন্ত্রীর প্রথম স্লোভাকিয়া সফর।",
       "related": "Slovakia's Prime Minister is Robert Fico and its President is Peter Pellegrini; President Droupadi Murmu had paid a State Visit to Slovakia in April 2025.",
       "related_bn": "স্লোভাকিয়ার প্রধানমন্ত্রী রবার্ট ফিৎসো এবং প্রেসিডেন্ট পিটার পেলেগ্রিনি; রাষ্ট্রপতি দ্রৌপদী মুর্মু এপ্রিল 2025-এ স্লোভাকিয়ায় রাষ্ট্রীয় সফর করেছিলেন।",
       "sources": [
-        {"url": "https://www.pmindia.gov.in/en/news_updates/visit-of-pm-to-france-and-slovakia/", "publisher": "Prime Minister's Office, Government of India", "official": true},
-        {"url": "https://www.pmindia.gov.in/en/news_updates/pm-conferred-with-the-highest-national-honour-of-the-slovak-republic-order-of-the-white-double-cross-1st-class/", "publisher": "Prime Minister's Office, Government of India", "official": true},
-        {"url": "https://www.newkerala.com/news/a/recognition-indias-growing-stature-bjps-naveen-jindal-congratulates-676.htm", "publisher": "NewKerala (IANS)", "official": false}
+        {
+          "url": "https://www.pmindia.gov.in/en/news_updates/visit-of-pm-to-france-and-slovakia/",
+          "publisher": "Prime Minister's Office, Government of India",
+          "official": true
+        },
+        {
+          "url": "https://www.pmindia.gov.in/en/news_updates/pm-conferred-with-the-highest-national-honour-of-the-slovak-republic-order-of-the-white-double-cross-1st-class/",
+          "publisher": "Prime Minister's Office, Government of India",
+          "official": true
+        },
+        {
+          "url": "https://www.newkerala.com/news/a/recognition-indias-growing-stature-bjps-naveen-jindal-congratulates-676.htm",
+          "publisher": "NewKerala (IANS)",
+          "official": false
+        },
+        {
+          "url": "https://theprint.in/world/pm-modi-receives-slovakias-highest-award/2960809/",
+          "publisher": "ThePrint/PTI",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed unconfirmed visit dates (14-16 June); France/Slovakia itinerary overlaps with G7 on 16 June."
     },
     {
       "id": "f-2026-06-seychelles-50th-guest-of-honour",
       "category": "international",
       "month": "2026-06",
       "date": "2026-06-29",
-      "statement_en": "On 29 June 2026 Prime Minister Narendra Modi attended the 50th anniversary celebrations of Seychelles' independence as Guest of Honour, the first Indian Prime Minister to attend its Independence Day celebrations, during a State Visit on 27-29 June.",
-      "statement_bn": "29 জুন 2026-এ প্রধানমন্ত্রী নরেন্দ্র মোদী সেশেলসের স্বাধীনতার 50 বছর পূর্তির অনুষ্ঠানে 'গেস্ট অফ অনার' হিসেবে যোগ দেন; সে দেশের স্বাধীনতা দিবসের অনুষ্ঠানে যোগ দেওয়া তিনিই প্রথম ভারতীয় প্রধানমন্ত্রী। রাষ্ট্রীয় সফরটি ছিল 27-29 জুন।",
+      "statement_en": "During a State Visit to Seychelles on 27-29 June 2026, Prime Minister Narendra Modi attended the 50th anniversary (Golden Jubilee) National Day celebrations of Seychelles' independence as Guest of Honour, the first Indian Prime Minister to attend them.",
+      "statement_bn": "27-29 জুন 2026 সেশেলস সফরে প্রধানমন্ত্রী নরেন্দ্র মোদী সেশেলসের স্বাধীনতার 50তম বর্ষপূর্তি (সুবর্ণজয়ন্তী) জাতীয় দিবস উদযাপনে সম্মানিত অতিথি হিসেবে যোগ দেন; তিনিই প্রথম ভারতীয় প্রধানমন্ত্রী যিনি এই উদযাপনে উপস্থিত ছিলেন।",
       "related": "Seychelles' President is Patrick Herminie; official talks were held at State House in Victoria, Mahé, and 2026 also marks 50 years of India-Seychelles diplomatic ties.",
       "related_bn": "সেশেলসের প্রেসিডেন্ট প্যাট্রিক হার্মিনি; সরকারি আলোচনা হয় মাহে দ্বীপের ভিক্টোরিয়ার স্টেট হাউসে, আর 2026 সালে ভারত-সেশেলস কূটনৈতিক সম্পর্কেরও 50 বছর পূর্ণ হয়।",
       "sources": [
-        {"url": "https://www.pmindia.gov.in/en/news_updates/pm-attends-the-50th-anniversary-celebrations-of-independence-of-seychelles/", "publisher": "Prime Minister's Office, Government of India", "official": true},
-        {"url": "https://www.pmindia.gov.in/en/news_updates/state-visit-of-pm-to-seychelles/", "publisher": "Prime Minister's Office, Government of India", "official": true},
-        {"url": "https://dailypioneer.com/news/pm-modi-wraps-up-visit-to-seychelles", "publisher": "The Pioneer", "official": false}
+        {
+          "url": "https://www.pmindia.gov.in/en/news_updates/pm-attends-the-50th-anniversary-celebrations-of-independence-of-seychelles/",
+          "publisher": "Prime Minister's Office, Government of India",
+          "official": true
+        },
+        {
+          "url": "https://www.pmindia.gov.in/en/news_updates/state-visit-of-pm-to-seychelles/",
+          "publisher": "Prime Minister's Office, Government of India",
+          "official": true
+        },
+        {
+          "url": "https://dailypioneer.com/news/pm-modi-wraps-up-visit-to-seychelles",
+          "publisher": "The Pioneer",
+          "official": false
+        },
+        {
+          "url": "https://statehouse.gov.sc/news/7076/president-herminie-and-pm-modi-elevate-seychelles-india-partnership-through-signing-of-nine-agreements",
+          "publisher": "Seychelles State House",
+          "official": true
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed specific date 29 June: Seychelles State House says the National Day parade he attended was on 28 June."
     },
     {
       "id": "f-2026-06-imd-competitiveness-singapore",
@@ -452,11 +812,21 @@
       "related": "The ranking is published by the IMD World Competitiveness Center of IMD business school; Singapore was first in 2024 and second in 2025.",
       "related_bn": "র‍্যাঙ্কিং প্রকাশ করে আইএমডি বিজনেস স্কুলের ওয়ার্ল্ড কম্পিটিটিভনেস সেন্টার; সিঙ্গাপুর 2024-এ প্রথম ও 2025-এ দ্বিতীয় ছিল।",
       "sources": [
-        {"url": "https://www.imd.org/news/strong-institutions-are-economies-greatest-buffer-against-economic-shocks-imd-world-competitiveness-ranking-finds", "publisher": "IMD (World Competitiveness Center)", "official": true},
-        {"url": "https://www.imd.org/centers/wcc/world-competitiveness-center/rankings/world-competitiveness-ranking/", "publisher": "IMD (World Competitiveness Ranking page)", "official": true}
+        {
+          "url": "https://www.imd.org/news/strong-institutions-are-economies-greatest-buffer-against-economic-shocks-imd-world-competitiveness-ranking-finds",
+          "publisher": "IMD (World Competitiveness Center)",
+          "official": true
+        },
+        {
+          "url": "https://www.imd.org/centers/wcc/world-competitiveness-center/rankings/world-competitiveness-ranking/",
+          "publisher": "IMD (World Competitiveness Ranking page)",
+          "official": true
+        }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-alan-greenspan-dies",
@@ -468,11 +838,21 @@
       "related": "He was the 13th Chairman of the Board of Governors of the Federal Reserve System, the central bank of the United States, and served 18 years in the post.",
       "related_bn": "তিনি মার্কিন যুক্তরাষ্ট্রের কেন্দ্রীয় ব্যাংক ফেডারেল রিজার্ভ বোর্ডের 13তম চেয়ারম্যান ছিলেন এবং 18 বছর ওই পদে ছিলেন।",
       "sources": [
-        {"url": "https://www.federalreserve.gov/newsevents/pressreleases/other20260622a.htm", "publisher": "Board of Governors of the Federal Reserve System", "official": true},
-        {"url": "https://www.aljazeera.com/economy/2026/6/22/former-us-federal-reserve-chairman-alan-greenspan-dies-at-age-100", "publisher": "Al Jazeera (AP, Reuters)", "official": false}
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20260622a.htm",
+          "publisher": "Board of Governors of the Federal Reserve System",
+          "official": true
+        },
+        {
+          "url": "https://www.aljazeera.com/economy/2026/6/22/former-us-federal-reserve-chairman-alan-greenspan-dies-at-age-100",
+          "publisher": "Al Jazeera (AP, Reuters)",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-jaspal-rana-dies",
@@ -484,11 +864,21 @@
       "related": "He coached Manu Bhaker to her two bronze medals at the 2024 Paris Olympics and received the Dronacharya Award in 2020.",
       "related_bn": "তাঁর প্রশিক্ষণেই মনু ভাকের 2024 প্যারিস অলিম্পিকে দুটি ব্রোঞ্জ জেতেন; 2020 সালে তিনি দ্রোণাচার্য পুরস্কার পান।",
       "sources": [
-        {"url": "https://www.rajnathsingh.in/updates/raksha-mantri-shri-rajnath-singh-expresses-condolences-on-the-demise-of-renowned-shooter-jaspal-rana-calls-it-a-huge-loss-to-indian-sports/", "publisher": "Office of Raksha Mantri Rajnath Singh", "official": true},
-        {"url": "https://www.onmanorama.com/sports/other-sports/2026/06/12/jaspal-rana-dies-at-49-indian-shooting-star.html", "publisher": "Onmanorama", "official": false}
+        {
+          "url": "https://www.rajnathsingh.in/updates/raksha-mantri-shri-rajnath-singh-expresses-condolences-on-the-demise-of-renowned-shooter-jaspal-rana-calls-it-a-huge-loss-to-indian-sports/",
+          "publisher": "Office of Raksha Mantri Rajnath Singh",
+          "official": true
+        },
+        {
+          "url": "https://www.onmanorama.com/sports/other-sports/2026/06/12/jaspal-rana-dies-at-49-indian-shooting-star.html",
+          "publisher": "Onmanorama",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-rbi-repo-unchanged",
@@ -500,11 +890,21 @@
       "related": "With the repo at 5.25%, the Standing Deposit Facility rate remains 5.00% and the Marginal Standing Facility rate and Bank Rate remain 5.50%.",
       "related_bn": "রেপো 5.25% থাকায় স্ট্যান্ডিং ডিপোজিট ফেসিলিটি রেট 5.00% এবং মার্জিনাল স্ট্যান্ডিং ফেসিলিটি রেট ও ব্যাংক রেট 5.50%-এ থাকে।",
       "sources": [
-        {"url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62974", "publisher": "Reserve Bank of India", "official": true},
-        {"url": "https://www.business-standard.com/finance/news/rbi-holds-repo-rate-at-5-25-keeps-policy-stance-neutral-126060500287_1.html", "publisher": "Business Standard", "official": false}
+        {
+          "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62974",
+          "publisher": "Reserve Bank of India",
+          "official": true
+        },
+        {
+          "url": "https://www.business-standard.com/finance/news/rbi-holds-repo-rate-at-5-25-keeps-policy-stance-neutral-126060500287_1.html",
+          "publisher": "Business Standard",
+          "official": false
+        }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-rbi-gdp-cpi-projection",
@@ -516,11 +916,21 @@
       "related": "The MPC minutes were published on 19 June 2026 and the next MPC meeting was scheduled for 3-5 August 2026.",
       "related_bn": "এমপিসি বৈঠকের কার্যবিবরণী প্রকাশিত হয় 19 জুন 2026-এ; পরের বৈঠক নির্ধারিত হয় 3-5 আগস্ট 2026।",
       "sources": [
-        {"url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62974", "publisher": "Reserve Bank of India", "official": true},
-        {"url": "https://www.business-standard.com/finance/news/rbi-holds-repo-rate-at-5-25-keeps-policy-stance-neutral-126060500287_1.html", "publisher": "Business Standard", "official": false}
+        {
+          "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62974",
+          "publisher": "Reserve Bank of India",
+          "official": true
+        },
+        {
+          "url": "https://www.business-standard.com/finance/news/rbi-holds-repo-rate-at-5-25-keeps-policy-stance-neutral-126060500287_1.html",
+          "publisher": "Business Standard",
+          "official": false
+        }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-rbi-digital-fraud-compensation",
@@ -532,11 +942,21 @@
       "related": "To claim, the fraud must be reported within five calendar days on the National Cyber Crime Reporting Portal or helpline 1930 and to the bank.",
       "related_bn": "ক্ষতিপূরণ পেতে পাঁচ দিনের মধ্যে ন্যাশনাল সাইবার ক্রাইম রিপোর্টিং পোর্টাল বা 1930 হেল্পলাইনে এবং ব্যাংকে প্রতারণার কথা জানাতে হবে।",
       "sources": [
-        {"url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63011", "publisher": "Reserve Bank of India (press release)", "official": true},
-        {"url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0", "publisher": "Reserve Bank of India (amendment directions)", "official": true}
+        {
+          "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63011",
+          "publisher": "Reserve Bank of India (press release)",
+          "official": true
+        },
+        {
+          "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0",
+          "publisher": "Reserve Bank of India (amendment directions)",
+          "official": true
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-rbi-nbfc-upper-layer",
@@ -548,11 +968,21 @@
       "related": "The RBI exempted government-owned NBFCs in the Upper Layer from the mandatory listing requirement.",
       "related_bn": "আপার লেয়ারের সরকারি মালিকানাধীন এনবিএফসি-গুলিকে বাধ্যতামূলক শেয়ার-বাজার তালিকাভুক্তি থেকে ছাড় দেয় আরবিআই।",
       "sources": [
-        {"url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63009", "publisher": "Reserve Bank of India", "official": true},
-        {"url": "https://www.businesstoday.in/industry/banks/story/which-nbfcs-are-classified-in-the-upper-layer-here-what-rbis-final-norms-say-539046-2026-06-24", "publisher": "Business Today", "official": false}
+        {
+          "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63009",
+          "publisher": "Reserve Bank of India",
+          "official": true
+        },
+        {
+          "url": "https://www.businesstoday.in/industry/banks/story/which-nbfcs-are-classified-in-the-upper-layer-here-what-rbis-final-norms-say-539046-2026-06-24",
+          "publisher": "Business Today",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-rbi-dg-swaminathan-reappointed",
@@ -564,11 +994,21 @@
       "related": "The RBI Governor is Sanjay Malhotra, who chairs the six-member Monetary Policy Committee.",
       "related_bn": "আরবিআই-এর গভর্নর সঞ্জয় মলহোত্র, তিনিই ছয় সদস্যের মুদ্রানীতি কমিটির চেয়ারম্যান।",
       "sources": [
-        {"url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62880", "publisher": "Reserve Bank of India", "official": true},
-        {"url": "https://affairscloud.com/current-affairs-10-june-2026/", "publisher": "AffairsCloud", "official": false}
+        {
+          "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62880",
+          "publisher": "Reserve Bank of India",
+          "official": true
+        },
+        {
+          "url": "https://affairscloud.com/current-affairs-10-june-2026/",
+          "publisher": "AffairsCloud",
+          "official": false
+        }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-06-pfrda-pension-sahayak",
@@ -580,11 +1020,21 @@
       "related": "PFRDA is the regulator of the National Pension System (NPS), whose schemes include NPS Vatsalya.",
       "related_bn": "পিএফআরডিএ ন্যাশনাল পেনশন সিস্টেম (এনপিএস)-এর নিয়ন্ত্রক; এনপিএস বাৎসল্য এর অন্যতম প্রকল্প।",
       "sources": [
-        {"url": "https://www.pfrda.org.in/", "publisher": "Pension Fund Regulatory and Development Authority", "official": true},
-        {"url": "https://www.outlookbusiness.com/news/pfrda-launches-ai-powered-portal-to-transform-pension-grievance-redressal", "publisher": "Outlook Business (PTI)", "official": false}
+        {
+          "url": "https://www.pfrda.org.in/",
+          "publisher": "Pension Fund Regulatory and Development Authority",
+          "official": true
+        },
+        {
+          "url": "https://www.outlookbusiness.com/news/pfrda-launches-ai-powered-portal-to-transform-pension-grievance-redressal",
+          "publisher": "Outlook Business (PTI)",
+          "official": false
+        }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     }
   ]
 }

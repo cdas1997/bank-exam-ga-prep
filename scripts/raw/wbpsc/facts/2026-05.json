@@ -32,7 +32,9 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-wb-assembly-result-bjp-207",
@@ -61,7 +63,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-wb-speaker-rathindra-bose",
@@ -85,7 +89,9 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-wb-annapurna-yojana",
@@ -114,7 +120,9 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-wb-land-to-bsf-border-fencing",
@@ -138,7 +146,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-wb-ayushman-bharat-from-july",
@@ -167,7 +177,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-east-bengal-isl-champions",
@@ -191,7 +203,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-tn-vijay-chief-minister",
@@ -225,7 +239,9 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-keralam-satheesan-chief-minister",
@@ -254,7 +270,9 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-assam-himanta-second-term",
@@ -283,7 +301,9 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-puducherry-rangasamy-fifth-term",
@@ -312,15 +332,17 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-sc-judges-strength-ordinance",
       "category": "national",
       "month": "2026-05",
-      "date": "2026-05-16",
-      "statement_en": "On 16 May 2026 President Droupadi Murmu promulgated the Supreme Court (Number of Judges) Amendment Ordinance, 2026 under Article 123, raising the number of Supreme Court judges other than the Chief Justice from 33 to 37 (38 including the CJI).",
-      "statement_bn": "2026 সালের 16 মে রাষ্ট্রপতি দ্রৌপদী মুর্মু সংবিধানের 123 নম্বর অনুচ্ছেদ অনুযায়ী সুপ্রিম কোর্ট (বিচারপতির সংখ্যা) সংশোধনী অধ্যাদেশ, 2026 জারি করেন; এতে প্রধান বিচারপতি বাদে বিচারপতির সংখ্যা 33 থেকে বেড়ে 37 হয় (প্রধান বিচারপতিসহ 38)।",
+      "date": "2026-05",
+      "statement_en": "In May 2026 President Droupadi Murmu promulgated the Supreme Court (Number of Judges) Amendment Ordinance, 2026 under Article 123, raising the number of Supreme Court judges other than the Chief Justice from 33 to 37 (38 including the CJI).",
+      "statement_bn": "2026 সালের মে মাসে রাষ্ট্রপতি দ্রৌপদী মুর্মু সংবিধানের 123 নম্বর অনুচ্ছেদ অনুযায়ী সুপ্রিম কোর্ট (বিচারপতির সংখ্যা) সংশোধনী অধ্যাদেশ, 2026 জারি করেন; এতে প্রধান বিচারপতি বাদে বিচারপতির সংখ্যা 33 থেকে বেড়ে 37 হয় (প্রধান বিচারপতিসহ 38)।",
       "related": "The Ordinance amends the Supreme Court (Number of Judges) Act, 1956; Article 123 lets the President promulgate ordinances when Parliament is not in session (Article 213 gives Governors the same power).",
       "related_bn": "অধ্যাদেশটি সুপ্রিম কোর্ট (বিচারপতির সংখ্যা) আইন, 1956 সংশোধন করে; সংসদের অধিবেশন না চললে 123 নম্বর অনুচ্ছেদে রাষ্ট্রপতি অধ্যাদেশ জারি করতে পারেন (রাজ্যপালদের এই ক্ষমতা 213 নম্বর অনুচ্ছেদে)।",
       "sources": [
@@ -336,7 +358,10 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "correction": "Exact promulgation date 16 May could not be confirmed (gazette PDF returned 403; News On AIR reported it on 17 May); date generalised to May 2026.",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-vb-g-ram-g-commencement-notified",
@@ -360,7 +385,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-cds-raja-subramani",
@@ -389,7 +416,9 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-navy-chief-krishna-swaminathan",
@@ -413,7 +442,9 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-india-nordic-summit-oslo",
@@ -437,7 +468,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-brics-foreign-ministers-new-delhi",
@@ -461,7 +494,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-sc-upholds-sir",
@@ -485,7 +520,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-assam-ucc-bill-passed",
@@ -509,7 +546,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-prasoon-joshi-prasar-bharati",
@@ -533,7 +572,9 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-hungary-peter-magyar-pm",
@@ -562,7 +603,9 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-uganda-museveni-seventh-term",
@@ -586,7 +629,9 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-costa-rica-laura-fernandez-president",
@@ -610,7 +655,9 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-eurovision-2026-bulgaria",
@@ -634,7 +681,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-wha79-geneva",
@@ -658,7 +707,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-quad-foreign-ministers-new-delhi",
@@ -682,7 +733,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-india-africa-forum-summit-postponed",
@@ -706,7 +759,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-ibca-saudi-arabia-member",
@@ -730,7 +785,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-padma-awards-first-investiture",
@@ -754,7 +811,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-modi-fao-agricola-medal",
@@ -778,7 +837,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-pulitzer-indian-journalists-trapped",
@@ -802,7 +863,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-florence-nightingale-awards",
@@ -826,7 +889,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-national-panchayat-awards-2025",
@@ -850,7 +915,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-ipl-2026-rcb-champions",
@@ -879,7 +946,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-sooryavanshi-orange-cap-youngest",
@@ -908,7 +977,9 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-thomas-cup-china-12th",
@@ -932,7 +1003,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-uber-cup-south-korea",
@@ -956,17 +1029,19 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-india-thomas-cup-bronze",
       "category": "sports",
       "month": "2026-05",
       "date": "2026-05-02",
-      "statement_en": "India won bronze at the 2026 Thomas Cup after losing 0-3 to France in the semi-final at Horsens, Denmark on 2 May 2026, only its second Thomas Cup podium after the 2022 title.",
-      "statement_bn": "2026 সালের 2 মে ডেনমার্কের হর্সেন্সে সেমিফাইনালে ফ্রান্সের কাছে 0-3-এ হেরে ভারত টমাস কাপে ব্রোঞ্জ পায়—2022 সালের খেতাবের পর এটি টমাস কাপে ভারতের দ্বিতীয় পদক।",
-      "related": "Lakshya Sen missed the semi-final with an elbow injury; Ayush Shetty, Kidambi Srikanth and H. S. Prannoy lost the three singles.",
-      "related_bn": "কনুইয়ের চোটে লক্ষ্য সেন সেমিফাইনালে খেলতে পারেননি; তিনটি সিঙ্গলসে হারেন আয়ুষ শেট্টি, কিদাম্বি শ্রীকান্ত ও এইচ এস প্রণয়।",
+      "statement_en": "India won bronze at the 2026 Thomas Cup after losing 0-3 to France in the semi-final at Horsens, Denmark on 2 May 2026.",
+      "statement_bn": "2026 সালের 2 মে ডেনমার্কের হর্সেন্সে সেমিফাইনালে ফ্রান্সের কাছে 0-3-এ হেরে ভারত টমাস কাপে ব্রোঞ্জ পায়।",
+      "related": "Ayush Shetty, Kidambi Srikanth and H. S. Prannoy lost the three singles; Lakshya Sen did not play in the semi-final. India had won the Thomas Cup for the first time in 2022.",
+      "related_bn": "তিনটি সিঙ্গলসে হারেন আয়ুষ শেট্টি, কিদাম্বি শ্রীকান্ত ও এইচ এস প্রণয়; সেমিফাইনালে লক্ষ্য সেন খেলেননি। 2022 সালে ভারত প্রথমবার টমাস কাপ জিতেছিল।",
       "sources": [
         {
           "url": "https://badmintonasia.org/2026/05/03/thomas-cup-2026-china-close-in-on-12th-title-as-france-rewrite-history-in-horsens/",
@@ -977,10 +1052,18 @@
           "url": "https://newsonair.gov.in/india-knocked-out-by-france-after-0-3-loss-in-thomas-cup-semifinal/",
           "publisher": "News On AIR (Akashvani, Prasar Bharati)",
           "official": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_Thomas_%26_Uber_Cup",
+          "publisher": "Wikipedia",
+          "official": false
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "correction": "Removed false claim 'only its second Thomas Cup podium after 2022' (India also won bronze in 1949-1979 era); removed unconfirmed 'elbow injury' reason.",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-wu-yize-world-snooker-champion",
@@ -1004,7 +1087,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-psg-retain-champions-league",
@@ -1028,7 +1113,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-archery-wc-shanghai-women-recurve-gold",
@@ -1052,7 +1139,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-esha-singh-25m-pistol-world-record",
@@ -1076,7 +1165,9 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-kami-rita-32nd-everest-ascent",
@@ -1100,7 +1191,9 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-asian-weightlifting-gandhinagar",
@@ -1109,8 +1202,8 @@
       "date": "2026-05",
       "statement_en": "India hosted the 2026 Asian Weightlifting Championships at Mahatma Mandir, Gandhinagar (Gujarat) from 11 to 17 May 2026, the first time in 44 years that India staged the event.",
       "statement_bn": "2026 সালের 11 থেকে 17 মে গুজরাটের গান্ধীনগরের মহাত্মা মন্দিরে এশীয় ভারোত্তোলন চ্যাম্পিয়নশিপ অনুষ্ঠিত হয়—44 বছর পর ভারত এই প্রতিযোগিতার আয়োজন করল।",
-      "related": "About 180 lifters from 28 countries took part and China topped the medal table.",
-      "related_bn": "28টি দেশের প্রায় 180 জন ভারোত্তোলক অংশ নেন এবং পদক তালিকার শীর্ষে ছিল চিন।",
+      "related": "Lifters from 28 countries took part and China topped the medal table.",
+      "related_bn": "28টি দেশের ভারোত্তোলকেরা অংশ নেন এবং পদক তালিকার শীর্ষে ছিল চিন।",
       "sources": [
         {
           "url": "https://newsonair.gov.in/india-to-host-2026-asian-weightlifting-championships-in-gujarat-after-44-years/",
@@ -1124,7 +1217,10 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "correction": "Participant count conflicts (News On AIR preview ~180; final entry list 172); count removed.",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-sinner-italian-open-golden-masters",
@@ -1148,7 +1244,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-world-press-freedom-day-theme",
@@ -1172,7 +1270,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-world-telecom-day-theme",
@@ -1193,10 +1293,17 @@
           "url": "https://www.un.org/en/observances/telecommunication-day",
           "publisher": "United Nations",
           "official": true
+        },
+        {
+          "url": "https://wtisd.itu.int/2026/?p=35",
+          "publisher": "ITU (WTISD 2026 theme page)",
+          "official": true
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-biodiversity-day-theme",
@@ -1220,7 +1327,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-world-no-tobacco-day-theme",
@@ -1244,7 +1353,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-bc-khanduri-dies",
@@ -1268,7 +1379,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-bashir-badr-dies",
@@ -1292,7 +1405,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-raja-randhir-singh-dies",
@@ -1316,7 +1431,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-rbi-record-surplus-transfer",
@@ -1345,7 +1462,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2026-05-kvic-record-sales",
@@ -1369,7 +1488,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     }
   ]
 }

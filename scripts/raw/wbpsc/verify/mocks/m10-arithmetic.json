@@ -1,0 +1,810 @@
+{
+ "file": "m10-arithmetic.json",
+ "checks": [
+  {
+   "id": "m10a01",
+   "q": "চার অঙ্কের বৃহত্তম কোন সংখ্যা 13 দ্বারা বিভাজ্য?",
+   "options": [
+    "9999",
+    "9996",
+    "9990",
+    "9997"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a01",
+     "answer": "D",
+     "working": "13*769=9997",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a02",
+   "q": "5000-এর সঙ্গে ন্যূনতম কত যোগ করলে যোগফল 13 দ্বারা বিভাজ্য হবে?",
+   "options": [
+    "8",
+    "5",
+    "3",
+    "10"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a02",
+     "answer": "B",
+     "working": "5000 mod 13=8, add 5",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a03",
+   "q": "একটি জলাধারের {{frac:3/8}} অংশ জলে ভরতি আছে। আরও 45 লিটার জল ঢাললে জলাধারটি ঠিক ভরে যাবে। জলাধারের ধারণক্ষমতা কত লিটার?",
+   "options": [
+    "120",
+    "27",
+    "72",
+    "108"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a03",
+     "answer": "C",
+     "working": "5/8 C=45, C=72",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a04",
+   "q": "0.{{bar:135}}-কে সামান্য ভগ্নাংশে প্রকাশ করলে পাওয়া যায়",
+   "options": [
+    "{{frac:5/37}}",
+    "{{frac:27/200}}",
+    "{{frac:15/11}}",
+    "{{frac:3/22}}"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a04",
+     "answer": "A",
+     "working": "135/999=5/37",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a05",
+   "q": "(0.64 × 0.64 − 0.36 × 0.36) ÷ (0.64 + 0.36)-এর মান কত?",
+   "options": [
+    "0.28",
+    "0.38",
+    "0.82",
+    "1"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a05",
+     "answer": "A",
+     "working": "(a^2-b^2)/(a+b)=0.28",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a06",
+   "q": "√(21 + √(6 + √100))-এর মান কত?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a06",
+     "answer": "B",
+     "working": "sqrt(6+10)=4, sqrt(25)=5",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a07",
+   "q": "36 ও 48-এর গ.সা.গু. ও ল.সা.গু.-এর যোগফল কত?",
+   "options": [
+    "144",
+    "132",
+    "168",
+    "156"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a07",
+     "answer": "D",
+     "working": "12+144=156",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a08",
+   "q": "দুটি সংখ্যার ল.সা.গু. তাদের গ.সা.গু.-এর 12 গুণ। গ.সা.গু. 6 এবং একটি সংখ্যা 18 হলে অপর সংখ্যাটি কত?",
+   "options": [
+    "24",
+    "36",
+    "72",
+    "12"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a08",
+     "answer": "A",
+     "working": "LCM 72; 72*6/18=24",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a09",
+   "q": "তিনটি সংখ্যার অনুপাত 2 : 3 : 5 এবং তাদের ল.সা.গু. 300। ক্ষুদ্রতম সংখ্যাটি কত?",
+   "options": [
+    "30",
+    "10",
+    "20",
+    "60"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a09",
+     "answer": "C",
+     "working": "LCM 30k=300, k=10, smallest 20",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a10",
+   "q": "সুমন 4000 টাকা নিয়ে 6 মাসের জন্য এবং নন্দিনী 5000 টাকা নিয়ে 8 মাসের জন্য একটি ব্যবসা চালান। মোট লাভ 12800 টাকা হলে নন্দিনীর অংশ কত টাকা?",
+   "options": [
+    "4800",
+    "6400",
+    "7200",
+    "8000"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a10",
+     "answer": "D",
+     "working": "24000:40000=3:5; 5/8*12800=8000",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a11",
+   "q": "সাতটি সংখ্যার গড় 15। প্রথম চারটির গড় 12 এবং শেষ চারটির গড় 20 হলে চতুর্থ সংখ্যাটি কত?",
+   "options": [
+    "23",
+    "20",
+    "25",
+    "18"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a11",
+     "answer": "A",
+     "working": "48+80-105=23",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a12",
+   "q": "একটি বাস প্রথম 2 ঘণ্টা ঘণ্টায় 45 কিমি এবং পরবর্তী 3 ঘণ্টা ঘণ্টায় 60 কিমি বেগে চলল। বাসটির গড় বেগ ঘণ্টায় কত কিমি?",
+   "options": [
+    "52.5",
+    "50",
+    "55",
+    "54"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a12",
+     "answer": "D",
+     "working": "270 km/5 h=54",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a13",
+   "q": "তিন ভাইয়ের বয়সের অনুপাত 3 : 4 : 5 এবং তাদের বয়সের যোগফল 48 বছর। বড়ো ও ছোটো ভাইয়ের বয়সের পার্থক্য কত বছর?",
+   "options": [
+    "4",
+    "12",
+    "6",
+    "8"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a13",
+     "answer": "D",
+     "working": "k=4, 20-12=8",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a14",
+   "q": "6, 9 ও 14-এর চতুর্থ সমানুপাতিক কত?",
+   "options": [
+    "24",
+    "18",
+    "28",
+    "21"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a14",
+     "answer": "D",
+     "working": "9*14/6=21",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a15",
+   "q": "একটি আয়তক্ষেত্রের দৈর্ঘ্য 20% বাড়ানো এবং প্রস্থ 20% কমানো হল। ক্ষেত্রফলের কী পরিবর্তন হবে?",
+   "options": [
+    "4% বৃদ্ধি",
+    "4% হ্রাস",
+    "কোনো পরিবর্তন হবে না",
+    "2% হ্রাস"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a15",
+     "answer": "B",
+     "working": "1.2*0.8=0.96",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a16",
+   "q": "A-র বেতন B-র বেতনের চেয়ে 25% বেশি। B-র বেতন A-র বেতনের চেয়ে শতকরা কত কম?",
+   "options": [
+    "25%",
+    "15%",
+    "20%",
+    "12.5%"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a16",
+     "answer": "C",
+     "working": "25/125=20%",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a17",
+   "q": "একজন ব্যক্তি মাসিক বেতনের 20% বাড়িভাড়া দেন, বাকির 25% খাদ্যে খরচ করেন এবং তারপর তাঁর 3600 টাকা অবশিষ্ট থাকে। তাঁর মাসিক বেতন কত টাকা?",
+   "options": [
+    "7200",
+    "6000",
+    "4500",
+    "5400"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a17",
+     "answer": "B",
+     "working": "0.8*0.75=0.6; 3600/0.6=6000",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a18",
+   "q": "বার্ষিক 6% সরল সুদের হারে 4000 টাকা কত বছরে 960 টাকা সুদ দেবে?",
+   "options": [
+    "4 বছর",
+    "3 বছর",
+    "5 বছর",
+    "6 বছর"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a18",
+     "answer": "A",
+     "working": "960/240=4",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a19",
+   "q": "6000 টাকার একটি অংশ বার্ষিক 8% এবং বাকি অংশ বার্ষিক 10% সরল সুদে খাটানো হল। এক বছর পরে মোট সুদ 560 টাকা হলে 8% হারে কত টাকা খাটানো হয়েছিল?",
+   "options": [
+    "2000",
+    "4000",
+    "3000",
+    "2500"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a19",
+     "answer": "A",
+     "working": "600-0.02x=560, x=2000",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a20",
+   "q": "8000 টাকা বার্ষিক 20% হারে চক্রবৃদ্ধি সুদে ধার দেওয়া হল, সুদ প্রতি ছয় মাসে যুক্ত হয়। 1 বছরে চক্রবৃদ্ধি সুদ কত টাকা?",
+   "options": [
+    "1600",
+    "1680",
+    "1720",
+    "1760"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a20",
+     "answer": "B",
+     "working": "8000*1.1^2=9680, CI 1680",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a21",
+   "q": "450 টাকায় একটি বই কিনে 540 টাকায় বিক্রি করলে শতকরা কত লাভ হয়?",
+   "options": [
+    "20%",
+    "18%",
+    "25%",
+    "15%"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a21",
+     "answer": "A",
+     "working": "90/450=20%",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a22",
+   "q": "বিক্রয়মূল্যের উপর 20% লাভ হলে ক্রয়মূল্যের উপর শতকরা কত লাভ হয়?",
+   "options": [
+    "20%",
+    "30%",
+    "25%",
+    "{{frac:50/3}}%"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a22",
+     "answer": "C",
+     "working": "SP100 CP80, 20/80=25%",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a23",
+   "q": "ক একটি সাইকেল খ-কে 20% লাভে এবং খ তা গ-কে 25% লাভে বিক্রি করেন। গ সাইকেলটির জন্য 1800 টাকা দিলে ক-এর ক্রয়মূল্য কত টাকা?",
+   "options": [
+    "1500",
+    "1440",
+    "1200",
+    "1000"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a23",
+     "answer": "C",
+     "working": "1800/(1.2*1.25)=1200",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a24",
+   "q": "ঘণ্টায় 72 কিমি বেগকে মিটার/সেকেন্ডে প্রকাশ করলে কত হয়?",
+   "options": [
+    "25",
+    "15",
+    "20",
+    "18"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a24",
+     "answer": "C",
+     "working": "72*5/18=20",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a25",
+   "q": "একজন সাইকেল আরোহী নির্দিষ্ট স্থানে ঘণ্টায় 15 কিমি বেগে গেলে 20 মিনিট দেরিতে এবং ঘণ্টায় 20 কিমি বেগে গেলে 10 মিনিট আগে পৌঁছান। স্থানটির দূরত্ব কত কিমি?",
+   "options": [
+    "30",
+    "20",
+    "45",
+    "25"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a25",
+     "answer": "A",
+     "working": "d/15-d/20=1/2, d=30",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a26",
+   "q": "একটি ট্রেন সকাল 6টায় একটি স্টেশন থেকে ঘণ্টায় 48 কিমি বেগে রওনা হয়। সকাল 8টায় ওই স্টেশন থেকে একই দিকে অপর একটি ট্রেন ঘণ্টায় 64 কিমি বেগে রওনা হয়। দ্বিতীয় ট্রেনটি কত ঘণ্টা পরে প্রথম ট্রেনটিকে ধরবে?",
+   "options": [
+    "8 ঘণ্টা",
+    "6 ঘণ্টা",
+    "4 ঘণ্টা",
+    "3 ঘণ্টা"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a26",
+     "answer": "B",
+     "working": "lead 96 km / 16 km/h = 6 h after 8am",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a27",
+   "q": "একজন শ্রমিক একটি কাজের {{frac:1/3}} অংশ 5 দিনে করেন। একই হারে কাজ করলে সম্পূর্ণ কাজটি করতে তাঁর মোট কত দিন লাগবে?",
+   "options": [
+    "10 দিন",
+    "8 দিন",
+    "12 দিন",
+    "15 দিন"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a27",
+     "answer": "D",
+     "working": "5*3=15",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a28",
+   "q": "10 জন শ্রমিক একটি কাজের অর্ধেক 8 দিনে শেষ করলেন। বাকি অর্ধেক কাজ আরও 5 দিনে শেষ করতে হলে অতিরিক্ত কতজন শ্রমিক লাগবে?",
+   "options": [
+    "16",
+    "6",
+    "8",
+    "4"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a28",
+     "answer": "B",
+     "working": "80 man-days/5=16, extra 6",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a29",
+   "q": "একটি বৃত্তাকার মাঠের পরিধি 44 মিটার। মাঠটির ক্ষেত্রফল কত বর্গমিটার? (π = {{frac:22/7}})",
+   "options": [
+    "308",
+    "154",
+    "77",
+    "196"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a29",
+     "answer": "B",
+     "working": "r=7, 22/7*49=154",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a30",
+   "q": "আজ বুধবার হলে 100 দিন পরে কী বার হবে?",
+   "options": [
+    "শনিবার",
+    "বৃহস্পতিবার",
+    "শুক্রবার",
+    "রবিবার"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m10a30",
+     "answer": "C",
+     "working": "100 mod 7=2, Wed+2=Fri",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a31",
+   "q": "একটি ঝুড়ির ফল 6, 8 বা 10 জনের মধ্যে সমানভাগে ভাগ করা যায়। ঝুড়িতে সর্বনিম্ন কয়টি ফল আছে?",
+   "options": [
+    "80",
+    "60",
+    "240",
+    "120"
+   ],
+   "answer": "D",
+   "spare": true,
+   "checkers": [
+    {
+     "id": "m10a31",
+     "answer": "D",
+     "working": "LCM(6,8,10)=120",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a32",
+   "q": "একজন পরীক্ষার্থী মোট নম্বরের 40% পেয়ে পাশ নম্বরের চেয়ে 30 কম পেল। অপর একজন মোট নম্বরের 55% পেয়ে পাশ নম্বরের চেয়ে 45 বেশি পেল। পরীক্ষার মোট নম্বর কত?",
+   "options": [
+    "400",
+    "500",
+    "600",
+    "750"
+   ],
+   "answer": "B",
+   "spare": true,
+   "checkers": [
+    {
+     "id": "m10a32",
+     "answer": "B",
+     "working": "15% = 75, total 500",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a33",
+   "q": "দুটি জিনিস প্রতিটি 1200 টাকায় বিক্রি করা হল। একটিতে 20% লাভ এবং অপরটিতে 20% ক্ষতি হল। মোটের উপর কী হল?",
+   "options": [
+    "100 টাকা ক্ষতি",
+    "100 টাকা লাভ",
+    "কোনো লাভ-ক্ষতি হয়নি",
+    "240 টাকা ক্ষতি"
+   ],
+   "answer": "A",
+   "spare": true,
+   "checkers": [
+    {
+     "id": "m10a33",
+     "answer": "A",
+     "working": "CP 1000+1500=2500 vs SP 2400, loss 100",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a34",
+   "q": "দুজন ব্যক্তি একই স্থান থেকে একই সময়ে বিপরীত দিকে যথাক্রমে ঘণ্টায় 4.5 কিমি ও 5.5 কিমি বেগে হাঁটা শুরু করলেন। কত ঘণ্টা পরে তাঁদের মধ্যে দূরত্ব 25 কিমি হবে?",
+   "options": [
+    "3 ঘণ্টা",
+    "2.5 ঘণ্টা",
+    "2 ঘণ্টা",
+    "5 ঘণ্টা"
+   ],
+   "answer": "B",
+   "spare": true,
+   "checkers": [
+    {
+     "id": "m10a34",
+     "answer": "B",
+     "working": "25/10=2.5",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  },
+  {
+   "id": "m10a35",
+   "q": "A ও B একসঙ্গে একটি কাজ 12 দিনে করতে পারেন। A একা কাজটি 20 দিনে করতে পারলে B একা কত দিনে কাজটি করবেন?",
+   "options": [
+    "32 দিন",
+    "8 দিন",
+    "30 দিন",
+    "24 দিন"
+   ],
+   "answer": "C",
+   "spare": true,
+   "checkers": [
+    {
+     "id": "m10a35",
+     "answer": "C",
+     "working": "1/12-1/20=1/30",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key, confidence 5, no flags."
+  }
+ ]
+}

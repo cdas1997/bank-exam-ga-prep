@@ -156,7 +156,7 @@ def main(argv):
             src = '%s, Q%d' % (paper['label'], q['pn'])
             by_topic[q['topic']].append(('pyq', paper['n'], q['pn'], out_question(q, src)))
             ids.append(q['id'])
-            pyq_texts.append((q['id'], q['q']))
+            pyq_texts.append((q['id'], q['q'] + ' ' + ' '.join(q['options'])))
         sets.append({'n': paper['n'], 'kind': 'pyq', 'label': paper['label'],
                      'source': {'cycle': paper['cycle'], 'date': paper['date'], 'session': paper['session']}, 'ids': ids})
 
@@ -214,7 +214,7 @@ def main(argv):
         by_id = {o['id']: o for o in out}
         for q in paper_qs:
             by_topic[q['topic']].append(('mock', n, 0, by_id[q['id']]))
-            mock_texts.append((q['id'], q['q'], q['topic']))
+            mock_texts.append((q['id'], q['q'] + ' ' + ' '.join(q['options']), q['topic']))
         for q in spares:
             src = q.get('source') or (fact_source(facts[q['fact']]) if q.get('fact') in facts else '')
             by_topic[q['topic']].append(('drill', 0, 0, out_question(q, src)))

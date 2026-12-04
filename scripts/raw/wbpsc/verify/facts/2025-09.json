@@ -1,0 +1,113 @@
+{
+  "month": "2025-09",
+  "verdicts": [
+    {
+      "id": "f-2025-09-vp-radhakrishnan",
+      "verdict": "confirmed",
+      "note": "Confirmed against PIB/official and independent reports.",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2165881"
+    },
+    {
+      "id": "f-2025-09-gst-56th-council",
+      "verdict": "confirmed",
+      "note": "Confirmed against PIB/official and independent reports.",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555&reg=48&lang=2"
+    },
+    {
+      "id": "f-2025-09-gst-rates-effective-22-sep",
+      "verdict": "confirmed",
+      "note": "Confirmed against PIB/official and independent reports.",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2169265&reg=48&lang=2"
+    },
+    {
+      "id": "f-2025-09-swasth-nari-sashakt-parivar",
+      "verdict": "confirmed",
+      "note": "Confirmed against PIB/official and independent reports.",
+      "source": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2167698&reg=48&lang=2"
+    },
+    {
+      "id": "f-2025-09-pm-mitra-park-dhar",
+      "verdict": "corrected",
+      "note": "Was 'inaugurated'; PIB PRID 2167537/2167595 say foundation stone laid.",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2167537"
+    },
+    {
+      "id": "f-2025-09-mig-21-retired",
+      "verdict": "confirmed",
+      "note": "Confirmed against PIB/official and independent reports.",
+      "source": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2171701&reg=48&lang=2"
+    },
+    {
+      "id": "f-2025-09-yudh-abhyas-2025",
+      "verdict": "confirmed",
+      "note": "Confirmed against PIB/official and independent reports.",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2162738&reg=48&lang=2"
+    },
+    {
+      "id": "f-2025-09-phalke-award-mohanlal",
+      "verdict": "confirmed",
+      "note": "Confirmed against PIB/official and independent reports.",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2170304&reg=48&lang=2"
+    },
+    {
+      "id": "f-2025-09-71st-national-film-awards",
+      "verdict": "confirmed",
+      "note": "Confirmed against PIB/official and independent reports.",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2170309&reg=48&lang=2"
+    },
+    {
+      "id": "f-2025-09-duplantis-6-30",
+      "verdict": "confirmed",
+      "note": "Confirmed against PIB/official and independent reports.",
+      "source": "https://worldathletics.org/news/press-releases/ratified-world-records-duplantis-troscianka-yan-zhang"
+    },
+    {
+      "id": "f-2025-09-javelin-walcott-neeraj-8th",
+      "verdict": "confirmed",
+      "note": "Confirmed against PIB/official and independent reports.",
+      "source": "https://worldathletics.org/en/competitions/world-athletics-championships/world-athletics-championships-tokyo-2025-7190593/news/report/world-championships-tokyo-25-report-mens-javelin"
+    },
+    {
+      "id": "f-2025-09-hockey-asia-cup-rajgir",
+      "verdict": "confirmed",
+      "note": "Confirmed against PIB/official and independent reports.",
+      "source": "https://www.fih.hockey/events/men-hero-asia-cup-2025-rajgir-india/news/india-crowned-champions-of-hero-asia-cup-rajgir-bihar-2025-qualify-for-fih-mens-hockey-world-cup-2026-rajgir-bihar-september-7-2025"
+    },
+    {
+      "id": "f-2025-09-womens-world-cup-opener",
+      "verdict": "confirmed",
+      "note": "Confirmed against PIB/official and independent reports.",
+      "source": "https://www.icc-cricket.com/media-releases/revised-schedule-announced-for-icc-women-s-cricket-world-cup-2025"
+    },
+    {
+      "id": "f-2025-09-baerbock-pga-80",
+      "verdict": "corrected",
+      "note": "Removed false claim 'first from the Western European group' (WEOG has had many PGAs).",
+      "source": "https://news.un.org/en/story/2025/06/1163936"
+    },
+    {
+      "id": "f-2025-09-zubeen-garg-death",
+      "verdict": "corrected",
+      "note": "Mourning period was 3 days then extended to 23 Sep; removed exact count.",
+      "source": "https://en.wikipedia.org/wiki/Zubeen_Garg"
+    },
+    {
+      "id": "f-2025-09-democracy-day",
+      "verdict": "confirmed",
+      "note": "Confirmed against PIB/official and independent reports.",
+      "source": "https://www.un.org/en/observances/democracy-day"
+    },
+    {
+      "id": "f-2025-09-ozone-day",
+      "verdict": "corrected",
+      "note": "'first observed in 1994' replaced: proclaimed 1994 (first observance 1995).",
+      "source": "https://www.un.org/en/observances/ozone-day"
+    },
+    {
+      "id": "f-2025-09-peace-day",
+      "verdict": "confirmed",
+      "note": "Confirmed against PIB/official and independent reports.",
+      "source": "https://www.un.org/en/observances/international-day-peace"
+    }
+  ]
+}

@@ -1,0 +1,1125 @@
+{
+  "file": "m13-english.json",
+  "checks": [
+    {
+      "id": "m13e01",
+      "q": "The Principal congratulated Anita ___ her brilliant result.",
+      "options": [
+        "on",
+        "for",
+        "at",
+        "with"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m13e01",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": true,
+          "issue": "'congratulate for' is common in Indian/modern usage, though Wren & Martin prescribes 'on'",
+          "working": ""
+        },
+        {
+          "id": "m13e01",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "replaced",
+      "note": "Checker flagged 'for' as second defensible; moved to spares, replaced by m13e31 (same topic)."
+    },
+    {
+      "id": "m13e02",
+      "q": "The old miser was totally devoid ___ pity for the poor.",
+      "options": [
+        "from",
+        "in",
+        "of",
+        "with"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e02",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e02",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e03",
+      "q": "Our team triumphed ___ the rival school in the final match.",
+      "options": [
+        "on",
+        "over",
+        "against",
+        "upon"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e03",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e03",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e04",
+      "q": "The poor traveller had a great thirst ___ cold water after the long walk.",
+      "options": [
+        "of",
+        "to",
+        "with",
+        "for"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e04",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e04",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e05",
+      "q": "Little Riya takes after her mother in looks and manners. Here 'takes after' means",
+      "options": [
+        "follows behind",
+        "chases",
+        "looks at",
+        "resembles"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e05",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e05",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e06",
+      "q": "We waited for an hour, but the chief guest did not turn up. Here 'turn up' means",
+      "options": [
+        "refuse",
+        "arrive",
+        "return home",
+        "be rejected"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e06",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e06",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e07",
+      "q": "The police arrested two small traders, but they were only the tip of the iceberg in the huge smuggling racket. Here 'tip of the iceberg' means",
+      "options": [
+        "a small visible part of a much bigger problem",
+        "a cold and dangerous situation",
+        "the most important leader",
+        "a sudden failure"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e07",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e07",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e08",
+      "q": "The two sides fought tooth and nail over the ownership of the land. Here 'tooth and nail' means",
+      "options": [
+        "with weapons",
+        "in a cruel manner",
+        "with great force and determination",
+        "without any plan"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e08",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e08",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e09",
+      "q": "After losing three matches in a row, the champion decided to throw in the towel. Here 'throw in the towel' means",
+      "options": [
+        "to give up",
+        "to start afresh",
+        "to take revenge",
+        "to clean up"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e09",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e09",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e10",
+      "q": "A synonym of the word 'Tenacious' is",
+      "options": [
+        "Tender",
+        "Temporary",
+        "Persistent",
+        "Tense"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e10",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e10",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e11",
+      "q": "A synonym of the word 'Tranquil' is",
+      "options": [
+        "Turbulent",
+        "Peaceful",
+        "Tiresome",
+        "Talkative"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e11",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e11",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e12",
+      "q": "A synonym of the word 'Thwart' is",
+      "options": [
+        "Assist",
+        "Twist",
+        "Tease",
+        "Foil"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e12",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e12",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e13",
+      "q": "An antonym of the word 'Timid' is",
+      "options": [
+        "Shy",
+        "Cautious",
+        "Fearful",
+        "Bold"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e13",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e13",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e14",
+      "q": "An antonym of the word 'Tedious' is",
+      "options": [
+        "Boring",
+        "Interesting",
+        "Lengthy",
+        "Tiresome"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e14",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e14",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e15",
+      "q": "A person who never drinks alcohol is called a/an",
+      "options": [
+        "Teetotaller",
+        "Tippler",
+        "Traveller",
+        "Tenant"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e15",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e15",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e16",
+      "q": "Government by priests or by religious leaders in the name of God is called",
+      "options": [
+        "Aristocracy",
+        "Democracy",
+        "Theocracy",
+        "Plutocracy"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e16",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e16",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e17",
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Threshold",
+        "Threshhold",
+        "Thresold",
+        "Thereshold"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e17",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e17",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e18",
+      "q": "The climate of Darjeeling in spring is ___, neither too hot nor too cold.",
+      "options": [
+        "temporary",
+        "temporal",
+        "temperate",
+        "temperamental"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e18",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e18",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e19",
+      "q": "Change the voice: Are they building a new bridge over the river?",
+      "options": [
+        "Was a new bridge built over the river by them?",
+        "Is a new bridge being built over the river by them?",
+        "Has a new bridge been built over the river by them?",
+        "Is a new bridge built over the river by them?"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e19",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e19",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e20",
+      "q": "Change the voice: The thief was caught by the police.",
+      "options": [
+        "The police have caught the thief.",
+        "The police were catching the thief.",
+        "The thief caught the police.",
+        "The police caught the thief."
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e20",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e20",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e21",
+      "q": "Choose the correct indirect form: The teacher said, 'The earth moves round the sun.'",
+      "options": [
+        "The teacher said that the earth moved round the sun.",
+        "The teacher said that the earth had moved round the sun.",
+        "The teacher told that the earth was moving round the sun.",
+        "The teacher said that the earth moves round the sun."
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e21",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e21",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e22",
+      "q": "Change into a complex sentence: The accused confessed his guilt.",
+      "options": [
+        "The accused confessed and he was guilty.",
+        "The accused confessed that he was guilty.",
+        "The accused confessed because he was guilty.",
+        "The accused confessed whether he was guilty."
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e22",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e22",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e23",
+      "q": "Change into the superlative degree: Gold is heavier than any other metal.",
+      "options": [
+        "Gold is the heaviest of all metals.",
+        "Gold is heavier than all metals.",
+        "Gold is the heaviest than any metal.",
+        "Gold is as heavy as any other metal."
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e23",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e23",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e24",
+      "q": "The rich should help the poor. The word 'rich' in this sentence is a/an",
+      "options": [
+        "Adjective",
+        "Adverb",
+        "Noun",
+        "Pronoun"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e24",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e24",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e25",
+      "q": "Neither of the two roads ___ to the village.",
+      "options": [
+        "leads",
+        "lead",
+        "are leading",
+        "have led"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e25",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e25",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e26",
+      "q": "By the time we reached the station, the train ___.",
+      "options": [
+        "has left",
+        "left",
+        "had left",
+        "was leaving"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e26",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e26",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e27",
+      "q": "He gave the beggar ___ one-rupee coin.",
+      "options": [
+        "an",
+        "a",
+        "the",
+        "no article"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e27",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e27",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e28",
+      "q": "He is so ___ that he often hurts people with his blunt remarks.",
+      "options": [
+        "tactful",
+        "tacit",
+        "tactical",
+        "tactless"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e28",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e28",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e29",
+      "q": "The feminine gender of 'Tiger' is",
+      "options": [
+        "Tigeress",
+        "Tigra",
+        "Tigerine",
+        "Tigress"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e29",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e29",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e30",
+      "q": "'The pen is mightier than the sword.' The figure of speech used here is",
+      "options": [
+        "Simile",
+        "Metonymy",
+        "Hyperbole",
+        "Onomatopoeia"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e30",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e30",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e31",
+      "q": "Meera has a natural talent ___ music.",
+      "options": [
+        "for",
+        "of",
+        "to",
+        "with"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m13e31",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e31",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Clean spare promoted to replace m13e01."
+    },
+    {
+      "id": "m13e32",
+      "q": "After a year of idleness, Raju decided to turn over a new leaf. Here 'turn over a new leaf' means",
+      "options": [
+        "to read a new book",
+        "to change his job",
+        "to begin behaving in a better way",
+        "to take a long rest"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m13e32",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e32",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e33",
+      "q": "A synonym of the word 'Taciturn' is",
+      "options": [
+        "Reserved",
+        "Cheerful",
+        "Generous",
+        "Bitter"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m13e33",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e33",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e34",
+      "q": "The teacher told off the boys for making a noise in the library. Here 'told off' means",
+      "options": [
+        "praised",
+        "dismissed",
+        "scolded",
+        "advised politely"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m13e34",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e34",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    },
+    {
+      "id": "m13e35",
+      "q": "One of the books on the shelf ___ missing.",
+      "options": [
+        "are",
+        "is",
+        "were",
+        "have been"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m13e35",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        },
+        {
+          "id": "m13e35",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with key at confidence 5."
+    }
+  ]
+}

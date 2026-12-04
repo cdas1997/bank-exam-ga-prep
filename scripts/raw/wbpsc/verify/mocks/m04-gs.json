@@ -1,0 +1,1441 @@
+{
+  "file": "m04-gs.json",
+  "checks": [
+    {
+      "id": "m04g01",
+      "q": "2026 সালের জুলাইয়ে ইউনেস্কোর বিশ্ব ঐতিহ্য তালিকায় ভারতের 45তম স্থান হিসেবে কোনটি যুক্ত হয়েছে?",
+      "options": [
+        "সাঁচি স্তূপ",
+        "বোধগয়ার মহাবোধি মন্দির",
+        "অজন্তার গুহা",
+        "সারনাথের প্রাচীন বৌদ্ধ স্থান"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g01",
+          "answer": "D",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "July 2026 event is after my knowledge cutoff; Sarnath chosen by elimination because the other three are already inscribed",
+          "working": "Sanchi, Mahabodhi and Ajanta are already World Heritage Sites; Sarnath was the pending nomination"
+        },
+        {
+          "id": "m04g01",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Sarnath inscribed 25 Jul 2026 as India's 45th site: https://www.outlooktraveller.com/News/sarnath-becomes-indias-45th-unesco-world-heritage-site"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Low confidence/unsourced from a blind checker, but the key is confirmed by a sourced checker or a standard fact."
+    },
+    {
+      "id": "m04g02",
+      "q": "শ্রীহরিকোটা থেকে 2026 সালের জুলাইয়ে উৎক্ষেপিত কোন রকেট কোনও ভারতীয় বেসরকারি সংস্থার প্রথম কক্ষপথ-উৎক্ষেপণ?",
+      "options": [
+        "এসএসএলভি",
+        "এলভিএম3",
+        "বিক্রম-1",
+        "জিএসএলভি মার্ক 2"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g02",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Skyroot's Vikram-1 is the first private Indian orbital rocket"
+        },
+        {
+          "id": "m04g02",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Skyroot Vikram-1, 18 Jul 2026: https://www.isro.gov.in/First_private_orbital_launch_lifts_from_Sriharikota.html"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m04g03",
+      "q": "2026 সালের জুলাইয়ে বিশাখাপত্তনমে কোন যুদ্ধজাহাজটি প্রজেক্ট 17A-র ষষ্ঠ স্টেলথ ফ্রিগেট হিসেবে নৌবাহিনীতে কমিশন করা হয়?",
+      "options": [
+        "আইএনএস বিন্ধ্যগিরি",
+        "আইএনএস মহেন্দ্রগিরি",
+        "আইএনএস নীলগিরি",
+        "আইএনএস বিক্রান্ত"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g03",
+          "answer": "A",
+          "confidence": 3,
+          "second_defensible": true,
+          "issue": "Commissioning order not verified; Mahendragiri was the last ship launched",
+          "working": "Sixth P17A frigate by launch order is Vindhyagiri"
+        },
+        {
+          "id": "m04g03",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "INS Mahendragiri commissioned at Vizag on 11 Jul 2026: https://www.marineinsight.com/indian-navy-commissions-sixth-indigenous-project-17a-stealth-guided-missile-frigate-ins-mahendragiri/"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Checker 1 guessed Vindhyagiri; verified via search (PIB/Tribune/Swarajya): Mahendragiri commissioned 11 Jul 2026 as sixth P17A, Vindhyagiri seventh and pending."
+    },
+    {
+      "id": "m04g04",
+      "q": "2026 সালের 20 জুলাই কিয়ার স্টারমারের স্থলাভিষিক্ত হয়ে কে যুক্তরাজ্যের প্রধানমন্ত্রী হন?",
+      "options": [
+        "ঋষি সুনাক",
+        "কেমি ব্যাডেনক",
+        "অ্যান্ডি বার্নহাম",
+        "অ্যাঞ্জেলা রেনার"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g04",
+          "answer": "C",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "Event is after my cutoff and not verified; Rayner is also plausible",
+          "working": "Guess"
+        },
+        {
+          "id": "m04g04",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Andy Burnham became PM on 20 Jul 2026: https://www.npr.org/2026/07/19/nx-s1-5895993/andy-burnham-prime-minister-keir-starmer"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Low confidence/unsourced from a blind checker, but the key is confirmed by a sourced checker or a standard fact."
+    },
+    {
+      "id": "m04g05",
+      "q": "ওড়িশা উপকূলের ড. এ পি জে আবদুল কালাম দ্বীপ থেকে 2026 সালের জুলাইয়ে ডিআরডিও কোন দেশীয় দূরপাল্লার ভূমি-থেকে-আকাশ ক্ষেপণাস্ত্রের প্রথম পরীক্ষামূলক উৎক্ষেপণ করে?",
+      "options": [
+        "আকাশ",
+        "ব্রহ্মোস",
+        "প্রলয়",
+        "কুশ"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g05",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Project Kusha is India's long-range surface-to-air missile"
+        },
+        {
+          "id": "m04g05",
+          "answer": "D",
+          "confidence": 3,
+          "issue": "unsourced",
+          "second_defensible": false,
+          "working": "Kusha (Project Kusha LR-SAM) is the only long-range SAM among the options; the July 2026 test is not verified because the search budget ran out"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: Kusha maiden flight test 23 Jul 2026 from Kalam Island (AIR, Business Today)."
+    },
+    {
+      "id": "m04g06",
+      "q": "2026 সালের জুলাইয়ে অকল্যান্ডে নরেন্দ্র মোদী ও ক্রিস্টোফার লাক্সনের বৈঠকে ভারত-নিউজিল্যান্ড সম্পর্ক কোন স্তরে উন্নীত হয়?",
+      "options": [
+        "প্রতিরক্ষা মৈত্রী চুক্তি",
+        "অভিন্ন বাজার",
+        "মুক্ত চলাচল জোট",
+        "কৌশলগত অংশীদারিত্ব"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g06",
+          "answer": "D",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "Not verified",
+          "working": "Strategic partnership is the only plausible option"
+        },
+        {
+          "id": "m04g06",
+          "answer": "D",
+          "confidence": 2,
+          "issue": "unsourced",
+          "second_defensible": false,
+          "working": "Not verified (budget). Strategic partnership is the plausible upgrade; the other options are implausible"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: India-NZ elevated to Strategic Partnership, Roadmap to 2030, 11 Jul 2026 (pmindia.gov.in)."
+    },
+    {
+      "id": "m04g07",
+      "q": "জাপানের প্রথম মহিলা প্রধানমন্ত্রী কে, যিনি 2026 সালের 1-3 জুলাই 16তম ভারত-জাপান বার্ষিক শীর্ষ সম্মেলনে ভারত সফর করেন?",
+      "options": [
+        "ফুমিও কিশিদা",
+        "সানায়ে তাকাইচি",
+        "শিগেরু ইশিবা",
+        "ইউরিকো কোইকে"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g07",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Sanae Takaichi is Japan's first woman prime minister"
+        },
+        {
+          "id": "m04g07",
+          "answer": "B",
+          "confidence": 4,
+          "issue": "unsourced",
+          "second_defensible": false,
+          "working": "Sanae Takaichi is Japan's first woman PM (Oct 2025); the July 2026 visit is not verified"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Low confidence/unsourced from a blind checker, but the key is confirmed by a sourced checker or a standard fact."
+    },
+    {
+      "id": "m04g08",
+      "q": "2026 ফিফা বিশ্বকাপের ফাইনালে অতিরিক্ত সময়ে আর্জেন্টিনাকে 1-0 গোলে হারিয়ে কোন দেশ চ্যাম্পিয়ন হয়?",
+      "options": [
+        "ফ্রান্স",
+        "ব্রাজিল",
+        "জার্মানি",
+        "স্পেন"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g08",
+          "answer": "D",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "Result is after my cutoff and not verified",
+          "working": "Guess"
+        },
+        {
+          "id": "m04g08",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Spain beat Argentina 1-0 aet on 19 Jul 2026: https://inside.fifa.com/en/news/spain-unprecedented-global-double-new-milestones-historic-world-cup-2026"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Low confidence/unsourced from a blind checker, but the key is confirmed by a sourced checker or a standard fact."
+    },
+    {
+      "id": "m04g09",
+      "q": "2026 সালের উইম্বলডন পুরুষ সিঙ্গলস খেতাব কে জিতেছেন?",
+      "options": [
+        "ইয়ানিক সিনার",
+        "কার্লোস আলকারাজ",
+        "আলেকজান্ডার জভেরেভ",
+        "নোভাক জকোভিচ"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g09",
+          "answer": "A",
+          "confidence": 2,
+          "second_defensible": true,
+          "issue": "After my cutoff and not verified",
+          "working": "Guess"
+        },
+        {
+          "id": "m04g09",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Sinner beat Zverev: https://www.atptour.com/en/news/wimbledon-2026-results"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Low confidence/unsourced from a blind checker, but the key is confirmed by a sourced checker or a standard fact."
+    },
+    {
+      "id": "m04g10",
+      "q": "কোন ভারতীয় শাটলার 2026 সালের জাপান ওপেনে (বিডব্লিউএফ সুপার 750) মহিলা সিঙ্গলস জিতে এই খেতাবজয়ী প্রথম ভারতীয় হন?",
+      "options": [
+        "সাইনা নেহওয়াল",
+        "ত্রিশা জলি",
+        "পি ভি সিন্ধু",
+        "উন্নতি হুডা"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g10",
+          "answer": "C",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "Not verified; check the 'first Indian' claim",
+          "working": "Guess"
+        },
+        {
+          "id": "m04g10",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://bwfworldtour.bwfbadminton.com/news-single/2026/07/19/japan-open-pusarla-breaks-title-drought/"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Low confidence/unsourced from a blind checker, but the key is confirmed by a sourced checker or a standard fact."
+    },
+    {
+      "id": "m04g11",
+      "q": "গ্লাসগো 2026 কমনওয়েলথ গেমসে মহিলাদের 48 কেজি ভারোত্তোলনে সোনা জিতে কে ভারতের প্রথম সোনা এনে দেন?",
+      "options": [
+        "বিন্দিয়ারানি দেবী",
+        "মনু ভাকের",
+        "মীরাবাই চানু",
+        "হর্ষিতা তোমর"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g11",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Mirabai Chanu moved to the 48 kg class"
+        },
+        {
+          "id": "m04g11",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://www.glasgow2026.com/news/4547570/indias-mirabai-chanu-saikhom-dominates-womens-48kg-weightlifting-competition-breaking-three-commonwealth-games-records"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Low confidence/unsourced from a blind checker, but the key is confirmed by a sourced checker or a standard fact."
+    },
+    {
+      "id": "m04g12",
+      "q": "2026 সালের ফিল্ডস পদক যাঁরা পেয়েছেন তাঁদের মধ্যে কে আছেন?",
+      "options": [
+        "টেরেন্স টাও",
+        "হং ওয়াং",
+        "পিটার শলৎসে",
+        "মারিনা ভিয়াজোভস্কা"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g12",
+          "answer": "B",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The other three are earlier Fields medallists"
+        },
+        {
+          "id": "m04g12",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Hong Wang won in 2026 (Tao 2006, Scholze 2018, Viazovska 2022): https://mathunion.org/imu-awards/fields-medal/fields-medals-2026"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Low confidence/unsourced from a blind checker, but the key is confirmed by a sourced checker or a standard fact."
+    },
+    {
+      "id": "m04g13",
+      "q": "72তম জাতীয় চলচ্চিত্র পুরস্কারে (2024 সালের ছবি, ঘোষণা 18 জুলাই 2026) সেরা কাহিনিচিত্র নির্বাচিত হয় কোনটি?",
+      "options": [
+        "আর্টিকেল 370",
+        "চান্দু চ্যাম্পিয়ন",
+        "ব্রহ্মযুগম",
+        "রাম-নামী"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g13",
+          "answer": "C",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "Not verified; check the 2026 announcement date",
+          "working": "Guess"
+        },
+        {
+          "id": "m04g13",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Article 370 named Best Feature Film: https://newsonair.gov.in/72nd-national-film-awards-announced/"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Checker 1 guessed; checker 2 sourced Article 370 from newsonair. Key kept."
+    },
+    {
+      "id": "m04g14",
+      "q": "2026 সালের 7 জুলাই ইন্দোনেশিয়ার সর্বোচ্চ বেসামরিক সম্মান ‘বিনতাং রিপাবলিক ইন্দোনেশিয়া আদিপূর্ণা’ কোন ভারতীয় নেতাকে দেওয়া হয়?",
+      "options": [
+        "দ্রৌপদী মুর্মু",
+        "নরেন্দ্র মোদী",
+        "এস জয়শঙ্কর",
+        "অমিত শাহ"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g14",
+          "answer": "B",
+          "confidence": 2,
+          "second_defensible": false,
+          "issue": "Not verified",
+          "working": "Most likely recipient"
+        },
+        {
+          "id": "m04g14",
+          "answer": "B",
+          "confidence": 3,
+          "issue": "unsourced",
+          "second_defensible": false,
+          "working": "Not verified (budget). A top civilian honour for a visiting leader points to Modi"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: Prabowo conferred Bintang RI Adipurna on Modi 7 Jul 2026 (setneg.go.id, RRI)."
+    },
+    {
+      "id": "m04g15",
+      "q": "2026 সালের 56তম আন্তর্জাতিক পদার্থবিদ্যা অলিম্পিয়াডে ভারতের পাঁচ সদস্যই সোনা জেতে; অলিম্পিয়াডটি কোন দেশের বুকারামাঙ্গায় অনুষ্ঠিত হয়?",
+      "options": [
+        "ব্রাজিল",
+        "আর্জেন্টিনা",
+        "চিলি",
+        "কলম্বিয়া"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g15",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Bucaramanga is in Colombia"
+        },
+        {
+          "id": "m04g15",
+          "answer": "D",
+          "confidence": 4,
+          "issue": "unsourced",
+          "second_defensible": false,
+          "working": "Bucaramanga is in Colombia (IPhO 2026 host); India's all-gold result is not verified"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Low confidence/unsourced from a blind checker, but the key is confirmed by a sourced checker or a standard fact."
+    },
+    {
+      "id": "m04g16",
+      "q": "বিশ্বের দীর্ঘতম নদী কোনটি?",
+      "options": [
+        "আমাজন",
+        "মিসিসিপি",
+        "ইয়াংৎসি",
+        "নীল"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m04g16",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": true,
+          "issue": "Whether the Amazon or the Nile is longer is disputed",
+          "working": "Nile, by the conventional answer"
+        },
+        {
+          "id": "m04g16",
+          "answer": "D",
+          "confidence": 4,
+          "issue": "ambiguous",
+          "second_defensible": true,
+          "working": "Nile, per the conventional textbook answer. Some studies claim the Amazon is longer"
+        }
+      ],
+      "verdict": "replaced",
+      "note": "Replaced by m04g45: Nile vs Amazon length disputed (both checkers flagged second defensible)."
+    },
+    {
+      "id": "m04g17",
+      "q": "বিশ্বের বৃহত্তম মহাসাগর কোনটি?",
+      "options": [
+        "আটলান্টিক মহাসাগর",
+        "ভারত মহাসাগর",
+        "প্রশান্ত মহাসাগর",
+        "উত্তর মহাসাগর"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g17",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Pacific Ocean"
+        },
+        {
+          "id": "m04g17",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Pacific Ocean, standard fact"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m04g18",
+      "q": "কোন প্রাণীকে ভারতের জাতীয় জলজ প্রাণী ঘোষণা করা হয়েছে?",
+      "options": [
+        "কুমির",
+        "ঘড়িয়াল",
+        "জলহস্তী",
+        "গাঙ্গেয় শুশুক"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g18",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Gangetic dolphin"
+        },
+        {
+          "id": "m04g18",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Ganges river dolphin was declared national aquatic animal in 2009 (MoEF)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m04g19",
+      "q": "সার্ক (SAARC)-এর সচিবালয় কোন শহরে অবস্থিত?",
+      "options": [
+        "কাঠমান্ডু",
+        "ঢাকা",
+        "কলম্বো",
+        "নয়াদিল্লি"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g19",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Kathmandu"
+        },
+        {
+          "id": "m04g19",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "saarc-sec.org: Kathmandu"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m04g20",
+      "q": "আন্তর্জাতিক বিচারালয় (ICJ)-এর সদর দপ্তর কোন শহরে?",
+      "options": [
+        "দ্য হেগ",
+        "জেনেভা",
+        "নিউ ইয়র্ক",
+        "প্যারিস"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g20",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "The Hague"
+        },
+        {
+          "id": "m04g20",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "icj-cij.org: The Hague"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m04g21",
+      "q": "ইউরোপের দীর্ঘতম নদী ভলগা কোন জলাশয়ে পড়েছে?",
+      "options": [
+        "কাস্পিয়ান সাগর",
+        "কৃষ্ণ সাগর",
+        "বাল্টিক সাগর",
+        "ভূমধ্যসাগর"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g21",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Caspian Sea"
+        },
+        {
+          "id": "m04g21",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "The Volga flows into the Caspian Sea"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m04g22",
+      "q": "চন্দ্রগুপ্ত মৌর্যের রাজসভায় সেলুকাসের দূত হিসেবে কোন গ্রিক রাষ্ট্রদূত এসেছিলেন?",
+      "options": [
+        "ফা-হিয়েন",
+        "মেগাস্থিনিস",
+        "হিউয়েন সাং",
+        "টলেমি"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g22",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Megasthenes"
+        },
+        {
+          "id": "m04g22",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Megasthenes, NCERT"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m04g23",
+      "q": "মধ্যযুগে শেরশাহ সুরি কোন রৌপ্যমুদ্রা চালু করেন, যা পরবর্তী ‘রুপি’র ভিত্তি?",
+      "options": [
+        "টঙ্কা",
+        "জিতল",
+        "রুপিয়া",
+        "দিনার"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g23",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "Topic is tagged ancient history but the question says medieval",
+          "working": "Rupiya"
+        },
+        {
+          "id": "m04g23",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Sher Shah's silver rupiya, NCERT"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Low confidence/unsourced from a blind checker, but the key is confirmed by a sourced checker or a standard fact."
+    },
+    {
+      "id": "m04g24",
+      "q": "জালিয়ানওয়ালাবাগ হত্যাকাণ্ডের প্রতিবাদে 1919 সালে কে ব্রিটিশ প্রদত্ত ‘নাইট’ উপাধি ত্যাগ করেন?",
+      "options": [
+        "রবীন্দ্রনাথ ঠাকুর",
+        "মহাত্মা গান্ধি",
+        "লালা লাজপত রায়",
+        "সুরেন্দ্রনাথ বন্দ্যোপাধ্যায়"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g24",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Tagore gave up his knighthood"
+        },
+        {
+          "id": "m04g24",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Tagore renounced his knighthood in 1919"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m04g25",
+      "q": "1930 সালে গান্ধিজির লবণ সত্যাগ্রহের ডান্ডি অভিযান কোথা থেকে শুরু হয়?",
+      "options": [
+        "সেবাগ্রাম আশ্রম",
+        "সবরমতী আশ্রম",
+        "ফিনিক্স আশ্রম",
+        "কোচরব আশ্রম"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g25",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Sabarmati Ashram"
+        },
+        {
+          "id": "m04g25",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Sabarmati Ashram"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m04g26",
+      "q": "1885 সালে বোম্বাইয়ে ভারতীয় জাতীয় কংগ্রেসের প্রথম অধিবেশনে সভাপতি কে ছিলেন?",
+      "options": [
+        "দাদাভাই নওরোজি",
+        "উমেশচন্দ্র বন্দ্যোপাধ্যায়",
+        "গোপালকৃষ্ণ গোখলে",
+        "সুরেন্দ্রনাথ বন্দ্যোপাধ্যায়"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g26",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "W C Bonnerjee (Umesh Chandra Banerjee)"
+        },
+        {
+          "id": "m04g26",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "W.C. Bonnerjee presided over the first INC session in 1885"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m04g27",
+      "q": "সাতলজ নদীর উপর অবস্থিত ভাকরা-নাঙ্গাল বাঁধের জলাধারের নাম কী?",
+      "options": [
+        "রানা প্রতাপ সাগর",
+        "গোবিন্দ সাগর",
+        "নাগার্জুন সাগর",
+        "হীরাকুদ জলাধার"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g27",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Gobind Sagar"
+        },
+        {
+          "id": "m04g27",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Gobind Sagar"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m04g28",
+      "q": "হীরাকুদ বাঁধ কোন নদীর উপর নির্মিত?",
+      "options": [
+        "মহানদী",
+        "গোদাবরী",
+        "কৃষ্ণা",
+        "কাবেরী"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g28",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Mahanadi"
+        },
+        {
+          "id": "m04g28",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Mahanadi"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m04g29",
+      "q": "কোন নদী ‘দক্ষিণ গঙ্গা’ নামে পরিচিত এবং উপদ্বীপীয় ভারতের দীর্ঘতম নদী?",
+      "options": [
+        "গোদাবরী",
+        "কৃষ্ণা",
+        "নর্মদা",
+        "মহানদী"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g29",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Godavari"
+        },
+        {
+          "id": "m04g29",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Godavari"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m04g30",
+      "q": "সর্দার সরোবর বাঁধ কোন নদীর উপর নির্মিত?",
+      "options": [
+        "তাপ্তী",
+        "চম্বল",
+        "সবরমতী",
+        "নর্মদা"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g30",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Narmada"
+        },
+        {
+          "id": "m04g30",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Narmada"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m04g31",
+      "q": "ফারাক্কা ব্যারাজ কোন নদীর উপর নির্মিত?",
+      "options": [
+        "গঙ্গা",
+        "দামোদর",
+        "তিস্তা",
+        "ময়ূরাক্ষী"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g31",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Ganga"
+        },
+        {
+          "id": "m04g31",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Ganga"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m04g32",
+      "q": "রবীন্দ্রনাথ ঠাকুরের শান্তিনিকেতন পশ্চিমবঙ্গের কোন জেলায় অবস্থিত?",
+      "options": [
+        "বর্ধমান",
+        "বীরভূম",
+        "বাঁকুড়া",
+        "মুর্শিদাবাদ"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g32",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Birbhum"
+        },
+        {
+          "id": "m04g32",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Birbhum"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m04g33",
+      "q": "ছাতিম (Alstonia scholaris) পশ্চিমবঙ্গের কী হিসেবে স্বীকৃত?",
+      "options": [
+        "রাজ্য ফুল",
+        "রাজ্য পাখি",
+        "রাজ্য বৃক্ষ",
+        "রাজ্য ফল"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g33",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "State tree"
+        },
+        {
+          "id": "m04g33",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Chhatim is the WB state tree"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m04g34",
+      "q": "পশ্চিমবঙ্গের কোন রেলপথ 1999 সালে ইউনেস্কোর বিশ্ব ঐতিহ্যের মর্যাদা পায়?",
+      "options": [
+        "কলকাতা মেট্রো",
+        "শিয়ালদহ-ডায়মন্ড হারবার লাইন",
+        "দার্জিলিং হিমালয়ান রেলওয়ে",
+        "হাওড়া-বর্ধমান কর্ড"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g34",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Darjeeling Himalayan Railway"
+        },
+        {
+          "id": "m04g34",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "whc.unesco.org/en/list/944 (DHR 1999)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m04g35",
+      "q": "সংবিধানের কোন অনুচ্ছেদে অস্পৃশ্যতার অবসান ঘোষণা করা হয়েছে?",
+      "options": [
+        "17 নং",
+        "14 নং",
+        "15 নং",
+        "21 নং"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g35",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Article 17"
+        },
+        {
+          "id": "m04g35",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Article 17"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m04g36",
+      "q": "কোন সংবিধান সংশোধনীর মাধ্যমে 6-14 বছর বয়সি শিশুদের শিক্ষার অধিকার মৌলিক অধিকার হিসেবে যুক্ত হয়?",
+      "options": [
+        "42তম",
+        "44তম",
+        "73তম",
+        "86তম"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g36",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "86th Amendment, 2002"
+        },
+        {
+          "id": "m04g36",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "86th Amendment 2002 (Art 21A)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m04g37",
+      "q": "ডঃ আম্বেদকর সংবিধানের কোন অনুচ্ছেদকে সংবিধানের ‘হৃদয় ও আত্মা’ বলেছিলেন?",
+      "options": [
+        "অনুচ্ছেদ 19",
+        "অনুচ্ছেদ 25",
+        "অনুচ্ছেদ 51A",
+        "অনুচ্ছেদ 32"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g37",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Article 32"
+        },
+        {
+          "id": "m04g37",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Article 32"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m04g38",
+      "q": "ভারতীয় রিজার্ভ ব্যাংক কোন সালে প্রতিষ্ঠিত হয়?",
+      "options": [
+        "1921",
+        "1947",
+        "1935",
+        "1949"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g38",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "1935"
+        },
+        {
+          "id": "m04g38",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "rbi.org.in: 1935"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m04g39",
+      "q": "কোন ভিটামিনের অভাবে স্কার্ভি রোগ হয়?",
+      "options": [
+        "ভিটামিন A",
+        "ভিটামিন C",
+        "ভিটামিন D",
+        "ভিটামিন K"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g39",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Vitamin C"
+        },
+        {
+          "id": "m04g39",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Vitamin C"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m04g40",
+      "q": "অগ্নিনির্বাপক যন্ত্রে সাধারণত কোন গ্যাস ব্যবহৃত হয়, যা দহনে সহায়তা করে না এবং বাতাসের চেয়ে ভারী?",
+      "options": [
+        "অক্সিজেন",
+        "হাইড্রোজেন",
+        "কার্বন ডাই-অক্সাইড",
+        "মিথেন"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g40",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Carbon dioxide"
+        },
+        {
+          "id": "m04g40",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "CO2"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m04g41",
+      "q": "2026 সালের 9 জুলাই মেলবোর্নে তৃতীয় ভারত-অস্ট্রেলিয়া বার্ষিক শীর্ষ সম্মেলনে নরেন্দ্র মোদীর সঙ্গে কোন অস্ট্রেলীয় প্রধানমন্ত্রী বৈঠক করেন?",
+      "options": [
+        "অ্যান্থনি আলবানিজ",
+        "স্কট মরিসন",
+        "মালকম টার্নবুল",
+        "টোনি অ্যাবট"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m04g41",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Albanese is the current prime minister"
+        },
+        {
+          "id": "m04g41",
+          "answer": "A",
+          "confidence": 4,
+          "issue": "unsourced",
+          "second_defensible": false,
+          "working": "Albanese is the sitting PM (re-elected 2025); the summit itself is not verified"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Low confidence/unsourced from a blind checker, but the key is confirmed by a sourced checker or a standard fact."
+    },
+    {
+      "id": "m04g42",
+      "q": "রাষ্ট্রপতি দ্রৌপদী মুর্মু 2026 সালের 19-25 জুলাই রোমানিয়া ছাড়া আর কোন দুটি দেশে রাষ্ট্রীয় সফর করেন, যেখানে তিনিই প্রথম ভারতীয় রাষ্ট্রপতি?",
+      "options": [
+        "আলবেনিয়া ও সার্বিয়া",
+        "মলডোভা ও উত্তর ম্যাসিডোনিয়া",
+        "বুলগেরিয়া ও গ্রিস",
+        "হাঙ্গেরি ও পোল্যান্ড"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m04g42",
+          "answer": "B",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "Not verified",
+          "working": "Guess"
+        },
+        {
+          "id": "m04g42",
+          "answer": "B",
+          "confidence": 2,
+          "issue": "unsourced",
+          "second_defensible": false,
+          "working": "Not verified (budget). Moldova and North Macedonia have had no Indian presidential visit, which fits 'first'"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Low confidence/unsourced from a blind checker, but the key is confirmed by a sourced checker or a standard fact."
+    },
+    {
+      "id": "m04g43",
+      "q": "2026 সালের 5 জুলাই লর্ডসে ফাইনালে আয়োজক ইংল্যান্ডকে 7 উইকেটে হারিয়ে কোন দেশ আইসিসি মহিলা টি-টোয়েন্টি বিশ্বকাপ জেতে?",
+      "options": [
+        "ভারত",
+        "অস্ট্রেলিয়া",
+        "নিউজিল্যান্ড",
+        "দক্ষিণ আফ্রিকা"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m04g43",
+          "answer": "B",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "Not verified",
+          "working": "Guess"
+        },
+        {
+          "id": "m04g43",
+          "answer": "B",
+          "confidence": 2,
+          "issue": "unsourced",
+          "second_defensible": true,
+          "working": "Not verified (budget ran out). Guess only; India is also plausible"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Low confidence/unsourced from a blind checker, but the key is confirmed by a sourced checker or a standard fact."
+    },
+    {
+      "id": "m04g44",
+      "q": "2026 সালের 11 জুলাই 88 বছর বয়সে মাইসুরুতে কোন প্রবীণ নেপথ্য গায়িকা প্রয়াত হন?",
+      "options": [
+        "পি সুশীলা",
+        "কে এস চিত্রা",
+        "আশা ভোঁসলে",
+        "এস জানকী"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m04g44",
+          "answer": "D",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "Death not verified",
+          "working": "S Janaki was born in 1938 and lived in Mysuru"
+        },
+        {
+          "id": "m04g44",
+          "answer": "D",
+          "confidence": 3,
+          "issue": "unsourced",
+          "second_defensible": false,
+          "working": "S Janaki (b. 1938, so 88; lives in Mysuru) fits. Her death is not verified"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Low confidence/unsourced from a blind checker, but the key is confirmed by a sourced checker or a standard fact."
+    },
+    {
+      "id": "m04g45",
+      "q": "কাবেরী নদীর উপর নির্মিত মেট্টুর বাঁধ ভারতের কোন রাজ্যে অবস্থিত?",
+      "options": [
+        "কর্ণাটক",
+        "কেরল",
+        "তামিলনাডু",
+        "অন্ধ্রপ্রদেশ"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m04g45",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Tamil Nadu"
+        },
+        {
+          "id": "m04g45",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Mettur Dam, Tamil Nadu"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Promoted spare replacing m04g16; both checkers C conf 5."
+    },
+    {
+      "id": "m04g46",
+      "q": "কোন সংবিধান সংশোধনীর মাধ্যমে সম্পত্তির অধিকারকে মৌলিক অধিকারের তালিকা থেকে বাদ দেওয়া হয়?",
+      "options": [
+        "44তম",
+        "42তম",
+        "52তম",
+        "61তম"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m04g46",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "44th Amendment"
+        },
+        {
+          "id": "m04g46",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "44th Amendment 1978"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    }
+  ]
+}

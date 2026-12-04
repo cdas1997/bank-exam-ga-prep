@@ -1,0 +1,113 @@
+{
+  "month": "2026-02",
+  "verdicts": [
+    {
+      "id": "f-2026-02-u19-world-cup-india",
+      "verdict": "corrected",
+      "note": "Related trimmed: removed unverified host/England-title claims (2026 edition co-hosted by Zimbabwe and Namibia). Main statement confirmed by ICC report.",
+      "source": "https://www.icc-cricket.com/news/dominant-india-beat-england-to-lift-the-u19-world-cup"
+    },
+    {
+      "id": "f-2026-02-wpl-2026-rcb",
+      "verdict": "corrected",
+      "note": "Removed unverified Purple Cap claim from related; result, venue, score confirmed (Outlook India).",
+      "source": "https://www.wplt20.com"
+    },
+    {
+      "id": "f-2026-02-budget-capex",
+      "verdict": "confirmed",
+      "note": "Capex 12.2 vs 11.2, FD 4.3%, 53.5 lakh cr, no slab change, Dankuni-Surat corridor confirmed (Scroll); capex & 7 HSR corridors (Invest India).",
+      "source": "https://www.investindia.gov.in/team-india-blogs/indias-union-budget-fy-2026-27-key-highlights"
+    },
+    {
+      "id": "f-2026-02-budget-biopharma-shakti",
+      "verdict": "confirmed",
+      "note": "Rs 10,000 cr over 5 years confirmed by Invest India.",
+      "source": "https://www.investindia.gov.in/team-india-blogs/indias-union-budget-fy-2026-27-key-highlights"
+    },
+    {
+      "id": "f-2026-02-rbi-mpc-repo-5-25",
+      "verdict": "confirmed",
+      "note": "RBI press release confirms all rates, unanimous, 7.4% FAE.",
+      "source": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=62169"
+    },
+    {
+      "id": "f-2026-02-india-us-interim-framework",
+      "verdict": "confirmed",
+      "note": "White House statement confirms 18%, USD 500 bn over 5 years, categories, BTA.",
+      "source": "https://www.whitehouse.gov/briefings-statements/2026/02/united-states-india-joint-statement"
+    },
+    {
+      "id": "f-2026-02-manipur-khemchand-cm",
+      "verdict": "confirmed",
+      "note": "AIR confirms all details.",
+      "source": "https://www.newsonair.gov.in/presidents-rule-revoked-in-manipur/"
+    },
+    {
+      "id": "f-2026-02-urban-challenge-fund",
+      "verdict": "corrected",
+      "note": "Meeting was held Friday 13 February 2026 (announced 14 February); date corrected.",
+      "source": "https://www.newsonair.gov.in/cabinet-approves-launch-of-urban-challenge-fund-with-a-total-central-assistance-of-rs-one-lakh-crore"
+    },
+    {
+      "id": "f-2026-02-startup-fund-of-funds-2",
+      "verdict": "corrected",
+      "note": "Meeting was held Friday 13 February 2026 (announced 14 February); date corrected.",
+      "source": "https://www.newsonair.gov.in/cabinet-approves-launch-of-urban-challenge-fund-with-a-total-central-assistance-of-rs-one-lakh-crore"
+    },
+    {
+      "id": "f-2026-02-cabinet-seva-teerth",
+      "verdict": "corrected",
+      "note": "Meeting was held Friday 13 February 2026 (announced 14 February); date corrected.",
+      "source": "https://morungexpress.com/cabinet-approves-road-rail-projects-worth-rs-160504-crore-in-last-south-block-meeting"
+    },
+    {
+      "id": "f-2026-02-exercise-dharma-guardian",
+      "verdict": "corrected",
+      "note": "Removed unverified venue (Chaubattia) and alternation claim; rest confirmed by AIR.",
+      "source": "https://www.newsonair.gov.in/7th-edition-of-annual-joint-military-exercise-dharma-guardian-between-india-japan-commences-today-in-uttarakhand"
+    },
+    {
+      "id": "f-2026-02-exercise-vajra-prahar",
+      "verdict": "confirmed",
+      "note": "AIR confirms date, Bakloh, 45/12 personnel.",
+      "source": "https://www.newsonair.gov.in/16th-edition-of-joint-special-forces-exercise-vajra-prahar-between-india-us-begins-today"
+    },
+    {
+      "id": "f-2026-02-india-brazil-critical-minerals",
+      "verdict": "confirmed",
+      "note": "Gov.br (official) and Al Jazeera confirm MoU, USD 20 bn target, Lula 30 bn, visas 5->10 yrs; Hyderabad House per Al Jazeera.",
+      "source": "https://www.gov.br/planalto/en/latest-news/2026/02/201can-encounter-between-india-and-brazil-is-a-meeting-of-superlatives-201d-says-lula-in-new-delhi"
+    },
+    {
+      "id": "f-2026-02-world-cancer-day-2026",
+      "verdict": "confirmed",
+      "note": "UICC site confirms theme and 2025-27 campaign.",
+      "source": "https://www.worldcancerday.org/"
+    },
+    {
+      "id": "f-2026-02-mukul-roy-death",
+      "verdict": "confirmed",
+      "note": "AIR confirms death 23 Feb in Kolkata; Wikipedia confirms age 71, dates, founder.",
+      "source": "https://www.newsonair.gov.in/former-railway-minister-and-rajya-sabha-mp-mukul-roy-passes-away"
+    },
+    {
+      "id": "f-2026-02-grammy-2026-bad-bunny",
+      "verdict": "corrected",
+      "note": "Removed 'first Spanish-language AOTY' claim (not checked); winners confirmed on grammy.com.",
+      "source": "https://grammy.com/news/2026-grammys-nominations-full-winners-nominees-list"
+    },
+    {
+      "id": "f-2026-02-au-39th-summit-ndayishimiye",
+      "verdict": "corrected",
+      "note": "Theme wording corrected per au.int; chair succession confirmed by AllAfrica.",
+      "source": "https://www.au.int/en/summit/39"
+    },
+    {
+      "id": "f-2026-02-ai-impact-summit-new-delhi",
+      "verdict": "rejected",
+      "note": "Endorsement count contested across sources; summit dates not firmly confirmed.",
+      "source": "https://www.newsonair.gov.in/india-ai-impact-summit-2026-adopts-new-delhi-declaration"
+    }
+  ]
+}

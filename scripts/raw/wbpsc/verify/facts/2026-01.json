@@ -1,0 +1,155 @@
+{
+  "month": "2026-01",
+  "verdicts": [
+    {
+      "id": "f-2026-01-padma-2026-counts",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Feb/2nd/English/files/basic-html/page39.html"
+    },
+    {
+      "id": "f-2026-01-padma-vibhushan-2026",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.newsonair.gov.in/president-murmu-approves-conferment-of-131-padma-awards-for-year-2026/"
+    },
+    {
+      "id": "f-2026-01-padma-bhushan-2026",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.newsonair.gov.in/president-murmu-approves-conferment-of-131-padma-awards-for-year-2026/"
+    },
+    {
+      "id": "f-2026-01-padma-shri-rohit-harmanpreet",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.newsonair.gov.in/president-murmu-approves-conferment-of-131-padma-awards-for-year-2026/"
+    },
+    {
+      "id": "f-2026-01-ashok-chakra-shubhanshu-shukla",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.newsonair.gov.in/president-murmu-approves-gallantry-awards-for-70-armed-forces-personnel-on-77th-republic-day-eve"
+    },
+    {
+      "id": "f-2026-01-nitin-nabin-bjp-president",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.newsonair.gov.in/nitin-nabin-becomes-national-president-of-bharatiya-janata-party"
+    },
+    {
+      "id": "f-2026-01-vande-bharat-sleeper-malda",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.theweek.in/news/biz-tech/2026/01/17/west-bengal-pm-modi-flags-off-4-amrit-bharat-express-trains-amid-rs-3250-crore-road-rail-infra-package-announcement.html"
+    },
+    {
+      "id": "f-2026-01-republic-day-eu-chief-guests",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.business-standard.com/india-news/world-india-eu-republic-day-von-der-leyen-costa-partnership-126012600771_1.html"
+    },
+    {
+      "id": "f-2026-01-republic-day-vande-mataram-150",
+      "verdict": "corrected",
+      "note": "Removed unconfirmed 17/13 tableau split and West Bengal tableau detail.",
+      "source": "https://www.newsonair.gov.in/nation-celebrates-77th-republic-day-showcasing-countrys-cultural-diversity-economic-progress-military-strength-at-kartavya-path/"
+    },
+    {
+      "id": "f-2026-01-army-day-78th-jaipur",
+      "verdict": "corrected",
+      "note": "Softened 'parade debut' to 'took part'; added venue Mahal Road per AIR/ThePrint.",
+      "source": "https://theprint.in/india/military-might-on-display-in-jaipur-as-army-day-parade-held-outside-cantt-area-for-first-time/2827818"
+    },
+    {
+      "id": "f-2026-01-national-voters-day-16th",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Feb/2nd/English/files/basic-html/page49.html"
+    },
+    {
+      "id": "f-2026-01-national-startup-day-10-years",
+      "verdict": "corrected",
+      "note": "Dropped unverified '2 lakh recognised startups' figure.",
+      "source": "https://www.pmindia.gov.in/en/news_updates/pm-extends-best-wishes-on-national-startup-day-marks-10-years-of-startup-india"
+    },
+    {
+      "id": "f-2026-01-india-energy-week-2026-goa",
+      "verdict": "corrected",
+      "note": "Removed unconfirmed '4th edition' claim; added theme per Goa govt release.",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2218984"
+    },
+    {
+      "id": "f-2026-01-india-eu-fta-concluded",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.aljazeera.com/news/2026/1/27/india-eu-agree-on-mother-of-all-trade-deals"
+    },
+    {
+      "id": "f-2026-01-economic-survey-2025-26",
+      "verdict": "corrected",
+      "note": "'ninth consecutive' changed to 'record ninth' as sources state.",
+      "source": "https://www.businesstoday.in/union-budget/story/fm-nirmala-sitharaman-tables-economic-survey-2025-26-gdp-inflation-risks-in-focus-ahead-of-budget-513398-2026-01-29"
+    },
+    {
+      "id": "f-2026-01-gdp-first-advance-estimate-fy26",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.newsonair.gov.in/indias-gdp-estimated-to-grow-by-7-4-per-cent-in-2025-26/"
+    },
+    {
+      "id": "f-2026-01-pslv-c62-anomaly",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.isro.gov.in/ISRO_EN/Mission_PSLV_C62.html"
+    },
+    {
+      "id": "f-2026-01-nipah-barasat-west-bengal",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON593"
+    },
+    {
+      "id": "f-2026-01-kolkata-book-fair-49th-argentina",
+      "verdict": "corrected",
+      "note": "Removed unconfirmed end date and 'first Latin American focal country' claim.",
+      "source": "https://www.newsonair.gov.in/49th-international-kolkata-book-fair-begins-at-salt-lake"
+    },
+    {
+      "id": "f-2026-01-gangasagar-mela-2026",
+      "verdict": "rejected",
+      "note": "Sources disagree on mela dates (10-17 vs 13-15 Jan) and main dip day (14 vs 15 Jan).",
+      "source": "https://www.incredibleindia.gov.in/en/festivals-and-events/west-bengal/gangasagar-mela"
+    },
+    {
+      "id": "f-2026-01-bulgaria-joins-euro",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html"
+    },
+    {
+      "id": "f-2026-01-ajit-pawar-baramati-crash",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.newsonair.gov.in/maharashtra-deputy-cm-ajit-pawar-dies-in-plane-crash"
+    },
+    {
+      "id": "f-2026-01-india-open-2026-singles",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://www.republicworld.com/sports/badminton/india-open-2026-lin-chun-yi-crushes-jonatan-christie-to-lift-men-s-singles-title-an-se-young-takes-home-women-s-singles-top-honour"
+    },
+    {
+      "id": "f-2026-01-australian-open-2026-rybakina",
+      "verdict": "confirmed",
+      "note": "All details checked against sources.",
+      "source": "https://ausopen.com/node/261754"
+    },
+    {
+      "id": "f-2026-01-khelo-india-winter-games-2026-leh",
+      "verdict": "corrected",
+      "note": "Removed unconfirmed Gulmarg leg dates.",
+      "source": "https://www.newsonair.gov.in/sixth-edition-of-khelo-india-winter-games-2026-starts-at-nds-stadium-leh"
+    }
+  ]
+}

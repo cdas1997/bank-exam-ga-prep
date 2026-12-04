@@ -1,0 +1,1220 @@
+{
+  "facts": [
+    {
+      "id": "f-2025-11-womens-world-cup-india-champions",
+      "category": "sports",
+      "month": "2025-11",
+      "date": "2025-11-02",
+      "statement_en": "India beat South Africa by 52 runs in the final at the Dr DY Patil Stadium, Navi Mumbai, on 2 November 2025 to win their first ICC Women's Cricket World Cup, scoring 298/7.",
+      "statement_bn": "2025 সালের 2 নভেম্বর নবি মুম্বইয়ের ডি ওয়াই পাতিল স্টেডিয়ামে ফাইনালে ভারত দক্ষিণ আফ্রিকাকে 52 রানে হারিয়ে (ভারত 298/7) প্রথমবার আইসিসি মহিলা ক্রিকেট বিশ্বকাপ জেতে।",
+      "related": "Harmanpreet Kaur captained India; India had lost the finals of 2005 and 2017, and South Africa were playing their first-ever final.",
+      "related_bn": "অধিনায়ক ছিলেন হরমনপ্রীত কৌর; ভারত 2005 ও 2017 সালের ফাইনালে হেরেছিল এবং দক্ষিণ আফ্রিকা প্রথমবার ফাইনালে খেলে।",
+      "sources": [
+        {
+          "url": "https://www.icc-cricket.com/tournaments/womens-cricket-worldcup-2025/news/live-india-south-africa-eye-maiden-title-at-cwc25-final",
+          "publisher": "ICC",
+          "official": true
+        },
+        {
+          "url": "https://www.aljazeera.com/sports/2025/11/2/indias-women-defeat-south-africa-to-seal-first-cricket-world-cup",
+          "publisher": "Al Jazeera",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-womens-world-cup-final-shafali-deepti",
+      "category": "sports",
+      "month": "2025-11",
+      "date": "2025-11-02",
+      "statement_en": "In the 2025 Women's World Cup final, Shafali Verma scored 87 and Deepti Sharma took 5/39 as India beat South Africa.",
+      "statement_bn": "2025 মহিলা বিশ্বকাপের ফাইনালে শেফালি ভার্মা 87 রান করেন এবং দীপ্তি শর্মা 39 রানে 5 উইকেট নেন; ভারত দক্ষিণ আফ্রিকাকে হারায়।",
+      "related": "The final was played at Navi Mumbai; India's total was 298/7.",
+      "related_bn": "ফাইনাল হয়েছিল নবি মুম্বইয়ে; ভারতের মোট রান ছিল 298/7।",
+      "sources": [
+        {
+          "url": "https://www.icc-cricket.com/tournaments/womens-cricket-worldcup-2025/news/live-india-south-africa-eye-maiden-title-at-cwc25-final",
+          "publisher": "ICC",
+          "official": true
+        },
+        {
+          "url": "https://www.aljazeera.com/sports/2025/11/2/indias-women-defeat-south-africa-to-seal-first-cricket-world-cup",
+          "publisher": "Al Jazeera",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-fide-world-cup-goa-sindarov",
+      "category": "sports",
+      "month": "2025-11",
+      "date": "2025-11-26",
+      "statement_en": "Javokhir Sindarov won the 2025 FIDE World Cup in Goa, India, beating Wei Yi 1.5-0.5 in the final tiebreak, and became the youngest FIDE World Cup champion.",
+      "statement_bn": "ভারতের গোয়ায় অনুষ্ঠিত 2025 ফিডে বিশ্বকাপে জাভোখির সিন্দারভ ফাইনালের টাইব্রেকে ওয়েই ই-কে 1.5-0.5 ব্যবধানে হারিয়ে সর্বকনিষ্ঠ ফিডে বিশ্বকাপ চ্যাম্পিয়ন হন।",
+      "related": "The next Candidates Tournament will be held in Cyprus in 2026; Andrey Esipenko won third place.",
+      "related_bn": "পরবর্তী ক্যান্ডিডেটস টুর্নামেন্ট 2026 সালে সাইপ্রাসে হবে; তৃতীয় স্থান পান আন্দ্রেই এসিপেঙ্কো।",
+      "sources": [
+        {
+          "url": "https://www.fide.com/javokhir-sindarov-crowned-2025-fide-world-cup-champion/",
+          "publisher": "FIDE",
+          "official": true
+        },
+        {
+          "url": "https://www.chess.com/news/view/2025-fide-world-cup-final-tiebreaks",
+          "publisher": "Chess.com",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-deaflympics-tokyo-india-20-medals",
+      "category": "sports",
+      "month": "2025-11",
+      "date": "2025-11",
+      "statement_en": "India won a record 20 medals (9 gold, 7 silver, 4 bronze) at the 25th Summer Deaflympics in Tokyo, held 15-26 November 2025, and finished sixth on the medal table.",
+      "statement_bn": "টোকিওতে 15-26 নভেম্বর 2025 অনুষ্ঠিত 25তম গ্রীষ্মকালীন ডেফলিম্পিক্সে ভারত রেকর্ড 20টি পদক (9টি সোনা, 7টি রুপো, 4টি ব্রোঞ্জ) জিতে পদক তালিকায় ষষ্ঠ স্থান পায়।",
+      "related": "India's previous best finish was ninth at the 2022 Deaflympics in Brazil (Caxias do Sul).",
+      "related_bn": "ভারতের আগের সেরা স্থান ছিল 2022 সালের ব্রাজিল ডেফলিম্পিক্সে নবম।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/india-bags-20-medals-at-2025-summer-deaflympics-pm-modi-congratulates-athletes",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.narendramodi.in/prime-minister-congratulates-indian-deaflympians-on-extraordinary-performance-at-25th-summer-deaflympics-2025-in-tokyo-600008",
+          "publisher": "Prime Minister's Office / narendramodi.in",
+          "official": true
+        },
+        {
+          "url": "https://thebridge.in/others/deaflympics-2021-total-medal-tally-standings-31225",
+          "publisher": "The Bridge",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-deaflympics-shooting-16-medals",
+      "category": "sports",
+      "month": "2025-11",
+      "date": "2025-11-25",
+      "statement_en": "India's deaf shooters won 16 medals (7 gold, 6 silver, 3 bronze) at the 2025 Tokyo Deaflympics, a record for the shooting campaign.",
+      "statement_bn": "2025 টোকিও ডেফলিম্পিক্সে ভারতের বধির শুটাররা 16টি পদক (7টি সোনা, 6টি রুপো, 3টি ব্রোঞ্জ) জিতে শুটিংয়ে রেকর্ড গড়েন।",
+      "related": "Shooting supplied 16 of India's 20 medals at these Games.",
+      "related_bn": "এই গেমসে ভারতের মোট 20টি পদকের মধ্যে 16টি এসেছিল শুটিং থেকে।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/india-ends-deaflympics-shooting-campaign-with-record-16-medals-in-tokyo",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.dailypioneer.com/2025/sports/deaflympics-shooting-campaign-ends-with-16-medals.html",
+          "publisher": "Daily Pioneer",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-womens-kabaddi-world-cup-india",
+      "category": "sports",
+      "month": "2025-11",
+      "date": "2025-11-24",
+      "statement_en": "India beat Chinese Taipei 35-28 in the final in Dhaka on 24 November 2025 to win their second consecutive Women's Kabaddi World Cup.",
+      "statement_bn": "2025 সালের 24 নভেম্বর ঢাকায় ফাইনালে ভারত চাইনিজ তাইপেইকে 35-28 ব্যবধানে হারিয়ে টানা দ্বিতীয়বার মহিলা কবাডি বিশ্বকাপ জেতে।",
+      "related": "The tournament was hosted by Bangladesh in Dhaka (Mirpur); India beat Iran 33-21 in the semi-final.",
+      "related_bn": "প্রতিযোগিতার আয়োজক ছিল বাংলাদেশ (ঢাকার মিরপুর); সেমিফাইনালে ভারত ইরানকে 33-21 ব্যবধানে হারায়।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/india-beat-chinese-taipei-35-28-to-win-their-second-consecutive-womens-kabaddi-world-cup",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.dhakatribune.com/sport/other-sports/397213/india-retain-title-with-a-hard-fought-final-win",
+          "publisher": "Dhaka Tribune",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-blind-womens-t20-world-cup-india",
+      "category": "sports",
+      "month": "2025-11",
+      "date": "2025-11-23",
+      "statement_en": "India beat Nepal by seven wickets at the P Sara Oval, Colombo, on 23 November 2025 to win the inaugural Women's T20 World Cup for the Blind, co-hosted by India and Sri Lanka.",
+      "statement_bn": "2025 সালের 23 নভেম্বর কলম্বোর পি সারা ওভালে ভারত নেপালকে সাত উইকেটে হারিয়ে উদ্বোধনী অন্ধ মহিলা টি-টোয়েন্টি বিশ্বকাপ জেতে; আয়োজক ছিল ভারত ও শ্রীলঙ্কা।",
+      "related": "It was the first edition of the tournament; Nepal scored 114/5 and India chased it down in 12.1 overs.",
+      "related_bn": "এটি প্রতিযোগিতার প্রথম সংস্করণ; নেপাল 114/5 তোলে এবং ভারত 12.1 ওভারে লক্ষ্যে পৌঁছায়।",
+      "sources": [
+        {
+          "url": "https://www.icc-cricket.com/news/history-made-as-india-claim-inaugural-blind-women-s-t20-world-cup",
+          "publisher": "ICC",
+          "official": true
+        },
+        {
+          "url": "https://www.geo.tv/latest/635012-india-win-first-blind-womens-t20-world-cup",
+          "publisher": "Geo News",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-atp-finals-turin-sinner",
+      "category": "sports",
+      "month": "2025-11",
+      "date": "2025-11-16",
+      "statement_en": "Jannik Sinner beat Carlos Alcaraz 7-6(4), 7-5 in the final at the Inalpi Arena, Turin, on 16 November 2025 to retain the Nitto ATP Finals title.",
+      "statement_bn": "2025 সালের 16 নভেম্বর তুরিনের ইনালপি অ্যারেনায় ফাইনালে ইয়ানিক সিনার কার্লোস আলকারাজকে 7-6(4), 7-5 ব্যবধানে হারিয়ে নিটো এটিপি ফাইনালস খেতাব ধরে রাখেন।",
+      "related": "It was Sinner's second straight title at the year-end championships; Alcaraz finished the year as world No. 1.",
+      "related_bn": "এটি বর্ষশেষ চ্যাম্পিয়নশিপে সিনারের টানা দ্বিতীয় খেতাব; আলকারাজ বছর শেষ করেন বিশ্বের এক নম্বর হিসেবে।",
+      "sources": [
+        {
+          "url": "https://www.atptour.com/en/news/alcaraz-sinner-nitto-atp-finals-2025-sunday",
+          "publisher": "ATP Tour",
+          "official": true
+        },
+        {
+          "url": "https://www.nbcsports.com/tennis/news/jannik-sinner-beats-carlos-alcaraz-to-retain-atp-finals-title-before-his-home-fans",
+          "publisher": "NBC Sports",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-india-sa-eden-gardens-test",
+      "category": "sports",
+      "month": "2025-11",
+      "date": "2025-11-16",
+      "statement_en": "South Africa beat India by 30 runs in the first Test at Eden Gardens, Kolkata (14-16 November 2025), bowling India out for 93 while chasing 124.",
+      "statement_bn": "কলকাতার ইডেন গার্ডেন্সে প্রথম টেস্টে (14-16 নভেম্বর 2025) দক্ষিণ আফ্রিকা ভারতকে 30 রানে হারায়; 124 রানের লক্ষ্যে ভারত 93 রানে অলআউট হয়।",
+      "related": "It was South Africa's first Test win in India in 15 years; Simon Harmer took 8 wickets in the match and was Player of the Match.",
+      "related_bn": "ভারতে দক্ষিণ আফ্রিকার 15 বছরের মধ্যে প্রথম টেস্ট জয়; সাইমন হার্মার ম্যাচে 8 উইকেট নিয়ে ম্যাচসেরা হন।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/south-africa-beat-india-by-30-runs-in-kolkata-test",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://gulfnews.com/sport/cricket/icc/south-africa-beat-india-by-30-runs-in-first-kolkata-test-1.500348029",
+          "publisher": "Gulf News",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-world-boxing-cup-finals-india-9-gold",
+      "category": "sports",
+      "month": "2025-11",
+      "date": "2025-11-20",
+      "statement_en": "India topped the medal table at the World Boxing Cup Finals in Greater Noida (ended 20 November 2025) with nine gold medals, including Nikhat Zareen in the 51 kg category.",
+      "statement_bn": "গ্রেটার নয়ডায় বিশ্ব বক্সিং কাপ ফাইনালসে (শেষ 20 নভেম্বর 2025) ভারত নয়টি সোনা জিতে পদক তালিকার শীর্ষে থাকে; এর মধ্যে 51 কেজি বিভাগে সোনা জেতেন নিখাত জারিন।",
+      "related": "Uzbekistan finished second with four golds.",
+      "related_bn": "উজবেকিস্তান চারটি সোনা নিয়ে দ্বিতীয় স্থানে ছিল।",
+      "sources": [
+        {
+          "url": "https://worldboxing.org/home-nation-india-tops-the-medal-table-with-nine-golds-on-superb-final-day-of-action-at-world-boxing-cup-finals-greater-noida-2025/",
+          "publisher": "World Boxing",
+          "official": true
+        },
+        {
+          "url": "https://newsonair.gov.in/india-bags-nine-golds-at-world-boxing-cup-finals-2025/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-fih-junior-world-cup-chennai-begins",
+      "category": "sports",
+      "month": "2025-11",
+      "date": "2025-11-28",
+      "statement_en": "The 14th FIH Men's Junior World Cup began in Chennai and Madurai on 28 November 2025, with 24 teams for the first time.",
+      "statement_bn": "চেন্নাই ও মাদুরাইয়ে 28 নভেম্বর 2025 থেকে 14তম এফআইএইচ পুরুষ জুনিয়র বিশ্বকাপ শুরু হয়; প্রথমবার 24টি দল অংশ নেয়।",
+      "related": "Germany won the title on 10 December 2025 (shoot-out 3-2 against Spain) and India took bronze, beating Argentina 4-2.",
+      "related_bn": "10 ডিসেম্বর 2025 জার্মানি স্পেনকে শুট-আউটে 3-2 ব্যবধানে হারিয়ে চ্যাম্পিয়ন হয়; ভারত আর্জেন্টিনাকে 4-2 হারিয়ে ব্রোঞ্জ পায়।",
+      "sources": [
+        {
+          "url": "https://www.fih.hockey/events/world-cup/men/fih-hockey-mens-junior-world-cup-tamil-nadu-2025-1787",
+          "publisher": "FIH",
+          "official": true
+        },
+        {
+          "url": "https://www.tribuneindia.com/news/sports/germany-win-record-extending-8th-hockey-junior-world-cup",
+          "publisher": "The Tribune",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-booker-prize-szalay-flesh",
+      "category": "awards",
+      "month": "2025-11",
+      "date": "2025-11-10",
+      "statement_en": "David Szalay won the 2025 Booker Prize for his novel Flesh, announced in London on 10 November 2025; the prize carries GBP 50,000.",
+      "statement_bn": "2025 সালের 10 নভেম্বর লন্ডনে ঘোষিত হয় যে ডেভিড সালে তাঁর উপন্যাস 'ফ্লেশ'-এর জন্য 2025 বুকার পুরস্কার জিতেছেন; পুরস্কারমূল্য 50,000 পাউন্ড।",
+      "related": "Szalay was shortlisted earlier in 2016 for All That Man Is; the judging panel was chaired by Roddy Doyle; it was publisher Jonathan Cape's 10th Booker winner.",
+      "related_bn": "সালাই এর আগে 2016 সালে 'অল দ্যাট ম্যান ইজ' উপন্যাসের জন্য শর্টলিস্টেড হয়েছিলেন; বিচারকমণ্ডলীর সভাপতি ছিলেন রডি ডয়েল; এটি প্রকাশক জোনাথন কেপের দশম বুকার জয়।",
+      "sources": [
+        {
+          "url": "https://thebookerprizes.com/media-centre/press-releases/flesh-by-david-szalay-wins-the-booker-prize-2025",
+          "publisher": "The Booker Prizes",
+          "official": true
+        },
+        {
+          "url": "https://www.irishtimes.com/culture/books/2025/11/10/booker-prize-2025-david-szalay-wins-for-flesh",
+          "publisher": "The Irish Times",
+          "official": false
+        },
+        {
+          "url": "https://www.irishtimes.com/culture/books/2025/11/10/booker-prize-2025-david-szalay-wins-for-flesh",
+          "publisher": "www.irishtimes.com",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed unverified 'first Hungarian-British winner' claim."
+    },
+    {
+      "id": "f-2025-11-iffi-56-golden-peacock",
+      "category": "awards",
+      "month": "2025-11",
+      "date": "2025-11-28",
+      "statement_en": "At the 56th International Film Festival of India (IFFI), Goa (20-28 November 2025), the Golden Peacock for Best Feature Film went to the Vietnamese film Skin of Youth, directed by Ash Mayfair.",
+      "statement_bn": "গোয়ায় অনুষ্ঠিত 56তম আন্তর্জাতিক ভারতীয় চলচ্চিত্র উৎসবে (20-28 নভেম্বর 2025) সেরা ফিচার ফিল্মের জন্য 'গোল্ডেন পিকক' পায় ভিয়েতনামের ছবি 'স্কিন অব ইয়ুথ', পরিচালক অ্যাশ মেফেয়ার।",
+      "related": "IFFI is organised by the Government of India (Ministry of Information and Broadcasting) with the Goa government; the Golden Peacock cash prize is Rs 40 lakh.",
+      "related_bn": "আইএফএফআই ভারত সরকারের তথ্য ও সম্প্রচার মন্ত্রক গোয়া সরকারের সঙ্গে আয়োজন করে; গোল্ডেন পিককের নগদ পুরস্কার 40 লক্ষ টাকা।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/56th-iffi-concludes-in-goa-vietnamese-film-wins-golden-peacock",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.newsonair.gov.in/56th-iffi-concludes-in-goa-skin-of-youth-wins-golden-peacock-for-best-feature-film",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-iffi-56-best-director",
+      "category": "awards",
+      "month": "2025-11",
+      "date": "2025-11-28",
+      "statement_en": "Santosh Davakhar won the Silver Peacock for Best Director at the 56th IFFI for the Marathi film Gondhal.",
+      "statement_bn": "56তম আইএফএফআইতে মারাঠি ছবি 'গোন্ধল'-এর জন্য সন্তোষ দাভাখার সেরা পরিচালকের 'সিলভার পিকক' পান।",
+      "related": "The Silver Peacock is the IFFI award for Best Director; the 56th IFFI was held in Goa.",
+      "related_bn": "সিলভার পিকক আইএফএফআইয়ের সেরা পরিচালকের পুরস্কার; 56তম আইএফএফআই গোয়ায় হয়েছিল।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/56th-iffi-concludes-in-goa-vietnamese-film-wins-golden-peacock",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.newsonair.gov.in/56th-iffi-concludes-in-goa-skin-of-youth-wins-golden-peacock-for-best-feature-film",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-iffi-56-best-actor-male",
+      "category": "awards",
+      "month": "2025-11",
+      "date": "2025-11-28",
+      "statement_en": "Ubeimar Rios won the Best Male Actor award at the 56th IFFI for the Spanish-language film A Poet.",
+      "statement_bn": "56তম আইএফএফআইতে স্প্যানিশ ভাষার ছবি 'আ পোয়েট'-এর জন্য উবেইমার রিওস সেরা অভিনেতার পুরস্কার পান।",
+      "related": "The 56th IFFI closed on 28 November 2025 in Goa.",
+      "related_bn": "56তম আইএফএফআই 2025 সালের 28 নভেম্বর গোয়ায় শেষ হয়।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/56th-iffi-concludes-in-goa-vietnamese-film-wins-golden-peacock",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.newsonair.gov.in/56th-iffi-concludes-in-goa-skin-of-youth-wins-golden-peacock-for-best-feature-film",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-iffi-56-best-actor-female",
+      "category": "awards",
+      "month": "2025-11",
+      "date": "2025-11-28",
+      "statement_en": "Jara Sofija Ostan won the Best Female Actor award at the 56th IFFI for the Slovenian film Little Trouble Girls.",
+      "statement_bn": "56তম আইএফএফআইতে স্লোভেনীয় ছবি 'লিটল ট্রাবল গার্লস'-এর জন্য জারা সোফিয়া অস্তান সেরা অভিনেত্রীর পুরস্কার পান।",
+      "related": "The 56th IFFI closed on 28 November 2025 in Goa.",
+      "related_bn": "56তম আইএফএফআই 2025 সালের 28 নভেম্বর গোয়ায় শেষ হয়।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/56th-iffi-concludes-in-goa-vietnamese-film-wins-golden-peacock",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.newsonair.gov.in/56th-iffi-concludes-in-goa-skin-of-youth-wins-golden-peacock-for-best-feature-film",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-surya-kant-53rd-cji",
+      "category": "national",
+      "month": "2025-11",
+      "date": "2025-11-24",
+      "statement_en": "Justice Surya Kant took the oath as the 53rd Chief Justice of India at Rashtrapati Bhavan on 24 November 2025, administered by President Droupadi Murmu.",
+      "statement_bn": "2025 সালের 24 নভেম্বর রাষ্ট্রপতি ভবনে রাষ্ট্রপতি দ্রৌপদী মুর্মু বিচারপতি সূর্য কান্তকে ভারতের 53তম প্রধান বিচারপতি হিসেবে শপথ বাক্য পাঠ করান।",
+      "related": "He succeeded Justice B R Gavai; his tenure is about 15 months, until 9 February 2027, when he turns 65.",
+      "related_bn": "তিনি বিচারপতি বি আর গাভাইয়ের উত্তরসূরি; তাঁর কার্যকাল প্রায় 15 মাস, 65 বছর বয়স পূর্ণ হওয়ায় 9 ফেব্রুয়ারি 2027 পর্যন্ত।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/justice-surya-kant-to-take-oath-as-53rd-chief-justice-of-india",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.indiatodayne.in/national/story/justice-surya-kant-sworn-in-as-53rd-cji-set-for-15-month-tenure-1307949-2025-11-24",
+          "publisher": "India Today NE",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-nitish-kumar-tenth-term-bihar-cm",
+      "category": "national",
+      "month": "2025-11",
+      "date": "2025-11-20",
+      "statement_en": "Nitish Kumar was sworn in as Bihar Chief Minister for a record tenth time on 20 November 2025 at Gandhi Maidan, Patna, after the NDA won 202 of the 243 assembly seats.",
+      "statement_bn": "2025 সালের 20 নভেম্বর পাটনার গান্ধী ময়দানে নীতীশ কুমার রেকর্ড দশমবারের জন্য বিহারের মুখ্যমন্ত্রী হিসেবে শপথ নেন; বিধানসভার 243টি আসনের মধ্যে এনডিএ 202টি জিতেছিল।",
+      "related": "Samrat Choudhary and Vijay Kumar Sinha were sworn in as deputy chief ministers; the oath was administered by Governor Arif Mohammed Khan.",
+      "related_bn": "সম্রাট চৌধুরী ও বিজয় কুমার সিনহা উপমুখ্যমন্ত্রী হিসেবে শপথ নেন; শপথ পড়ান রাজ্যপাল আরিফ মোহাম্মদ খান।",
+      "sources": [
+        {
+          "url": "https://sansadtv.nic.in/?p=108685",
+          "publisher": "Sansad TV",
+          "official": true
+        },
+        {
+          "url": "https://gulfnews.com/world/asia/india/nitish-kumar-takes-oath-as-bihar-chief-minister-for-record-10th-time-1.500353784",
+          "publisher": "Gulf News",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-four-labour-codes-in-force",
+      "category": "national",
+      "month": "2025-11",
+      "date": "2025-11-21",
+      "statement_en": "The Government of India brought the four Labour Codes into effect on 21 November 2025: the Code on Wages 2019, the Industrial Relations Code 2020, the Code on Social Security 2020 and the Occupational Safety, Health and Working Conditions Code 2020.",
+      "statement_bn": "2025 সালের 21 নভেম্বর ভারত সরকার চারটি শ্রম কোড কার্যকর করে: মজুরি কোড 2019, শিল্প সম্পর্ক কোড 2020, সামাজিক সুরক্ষা কোড 2020 এবং পেশাগত সুরক্ষা, স্বাস্থ্য ও কাজের পরিস্থিতি কোড 2020।",
+      "related": "The codes consolidate 29 earlier central labour laws; the Ministry of Labour and Employment is the nodal ministry.",
+      "related_bn": "কোডগুলি পূর্ববর্তী 29টি কেন্দ্রীয় শ্রম আইনকে একত্র করেছে; নোডাল মন্ত্রক শ্রম ও কর্মসংস্থান মন্ত্রক।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/government-implements-four-new-labour-codes/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.pmindia.gov.in/en/news_updates/pm-welcomes-the-implementation-of-the-four-labour-codes/",
+          "publisher": "Prime Minister's Office",
+          "official": true
+        },
+        {
+          "url": "https://www.business-standard.com/india-news/labour-codes-labour-laws-ministry-of-labour-central-govt-125112100754_1.html",
+          "publisher": "Business Standard",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-labour-codes-gratuity-fixed-term",
+      "category": "national",
+      "month": "2025-11",
+      "date": "2025-11-21",
+      "statement_en": "Under the new Labour Codes the Labour Ministry said fixed-term employees become eligible for gratuity after one year of service and workers above 40 get a free annual health check-up.",
+      "statement_bn": "নতুন শ্রম কোডে শ্রম মন্ত্রকের ঘোষণা অনুযায়ী নির্দিষ্ট মেয়াদের কর্মীরা এক বছর চাকরির পর গ্র্যাচুইটির যোগ্য হবেন এবং 40 বছরের বেশি বয়সী শ্রমিকরা বছরে একবার বিনামূল্যে স্বাস্থ্য পরীক্ষা পাবেন।",
+      "related": "The Ministry also cited social security coverage rising from 19% of the workforce in 2015 to over 64% in 2025.",
+      "related_bn": "মন্ত্রক আরও জানায় সামাজিক সুরক্ষার আওতা 2015 সালে কর্মীদের 19% থেকে 2025 সালে 64%-এর বেশি হয়েছে।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/government-implements-four-new-labour-codes/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.outlookindia.com/national/indias-new-labour-codes-take-effect-all-you-need-to-know",
+          "publisher": "Outlook India",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-isro-lvm3-m5-cms-03",
+      "category": "national",
+      "month": "2025-11",
+      "date": "2025-11-02",
+      "statement_en": "ISRO's LVM3-M5 launched the communication satellite CMS-03 (about 4,400 kg) into geosynchronous transfer orbit from Sriharikota on 2 November 2025, the fifth operational flight of LVM3.",
+      "statement_bn": "2025 সালের 2 নভেম্বর শ্রীহরিকোটা থেকে ইসরোর এলভিএম3-এম5 রকেট প্রায় 4,400 কেজি ওজনের যোগাযোগ উপগ্রহ সিএমএস-03-কে জিওসিঙ্ক্রোনাস ট্রান্সফার কক্ষপথে স্থাপন করে; এটি এলভিএম3-এর পঞ্চম কার্যকরী উড়ান।",
+      "related": "CMS-03 (also called GSAT-7R) is the heaviest communication satellite launched from India; LVM3 is nicknamed 'Bahubali'.",
+      "related_bn": "সিএমএস-03 (জিস্যাট-7আর নামেও পরিচিত) ভারত থেকে উৎক্ষিপ্ত সবচেয়ে ভারী যোগাযোগ উপগ্রহ; এলভিএম3-এর ডাকনাম 'বাহুবলী'।",
+      "sources": [
+        {
+          "url": "https://www.isro.gov.in/LVM3_M5_CMS_03_MISSION.html",
+          "publisher": "ISRO",
+          "official": true
+        },
+        {
+          "url": "https://www.newsonair.gov.in/india-launches-heaviest-military-communication-satellite-cms-03-from-sriharikota",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-ins-mahe-commissioned",
+      "category": "national",
+      "month": "2025-11",
+      "date": "2025-11-24",
+      "statement_en": "The Indian Navy commissioned INS Mahe, the first Mahe-class anti-submarine warfare shallow water craft built by Cochin Shipyard, at the Naval Dockyard, Mumbai, on 24 November 2025.",
+      "statement_bn": "2025 সালের 24 নভেম্বর মুম্বইয়ের নেভাল ডকইয়ার্ডে ভারতীয় নৌসেনা কোচিন শিপইয়ার্ড নির্মিত প্রথম মাহে-শ্রেণির অ্যান্টি-সাবমেরিন ওয়ারফেয়ার শ্যালো ওয়াটার ক্র্যাফ্ট আইএনএস মাহে কমিশন করে।",
+      "related": "Army Chief General Upendra Dwivedi was chief guest; the class has eight ships and INS Mahe is called the 'Silent Hunter'.",
+      "related_bn": "প্রধান অতিথি ছিলেন সেনাপ্রধান জেনারেল উপেন্দ্র দ্বিবেদী; শ্রেণিটিতে আটটি জাহাজ রয়েছে এবং আইএনএস মাহে 'সাইলেন্ট হান্টার' নামে পরিচিত।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/indian-navy-commissions-ins-mahe-at-naval-dockyard-in-mumbai/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.navalnews.com/naval-news/2025/11/indian-navy-commissions-first-asw-craft-built-by-cochin-shipyard/",
+          "publisher": "Naval News",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-ram-mandir-dharma-dhwaj-ayodhya",
+      "category": "national",
+      "month": "2025-11",
+      "date": "2025-11-25",
+      "statement_en": "Prime Minister Narendra Modi and RSS chief Mohan Bhagwat hoisted the saffron Dharma Dhwaj atop the spire of the Shri Ram Janmabhoomi Mandir in Ayodhya on 25 November 2025, marking the completion of the temple's construction.",
+      "statement_bn": "2025 সালের 25 নভেম্বর প্রধানমন্ত্রী নরেন্দ্র মোদী ও আরএসএস প্রধান মোহন ভাগবত অযোধ্যার শ্রী রাম জন্মভূমি মন্দিরের শিখরে গেরুয়া ধর্ম ধ্বজ উত্তোলন করেন; এর মাধ্যমে মন্দির নির্মাণ সম্পূর্ণ হওয়া চিহ্নিত হয়।",
+      "related": "The ceremony took place on Vivah Panchami during the Abhijit Muhurat; Ayodhya is in Uttar Pradesh.",
+      "related_bn": "অনুষ্ঠানটি বিবাহ পঞ্চমীর দিনে অভিজিৎ মুহূর্তে হয়; অযোধ্যা উত্তরপ্রদেশে অবস্থিত।",
+      "sources": [
+        {
+          "url": "https://www.pmindia.gov.in/en/news_updates/pm-addresses-shri-ram-janmabhoomi-mandir-dhwajarohan-utsav-in-ayodhya/",
+          "publisher": "Prime Minister's Office",
+          "official": true
+        },
+        {
+          "url": "https://scroll.in/latest/1088798/scroll_in",
+          "publisher": "Scroll.in",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-vande-mataram-150-years-launch",
+      "category": "national",
+      "month": "2025-11",
+      "date": "2025-11-07",
+      "statement_en": "Prime Minister Modi inaugurated the year-long commemoration of 150 years of the national song Vande Mataram at the Indira Gandhi Indoor Stadium, New Delhi, on 7 November 2025, releasing a commemorative stamp and coin.",
+      "statement_bn": "2025 সালের 7 নভেম্বর নয়াদিল্লির ইন্দিরা গান্ধী ইন্ডোর স্টেডিয়ামে প্রধানমন্ত্রী মোদী জাতীয় গান 'বন্দে মাতরম'-এর 150 বছর উদযাপনের এক বছরব্যাপী অনুষ্ঠানের উদ্বোধন করেন এবং স্মারক ডাকটিকিট ও মুদ্রা প্রকাশ করেন।",
+      "related": "The commemoration runs from 7 November 2025 to 7 November 2026; the song was written by Bankim Chandra Chattopadhyay.",
+      "related_bn": "উদযাপন 7 নভেম্বর 2025 থেকে 7 নভেম্বর 2026 পর্যন্ত চলবে; গানটির রচয়িতা বঙ্কিমচন্দ্র চট্টোপাধ্যায়।",
+      "sources": [
+        {
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2190012",
+          "publisher": "Press Information Bureau (Ministry of Culture)",
+          "official": true
+        },
+        {
+          "url": "https://www.deccanchronicle.com/nation/150-years-of-vande-mataram-pm-modi-releases-stamp-coin-1915432",
+          "publisher": "Deccan Chronicle",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-modi-bhutan-state-visit",
+      "category": "national",
+      "month": "2025-11",
+      "date": "2025-11-11",
+      "statement_en": "Prime Minister Modi made a two-day State Visit to Bhutan on 11-12 November 2025 and, with Bhutan's King, jointly inaugurated the 1020 MW Punatsangchhu-II hydroelectric project.",
+      "statement_bn": "2025 সালের 11-12 নভেম্বর প্রধানমন্ত্রী মোদী ভুটানে দুই দিনের রাষ্ট্রীয় সফর করেন এবং ভুটানের রাজার সঙ্গে যৌথভাবে 1020 মেগাওয়াটের পুনাৎসাংছু-II জলবিদ্যুৎ প্রকল্পের উদ্বোধন করেন।",
+      "related": "India announced a Rs 4,000 crore Line of Credit to Bhutan and support for the Gelephu Mindfulness City.",
+      "related_bn": "ভারত ভুটানের জন্য 4,000 কোটি টাকার লাইন অফ ক্রেডিট এবং গেলেফু মাইন্ডফুলনেস সিটির প্রতি সমর্থন ঘোষণা করে।",
+      "sources": [
+        {
+          "url": "https://www.narendramodi.in/joint-press-release-on-the-state-visit-to-bhutan-by-prime-minister-of-india-12th-november-twenty-twenty-five-599517",
+          "publisher": "Prime Minister's Office / narendramodi.in",
+          "official": true
+        },
+        {
+          "url": "https://www.business-standard.com/external-affairs-defence-security/news/pm-modi-bhutan-king-discuss-cooperation-in-multiple-areas-including-energy-connectivity-defence-125111101613_1.html",
+          "publisher": "Business Standard",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-sir-phase-2-twelve-states-uts",
+      "category": "national",
+      "month": "2025-11",
+      "date": "2025-11-04",
+      "statement_en": "The second phase of the Special Intensive Revision (SIR) of electoral rolls began on 4 November 2025 in 12 States and Union Territories (nine States and three UTs), including West Bengal, Tamil Nadu, Kerala and Uttar Pradesh.",
+      "statement_bn": "নির্বাচক তালিকার বিশেষ নিবিড় সংশোধনের (এসআইআর) দ্বিতীয় পর্যায় 4 নভেম্বর 2025 থেকে পশ্চিমবঙ্গ, তামিলনাড়ু, কেরল ও উত্তরপ্রদেশ-সহ 12টি রাজ্য ও কেন্দ্রশাসিত অঞ্চলে (নয়টি রাজ্য ও তিনটি কেন্দ্রশাসিত অঞ্চল) শুরু হয়।",
+      "related": "The Election Commission announced it on 27 October 2025; the enumeration phase, originally due to end on 4 December 2025, was extended by a week to 11 December; the first phase was held in Bihar.",
+      "related_bn": "নির্বাচন কমিশন 2025 সালের 27 অক্টোবর এটি ঘোষণা করে; গণনা পর্ব প্রথমে 4 ডিসেম্বর 2025-এ শেষ হওয়ার কথা থাকলেও এক সপ্তাহ বাড়িয়ে 11 ডিসেম্বর করা হয়; প্রথম পর্ব হয়েছিল বিহারে।",
+      "sources": [
+        {
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2192865",
+          "publisher": "Press Information Bureau (Election Commission of India)",
+          "official": true
+        },
+        {
+          "url": "https://www.thehitavada.com/Encyc/2025/11/5/sir-of-electoral-rolls-begins-in-12-states-UTs.html",
+          "publisher": "The Hitavada",
+          "official": false
+        },
+        {
+          "url": "https://www.outlookindia.com/national/election-commission-extends-deadline-for-sir-form-submission-to-dec-11",
+          "publisher": "www.outlookindia.com",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Enumeration end date was extended from 4 to 11 December 2025."
+    },
+    {
+      "id": "f-2025-11-operation-sagar-bandhu-sri-lanka",
+      "category": "national",
+      "month": "2025-11",
+      "date": "2025-11-28",
+      "statement_en": "India launched Operation Sagar Bandhu on 28 November 2025 to provide humanitarian assistance and disaster relief to Sri Lanka after Cyclone Ditwah.",
+      "statement_bn": "সাইক্লোন দিতওয়াহ-র পর শ্রীলঙ্কাকে মানবিক সহায়তা ও দুর্যোগ ত্রাণ দিতে ভারত 28 নভেম্বর 2025 'অপারেশন সাগর বন্ধু' শুরু করে।",
+      "related": "Relief went from INS Vikrant and INS Udayagiri, which were in Sri Lanka; it reflects India's 'Neighbourhood First' policy.",
+      "related_bn": "শ্রীলঙ্কায় থাকা আইএনএস বিক্রান্ত ও আইএনএস উদয়গিরি থেকে ত্রাণ পাঠানো হয়; এটি ভারতের 'প্রতিবেশী প্রথম' নীতির প্রতিফলন।",
+      "sources": [
+        {
+          "url": "https://www.hcicolombo.gov.in/section/press-releases/1operation-sagar-bandhu-india-extends-immediate-humanitarian-relief-to-sri-lanka-amid-cyclone-ditwah/",
+          "publisher": "High Commission of India, Colombo",
+          "official": true
+        },
+        {
+          "url": "https://www.newsonair.gov.in/india-launches-operation-sagar-bandhu-to-support-sri-lanka-after-cyclone-ditwah",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.hcicolombo.gov.in/section/press-releases/1operation-sagar-bandhu-india-extends-immediate-humanitarian-relief-to-sri-lanka-amid-cyclone-ditwah/",
+          "publisher": "www.hcicolombo.gov.in",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed MAHASAGAR reference not in official release."
+    },
+    {
+      "id": "f-2025-11-exercise-trishul-tri-services",
+      "category": "national",
+      "month": "2025-11",
+      "date": "2025-11",
+      "statement_en": "The Indian Navy led the tri-services Exercise Trishul 2025 with the Army and Air Force in early November 2025, covering the creek and desert sectors of Rajasthan and Gujarat and amphibious operations in the North Arabian Sea.",
+      "statement_bn": "2025 সালের নভেম্বরের শুরুতে ভারতীয় নৌবাহিনীর নেতৃত্বে স্থলসেনা ও বায়ুসেনাকে নিয়ে ত্রি-বাহিনী মহড়া 'ত্রিশূল 2025' অনুষ্ঠিত হয়; এতে রাজস্থান ও গুজরাটের ক্রিক ও মরু অঞ্চল এবং উত্তর আরব সাগরে উভচর অভিযান অন্তর্ভুক্ত ছিল।",
+      "related": "The principal formations were the Navy's Western Naval Command, the Army's Southern Command and the South Western Air Command.",
+      "related_bn": "প্রধান বাহিনী ছিল নৌবাহিনীর পশ্চিমাঞ্চলীয় নৌ কমান্ড, সেনাবাহিনীর দক্ষিণাঞ্চলীয় কমান্ড এবং দক্ষিণ-পশ্চিম বায়ু কমান্ড।",
+      "sources": [
+        {
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2189935",
+          "publisher": "Press Information Bureau (Ministry of Defence)",
+          "official": true
+        },
+        {
+          "url": "https://www.tribuneindia.com/news/world/tri-services-exercise-trishul-showcases-integrated-joint-readiness-across-land-sea-and-air",
+          "publisher": "The Tribune",
+          "official": false
+        },
+        {
+          "url": "https://www.tribuneindia.com/news/world/tri-services-exercise-trishul-showcases-integrated-joint-readiness-across-land-sea-and-air",
+          "publisher": "www.tribuneindia.com",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed unverified 'biggest since Operation Sindoor' and ship names; dates set to early November per source."
+    },
+    {
+      "id": "f-2025-11-jharkhand-25th-foundation-day",
+      "category": "national",
+      "month": "2025-11",
+      "date": "2025-11-15",
+      "statement_en": "Jharkhand celebrated its 25th foundation day on 15 November 2025, the same day as the 150th birth anniversary of Bhagwan Birsa Munda.",
+      "statement_bn": "2025 সালের 15 নভেম্বর ঝাড়খণ্ড তার 25তম প্রতিষ্ঠা দিবস পালন করে; একই দিন ভগবান বিরসা মুণ্ডার 150তম জন্মজয়ন্তী ছিল।",
+      "related": "Jharkhand was carved out of Bihar in 2000; Ranchi is its capital.",
+      "related_bn": "ঝাড়খণ্ড 2000 সালে বিহার থেকে পৃথক হয়; রাজধানী রাঁচি।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/jharkhand-celebrates-foundation-day-150th-birth-anniversary-of-bhagwan-birsa-munda-today",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.narendramodi.in/prime-minister-narendra-modi-extends-greetings-to-people-of-jharkhand-on-state-foundation-day-15th-november-twenty-twenty-five",
+          "publisher": "Prime Minister's Office / narendramodi.in",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-wb-sir-enumeration-begins",
+      "category": "west-bengal",
+      "month": "2025-11",
+      "date": "2025-11-04",
+      "statement_en": "Enumeration under the second phase of the Special Intensive Revision of electoral rolls began in West Bengal on 4 November 2025, among the 12 States and UTs covered.",
+      "statement_bn": "নির্বাচক তালিকার বিশেষ নিবিড় সংশোধনের দ্বিতীয় পর্যায়ে 12টি রাজ্য ও কেন্দ্রশাসিত অঞ্চলের মধ্যে পশ্চিমবঙ্গেও 4 নভেম্বর 2025 থেকে গণনা শুরু হয়।",
+      "related": "The Chief Election Commissioner is Gyanesh Kumar; the enumeration deadline was later extended from 4 to 11 December 2025.",
+      "related_bn": "মুখ্য নির্বাচন কমিশনার জ্ঞানেশ কুমার; গণনার সময়সীমা পরে 4 ডিসেম্বর থেকে বাড়িয়ে 11 ডিসেম্বর 2025 করা হয়।",
+      "sources": [
+        {
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2192865",
+          "publisher": "Press Information Bureau (Election Commission of India)",
+          "official": true
+        },
+        {
+          "url": "https://www.thehitavada.com/Encyc/2025/11/5/sir-of-electoral-rolls-begins-in-12-states-UTs.html",
+          "publisher": "The Hitavada",
+          "official": false
+        },
+        {
+          "url": "https://www.outlookindia.com/national/election-commission-extends-deadline-for-sir-form-submission-to-dec-11",
+          "publisher": "www.outlookindia.com",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed unverified 'structurally unsound' quote; added deadline extension."
+    },
+    {
+      "id": "f-2025-11-kiff-31st-poland-focus",
+      "category": "west-bengal",
+      "month": "2025-11",
+      "date": "2025-11-06",
+      "statement_en": "The 31st Kolkata International Film Festival was inaugurated on 6 November 2025 by Chief Minister Mamata Banerjee and ran until 13 November, with Poland as the Country of Focus.",
+      "statement_bn": "31তম কলকাতা আন্তর্জাতিক চলচ্চিত্র উৎসব 6 নভেম্বর 2025 মুখ্যমন্ত্রী মমতা বন্দ্যোপাধ্যায় উদ্বোধন করেন এবং 13 নভেম্বর পর্যন্ত চলে; ফোকাস দেশ ছিল পোল্যান্ড।",
+      "related": "The festival was titled 'Where Cinema Connects The World' and had participation from 39 countries.",
+      "related_bn": "উৎসবের শিরোনাম ছিল 'হোয়্যার সিনেমা কানেক্টস দ্য ওয়ার্ল্ড' এবং 39টি দেশ অংশ নেয়।",
+      "sources": [
+        {
+          "url": "https://instytutpolski.pl/newdelhi/2025/11/08/polish-cinema-in-the-spotlight-at-kiff-2025/",
+          "publisher": "Polish Institute New Delhi (Government of Poland)",
+          "official": true
+        },
+        {
+          "url": "https://www.freepressjournal.in/india/kolkata-international-film-festival-2025-inaugurated-by-cm-mamata-banerjee",
+          "publisher": "Free Press Journal",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-kiff-ritwik-ghatak-centenary",
+      "category": "west-bengal",
+      "month": "2025-11",
+      "date": "2025-11-06",
+      "statement_en": "The 31st Kolkata International Film Festival paid special tribute to filmmaker Ritwik Ghatak on his birth centenary, screening six restored films including Meghe Dhaka Tara, Komal Gandhar and Subarnarekha.",
+      "statement_bn": "31তম কলকাতা আন্তর্জাতিক চলচ্চিত্র উৎসবে চলচ্চিত্রকার ঋত্বিক ঘটকের জন্মশতবর্ষে বিশেষ শ্রদ্ধা জানানো হয়; 'মেঘে ঢাকা তারা', 'কোমল গান্ধার' ও 'সুবর্ণরেখা'-সহ ছয়টি পুনরুদ্ধার করা ছবি দেখানো হয়।",
+      "related": "The restored screenings ran at various Kolkata theatres from 7 to 13 November 2025.",
+      "related_bn": "পুনরুদ্ধার করা ছবিগুলি 7 থেকে 13 নভেম্বর 2025 কলকাতার বিভিন্ন প্রেক্ষাগৃহে দেখানো হয়।",
+      "sources": [
+        {
+          "url": "https://instytutpolski.pl/newdelhi/2025/11/08/polish-cinema-in-the-spotlight-at-kiff-2025/",
+          "publisher": "Polish Institute New Delhi (Government of Poland)",
+          "official": true
+        },
+        {
+          "url": "https://www.freepressjournal.in/india/kolkata-international-film-festival-2025-inaugurated-by-cm-mamata-banerjee",
+          "publisher": "Free Press Journal",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-g20-johannesburg-first-africa",
+      "category": "international",
+      "month": "2025-11",
+      "date": "2025-11-22",
+      "statement_en": "The G20 Leaders' Summit was held in Johannesburg, South Africa, on 22-23 November 2025, the first G20 summit on African soil, and adopted the Johannesburg Declaration on its first day.",
+      "statement_bn": "2025 সালের 22-23 নভেম্বর দক্ষিণ আফ্রিকার জোহানেসবার্গে জি20 নেতাদের শীর্ষ সম্মেলন হয়, আফ্রিকার মাটিতে এটি প্রথম জি20 সম্মেলন; প্রথম দিনেই 'জোহানেসবার্গ ঘোষণা' গৃহীত হয়।",
+      "related": "The United States boycotted the summit and will hold the 2026 G20 presidency.",
+      "related_bn": "যুক্তরাষ্ট্র সম্মেলন বয়কট করে এবং 2026 সালে জি20-র সভাপতিত্ব করবে।",
+      "sources": [
+        {
+          "url": "https://www.sanews.gov.za/south-africa/g20-leaders-summit-declaration-revolutionary-africa-global-south",
+          "publisher": "South African Government News Agency",
+          "official": true
+        },
+        {
+          "url": "https://www.newsonair.gov.in/g20-adopts-joint-declaration-despite-us-opposition/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-cop30-belem-package",
+      "category": "international",
+      "month": "2025-11",
+      "date": "2025-11-22",
+      "statement_en": "COP30 in Belem, Brazil, ended on 22 November 2025 with the adoption of the Belem Package, presided over by Andre Correa do Lago.",
+      "statement_bn": "ব্রাজিলের বেলেমে অনুষ্ঠিত COP30 সম্মেলন 22 নভেম্বর 2025 'বেলেম প্যাকেজ' গৃহীত হওয়ার মাধ্যমে শেষ হয়; সভাপতি ছিলেন আন্দ্রে কোরেয়া দো লাগো।",
+      "related": "Brazil holds the COP presidency until November 2026; the package includes the Global Mutirao decision and a just transition mechanism.",
+      "related_bn": "ব্রাজিল 2026 সালের নভেম্বর পর্যন্ত COP-এর সভাপতি; প্যাকেজে 'গ্লোবাল মুটিরাও' সিদ্ধান্ত ও ন্যায্য রূপান্তর কৌশল রয়েছে।",
+      "sources": [
+        {
+          "url": "https://cop30.br/en/news-about-cop30/cop30-approves-belem-package",
+          "publisher": "COP30 Brazil Presidency",
+          "official": true
+        },
+        {
+          "url": "https://news.un.org/en/story/2025/11/1166433",
+          "publisher": "UN News",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-cop30-adaptation-finance-triple",
+      "category": "international",
+      "month": "2025-11",
+      "date": "2025-11-22",
+      "statement_en": "The COP30 Belem Package commits to tripling adaptation finance by 2035 and sets work on 59 voluntary indicators for the Global Goal on Adaptation.",
+      "statement_bn": "COP30-র বেলেম প্যাকেজে 2035 সালের মধ্যে অভিযোজন অর্থায়ন তিনগুণ করার অঙ্গীকার এবং বৈশ্বিক অভিযোজন লক্ষ্যের জন্য 59টি স্বেচ্ছাসেবী সূচক নিয়ে কাজ করার সিদ্ধান্ত রয়েছে।",
+      "related": "The package also took note of the Baku-to-Belem Roadmap to 1.3 trillion dollars a year in climate finance by 2035.",
+      "related_bn": "প্যাকেজে 2035 সালের মধ্যে বছরে 1.3 ট্রিলিয়ন ডলার জলবায়ু অর্থায়নের 'বাকু থেকে বেলেম রোডম্যাপ'-এর কথাও স্বীকার করা হয়।",
+      "sources": [
+        {
+          "url": "https://cop30.br/en/news-about-cop30/cop30-approves-belem-package",
+          "publisher": "COP30 Brazil Presidency",
+          "official": true
+        },
+        {
+          "url": "https://news.un.org/en/story/2025/11/1166433",
+          "publisher": "UN News",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-cop30-tropical-forests-forever-facility",
+      "category": "international",
+      "month": "2025-11",
+      "date": "2025-11-22",
+      "statement_en": "At COP30 in Belem the Tropical Forests Forever Facility was launched, drawing pledges of about 6.7 billion US dollars.",
+      "statement_bn": "বেলেমে COP30-এ ট্রপিক্যাল ফরেস্টস ফরএভার ফেসিলিটি চালু হয় এবং প্রায় 6.7 বিলিয়ন মার্কিন ডলারের প্রতিশ্রুতি পায়।",
+      "related": "COP30 was hosted by Brazil at Belem, in the Amazon region.",
+      "related_bn": "COP30-র আয়োজক ছিল ব্রাজিল, আমাজন অঞ্চলের বেলেম শহরে।",
+      "sources": [
+        {
+          "url": "https://cop30.br/en/news-about-cop30/cop30-approves-belem-package",
+          "publisher": "COP30 Brazil Presidency",
+          "official": true
+        },
+        {
+          "url": "https://cop30.br/en/cop30-outcomes",
+          "publisher": "COP30 Brazil Presidency",
+          "official": true
+        },
+        {
+          "url": "https://news.mongabay.com/2025/11/brazils-forest-fund-faces-a-slow-takeoff-at-cop30-despite-initial-support/",
+          "publisher": "news.mongabay.com",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "'Mobilised in its first phase' changed to 'pledges of about'."
+    },
+    {
+      "id": "f-2025-11-unsc-res-2803-gaza",
+      "category": "international",
+      "month": "2025-11",
+      "date": "2025-11-17",
+      "statement_en": "The UN Security Council adopted Resolution 2803 on 17 November 2025 by 13 votes to none, with China and Russia abstaining, endorsing the US-backed Gaza peace plan and authorising a temporary International Stabilization Force.",
+      "statement_bn": "2025 সালের 17 নভেম্বর রাষ্ট্রসংঘ নিরাপত্তা পরিষদ 13-0 ভোটে (চিন ও রাশিয়া ভোটদানে বিরত) 2803 নম্বর প্রস্তাব গ্রহণ করে; এতে যুক্তরাষ্ট্র-সমর্থিত গাজা শান্তি পরিকল্পনা অনুমোদিত হয় এবং একটি অস্থায়ী আন্তর্জাতিক স্থিতিশীলতা বাহিনী গঠনের অনুমতি দেওয়া হয়।",
+      "related": "The Board of Peace and the force are authorised until 31 December 2027.",
+      "related_bn": "বোর্ড অফ পিস ও বাহিনীকে 31 ডিসেম্বর 2027 পর্যন্ত কাজের অনুমতি দেওয়া হয়েছে।",
+      "sources": [
+        {
+          "url": "https://www.un.org/unispal/document/security-council-resolution-on-president-donald-j-trumps-comprehensive-plan-to-end-the-gaza-conflict-s-res-2803-2025/",
+          "publisher": "United Nations",
+          "official": true
+        },
+        {
+          "url": "https://www.npr.org/2025/11/17/g-s1-98183/un-us-gaza-international-stabilization-force",
+          "publisher": "NPR",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-unesco-dg-el-enany",
+      "category": "international",
+      "month": "2025-11",
+      "date": "2025-11-06",
+      "statement_en": "Khaled El-Enany of Egypt was elected UNESCO Director-General by the 43rd General Conference in Samarkand, Uzbekistan, receiving 172 of 174 votes; he took office on 15 November 2025.",
+      "statement_bn": "উজবেকিস্তানের সমরকন্দে ইউনেস্কোর 43তম সাধারণ সম্মেলনে 174টির মধ্যে 172টি ভোট পেয়ে মিশরের খালেদ এল-এনানি ইউনেস্কোর মহাপরিচালক নির্বাচিত হন; তিনি 15 নভেম্বর 2025 দায়িত্ব নেন।",
+      "related": "He is the first Arab and the second African to head UNESCO and succeeds Audrey Azoulay, who led it from 2017.",
+      "related_bn": "তিনি ইউনেস্কোর প্রথম আরব ও দ্বিতীয় আফ্রিকান প্রধান এবং 2017 থেকে দায়িত্বে থাকা অড্রে আজুলের উত্তরসূরি।",
+      "sources": [
+        {
+          "url": "https://gov.uz/en/uzbektourism/news/view/100681",
+          "publisher": "Government of Uzbekistan",
+          "official": true
+        },
+        {
+          "url": "https://www.africanews.com/2025/11/06/unesco-general-conference-elects-egypts-el-enany-as-director-general/",
+          "publisher": "Africanews",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-hasina-death-sentence-ict",
+      "category": "international",
+      "month": "2025-11",
+      "date": "2025-11-17",
+      "statement_en": "The International Crimes Tribunal in Dhaka sentenced former Bangladesh Prime Minister Sheikh Hasina to death in absentia for crimes against humanity on 17 November 2025.",
+      "statement_bn": "2025 সালের 17 নভেম্বর ঢাকার আন্তর্জাতিক অপরাধ ট্রাইব্যুনাল মানবতাবিরোধী অপরাধের দায়ে বাংলাদেশের প্রাক্তন প্রধানমন্ত্রী শেখ হাসিনাকে অনুপস্থিতিতে মৃত্যুদণ্ড দেয়।",
+      "related": "Former Home Minister Asaduzzaman Khan was also sentenced to death; Hasina has been in India since August 2024.",
+      "related_bn": "প্রাক্তন স্বরাষ্ট্রমন্ত্রী আসাদুজ্জামান খানকেও মৃত্যুদণ্ড দেওয়া হয়; হাসিনা 2024 সালের আগস্ট থেকে ভারতে রয়েছেন।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/bangladesh-tribunal-sentences-sheikh-hasina-to-death-for-crimes-against-humanity/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2025/11/17/tension-high-as-bangladesh-tribunal-convicts-ex-pm-hasina",
+          "publisher": "Al Jazeera",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-constitution-day-76th",
+      "category": "days",
+      "month": "2025-11",
+      "date": "2025-11-26",
+      "statement_en": "India observed the 76th Constitution Day (Samvidhan Divas) on 26 November 2025, marking the adoption of the Constitution in 1949; the national function was held at Samvidhan Sadan, New Delhi, with President Droupadi Murmu.",
+      "statement_bn": "2025 সালের 26 নভেম্বর ভারত 76তম সংবিধান দিবস (সংবিধান দিবস/সংবিধান দিওয়াস) পালন করে, 1949 সালে সংবিধান গৃহীত হওয়ার স্মরণে; রাষ্ট্রপতি দ্রৌপদী মুর্মুর উপস্থিতিতে নয়াদিল্লির সংবিধান সদনে জাতীয় অনুষ্ঠান হয়।",
+      "related": "The Constitution came into force on 26 January 1950; the day has been observed as Constitution Day since 2015.",
+      "related_bn": "সংবিধান কার্যকর হয় 26 জানুয়ারি 1950; 2015 সাল থেকে দিনটি সংবিধান দিবস হিসেবে পালিত হয়।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/india-to-celebrate-76th-constitution-day-tomorrow/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://presidentofindia.nic.in/press_releases/president-india-graces-constitution-day-celebration-samvidhan-sadan",
+          "publisher": "President of India",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-world-childrens-day-2025-theme",
+      "category": "days",
+      "month": "2025-11",
+      "date": "2025-11-20",
+      "statement_en": "World Children's Day on 20 November 2025 had the theme 'My Day, My Rights'.",
+      "statement_bn": "2025 সালের 20 নভেম্বর বিশ্ব শিশু দিবসের প্রতিপাদ্য ছিল 'মাই ডে, মাই রাইটস' (আমার দিন, আমার অধিকার)।",
+      "related": "World Children's Day is observed every year on 20 November and is led by UNICEF.",
+      "related_bn": "বিশ্ব শিশু দিবস প্রতি বছর 20 নভেম্বর পালিত হয় এবং ইউনিসেফ এর নেতৃত্ব দেয়।",
+      "sources": [
+        {
+          "url": "https://www.unicef.org/take-action/campaigns/world-childrens-day/highlights-2025",
+          "publisher": "UNICEF",
+          "official": true
+        },
+        {
+          "url": "https://www.who.int/news/item/20-11-2025-world-children-s-day-message-2025-my-day-my-rights",
+          "publisher": "World Health Organization",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-world-toilet-day-2025-theme",
+      "category": "days",
+      "month": "2025-11",
+      "date": "2025-11-19",
+      "statement_en": "World Toilet Day on 19 November 2025 had the theme 'Sanitation in a Changing World'.",
+      "statement_bn": "2025 সালের 19 নভেম্বর বিশ্ব শৌচাগার দিবসের প্রতিপাদ্য ছিল 'পরিবর্তনশীল বিশ্বে স্যানিটেশন'।",
+      "related": "The campaign slogan was 'We'll always need the toilet'; the day is coordinated by UN-Water.",
+      "related_bn": "প্রচার স্লোগান ছিল 'আমাদের সবসময় শৌচাগার লাগবে'; দিবসটির সমন্বয়ক ইউএন-ওয়াটার।",
+      "sources": [
+        {
+          "url": "https://www.un.org/en/observances/toilet-day",
+          "publisher": "United Nations",
+          "official": true
+        },
+        {
+          "url": "https://www.who.int/wallisandfutuna/news/detail-global/19-11-2025-message-from-the-world-health-orgaization-on-world-toilet-day",
+          "publisher": "World Health Organization",
+          "official": true
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-janjatiya-gaurav-divas-2025",
+      "category": "days",
+      "month": "2025-11",
+      "date": "2025-11-15",
+      "statement_en": "Janjatiya Gaurav Divas was observed on 15 November 2025, the birth anniversary of Bhagwan Birsa Munda, with the year-long Janjatiya Gaurav Varsh marking his 150th birth anniversary concluding that day.",
+      "statement_bn": "2025 সালের 15 নভেম্বর ভগবান বিরসা মুণ্ডার জন্মজয়ন্তীতে জনজাতীয় গৌরব দিবস পালিত হয়; তাঁর 150তম জন্মবার্ষিকী উপলক্ষে এক বছরব্যাপী জনজাতীয় গৌরব বর্ষ সেদিন শেষ হয়।",
+      "related": "Janjatiya Gaurav Divas is observed on 15 November every year; the Ministry of Tribal Affairs ran a Janjatiya Gaurav Varsh Pakhwada from 1 November 2025.",
+      "related_bn": "জনজাতীয় গৌরব দিবস প্রতি বছর 15 নভেম্বর পালিত হয়; উপজাতি বিষয়ক মন্ত্রক 1 নভেম্বর 2025 থেকে জনজাতীয় গৌরব বর্ষ পাক্ষিক পালন করে।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/jharkhand-celebrates-foundation-day-150th-birth-anniversary-of-bhagwan-birsa-munda-today",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.drishtiias.com/state-pcs-current-affairs/janjatiya-gaurav-varsh-pakhwada",
+          "publisher": "Drishti IAS",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-dharmendra-passes-away",
+      "category": "books-persons",
+      "month": "2025-11",
+      "date": "2025-11-24",
+      "statement_en": "Veteran Bollywood actor Dharmendra, known for Sholay, died on 24 November 2025 at the age of 89.",
+      "statement_bn": "শোলে-খ্যাত প্রবীণ বলিউড অভিনেতা ধর্মেন্দ্র 2025 সালের 24 নভেম্বর 89 বছর বয়সে প্রয়াত হন।",
+      "related": "He received the Padma Bhushan in 2012 and was a BJP Member of Parliament from 2004 to 2009.",
+      "related_bn": "তিনি 2012 সালে পদ্মভূষণ পান এবং 2004 থেকে 2009 পর্যন্ত বিজেপির সাংসদ ছিলেন।",
+      "sources": [
+        {
+          "url": "https://www.newsonair.gov.in/legendary-actor-dharmendra-passes-away/",
+          "publisher": "News On AIR (Prasar Bharati)",
+          "official": true
+        },
+        {
+          "url": "https://www.nbcnews.com/world/india/dharmendra-iconic-bollywood-actor-indian-cinemas-man-dies-89-rcna245592",
+          "publisher": "NBC News",
+          "official": false
+        }
+      ],
+      "volatile": false,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "f-2025-11-gdp-q2-fy26-8-2",
+      "category": "economy",
+      "month": "2025-11",
+      "date": "2025-11-28",
+      "statement_en": "India's real GDP grew 8.2% in the July-September quarter (Q2) of 2025-26, up from 5.6% a year earlier, according to the NSO's release of 28 November 2025.",
+      "statement_bn": "জাতীয় পরিসংখ্যান দপ্তরের (এনএসও) 28 নভেম্বর 2025-এর প্রকাশনা অনুযায়ী 2025-26 অর্থবর্ষের জুলাই-সেপ্টেম্বর ত্রৈমাসিকে ভারতের প্রকৃত জিডিপি 8.2% বেড়েছে; আগের বছর একই সময়ে বৃদ্ধি ছিল 5.6%।",
+      "related": "Growth in April-September 2025-26 (H1) was 8.0%; the NSO functions under the Ministry of Statistics and Programme Implementation.",
+      "related_bn": "2025-26 অর্থবর্ষের এপ্রিল-সেপ্টেম্বরে (প্রথমার্ধ) বৃদ্ধি ছিল 8.0%; এনএসও পরিসংখ্যান ও কর্মসূচি রূপায়ণ মন্ত্রকের অধীনে কাজ করে।",
+      "sources": [
+        {
+          "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251128710201.pdf",
+          "publisher": "Press Information Bureau (MoSPI)",
+          "official": true
+        },
+        {
+          "url": "https://www.business-standard.com/economy/news/india-s-q2-fy26-gdp-comes-in-at-8-2-supported-by-robust-expenditure-125112800720_1.html",
+          "publisher": "Business Standard",
+          "official": false
+        }
+      ],
+      "volatile": true,
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
+    }
+  ]
+}

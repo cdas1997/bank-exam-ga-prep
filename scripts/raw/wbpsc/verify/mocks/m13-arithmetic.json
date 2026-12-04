@@ -1,0 +1,810 @@
+{
+ "file": "m13-arithmetic.json",
+ "checks": [
+  {
+   "id": "m13a01",
+   "q": "4 অঙ্কের বৃহত্তম সংখ্যা কোনটি, যা 8 দ্বারা বিভাজ্য?",
+   "options": [
+    "9996",
+    "9992",
+    "9988",
+    "9984"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a01",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a02",
+   "q": "দুই অঙ্কের কতগুলি সংখ্যা 7 দ্বারা বিভাজ্য?",
+   "options": [
+    "12",
+    "14",
+    "15",
+    "13"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a02",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a03",
+   "q": "{{frac:5/6}}-এর সঙ্গে কত যোগ করলে যোগফল {{frac:2 1/3}} হবে?",
+   "options": [
+    "{{frac:1 1/2}}",
+    "{{frac:1 1/3}}",
+    "{{frac:1 2/3}}",
+    "{{frac:1 1/6}}"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a03",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a04",
+   "q": "0.2{{dot:3}}-এর সরলতম ভগ্নাংশ রূপ কোনটি?",
+   "options": [
+    "{{frac:23/90}}",
+    "{{frac:23/99}}",
+    "{{frac:7/30}}",
+    "{{frac:13/45}}"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a04",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a05",
+   "q": "√0.0081 + √0.81 + √81-এর মান কত?",
+   "options": [
+    "9.99",
+    "9.09",
+    "10.09",
+    "9.9"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a05",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a06",
+   "q": "(13.5 × 13.5 − 2 × 13.5 × 3.5 + 3.5 × 3.5) ÷ 25-এর মান কত?",
+   "options": [
+    "40",
+    "0.4",
+    "4",
+    "5"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a06",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a07",
+   "q": "একটি শিবিরে 90 জন ছেলে ও 60 জন মেয়েকে এমনভাবে সমান সদস্যের দলে ভাগ করতে হবে যে প্রতিটি দলে শুধু ছেলে বা শুধু মেয়ে থাকবে এবং দলের সংখ্যা সবচেয়ে কম হবে। মোট কয়টি দল হবে?",
+   "options": [
+    "30",
+    "6",
+    "10",
+    "5"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a07",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a08",
+   "q": "কোন ক্ষুদ্রতম সংখ্যার সঙ্গে 7 যোগ করলে যোগফল 9, 12 ও 15 প্রতিটি দ্বারা বিভাজ্য হবে?",
+   "options": [
+    "180",
+    "173",
+    "187",
+    "167"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a08",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a09",
+   "q": "দুটি সংখ্যার গুণফল 2160 এবং ল.সা.গু. 180। তাদের গ.সা.গু. কত?",
+   "options": [
+    "15",
+    "10",
+    "12",
+    "18"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a09",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a10",
+   "q": "অনিমেষ ও বরুণ সমান সময়ের জন্য যথাক্রমে 2 : 3 অনুপাতে মূলধন খাটিয়ে ব্যবসা করেন। বরুণ অনিমেষের চেয়ে লাভের অংশে 1500 টাকা বেশি পেলেন। মোট লাভ কত?",
+   "options": [
+    "7500 টাকা",
+    "6000 টাকা",
+    "9000 টাকা",
+    "4500 টাকা"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a10",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a11",
+   "q": "5টি সংখ্যার গড় 24। তাদের একটি সংখ্যা বাদ দিলে অবশিষ্ট সংখ্যাগুলির গড় 22 হয়। বাদ দেওয়া সংখ্যাটি কত?",
+   "options": [
+    "30",
+    "32",
+    "28",
+    "34"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a11",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a12",
+   "q": "ক, খ ও গ-এর গড় ওজন 60 কেজি। ক ও খ-এর গড় ওজন 58 কেজি এবং খ ও গ-এর গড় ওজন 63 কেজি। খ-এর ওজন কত?",
+   "options": [
+    "60 কেজি",
+    "64 কেজি",
+    "58 কেজি",
+    "62 কেজি"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a12",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a13",
+   "q": "1920 টাকা তিন ভাইয়ের মধ্যে 4 : 5 : 7 অনুপাতে ভাগ করা হল। সবচেয়ে বেশি অংশ কত টাকা?",
+   "options": [
+    "600 টাকা",
+    "480 টাকা",
+    "720 টাকা",
+    "840 টাকা"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a13",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a14",
+   "q": "একটি থলিতে 50 পয়সা, 1 টাকা ও 2 টাকার কয়েন আছে। কয়েনের সংখ্যার অনুপাত 5 : 3 : 2 এবং থলিতে মোট 380 টাকা আছে। 1 টাকার কয়েন কতগুলি আছে?",
+   "options": [
+    "120",
+    "200",
+    "80",
+    "100"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a14",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a15",
+   "q": "কোনো সংখ্যার 35% হল 84। সংখ্যাটি কত?",
+   "options": [
+    "294",
+    "200",
+    "240",
+    "300"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a15",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a16",
+   "q": "একটি পরীক্ষায় 40% পরীক্ষার্থী অঙ্কে এবং 30% পরীক্ষার্থী ইংরেজিতে অকৃতকার্য হয়েছে। 15% পরীক্ষার্থী দুটি বিষয়েই অকৃতকার্য। কত শতাংশ পরীক্ষার্থী দুটি বিষয়েই কৃতকার্য?",
+   "options": [
+    "55%",
+    "45%",
+    "30%",
+    "70%"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a16",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a17",
+   "q": "40 কেজি লবণ-জল দ্রবণে 10% লবণ আছে। কত কেজি জল বাষ্পীভূত করলে দ্রবণে লবণের পরিমাণ 16% হবে?",
+   "options": [
+    "12 কেজি",
+    "15 কেজি",
+    "10 কেজি",
+    "25 কেজি"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a17",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a18",
+   "q": "15000 টাকার বার্ষিক {{frac:7 1/2}}% সরল সুদের হারে 2 বছর 8 মাসের সুদ কত?",
+   "options": [
+    "2800 টাকা",
+    "3200 টাকা",
+    "3000 টাকা",
+    "2400 টাকা"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a18",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a19",
+   "q": "10000 টাকা বার্ষিক 7.5% সরল সুদের হারে কত বছরে সুদে-আসলে 13000 টাকা হবে?",
+   "options": [
+    "4 বছর",
+    "5 বছর",
+    "3 বছর",
+    "6 বছর"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a19",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a20",
+   "q": "বার্ষিক 10% চক্রবৃদ্ধি হারে (সুদ বছরে একবার যুক্ত হয়) কোনো আসল 2 বছরে সুদে-আসলে 12100 টাকা হয়। আসল কত?",
+   "options": [
+    "10500 টাকা",
+    "9900 টাকা",
+    "11000 টাকা",
+    "10000 টাকা"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a20",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a21",
+   "q": "কোনো জিনিসের বিক্রয়মূল্য ও ক্রয়মূল্যের অনুপাত 9 : 8 হলে শতকরা লাভ কত?",
+   "options": [
+    "9%",
+    "{{frac:11 1/9}}%",
+    "{{frac:12 1/2}}%",
+    "12%"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a21",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a22",
+   "q": "একটি জিনিসের ক্রয়মূল্য 1500 টাকা। তালিকা মূল্যের উপর 10% ছাড় দিয়ে বিক্রি করায় 20% লাভ হল। জিনিসটির তালিকা মূল্য কত?",
+   "options": [
+    "1980 টাকা",
+    "2100 টাকা",
+    "2160 টাকা",
+    "2000 টাকা"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a22",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a23",
+   "q": "এক ব্যবসায়ী একটি জিনিস 5% লাভে বিক্রি করেন। তিনি যদি জিনিসটি 20% কম দামে কিনতেন এবং 10 টাকা কম দামে বিক্রি করতেন, তবে তাঁর 25% লাভ হত। জিনিসটির ক্রয়মূল্য কত?",
+   "options": [
+    "250 টাকা",
+    "200 টাকা",
+    "150 টাকা",
+    "300 টাকা"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a23",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a24",
+   "q": "ঘণ্টায় 48 কিমি. বেগে গেলে একটি দূরত্ব যেতে 5 ঘণ্টা লাগে। ওই দূরত্ব 4 ঘণ্টায় যেতে হলে ঘণ্টায় কত কিমি. বেগে যেতে হবে?",
+   "options": [
+    "60 কিমি.",
+    "64 কিমি.",
+    "56 কিমি.",
+    "72 কিমি."
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a24",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a25",
+   "q": "রাজু সাইকেলে ঘণ্টায় 10 কিমি. বেগে একটি পথে রওনা দিল। 3 ঘণ্টা পরে অমল মোটরবাইকে ওই একই পথে একই দিকে ঘণ্টায় 25 কিমি. বেগে রওনা দিল। অমল রওনা দেওয়ার কত ঘণ্টা পরে রাজুকে ধরবে?",
+   "options": [
+    "2 ঘণ্টা",
+    "3 ঘণ্টা",
+    "1.2 ঘণ্টা",
+    "2.5 ঘণ্টা"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a25",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a26",
+   "q": "একটি ট্রেন স্বাভাবিক গতিবেগের চেয়ে 25% বেশি বেগে চললে গন্তব্যে পৌঁছতে 1 ঘণ্টা 20 মিনিট কম সময় লাগত। স্বাভাবিক গতিবেগে ট্রেনটির গন্তব্যে পৌঁছতে কত সময় লাগে?",
+   "options": [
+    "5 ঘণ্টা 20 মিনিট",
+    "6 ঘণ্টা 40 মিনিট",
+    "8 ঘণ্টা",
+    "5 ঘণ্টা"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a26",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a27",
+   "q": "ক একা একটি কাজ 12 দিনে এবং খ একা ওই কাজ 18 দিনে করতে পারে। দুজনে একসঙ্গে কাজটি করে মোট 7500 টাকা পেল। ক কত টাকা পাবে?",
+   "options": [
+    "3000 টাকা",
+    "3750 টাকা",
+    "5000 টাকা",
+    "4500 টাকা"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a27",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a28",
+   "q": "ক একা একটি কাজ 10 দিনে এবং খ একা ওই কাজ 15 দিনে করতে পারে। তারা পালা করে একদিন ক, পরদিন খ—এভাবে কাজ করে, প্রথম দিন ক শুরু করে। কাজটি কতদিনে শেষ হবে?",
+   "options": [
+    "10 দিনে",
+    "15 দিনে",
+    "12 দিনে",
+    "13 দিনে"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a28",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a29",
+   "q": "একটি বৃত্তাকার মাঠের পরিধি 88 মিটার। π = {{frac:22/7}} ধরে মাঠটির ক্ষেত্রফল কত বর্গমিটার?",
+   "options": [
+    "308",
+    "1232",
+    "154",
+    "616"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a29",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a30",
+   "q": "কোনো মাসে 30 দিন এবং মাসের 1 তারিখ শনিবার। ওই মাসে কতগুলি রবিবার আছে?",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "3"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m13a30",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a31",
+   "q": "দুটি সংখ্যার অনুপাত 3 : 5 এবং ল.সা.গু. 150। সংখ্যা দুটির গ.সা.গু. কত?",
+   "options": [
+    "15",
+    "10",
+    "5",
+    "30"
+   ],
+   "answer": "B",
+   "spare": true,
+   "checkers": [
+    {
+     "id": "m13a31",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a32",
+   "q": "প্রথম সংখ্যাটি দ্বিতীয় সংখ্যার চেয়ে 20% বেশি। দ্বিতীয় সংখ্যাটি প্রথম সংখ্যার চেয়ে কত শতাংশ কম?",
+   "options": [
+    "20%",
+    "{{frac:83 1/3}}%",
+    "{{frac:16 2/3}}%",
+    "15%"
+   ],
+   "answer": "C",
+   "spare": true,
+   "checkers": [
+    {
+     "id": "m13a32",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a33",
+   "q": "একটি জিনিস 540 টাকায় বিক্রি করলে যে পরিমাণ ক্ষতি হয়, 780 টাকায় বিক্রি করলে সেই পরিমাণ লাভ হয়। জিনিসটির ক্রয়মূল্য কত?",
+   "options": [
+    "640 টাকা",
+    "680 টাকা",
+    "600 টাকা",
+    "660 টাকা"
+   ],
+   "answer": "D",
+   "spare": true,
+   "checkers": [
+    {
+     "id": "m13a33",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a34",
+   "q": "দুজনের বেগের অনুপাত 3 : 4। একই দূরত্ব যেতে প্রথমজনের দ্বিতীয়জনের চেয়ে 20 মিনিট বেশি সময় লাগে। প্রথমজনের কত মিনিট সময় লাগে?",
+   "options": [
+    "80 মিনিট",
+    "60 মিনিট",
+    "100 মিনিট",
+    "120 মিনিট"
+   ],
+   "answer": "A",
+   "spare": true,
+   "checkers": [
+    {
+     "id": "m13a34",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  },
+  {
+   "id": "m13a35",
+   "q": "ক ও খ একসঙ্গে একটি কাজ 12 দিনে, খ ও গ একসঙ্গে 15 দিনে এবং গ ও ক একসঙ্গে 20 দিনে করতে পারে। তিনজন একসঙ্গে কাজ করলে কাজটি কত দিনে শেষ হবে?",
+   "options": [
+    "9 দিনে",
+    "12 দিনে",
+    "8 দিনে",
+    "10 দিনে"
+   ],
+   "answer": "D",
+   "spare": true,
+   "checkers": [
+    {
+     "id": "m13a35",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Checker matched key at confidence 5, no flags."
+  }
+ ]
+}

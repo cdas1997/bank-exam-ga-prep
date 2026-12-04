@@ -1,0 +1,985 @@
+{
+ "file": "m09-english.json",
+ "checks": [
+  {
+   "id": "m09e01",
+   "q": "This narrow lane is notorious ___ pickpockets after dark.",
+   "options": [
+    "for",
+    "of",
+    "with",
+    "about"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e01",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e01",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e02",
+   "q": "A good student is always obedient ___ his teachers.",
+   "options": [
+    "with",
+    "for",
+    "to",
+    "of"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e02",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e02",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e03",
+   "q": "The villagers are strongly opposed ___ the plan to build a chemical factory near the river.",
+   "options": [
+    "against",
+    "to",
+    "with",
+    "from"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e03",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e03",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e04",
+   "q": "The surgeon will operate ___ the patient's eye tomorrow morning.",
+   "options": [
+    "with",
+    "at",
+    "over",
+    "on"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e04",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e04",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e05",
+   "q": "When the headmaster asked who had broken the window-pane, Rahul owned up at once.\nHere 'owned up' means",
+   "options": [
+    "ran away",
+    "blamed his friends",
+    "kept quiet",
+    "admitted his fault"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e05",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e05",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e06",
+   "q": "Grandfather usually nods off in his armchair after lunch.\nHere 'nods off' means",
+   "options": [
+    "agrees with everyone",
+    "falls asleep for a short time",
+    "reads the newspaper",
+    "shakes his head"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e06",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e06",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e07",
+   "q": "With the final examination only a week away, Mitali is burning the midnight ___.",
+   "options": [
+    "oil",
+    "lamp",
+    "candle",
+    "fire"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e07",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e07",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e08",
+   "q": "The young singer's sudden fame proved to be a nine days' wonder.\nHere 'a nine days' wonder' means",
+   "options": [
+    "a miracle that took nine days",
+    "something that remains popular for ever",
+    "something that excites people for a short time only",
+    "a very costly thing"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e08",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e08",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e09",
+   "q": "During the transport strike, we had to pay through the ___ for a taxi to the airport.",
+   "options": [
+    "teeth",
+    "mouth",
+    "head",
+    "nose"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e09",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e09",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e10",
+   "q": "A synonym of the word 'Obstinate' is",
+   "options": [
+    "Stubborn",
+    "Obedient",
+    "Obvious",
+    "Gentle"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e10",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e10",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e11",
+   "q": "A synonym of the word 'Novice' is",
+   "options": [
+    "Expert",
+    "Novelist",
+    "Beginner",
+    "Veteran"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e11",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e11",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e12",
+   "q": "A synonym of the word 'Ominous' is",
+   "options": [
+    "Promising",
+    "Threatening",
+    "Enormous",
+    "Omnipresent"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e12",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e12",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e13",
+   "q": "An antonym of the word 'Opaque' is",
+   "options": [
+    "Cloudy",
+    "Dense",
+    "Dull",
+    "Transparent"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e13",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e13",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e14",
+   "q": "An antonym of the word 'Overt' is",
+   "options": [
+    "Open",
+    "Obvious",
+    "Covert",
+    "Apparent"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e14",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e14",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e15",
+   "q": "A person who is between eighty and eighty-nine years old is called a/an",
+   "options": [
+    "Octogenarian",
+    "Septuagenarian",
+    "Nonagenarian",
+    "Centenarian"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e15",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e15",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e16",
+   "q": "One who knows everything is called",
+   "options": [
+    "Omnipotent",
+    "Omniscient",
+    "Omnipresent",
+    "Omnivorous"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e16",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e16",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e17",
+   "q": "Choose the correctly spelt word.",
+   "options": [
+    "Occurence",
+    "Ocurrence",
+    "Occurrance",
+    "Occurrence"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e17",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e17",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e18",
+   "q": "The ___ officers stood on the deck of the warship and saluted the flag.",
+   "options": [
+    "navel",
+    "naval",
+    "novel",
+    "nasal"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e18",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e18",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e19",
+   "q": "Change the voice: Can you solve this sum?",
+   "options": [
+    "Could this sum be solved by you?",
+    "Can this sum be solve by you?",
+    "Can this sum be solved by you?",
+    "Can this sum solved by you?"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e19",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e19",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e20",
+   "q": "Change the voice: My mother cooks our meals.",
+   "options": [
+    "Our meals are cooked by my mother.",
+    "Our meals were cooked by my mother.",
+    "Our meals are being cooked by my mother.",
+    "Our meals is cooked by my mother."
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e20",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e20",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e21",
+   "q": "Choose the correct indirect form: Ravi said to me, 'I met your brother yesterday.'",
+   "options": [
+    "Ravi told me that he met your brother yesterday.",
+    "Ravi told me that I had met his brother the previous day.",
+    "Ravi said to me that he has met my brother the previous day.",
+    "Ravi told me that he had met my brother the previous day."
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e21",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e21",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e22",
+   "q": "Change into an interrogative sentence without changing the meaning: Nobody can trust a liar.",
+   "options": [
+    "Can nobody trust a liar?",
+    "Who cannot trust a liar?",
+    "Who can trust a liar?",
+    "Can anybody not trust a liar?"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e22",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e22",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e23",
+   "q": "Change into the comparative degree: Very few metals are as useful as iron.",
+   "options": [
+    "Iron is more useful than any other metal.",
+    "Iron is more useful than most other metals.",
+    "Iron is not so useful as most other metals.",
+    "Iron is one of the most useful metals."
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e23",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e23",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e24",
+   "q": "The old man sat near the window and read the newspaper.\nThe word 'near' in this sentence is a/an",
+   "options": [
+    "Adverb",
+    "Preposition",
+    "Adjective",
+    "Conjunction"
+   ],
+   "answer": "B",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e24",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e24",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e25",
+   "q": "Not only the students but also their teacher ___ invited to the function.",
+   "options": [
+    "were",
+    "are",
+    "was",
+    "have been"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e25",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e25",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e26",
+   "q": "Listen! Somebody ___ at the door.",
+   "options": [
+    "is knocking",
+    "knocks",
+    "knocked",
+    "has knocked"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e26",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e26",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e27",
+   "q": "___ one-eyed beggar was helped by ___ honest shopkeeper.",
+   "options": [
+    "A, an",
+    "An, an",
+    "An, a",
+    "A, a"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e27",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e27",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e28",
+   "q": "In this age of computers, the typewriter has become ___.",
+   "options": [
+    "obvious",
+    "oblivious",
+    "obedient",
+    "obsolete"
+   ],
+   "answer": "D",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e28",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e28",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e29",
+   "q": "The feminine gender of 'Nephew' is",
+   "options": [
+    "Niece",
+    "Nephewess",
+    "Aunt",
+    "Nun"
+   ],
+   "answer": "A",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e29",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e29",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e30",
+   "q": "The kettle hissed on the stove.— The figure of speech used here is",
+   "options": [
+    "Personification",
+    "Simile",
+    "Onomatopoeia",
+    "Metaphor"
+   ],
+   "answer": "C",
+   "spare": false,
+   "checkers": [
+    {
+     "id": "m09e30",
+     "answer": "C",
+     "confidence": 4,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e30",
+     "answer": "C",
+     "confidence": 4,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e31",
+   "q": "Our new science teacher is a native ___ Bankura.",
+   "options": [
+    "from",
+    "of",
+    "at",
+    "in"
+   ],
+   "answer": "B",
+   "spare": true,
+   "checkers": [
+    {
+     "id": "m09e31",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e31",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e32",
+   "q": "I am much obliged ___ you for your kind help.",
+   "options": [
+    "with",
+    "at",
+    "to",
+    "from"
+   ],
+   "answer": "C",
+   "spare": true,
+   "checkers": [
+    {
+     "id": "m09e32",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e32",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e33",
+   "q": "The two runners were neck and neck till the very last lap.\nHere 'neck and neck' means",
+   "options": [
+    "far apart from each other",
+    "badly injured",
+    "holding hands",
+    "exactly level with each other"
+   ],
+   "answer": "D",
+   "spare": true,
+   "checkers": [
+    {
+     "id": "m09e33",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e33",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e34",
+   "q": "A synonym of the word 'Nimble' is",
+   "options": [
+    "Agile",
+    "Clumsy",
+    "Noble",
+    "Lazy"
+   ],
+   "answer": "A",
+   "spare": true,
+   "checkers": [
+    {
+     "id": "m09e34",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e34",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  },
+  {
+   "id": "m09e35",
+   "q": "A synonym of the word 'Opulent' is",
+   "options": [
+    "Poor",
+    "Wealthy",
+    "Open",
+    "Optimistic"
+   ],
+   "answer": "B",
+   "spare": true,
+   "checkers": [
+    {
+     "id": "m09e35",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    },
+    {
+     "id": "m09e35",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "Both checkers matched key blind"
+  }
+ ]
+}

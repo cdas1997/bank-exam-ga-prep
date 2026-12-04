@@ -1,0 +1,281 @@
+{
+  "month": "2026-07",
+  "verdicts": [
+    {
+      "id": "f-2026-07-fifa-world-cup-spain",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://inside.fifa.com/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey"
+    },
+    {
+      "id": "f-2026-07-fifa-golden-ball-rodri",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://inside.fifa.com/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey"
+    },
+    {
+      "id": "f-2026-07-wimbledon-men-sinner",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://www.atptour.com/en/news/sinner-zverev-wimbledon-2026-final-sunday"
+    },
+    {
+      "id": "f-2026-07-wimbledon-women-noskova",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://www.wtatennis.com/news/4534444/best-of-wimbledon-2026-the-moments-that-defined-the-championships"
+    },
+    {
+      "id": "f-2026-07-womens-t20-world-cup-australia",
+      "verdict": "corrected",
+      "note": "Removed Player of the Tournament (only one non-official source).",
+      "source": "https://en.wikipedia.org/wiki/2026_ICC_Women%27s_T20_World_Cup"
+    },
+    {
+      "id": "f-2026-07-cwg-glasgow-opening",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://newsonair.gov.in/23rd-commonwealth-games-begin-in-glasgow-with-colourful-opening-ceremony/"
+    },
+    {
+      "id": "f-2026-07-mirabai-chanu-cwg-gold",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://www.glasgow2026.com/news/4547570/indias-mirabai-chanu-saikhom-dominates-womens-48kg-weightlifting-competition-breaking-three-commonwealth-games-records"
+    },
+    {
+      "id": "f-2026-07-neeraj-chopra-cwg-silver",
+      "verdict": "corrected",
+      "note": "Removed 'Games record': the CWG record is Arshad Nadeem's 90.13 m (2022), longer than 89.75 m.",
+      "source": "https://www.aljazeera.com/sports/2026/7/31/pathirage-wins-sri-lankas-first-athletics-gold-in-commonwealth-javelin"
+    },
+    {
+      "id": "f-2026-07-pv-sindhu-japan-open",
+      "verdict": "corrected",
+      "note": "Removed unverified 'previous Super 500 title Singapore Open 2022' (sources name Syed Modi 2024 as her previous title); added first Super 750 final.",
+      "source": "https://www.wionews.com/sports/japan-open-2026-pv-sindhu-reaches-maiden-super-750-final-1784370175750"
+    },
+    {
+      "id": "f-2026-07-india-women-lords-test",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/1st/English/files/basic-html/page44.html"
+    },
+    {
+      "id": "f-2026-07-aswath-98th-grandmaster",
+      "verdict": "corrected",
+      "note": "Removed unverified tournament winner and conflicting 96th/97th GM claim (The Bridge contradicts itself).",
+      "source": "https://affairscloud.com/?p=335017"
+    },
+    {
+      "id": "f-2026-07-anand-interim-fide-president",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://newsonair.gov.in/viswanathan-anand-takes-charge-as-fide-interim-president/"
+    },
+    {
+      "id": "f-2026-07-modi-bintang-adipurna",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/1st/English/files/basic-html/page41.html"
+    },
+    {
+      "id": "f-2026-07-national-film-awards-article-370",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/2nd/English/files/basic-html/page38.html"
+    },
+    {
+      "id": "f-2026-07-national-film-awards-best-actor",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/2nd/English/files/basic-html/page39.html"
+    },
+    {
+      "id": "f-2026-07-fields-medal-2026",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2026"
+    },
+    {
+      "id": "f-2026-07-ipho-india-five-golds",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/1st/English/files/basic-html/page44.html"
+    },
+    {
+      "id": "f-2026-07-vikram-1-skyroot",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://www.isro.gov.in/First_private_orbital_launch_lifts_from_Sriharikota.html"
+    },
+    {
+      "id": "f-2026-07-ins-mahendragiri",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2283586&reg=48&a=&lang=2"
+    },
+    {
+      "id": "f-2026-07-kusha-lrsam-test",
+      "verdict": "corrected",
+      "note": "Removed unverified XRSAM name and M1/M2/M3 labels.",
+      "source": "https://www.businesstoday.in/india/story/giant-leap-in-air-defence-india-successfully-tests-kusha-missile-for-first-time-544888-2026-07-23"
+    },
+    {
+      "id": "f-2026-07-sarnath-world-heritage",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://whc.unesco.org/en/decisions/9171"
+    },
+    {
+      "id": "f-2026-07-pm-kisan-continuation",
+      "verdict": "corrected",
+      "note": "Removed unverified 'Tarakeswar'; official source says Hooghly.",
+      "source": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Jul/2nd/English/files/basic-html/page28.html"
+    },
+    {
+      "id": "f-2026-07-bhavya-rasayan-scheme",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/2nd/English/files/basic-html/page8.html"
+    },
+    {
+      "id": "f-2026-07-semicon-india-2",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/1st/English/files/basic-html/page33.html"
+    },
+    {
+      "id": "f-2026-07-modi-indonesia-parliament",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/1st/English/files/basic-html/page41.html"
+    },
+    {
+      "id": "f-2026-07-wb-pension-hike",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://newsonair.gov.in/west-bengal-govt-raises-monthly-financial-assistance-under-social-welfare-pension-schemes/"
+    },
+    {
+      "id": "f-2026-07-wb-annapurna-second-instalment",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://newsonair.gov.in/west-bengal-second-instalment-of-annapurna-yojana-distributed/"
+    },
+    {
+      "id": "f-2026-07-balagarh-boat-gi",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/1107"
+    },
+    {
+      "id": "f-2026-07-syama-prasad-125th-kolkata",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/1st/English/files/basic-html/page8.html"
+    },
+    {
+      "id": "f-2026-07-nato-summit-ankara",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://www.nato.int/en/news-and-events/events/2026/07/overview---2026-nato-summit-in-ankara-"
+    },
+    {
+      "id": "f-2026-07-uk-pm-andy-burnham",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://www.gov.uk/government/ministers/prime-minister"
+    },
+    {
+      "id": "f-2026-07-peru-keiko-fujimori",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://elperuano.pe/noticia/299452-jne-proclama-a-keiko-fujimori-presidenta-electa"
+    },
+    {
+      "id": "f-2026-07-wto-fisheries-subsidies-india",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://www.wto.org/english/tratop_e/rulesneg_e/fish_e/fish_acceptances_e.htm"
+    },
+    {
+      "id": "f-2026-07-japan-pm-takaichi-visit",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/1st/English/files/basic-html/page38.html"
+    },
+    {
+      "id": "f-2026-07-india-nz-strategic-partnership",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://www.pmindia.gov.in/en/news_updates/india-new-zealand-strategic-partnership-roadmap-to-2030/"
+    },
+    {
+      "id": "f-2026-07-india-australia-annual-summit",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://www.pmindia.gov.in/en/news_updates/pm-meets-with-the-prime-minister-of-australia-at-the-3rd-india-australia-annual-summit/"
+    },
+    {
+      "id": "f-2026-07-murmu-moldova-macedonia-romania",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://presidentofindia.nic.in/press_releases/president-india-moldova-holds-bilateral-meeting-president-moldova-and-leads"
+    },
+    {
+      "id": "f-2026-07-world-population-day",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://www.unfpa.org/events/world-population-day"
+    },
+    {
+      "id": "f-2026-07-world-hepatitis-day",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://www.who.int/campaigns/world-hepatitis-day/2026"
+    },
+    {
+      "id": "f-2026-07-national-doctors-day",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://newsonair.gov.in/national-doctors-day-being-celebrated-across-country-today/"
+    },
+    {
+      "id": "f-2026-07-s-janaki-dies",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://www.pmindia.gov.in/en/news_updates/pm-condoles-the-passing-of-legendary-playback-singer-s-janaki-amma/"
+    },
+    {
+      "id": "f-2026-07-teejan-bai-dies",
+      "verdict": "corrected",
+      "note": "Padma Shri year corrected 1987 -> 1988.",
+      "source": "https://www.thehitavada.com/Encyc/2026/7/6/pandavani-singer-padma-vibhushan-awardee-teejan-bai-passes-away.html"
+    },
+    {
+      "id": "f-2026-07-garfield-sobers-dies",
+      "verdict": "corrected",
+      "note": "Removed unconfirmed place of death (sources give only birthplace Barbados).",
+      "source": "https://www.aljazeera.com/sports/2026/7/17/all-time-west-indies-cricket-great-garfield-sobers-dies-aged-89"
+    },
+    {
+      "id": "f-2026-07-rbi-integrated-ombudsman-2026",
+      "verdict": "corrected",
+      "note": "Removed unverified issue date (RBI document link redirects).",
+      "source": "https://www.businesstoday.in/personal-finance/banking/story/rbi-revamps-customer-grievance-redressal-heres-what-changes-for-bank-nbfc-customers-541259-2026-07-06"
+    },
+    {
+      "id": "f-2026-07-india-uk-ceta-in-force",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://newsonair.gov.in/india-uk-comprehensive-economic-and-trade-agreement-comes-into-force-today/"
+    },
+    {
+      "id": "f-2026-07-mobile-phone-manufacturing-scheme",
+      "verdict": "confirmed",
+      "note": "Details matched opened sources.",
+      "source": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/1st/English/files/basic-html/page33.html"
+    }
+  ]
+}

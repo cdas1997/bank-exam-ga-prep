@@ -1,0 +1,89 @@
+{
+  "month": "2026-04",
+  "verdicts": [
+    {
+      "id": "f-2026-04-artemis2-launch",
+      "verdict": "corrected",
+      "note": "Related rephrased: sources say it was the first crewed mission beyond low Earth orbit since Apollo 17 (1972); '50 years' wording unsupported.",
+      "source": "https://en.wikipedia.org/wiki/Artemis_II"
+    },
+    {
+      "id": "f-2026-04-artemis2-splashdown",
+      "verdict": "confirmed",
+      "note": "All details confirmed against source(s).",
+      "source": "https://en.wikipedia.org/wiki/Artemis_II"
+    },
+    {
+      "id": "f-2026-04-pfbr-criticality",
+      "verdict": "confirmed",
+      "note": "All details confirmed against source(s).",
+      "source": "https://dae.gov.in/prototype-fast-breeder-reactor-at-kalpakkam-tamil-nadu-attains-first-criticality/"
+    },
+    {
+      "id": "f-2026-04-rbi-repo-5-25",
+      "verdict": "confirmed",
+      "note": "All details confirmed against source(s).",
+      "source": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62514"
+    },
+    {
+      "id": "f-2026-04-vaishali-womens-candidates",
+      "verdict": "corrected",
+      "note": "Date corrected to 15 April 2026 (final round per FIDE).",
+      "source": "https://www.fide.com/vaishali-conquers-womens-candidates-to-set-up-world-title-showdown-against-ju-wenjun/"
+    },
+    {
+      "id": "f-2026-04-sindarov-candidates",
+      "verdict": "corrected",
+      "note": "Date corrected to 15 April 2026; Giri's second place not explicitly confirmed, related rephrased.",
+      "source": "https://www.fide.com/vaishali-conquers-womens-candidates-to-set-up-world-title-showdown-against-ju-wenjun/"
+    },
+    {
+      "id": "f-2026-04-asian-boxing-16-medals",
+      "verdict": "confirmed",
+      "note": "All details confirmed against source(s).",
+      "source": "https://ianslive.in/asian-boxing-cships-vishvanath-strikes-gold-as-india-conclude-campaign-with-16-medals--20260410161843"
+    },
+    {
+      "id": "f-2026-04-palak-mukesh-granada-gold",
+      "verdict": "corrected",
+      "note": "Sources disagree on record type; record claim removed from related.",
+      "source": "https://currentaffairs.bankexamstoday.com/2026/04/issf-world-cup-2026-granada-india-wins.html"
+    },
+    {
+      "id": "f-2026-04-london-marathon-sawe",
+      "verdict": "confirmed",
+      "note": "All details confirmed against source(s).",
+      "source": "https://worldathletics.org/competitions/world-athletics-label-road-races/news/sawe-two-hour-assefa-world-record-london-marathon"
+    },
+    {
+      "id": "f-2026-04-london-marathon-assefa",
+      "verdict": "confirmed",
+      "note": "All details confirmed against source(s).",
+      "source": "https://worldathletics.org/competitions/world-athletics-label-road-races/news/sawe-two-hour-assefa-world-record-london-marathon"
+    },
+    {
+      "id": "f-2026-04-laureus-2026-main",
+      "verdict": "confirmed",
+      "note": "All details confirmed against source(s).",
+      "source": "https://www.laureus.com/world-sports-awards/2026"
+    },
+    {
+      "id": "f-2026-04-goldman-prize-2026",
+      "verdict": "corrected",
+      "note": "Borim Kim case claim unverified; related replaced with confirmed fact (all six winners women, a first).",
+      "source": "https://www.goldmanprize.org/press_releases/2026-press-release/"
+    },
+    {
+      "id": "f-2026-04-whitley-parveen-shaikh",
+      "verdict": "confirmed",
+      "note": "All details confirmed against source(s).",
+      "source": "https://whitleyaward.org/2026/04/30/parveen-shaikh-wins-2026-whitley-award-to-expand-community-led-riverine-protection-for-the-indian-skimmer-to-prayagraj-on-ganga/"
+    },
+    {
+      "id": "f-2026-04-wb-assembly-polls-two-phases",
+      "verdict": "confirmed",
+      "note": "All details confirmed against source(s).",
+      "source": "https://en.wikipedia.org/wiki/2026_West_Bengal_Legislative_Assembly_election"
+    }
+  ]
+}
