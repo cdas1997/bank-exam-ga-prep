@@ -1,0 +1,49 @@
+{
+ "file": "ca-2026-04.json",
+ "checks": [
+  {
+   "id": "dr-ca-2026-04-01",
+   "q": "2026 সালের এপ্রিলে সাইপ্রাসে অনুষ্ঠিত ফিডে ক্যান্ডিডেটস টুর্নামেন্টে (ওপেন) এক রাউন্ড বাকি থাকতেই শিরোপা জিতে কোন দাবাড়ু বিশ্বচ্যাম্পিয়ন ডি. গুকেশের বিরুদ্ধে খেলার যোগ্যতা অর্জন করেন?",
+   "options": [
+    "ফ্যাবিয়ানো কারুয়ানা",
+    "জাভোখির সিন্দারভ",
+    "হিকারু নাকামুরা",
+    "আর. প্রজ্ঞানন্দ"
+   ],
+   "answer": "B",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-04-01",
+     "answer": "B",
+     "confidence": 3,
+     "second_defensible": false,
+     "issue": "Answered from memory with no web check; Sindarov winning with a round to spare is my best recollection. The Bengali reads naturally."
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Solver agreed at confidence 3; key matches verified fact f-2026-04-sindarov-candidates exactly; single defensible answer."
+  },
+  {
+   "id": "dr-ca-2026-04-02",
+   "q": "2026 সালের লন্ডন ম্যারাথনের মহিলা বিভাগে 2 ঘণ্টা 15 মিনিট 41 সেকেন্ডে জিতে মহিলাদের-একক-দৌড়ে নতুন বিশ্ব রেকর্ড কে গড়েন?",
+   "options": [
+    "সিফান হাসান",
+    "রুথ চেপ্নগেটিচ",
+    "টিগস্ট আসেফা",
+    "ব্রিগিড কসগেই"
+   ],
+   "answer": "C",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-04-02",
+     "answer": "C",
+     "confidence": 3,
+     "second_defensible": false,
+     "issue": "Answered from memory with no web check. Assefa set the women-only record of 2:15:50 in 2025, and an improvement to 2:15:41 in 2026 is plausible. 'মহিলাদের-একক-দৌড়ে' is awkward; 'শুধুমাত্র মহিলাদের দৌড়ে' would read better."
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Solver agreed at confidence 3 (wording note only); key matches verified fact f-2026-04-london-marathon-assefa exactly (2:15:41, women-only WR); single defensible answer."
+  }
+ ]
+}

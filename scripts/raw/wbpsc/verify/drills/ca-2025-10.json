@@ -1,0 +1,181 @@
+{
+ "file": "ca-2025-10.json",
+ "checks": [
+  {
+   "id": "dr-ca-2025-10-01",
+   "q": "2025 সালের 1 অক্টোবর রিজার্ভ ব্যাঙ্ক শিডিউলড বাণিজ্যিক ব্যাঙ্কগুলির জন্য কোন কাঠামোয় প্রভিশনিং করার প্রস্তাব দেয়, যা 1 এপ্রিল 2027 থেকে ধাপে ধাপে কার্যকর হবে?",
+   "options": [
+    "প্রত্যাশিত ঋণ-ক্ষতি (ECL) কাঠামো",
+    "ঋণ-ঝুঁকি ওজন (Risk Weight) কাঠামো",
+    "প্রম্পট কারেক্টিভ অ্যাকশন (PCA) কাঠামো",
+    "মার্জিনাল কস্ট অফ ফান্ডস (MCLR) কাঠামো"
+   ],
+   "answer": "A",
+   "checkers": [
+    {
+     "id": "dr-ca-2025-10-01",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": ""
+  },
+  {
+   "id": "dr-ca-2025-10-02",
+   "q": "প্রতি বছর 16 অক্টোবর পালিত বিশ্ব খাদ্য দিবসের 2025 সালের থিম কী ছিল?",
+   "options": [
+    "Water is Life, Water is Food",
+    "Hand in Hand for Better Foods and a Better Future",
+    "Leave No One Behind",
+    "Right to Foods for a Better Life"
+   ],
+   "answer": "B",
+   "checkers": [
+    {
+     "id": "dr-ca-2025-10-02",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": "Theme wording is 'Better Foods' (FAO official); fine"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Solver agreed with key; flag reviewed against verified fact, key matches fact, single defensible answer"
+  },
+  {
+   "id": "dr-ca-2025-10-03",
+   "q": "ইউনিভার্সাল পোস্টাল ইউনিয়ন (ইউপিইউ) কত সালে প্রতিষ্ঠিত হয়, যার বার্ষিকী হিসেবে প্রতি বছর 9 অক্টোবর বিশ্ব ডাক দিবস পালিত হয়?",
+   "options": [
+    "1865",
+    "1948",
+    "1874",
+    "1969"
+   ],
+   "answer": "C",
+   "checkers": [
+    {
+     "id": "dr-ca-2025-10-03",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": ""
+  },
+  {
+   "id": "dr-ca-2025-10-04",
+   "q": "2025 সালের 31 অক্টোবর রাষ্ট্রীয় একতা দিবসে সর্দার বল্লভভাই প্যাটেলের কততম জন্মবার্ষিকী পালিত হয়, যে উপলক্ষে প্রধানমন্ত্রী গুজরাটের কেভাডিয়ায় ভাষণ দেন?",
+   "options": [
+    "125তম",
+    "175তম",
+    "100তম",
+    "150তম"
+   ],
+   "answer": "D",
+   "checkers": [
+    {
+     "id": "dr-ca-2025-10-04",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": ""
+  },
+  {
+   "id": "dr-ca-2025-10-05",
+   "q": "2025 সালের 20 অক্টোবর 84 বছর বয়সে মুম্বইয়ে প্রয়াত প্রবীণ হিন্দি চলচ্চিত্র অভিনেতা ও পরিচালক কে ছিলেন?",
+   "options": [
+    "গোবর্ধন আসরানি",
+    "জগদীপ",
+    "জনি ওয়াকার",
+    "মেহমুদ"
+   ],
+   "answer": "A",
+   "checkers": [
+    {
+     "id": "dr-ca-2025-10-05",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": ""
+  },
+  {
+   "id": "dr-ca-2025-10-06",
+   "q": "2025 সালের 25 অক্টোবর 74 বছর বয়সে মুম্বইয়ে প্রয়াত কোন অভিনেতা ও কৌতুকশিল্পী 'জানে ভি দো ইয়ারো' (1983) ও 'মে হুঁ না' ছবির জন্য পরিচিত?",
+   "options": [
+    "রাজেন্দ্রনাথ জুৎশী",
+    "সতীশ কৌশিক",
+    "অসরানি",
+    "সতীশ শাহ"
+   ],
+   "answer": "D",
+   "checkers": [
+    {
+     "id": "dr-ca-2025-10-06",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": "Distractor 'অসরানি' spelled differently from Q5's 'আসরানি'; minor inconsistency"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Solver agreed with key; flag reviewed against verified fact, key matches fact, single defensible answer"
+  },
+  {
+   "id": "dr-ca-2025-10-07",
+   "q": "2025 সালের 15 অক্টোবর 80 বছর বয়সে ভারতের কেরলের কুথাট্টুকুলামে প্রয়াত রাইলা ওডিঙ্গা কোন দেশের প্রাক্তন প্রধানমন্ত্রী (2008-2013) ছিলেন?",
+   "options": [
+    "তানজানিয়া",
+    "কেনিয়া",
+    "উগান্ডা",
+    "ঘানা"
+   ],
+   "answer": "B",
+   "checkers": [
+    {
+     "id": "dr-ca-2025-10-07",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": ""
+  },
+  {
+   "id": "dr-ca-2025-10-08",
+   "q": "2025 সালের অক্টোবরের প্রথম দিকে ভারী বৃষ্টিতে প্রাণঘাতী ধস ও বন্যায় ক্ষতিগ্রস্ত কোন পাহাড়ি অঞ্চলে মুখ্যমন্ত্রী মমতা বন্দ্যোপাধ্যায় নিজে ত্রাণকাজ তদারকি করেন এবং মিরিক ও কার্শিয়াং পরিদর্শন করেন?",
+   "options": [
+    "কালিম্পং ও সিকিমের সীমান্ত",
+    "পুরুলিয়া ও বাঁকুড়া",
+    "দার্জিলিং পাহাড় ও উত্তরবঙ্গ",
+    "সুন্দরবন অঞ্চল"
+   ],
+   "answer": "C",
+   "checkers": [
+    {
+     "id": "dr-ca-2025-10-08",
+     "answer": "C",
+     "confidence": 4,
+     "second_defensible": false,
+     "issue": "Kalimpong also affected, but Mirik/Kurseong are in Darjeeling hills; key fine"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Solver agreed with key; flag reviewed against verified fact, key matches fact, single defensible answer"
+  }
+ ]
+}

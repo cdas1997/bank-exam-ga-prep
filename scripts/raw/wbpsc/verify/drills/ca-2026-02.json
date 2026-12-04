@@ -1,0 +1,196 @@
+{
+  "file": "ca-2026-02.json",
+  "checks": [
+    {
+      "id": "dr-ca-2026-02-01",
+      "q": "2026-27 সালের কেন্দ্রীয় বাজেটে পাঁচ বছরে কত টাকার 'বায়োফার্মা শক্তি (Biopharma SHAKTI)' কর্মসূচি ঘোষণা করা হয়?",
+      "options": [
+        "10,000 কোটি টাকা",
+        "5,000 কোটি টাকা",
+        "15,000 কোটি টাকা",
+        "25,000 কোটি টাকা"
+      ],
+      "answer": "A",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-02-01",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Solver agreed at confidence>=4, no flags"
+    },
+    {
+      "id": "dr-ca-2026-02-02",
+      "q": "2026 সালের ফেব্রুয়ারিতে ভারত-মার্কিন অন্তর্বর্তী বাণিজ্য চুক্তির কাঠামো অনুযায়ী ভারতীয় পণ্যে মার্কিন শুল্কের হার কত উল্লেখ করা হয়?",
+      "options": [
+        "25%",
+        "18%",
+        "10%",
+        "50%"
+      ],
+      "answer": "B",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-02-02",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Solver agreed at confidence>=4, no flags"
+    },
+    {
+      "id": "dr-ca-2026-02-03",
+      "q": "13 ফেব্রুয়ারি 2026 কেন্দ্রীয় মন্ত্রিসভা স্টার্টআপগুলির ভেঞ্চার ক্যাপিটাল সংগ্রহের জন্য 10,000 কোটি টাকার কোন তহবিল অনুমোদন করে?",
+      "options": [
+        "স্টার্টআপ ইন্ডিয়া সিড ফান্ড",
+        "স্টার্টআপ ইন্ডিয়া ক্রেডিট গ্যারান্টি ফান্ড",
+        "স্টার্টআপ ইন্ডিয়া ফান্ড অফ ফান্ডস 2.0",
+        "ডিজিটাল ইন্ডিয়া ভেঞ্চার ফান্ড"
+      ],
+      "answer": "C",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-02-03",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Solver agreed at confidence>=4, no flags"
+    },
+    {
+      "id": "dr-ca-2026-02-04",
+      "q": "13 ফেব্রুয়ারি 2026 সাউথ ব্লকে কেন্দ্রীয় মন্ত্রিসভার শেষ বৈঠকের পর ভবিষ্যতে মন্ত্রিসভার বৈঠক কোন ভবনে হবে বলে জানানো হয়?",
+      "options": [
+        "কর্তব্য ভবন",
+        "সংসদ ভবন",
+        "রাষ্ট্রপতি ভবন",
+        "সেবা তীর্থ"
+      ],
+      "answer": "D",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-02-04",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Solver agreed at confidence>=4, no flags"
+    },
+    {
+      "id": "dr-ca-2026-02-05",
+      "q": "2026 সালের 24 ফেব্রুয়ারি উত্তরাখণ্ডে শুরু হওয়া 'ধর্ম গার্ডিয়ান' মহড়ার সপ্তম সংস্করণে ভারতের সঙ্গে কোন দেশ অংশ নেয়?",
+      "options": [
+        "জাপান",
+        "মার্কিন যুক্তরাষ্ট্র",
+        "ফ্রান্স",
+        "অস্ট্রেলিয়া"
+      ],
+      "answer": "A",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-02-05",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Solver agreed at confidence>=4, no flags"
+    },
+    {
+      "id": "dr-ca-2026-02-06",
+      "q": "ভারত-মার্কিন যৌথ বিশেষ বাহিনী মহড়া 'বজ্র প্রহার'-এর ষোড়শ সংস্করণ 2026 সালের ফেব্রুয়ারিতে কোন রাজ্যের বাকলোয় শুরু হয়?",
+      "options": [
+        "উত্তরাখণ্ড",
+        "হিমাচল প্রদেশ",
+        "রাজস্থান",
+        "জম্মু ও কাশ্মীর"
+      ],
+      "answer": "B",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-02-06",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Solver agreed at confidence>=4, no flags"
+    },
+    {
+      "id": "dr-ca-2026-02-07",
+      "q": "21 ফেব্রুয়ারি 2026 নয়াদিল্লির হায়দরাবাদ হাউসে কোন দেশের সঙ্গে ভারত গুরুত্বপূর্ণ খনিজ ও বিরল মৃত্তিকা বিষয়ে চুক্তি স্বাক্ষর করে?",
+      "options": [
+        "আর্জেন্টিনা",
+        "চিলি",
+        "ব্রাজিল",
+        "দক্ষিণ আফ্রিকা"
+      ],
+      "answer": "C",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-02-07",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "Not verified; based on Lula's Feb 2026 India visit"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Key matches verified fact f-2026-02-india-brazil-critical-minerals; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-02-08",
+      "q": "4 ফেব্রুয়ারি 2026 পালিত বিশ্ব ক্যানসার দিবসের প্রতিপাদ্য কী ছিল?",
+      "options": [
+        "Close the Care Gap",
+        "I Am and I Will",
+        "Together We Can",
+        "United by Unique"
+      ],
+      "answer": "D",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-02-08",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "Theme for 2025-2027; 'Close the Care Gap' was the 2022-24 theme"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Key matches verified fact f-2026-02-world-cancer-day-2026; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-02-09",
+      "q": "আফ্রিকান ইউনিয়ন অ্যাসেম্বলির 39তম অধিবেশনে (ফেব্রুয়ারি 2026, আদ্দিস আবাবা) অ্যাঙ্গোলার জোয়াও লোরেনসোর কাছ থেকে 2026 সালের এইউ চেয়ারপার্সনের দায়িত্ব নেন কোন দেশের রাষ্ট্রপতি?",
+      "options": [
+        "বুরুন্ডি",
+        "কেনিয়া",
+        "ঘানা",
+        "ইথিওপিয়া"
+      ],
+      "answer": "A",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-02-09",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Solver agreed at confidence>=4, no flags"
+    }
+  ]
+}

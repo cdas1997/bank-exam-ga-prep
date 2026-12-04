@@ -1,0 +1,555 @@
+{
+ "file": "ca-2026-07.json",
+ "checks": [
+  {
+   "id": "dr-ca-2026-07-01",
+   "q": "2026 ফিফা বিশ্বকাপে সেরা খেলোয়াড়ের ‘গোল্ডেন বল’ কে পেয়েছেন?",
+   "options": [
+    "লামিন ইয়ামাল",
+    "রদ্রি",
+    "লিওনেল মেসি",
+    "কিলিয়ান এমবাপে"
+   ],
+   "answer": "B",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-07-01",
+     "answer": "A",
+     "confidence": 1,
+     "second_defensible": true,
+     "issue": "Post-cutoff; unverified guess"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-07-fifa-golden-ball-rodri exactly; single defensible answer."
+  },
+  {
+   "id": "dr-ca-2026-07-02",
+   "q": "2026 সালের উইম্বলডন মহিলা সিঙ্গলস খেতাব কে জিতেছেন?",
+   "options": [
+    "ক্যারোলিনা মুচোভা",
+    "আরিনা সাবালেঙ্কা",
+    "ইগা শিয়নটেক",
+    "লিন্ডা নোসকোভা"
+   ],
+   "answer": "D",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-07-02",
+     "answer": "B",
+     "confidence": 1,
+     "second_defensible": true,
+     "issue": "Post-cutoff guess"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-07-wimbledon-women-noskova exactly; single defensible answer."
+  },
+  {
+   "id": "dr-ca-2026-07-03",
+   "q": "2026 সালের জুলাইয়ে 23তম কমনওয়েলথ গেমসের উদ্বোধনী অনুষ্ঠানে ভারতের পতাকাবাহক কে ছিলেন?",
+   "options": [
+    "মীরাবাই চানু",
+    "নীরজ চোপড়া",
+    "পি. ভি. সিন্ধু",
+    "লভলিনা বরগোহাঁই"
+   ],
+   "answer": "A",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-07-03",
+     "answer": "A",
+     "confidence": 1,
+     "second_defensible": true,
+     "issue": "Post-cutoff guess"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-07-cwg-glasgow-opening exactly; single defensible answer."
+  },
+  {
+   "id": "dr-ca-2026-07-04",
+   "q": "2026 গ্লাসগো কমনওয়েলথ গেমসের পুরুষদের জ্যাভেলিন থ্রোতে নীরজ চোপড়া কোন পদক জেতেন?",
+   "options": [
+    "সোনা",
+    "ব্রোঞ্জ",
+    "রুপো",
+    "কোনও পদক পাননি"
+   ],
+   "answer": "C",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-07-04",
+     "answer": "A",
+     "confidence": 1,
+     "second_defensible": true,
+     "issue": "Post-cutoff guess"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-07-neeraj-chopra-cwg-silver exactly; single defensible answer."
+  },
+  {
+   "id": "dr-ca-2026-07-05",
+   "q": "2026 সালের জুলাইয়ে লর্ডসে প্রথমবার আয়োজিত মহিলা টেস্টে ভারতের মহিলা দল ইংল্যান্ডকে কত রানে হারায়?",
+   "options": [
+    "270 রানে",
+    "170 রানে",
+    "210 রানে",
+    "327 রানে"
+   ],
+   "answer": "A",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-07-05",
+     "answer": "A",
+     "confidence": 1,
+     "second_defensible": true,
+     "issue": "Post-cutoff guess"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-07-india-women-lords-test exactly; single defensible answer."
+  },
+  {
+   "id": "dr-ca-2026-07-06",
+   "q": "2026 সালের জুলাইয়ে কোন তরুণ ভারতের 98তম দাবা গ্র্যান্ডমাস্টার হন?",
+   "options": [
+    "ডি. গুকেশ",
+    "আর. প্রজ্ঞানন্দ",
+    "রৌনক সাধওয়ানি",
+    "অশ্বথ এস"
+   ],
+   "answer": "D",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-07-06",
+     "answer": "D",
+     "confidence": 3,
+     "second_defensible": false,
+     "issue": "Other options are long-established GMs"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-07-aswath-98th-grandmaster exactly; single defensible answer."
+  },
+  {
+   "id": "dr-ca-2026-07-07",
+   "q": "2026 সালের জুলাইয়ে কে আন্তর্জাতিক দাবা ফেডারেশন (ফিডে)-র অন্তর্বর্তী সভাপতির দায়িত্ব নেন?",
+   "options": [
+    "গ্যারি কাসপারভ",
+    "বিশ্বনাথন আনন্দ",
+    "ম্যাগনাস কার্লসেন",
+    "আরকাদি দ্বোরকোভিচ"
+   ],
+   "answer": "B",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-07-07",
+     "answer": "B",
+     "confidence": 2,
+     "second_defensible": true,
+     "issue": "Inferred from Anand being deputy president"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-07-anand-interim-fide-president exactly; single defensible answer."
+  },
+  {
+   "id": "dr-ca-2026-07-08",
+   "q": "72তম জাতীয় চলচ্চিত্র পুরস্কারে ‘আর্টিকেল 370’ ছবির জন্য সেরা অভিনেত্রী কে হয়েছেন?",
+   "options": [
+    "আলিয়া ভাট",
+    "রানি মুখার্জি",
+    "ইয়ামি গৌতম",
+    "কঙ্গনা রানাউত"
+   ],
+   "answer": "C",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-07-08",
+     "answer": "C",
+     "confidence": 3,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-07-national-film-awards-best-actor exactly; single defensible answer."
+  },
+  {
+   "id": "dr-ca-2026-07-09",
+   "q": "2026-27 থেকে 2030-31 পর্যন্ত চালু রাখা পিএম-কিষান প্রকল্পে যোগ্য কৃষক পরিবার বছরে মোট কত টাকা পায়?",
+   "options": [
+    "6,000 টাকা",
+    "3,000 টাকা",
+    "9,000 টাকা",
+    "12,000 টাকা"
+   ],
+   "answer": "A",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-07-09",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Solver agreed at high confidence, no flags."
+  },
+  {
+   "id": "dr-ca-2026-07-10",
+   "q": "‘ভব্য-রসায়ন’ প্রকল্পে কেন্দ্রীয় মন্ত্রিসভা কয়টি রাসায়নিক পার্ক গড়ার অনুমোদন দেয়?",
+   "options": [
+    "দুটি",
+    "তিনটি",
+    "পাঁচটি",
+    "দশটি"
+   ],
+   "answer": "B",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-07-10",
+     "answer": "B",
+     "confidence": 1,
+     "second_defensible": true,
+     "issue": "Post-cutoff guess"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-07-bhavya-rasayan-scheme exactly; single defensible answer."
+  },
+  {
+   "id": "dr-ca-2026-07-11",
+   "q": "‘সেমিকন ইন্ডিয়া প্রোগ্রাম 2.0’-এর জন্য কেন্দ্রীয় মন্ত্রিসভা কত টাকা বরাদ্দ অনুমোদন করে?",
+   "options": [
+    "76,000 কোটি টাকা",
+    "62,500 কোটি টাকা",
+    "3,030 কোটি টাকা",
+    "1,27,500 কোটি টাকা"
+   ],
+   "answer": "D",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-07-11",
+     "answer": "D",
+     "confidence": 1,
+     "second_defensible": true,
+     "issue": "76,000 cr was ISM 1.0; 2.0 figure unknown"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-07-semicon-india-2 exactly; single defensible answer."
+  },
+  {
+   "id": "dr-ca-2026-07-12",
+   "q": "প্রথম ভারতীয় প্রধানমন্ত্রী হিসেবে নরেন্দ্র মোদী 2026 সালের জুলাইয়ে কোন দেশের সংসদে ভাষণ দেন?",
+   "options": [
+    "মালয়েশিয়া",
+    "ফিলিপিন্স",
+    "ইন্দোনেশিয়া",
+    "ভিয়েতনাম"
+   ],
+   "answer": "C",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-07-12",
+     "answer": "A",
+     "confidence": 1,
+     "second_defensible": true,
+     "issue": "Post-cutoff guess"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-07-modi-indonesia-parliament exactly; single defensible answer."
+  },
+  {
+   "id": "dr-ca-2026-07-13",
+   "q": "2026 সালের জুলাইয়ে পশ্চিমবঙ্গ সরকার বার্ধক্য, বিধবা ও প্রতিবন্ধী ভাতা মাসে 1,000 টাকা থেকে বাড়িয়ে কত করে?",
+   "options": [
+    "1,200 টাকা",
+    "2,000 টাকা",
+    "3,000 টাকা",
+    "1,500 টাকা"
+   ],
+   "answer": "D",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-07-13",
+     "answer": "C",
+     "confidence": 1,
+     "second_defensible": true,
+     "issue": "Post-cutoff guess"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-07-wb-pension-hike exactly; single defensible answer."
+  },
+  {
+   "id": "dr-ca-2026-07-14",
+   "q": "‘অন্নপূর্ণা যোজনা’-য় 25 থেকে 60 বছর বয়সি যোগ্য মহিলারা মাসে কত টাকা পান?",
+   "options": [
+    "3,000 টাকা",
+    "1,500 টাকা",
+    "1,000 টাকা",
+    "2,000 টাকা"
+   ],
+   "answer": "A",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-07-14",
+     "answer": "A",
+     "confidence": 2,
+     "second_defensible": true,
+     "issue": "Based on BJP WB poll promise"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-07-wb-annapurna-second-instalment exactly; single defensible answer."
+  },
+  {
+   "id": "dr-ca-2026-07-15",
+   "q": "2026 সালের 6 জুলাই কার 125তম জন্মবার্ষিকী উপলক্ষে কলকাতায় স্মরণ অনুষ্ঠান হয় এবং ইকো পার্কে 125 ফুট মূর্তির ভূমিপুজো হয়?",
+   "options": [
+    "ড. বিধানচন্দ্র রায়",
+    "ড. শ্যামাপ্রসাদ মুখোপাধ্যায়",
+    "নেতাজি সুভাষচন্দ্র বসু",
+    "স্বামী বিবেকানন্দ"
+   ],
+   "answer": "B",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-07-15",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Solver agreed at high confidence, no flags."
+  },
+  {
+   "id": "dr-ca-2026-07-16",
+   "q": "2026 সালের জুলাইয়ে ন্যাটো শীর্ষ সম্মেলন কোথায় অনুষ্ঠিত হয়?",
+   "options": [
+    "ব্রাসেলস",
+    "হেগ",
+    "আঙ্কারা",
+    "ওয়ারশ"
+   ],
+   "answer": "C",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-07-16",
+     "answer": "C",
+     "confidence": 4,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Solver agreed at high confidence, no flags."
+  },
+  {
+   "id": "dr-ca-2026-07-17",
+   "q": "2026-2031 মেয়াদের জন্য পেরুর নির্বাচিত রাষ্ট্রপতি হিসেবে কাকে ঘোষণা করা হয়?",
+   "options": [
+    "রবার্তো সানচেজ",
+    "কেইকো ফুজিমোরি",
+    "দিনা বোলুয়ার্তে",
+    "আলবের্তো ফুজিমোরি"
+   ],
+   "answer": "B",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-07-17",
+     "answer": "B",
+     "confidence": 2,
+     "second_defensible": true,
+     "issue": "Runoff result post-cutoff"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-07-peru-keiko-fujimori exactly; single defensible answer."
+  },
+  {
+   "id": "dr-ca-2026-07-18",
+   "q": "2026 সালের 20 জুলাই ভারত ডব্লিউটিও-র মৎস্য ভর্তুকি চুক্তি গ্রহণকারী কততম সদস্য হয়?",
+   "options": [
+    "123তম",
+    "100তম",
+    "111তম",
+    "133তম"
+   ],
+   "answer": "A",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-07-18",
+     "answer": "A",
+     "confidence": 1,
+     "second_defensible": true,
+     "issue": "Post-cutoff guess"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-07-wto-fisheries-subsidies-india exactly; single defensible answer."
+  },
+  {
+   "id": "dr-ca-2026-07-19",
+   "q": "বিশ্ব জনসংখ্যা দিবস কোন তারিখে পালিত হয় (2026 সালে এর আয়োজনের নেতৃত্বে ছিল ইউএনএফপিএ)?",
+   "options": [
+    "1 জুলাই",
+    "28 জুলাই",
+    "5 জুন",
+    "11 জুলাই"
+   ],
+   "answer": "D",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-07-19",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": "Parenthetical UNFPA clause is odd but harmless"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-07-world-population-day exactly; single defensible answer."
+  },
+  {
+   "id": "dr-ca-2026-07-20",
+   "q": "বিশ্ব হেপাটাইটিস দিবস কোন তারিখে পালিত হয়?",
+   "options": [
+    "11 জুলাই",
+    "1 জুলাই",
+    "28 জুলাই",
+    "7 এপ্রিল"
+   ],
+   "answer": "C",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-07-20",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Solver agreed at high confidence, no flags."
+  },
+  {
+   "id": "dr-ca-2026-07-21",
+   "q": "জাতীয় চিকিৎসক দিবস কোন চিকিৎসকের স্মরণে 1 জুলাই পালিত হয়?",
+   "options": [
+    "ড. শ্যামাপ্রসাদ মুখোপাধ্যায়",
+    "ড. রাজেন্দ্র প্রসাদ",
+    "ড. বিধানচন্দ্র রায়",
+    "ড. এ. পি. জে. আবদুল কালাম"
+   ],
+   "answer": "C",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-07-21",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Solver agreed at high confidence, no flags."
+  },
+  {
+   "id": "dr-ca-2026-07-22",
+   "q": "2026 সালের 5 জুলাই প্রয়াত পদ্মবিভূষণ প্রাপক তিজন বাঈ কোন লোকগাথা পরিবেশনার জন্য বিখ্যাত?",
+   "options": [
+    "পাণ্ডবানী",
+    "ভাওয়াইয়া",
+    "বাউল",
+    "পাঁচালী"
+   ],
+   "answer": "A",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-07-22",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": "Death date unverified"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-07-teejan-bai-dies exactly; single defensible answer."
+  },
+  {
+   "id": "dr-ca-2026-07-23",
+   "q": "2026 সালের 17 জুলাই 89 বছর বয়সে প্রয়াত স্যার গারফিল্ড সোবার্স কোন দেশের ক্রিকেটার ছিলেন?",
+   "options": [
+    "অস্ট্রেলিয়া",
+    "ইংল্যান্ড",
+    "দক্ষিণ আফ্রিকা",
+    "ওয়েস্ট ইন্ডিজ"
+   ],
+   "answer": "D",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-07-23",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": "Death date unverified"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-07-garfield-sobers-dies exactly; single defensible answer."
+  },
+  {
+   "id": "dr-ca-2026-07-24",
+   "q": "‘রিজার্ভ ব্যাঙ্ক – ইন্টিগ্রেটেড অম্বুডসম্যান স্কিম, 2026’-এ অম্বুডসম্যান আর্থিক ক্ষতির জন্য সর্বোচ্চ কত টাকা ক্ষতিপূরণ দিতে পারেন?",
+   "options": [
+    "20 লক্ষ টাকা",
+    "30 লক্ষ টাকা",
+    "10 লক্ষ টাকা",
+    "50 লক্ষ টাকা"
+   ],
+   "answer": "B",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-07-24",
+     "answer": "B",
+     "confidence": 2,
+     "second_defensible": true,
+     "issue": "Earlier scheme was 20 lakh"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-07-rbi-integrated-ombudsman-2026 exactly; single defensible answer."
+  },
+  {
+   "id": "dr-ca-2026-07-25",
+   "q": "ভারত-যুক্তরাজ্য ‘সর্বাত্মক অর্থনৈতিক ও বাণিজ্য চুক্তি’ (সিইটিএ) কোন তারিখে কার্যকর হয়?",
+   "options": [
+    "1 জুলাই 2026",
+    "15 জুলাই 2026",
+    "1 আগস্ট 2026",
+    "26 জানুয়ারি 2026"
+   ],
+   "answer": "B",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-07-25",
+     "answer": "A",
+     "confidence": 2,
+     "second_defensible": true,
+     "issue": "Post-cutoff guess"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-07-india-uk-ceta-in-force exactly; single defensible answer."
+  }
+ ]
+}

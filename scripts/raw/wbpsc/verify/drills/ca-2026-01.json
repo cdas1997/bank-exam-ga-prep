@@ -1,0 +1,159 @@
+{
+  "file": "ca-2026-01.json",
+  "checks": [
+    {
+      "id": "dr-ca-2026-01-01",
+      "q": "2026 সালের 26 জানুয়ারি কর্তব্য পথে 77তম প্রজাতন্ত্র দিবসের কুচকাওয়াজের মূল ভাবনা কী ছিল?",
+      "options": [
+        "বন্দে মাতরমের 150 বছর পূর্তি",
+        "স্বাধীনতার 75 বছর",
+        "বিকশিত ভারত 2047",
+        "আত্মনির্ভর ভারত"
+      ],
+      "answer": "A",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-01-01",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "dr-ca-2026-01-02",
+      "q": "2026 সালের 25 জানুয়ারি পালিত 16তম জাতীয় ভোটার দিবসের প্রতিপাদ্য কী ছিল?",
+      "options": [
+        "ভোট ফর শিওর",
+        "মাই ইন্ডিয়া, মাই ভোট",
+        "প্রতিটি ভোট গুরুত্বপূর্ণ",
+        "ভোটার হওয়াই গর্ব"
+      ],
+      "answer": "B",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-01-02",
+          "answer": "B",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "Answered from memory without a search; theme recalled as 'My India, My Vote'"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Key matches verified fact; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-01-03",
+      "q": "2026 সালের 27 জানুয়ারি প্রধানমন্ত্রী মোদি কোন রাজ্যে অনুষ্ঠিত ইন্ডিয়া এনার্জি উইক 2026-এর উদ্বোধন করেন?",
+      "options": [
+        "গুজরাট",
+        "মহারাষ্ট্র",
+        "গোয়া",
+        "ওড়িশা"
+      ],
+      "answer": "C",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-01-03",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "dr-ca-2026-01-04",
+      "q": "অর্থমন্ত্রী নির্মলা সীতারামন সংসদে অর্থনৈতিক সমীক্ষা 2025-26 কোন তারিখে পেশ করেন?",
+      "options": [
+        "27 জানুয়ারি 2026",
+        "31 জানুয়ারি 2026",
+        "1 ফেব্রুয়ারি 2026",
+        "29 জানুয়ারি 2026"
+      ],
+      "answer": "D",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-01-04",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "dr-ca-2026-01-05",
+      "q": "জাতীয় পরিসংখ্যান দপ্তরের প্রথম অগ্রিম অনুমান (7 জানুয়ারি 2026) অনুযায়ী 2025-26 সালে ভারতের প্রকৃত জিডিপি বৃদ্ধির হার কত?",
+      "options": [
+        "7.4 শতাংশ",
+        "6.5 শতাংশ",
+        "8.2 শতাংশ",
+        "6.9 শতাংশ"
+      ],
+      "answer": "A",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-01-05",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "dr-ca-2026-01-06",
+      "q": "2026 সালের জানুয়ারিতে পশ্চিমবঙ্গের কোন স্থানে দুই নার্সের নিপাহ ভাইরাস সংক্রমণ নিশ্চিত হয়?",
+      "options": [
+        "শিলিগুড়ি",
+        "বারাসাত",
+        "কৃষ্ণনগর",
+        "বহরমপুর"
+      ],
+      "answer": "B",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-01-06",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "The nurses worked at a private hospital in Barasat. The wording 'at which place' is fine."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Key matches verified fact; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-01-07",
+      "q": "2026 সালের 28 জানুয়ারি কোন বিমানবন্দরে বিমান দুর্ঘটনায় মহারাষ্ট্রের উপমুখ্যমন্ত্রী অজিত পাওয়ার মারা যান?",
+      "options": [
+        "পুণে",
+        "মুম্বই",
+        "বারামতী",
+        "নাগপুর"
+      ],
+      "answer": "C",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-01-07",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "The crash happened while landing at Baramati airstrip"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Key matches verified fact; single defensible answer"
+    }
+  ]
+}

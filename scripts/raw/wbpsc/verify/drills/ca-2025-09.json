@@ -1,0 +1,93 @@
+{
+ "file": "ca-2025-09.json",
+ "checks": [
+  {
+   "id": "dr-ca-2025-09-01",
+   "q": "2025 সালের 17 সেপ্টেম্বর প্রধানমন্ত্রী নরেন্দ্র মোদি দেশের বৃহত্তম সংহত বস্ত্র পার্ক বলে বর্ণিত পিএম মিত্র পার্কের শিলান্যাস কোন রাজ্যে করেন?",
+   "options": [
+    "গুজরাট",
+    "মহারাষ্ট্র",
+    "মধ্যপ্রদেশ",
+    "তামিলনাড়ু"
+   ],
+   "answer": "C",
+   "checkers": [
+    {
+     "id": "dr-ca-2025-09-01",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": "Dhar (Bhainsola), Madhya Pradesh"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Solver issue is a location note, not a flag; key matches fact (Dhar, MP)."
+  },
+  {
+   "id": "dr-ca-2025-09-02",
+   "q": "আন্তর্জাতিক গণতন্ত্র দিবস প্রতি বছর কোন তারিখে পালিত হয়?",
+   "options": [
+    "15 সেপ্টেম্বর",
+    "16 সেপ্টেম্বর",
+    "21 সেপ্টেম্বর",
+    "8 সেপ্টেম্বর"
+   ],
+   "answer": "A",
+   "checkers": [
+    {
+     "id": "dr-ca-2025-09-02",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Solver agreed at confidence 5, no flags."
+  },
+  {
+   "id": "dr-ca-2025-09-03",
+   "q": "আন্তর্জাতিক ওজোন স্তর সংরক্ষণ দিবস (16 সেপ্টেম্বর) কোন চুক্তি স্বাক্ষরের স্মরণে পালিত হয়?",
+   "options": [
+    "কিয়োটো প্রোটোকল",
+    "বেসেল কনভেনশন",
+    "রামসার কনভেনশন",
+    "মন্ট্রিল প্রোটোকল"
+   ],
+   "answer": "D",
+   "checkers": [
+    {
+     "id": "dr-ca-2025-09-03",
+     "answer": "D",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Solver agreed at confidence 5, no flags."
+  },
+  {
+   "id": "dr-ca-2025-09-04",
+   "q": "আন্তর্জাতিক শান্তি দিবস প্রতি বছর 21 সেপ্টেম্বর পালনের তারিখটি রাষ্ট্রসংঘ সাধারণ পরিষদ কোন সালে স্থির করে?",
+   "options": [
+    "1994 সালে",
+    "2001 সালে",
+    "1981 সালে",
+    "2015 সালে"
+   ],
+   "answer": "B",
+   "checkers": [
+    {
+     "id": "dr-ca-2025-09-04",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": "1981 is when the day was established (third Tuesday of September), so a careless reader might pick it; the fixed 21 Sep date came from resolution 55/282 in 2001"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Solver note on 1981 distractor; question asks when date was fixed, fact says 2001; single answer."
+  }
+ ]
+}

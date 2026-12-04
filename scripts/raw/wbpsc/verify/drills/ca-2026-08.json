@@ -1,0 +1,490 @@
+{
+ "file": "ca-2026-08.json",
+ "checks": [
+  {
+   "id": "dr-ca-2026-08-01",
+   "q": "2026 সালের গ্লাসগো কমনওয়েলথ গেমসের পদক তালিকায় ভারত কত তম স্থান পেয়েছে?",
+   "options": [
+    "চতুর্থ",
+    "প্রথম",
+    "দ্বিতীয়",
+    "পঞ্চম"
+   ],
+   "answer": "A",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-08-01",
+     "answer": "A",
+     "confidence": 2,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "key matches verified fact; only one option fits the fact"
+  },
+  {
+   "id": "dr-ca-2026-08-02",
+   "q": "গ্লাসগো 2026 কমনওয়েলথ গেমসে ভারতীয় বক্সাররা মোট কয়টি সোনা জিতেছেন?",
+   "options": [
+    "3টি",
+    "7টি",
+    "5টি",
+    "10টি"
+   ],
+   "answer": "B",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-08-02",
+     "answer": "C",
+     "confidence": 1,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "key matches verified fact; only one option fits the fact; solver answered C"
+  },
+  {
+   "id": "dr-ca-2026-08-03",
+   "q": "2026 বিডব্লিউএফ বিশ্ব চ্যাম্পিয়নশিপে মহিলাদের ডাবলসে ব্রোঞ্জ জিতেছেন কোন ভারতীয় জুটি?",
+   "options": [
+    "জ্বালা গুট্টা ও অশ্বিনী পোনাপ্পা",
+    "পি. ভি. সিন্ধু ও সাইনা নেহওয়াল",
+    "ট্রিসা জলি ও গায়ত্রী গোপীচাঁদ",
+    "অশ্বিনী পোনাপ্পা ও সিক্কি রেড্ডি"
+   ],
+   "answer": "C",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-08-03",
+     "answer": "C",
+     "confidence": 3,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "key matches verified fact; only one option fits the fact"
+  },
+  {
+   "id": "dr-ca-2026-08-04",
+   "q": "আগস্ট 2026-এ আমেরিকার সেন্ট লুইস র‍্যাপিড অ্যান্ড ব্লিৎজ প্রতিযোগিতায় কে চ্যাম্পিয়ন হয়েছেন?",
+   "options": [
+    "ডি. গুকেশ",
+    "অর্জুন এরিগাইসি",
+    "জাভোখির সিন্দারভ",
+    "আর. প্রজ্ঞানন্দ"
+   ],
+   "answer": "D",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-08-04",
+     "answer": "A",
+     "confidence": 1,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "key matches verified fact; only one option fits the fact; solver answered A"
+  },
+  {
+   "id": "dr-ca-2026-08-06",
+   "q": "ওয়ার্ল্ড অ্যাথলেটিক্স অনূর্ধ্ব-20 চ্যাম্পিয়নশিপ 2026-এ পুরুষদের জ্যাভলিন থ্রোয়ে রুপো জিতে ভারতের পদকের খাতা খোলেন কে?",
+   "options": [
+    "বসন্ত কুমার মেঘওয়াল",
+    "আশিস যাদব",
+    "শাহনওয়াজ খান",
+    "সচিন যাদব"
+   ],
+   "answer": "B",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-08-06",
+     "answer": "B",
+     "confidence": 1,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "key matches verified fact; only one option fits the fact"
+  },
+  {
+   "id": "dr-ca-2026-08-07",
+   "q": "আগস্ট 2026-এর লোজান ডায়মন্ড লিগে জ্যাভলিনে নীরজ চোপড়া কত তম হয়েছেন?",
+   "options": [
+    "প্রথম",
+    "তৃতীয়",
+    "দ্বিতীয়",
+    "চতুর্থ"
+   ],
+   "answer": "C",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-08-07",
+     "answer": "C",
+     "confidence": 2,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "key matches verified fact; only one option fits the fact"
+  },
+  {
+   "id": "dr-ca-2026-08-08",
+   "q": "আগস্ট 2026-এ আন্তর্জাতিক টেনিস হল অফ ফেমে অন্তর্ভুক্ত হন কোন কিংবদন্তি খেলোয়াড়?",
+   "options": [
+    "রাফায়েল নাদাল",
+    "নোভাক জকোভিচ",
+    "অ্যান্ডি মারে",
+    "রজার ফেডেরার"
+   ],
+   "answer": "D",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-08-08",
+     "answer": "D",
+     "confidence": 4,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "solver agreed at high confidence"
+  },
+  {
+   "id": "dr-ca-2026-08-09",
+   "q": "2026 সালের কোন সংশোধনী আইনে জাতীয় গান 'বন্দে মাতরম্' গাওয়ায় ইচ্ছাকৃত বাধা দেওয়া অপরাধ বলে গণ্য হয়েছে?",
+   "options": [
+    "জাতীয় সম্মান অবমাননা প্রতিরোধ (সংশোধনী) আইন, 2026",
+    "রাষ্ট্রীয় প্রতীক (অপব্যবহার রোধ) সংশোধনী আইন, 2026",
+    "জাতীয় পতাকা আচরণবিধি (সংশোধনী) আইন, 2026",
+    "জাতীয় সংগীত মর্যাদা সুরক্ষা আইন, 2026"
+   ],
+   "answer": "A",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-08-09",
+     "answer": "A",
+     "confidence": 4,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "solver agreed at high confidence"
+  },
+  {
+   "id": "dr-ca-2026-08-10",
+   "q": "আগস্ট 2026-এ কেন্দ্রীয় মন্ত্রিসভা তিনটি বিশেষ রাসায়নিক পার্ক গড়তে কোন প্রকল্প অনুমোদন করে?",
+   "options": [
+    "পিএম মিত্র",
+    "ভব্য-রসায়ন",
+    "গতি শক্তি-রসায়ন",
+    "উৎপাদন সংযুক্ত প্রকল্প-রসায়ন"
+   ],
+   "answer": "B",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-08-10",
+     "answer": "B",
+     "confidence": 2,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "key matches verified fact; only one option fits the fact"
+  },
+  {
+   "id": "dr-ca-2026-08-11",
+   "q": "80তম স্বাধীনতা দিবসের ভাষণে প্রধানমন্ত্রী মোদী উন্নত ভারতের জন্য কোন রূপরেখা দেন?",
+   "options": [
+    "পঞ্চামৃত",
+    "অমৃত কাল পঞ্চসূত্র",
+    "শক্তির সপ্তধারা",
+    "সপ্তর্ষি সংকল্প"
+   ],
+   "answer": "C",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-08-11",
+     "answer": "C",
+     "confidence": 1,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "key matches verified fact; only one option fits the fact"
+  },
+  {
+   "id": "dr-ca-2026-08-12",
+   "q": "স্বাধীনতা দিবস 2026-এর ভাষণে প্রধানমন্ত্রী মোদী 2047-এর মধ্যে কত গিগাওয়াট পরমাণু বিদ্যুৎ ক্ষমতা গড়ার লক্ষ্য ঘোষণা করেন?",
+   "options": [
+    "50 গিগাওয়াট",
+    "75 গিগাওয়াট",
+    "150 গিগাওয়াট",
+    "100 গিগাওয়াট"
+   ],
+   "answer": "D",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-08-12",
+     "answer": "D",
+     "confidence": 4,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "solver agreed at high confidence"
+  },
+  {
+   "id": "dr-ca-2026-08-13",
+   "q": "6 আগস্ট 2026 ওড়িশার চাঁদিপুর থেকে কোন ক্ষেপণাস্ত্রের সফল পরীক্ষা হয়?",
+   "options": [
+    "অগ্নি-4",
+    "পৃথ্বী-2",
+    "অগ্নি-5",
+    "ব্রহ্মোস"
+   ],
+   "answer": "A",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-08-13",
+     "answer": "B",
+     "confidence": 2,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "key matches verified fact; only one option fits the fact; solver answered B"
+  },
+  {
+   "id": "dr-ca-2026-08-14",
+   "q": "31 আগস্ট 2026 ভারতীয় নৌসেনা কোন ডাইভিং সাপোর্ট ভেসেলটি কমিশন করে?",
+   "options": [
+    "আইএনএস নিস্তার",
+    "আইএনএস নিপুণ",
+    "আইএনএস সমর্থক",
+    "আইএনএস নিরীক্ষক"
+   ],
+   "answer": "B",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-08-14",
+     "answer": "B",
+     "confidence": 4,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "solver agreed at high confidence"
+  },
+  {
+   "id": "dr-ca-2026-08-15",
+   "q": "30 আগস্ট 2026 নাসা কোন স্পেস টেলিস্কোপটি উৎক্ষেপণ করে?",
+   "options": [
+    "জেমস ওয়েব স্পেস টেলিস্কোপ",
+    "হাবল স্পেস টেলিস্কোপ",
+    "ন্যান্সি গ্রেস রোমান স্পেস টেলিস্কোপ",
+    "চন্দ্র এক্স-রে অবজারভেটরি"
+   ],
+   "answer": "C",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-08-15",
+     "answer": "C",
+     "confidence": 4,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "solver agreed at high confidence"
+  },
+  {
+   "id": "dr-ca-2026-08-17",
+   "q": "14 আগস্ট 2026 পশ্চিমবঙ্গের মুখ্যমন্ত্রী কোন কেন্দ্রীয় প্রকল্প রাজ্যে চালুর ঘোষণা করেন?",
+   "options": [
+    "বেটি বচাও বেটি পড়াও",
+    "সুকন্যা সমৃদ্ধি যোজনা",
+    "লক্ষ্মীর ভান্ডার",
+    "কন্যাশ্রী"
+   ],
+   "answer": "A",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-08-17",
+     "answer": "A",
+     "confidence": 1,
+     "second_defensible": true,
+     "issue": "Lakshmir Bhandar/Kanyashree are state schemes; unclear which central scheme"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "key matches verified fact; only one option fits the fact"
+  },
+  {
+   "id": "dr-ca-2026-08-18",
+   "q": "পশ্চিমবঙ্গের অন্নপূর্ণা যোজনায় 17 আগস্ট 2026 থেকে যাচাই-করা মহিলা উপভোক্তাদের অ্যাকাউন্টে কত টাকা করে জমা পড়ার কথা ঘোষিত হয়?",
+   "options": [
+    "1,500 টাকা",
+    "3,000 টাকা",
+    "2,000 টাকা",
+    "5,000 টাকা"
+   ],
+   "answer": "B",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-08-18",
+     "answer": "B",
+     "confidence": 3,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "key matches verified fact; only one option fits the fact"
+  },
+  {
+   "id": "dr-ca-2026-08-19",
+   "q": "13 আগস্ট 2026-এর সাধারণ নির্বাচনে জিতে জাম্বিয়ায় দ্বিতীয় মেয়াদে পুনর্নির্বাচিত প্রেসিডেন্ট কে?",
+   "options": [
+    "এডগার লুঙ্গু",
+    "মাইকেল সাটা",
+    "হাকাইন্ডে হিচিলেমা",
+    "লাজারাস চাকওয়েরা"
+   ],
+   "answer": "C",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-08-19",
+     "answer": "C",
+     "confidence": 4,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "solver agreed at high confidence"
+  },
+  {
+   "id": "dr-ca-2026-08-20",
+   "q": "আগস্ট 2026-এ প্রধানমন্ত্রী মোদী উজবেকিস্তানের কোন শহরে রাষ্ট্রীয় সফর করেন?",
+   "options": [
+    "সমরখন্দ",
+    "বিশকেক",
+    "আলমাটি",
+    "তাসখন্দ"
+   ],
+   "answer": "D",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-08-20",
+     "answer": "D",
+     "confidence": 3,
+     "second_defensible": true,
+     "issue": "Samarkand also Uzbek city"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "key matches verified fact; only one option fits the fact"
+  },
+  {
+   "id": "dr-ca-2026-08-21",
+   "q": "ভারতে জাতীয় মহাকাশ দিবস কোন দিনে পালিত হয়?",
+   "options": [
+    "23 আগস্ট",
+    "15 আগস্ট",
+    "29 আগস্ট",
+    "1 সেপ্টেম্বর"
+   ],
+   "answer": "A",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-08-21",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "solver agreed at high confidence"
+  },
+  {
+   "id": "dr-ca-2026-08-22",
+   "q": "মেজর ধ্যানচাঁদের জন্মবার্ষিকী উপলক্ষে ভারতে জাতীয় ক্রীড়া দিবস কোন দিনে পালিত হয়?",
+   "options": [
+    "23 আগস্ট",
+    "29 আগস্ট",
+    "15 আগস্ট",
+    "12 জানুয়ারি"
+   ],
+   "answer": "B",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-08-22",
+     "answer": "B",
+     "confidence": 5,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "agree",
+   "note": "solver agreed at high confidence"
+  },
+  {
+   "id": "dr-ca-2026-08-23",
+   "q": "3-5 আগস্ট 2026-এর বৈঠকে রিজার্ভ ব্যাঙ্কের মুদ্রানীতি কমিটি রেপো রেট কত রাখে?",
+   "options": [
+    "5.00%",
+    "5.50%",
+    "5.25%",
+    "6.00%"
+   ],
+   "answer": "C",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-08-23",
+     "answer": "C",
+     "confidence": 3,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "key matches verified fact; only one option fits the fact"
+  },
+  {
+   "id": "dr-ca-2026-08-24",
+   "q": "এনএসও-র হিসাবে এপ্রিল-জুন 2026 ত্রৈমাসিকে ভারতের প্রকৃত জিডিপি বৃদ্ধির হার কত?",
+   "options": [
+    "6.9%",
+    "7.2%",
+    "8.4%",
+    "7.8%"
+   ],
+   "answer": "D",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-08-24",
+     "answer": "D",
+     "confidence": 1,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "key matches verified fact; only one option fits the fact"
+  },
+  {
+   "id": "dr-ca-2026-08-25",
+   "q": "5 আগস্ট 2026 রিজার্ভ ব্যাঙ্ক নতুন আরবান কো-অপারেটিভ ব্যাঙ্কের জন্য কোন ধরনের লাইসেন্সিংয়ের খসড়া নির্দেশিকা প্রকাশ করে?",
+   "options": [
+    "অন ট্যাপ লাইসেন্সিং",
+    "নিলাম-ভিত্তিক লাইসেন্সিং",
+    "কোটা-ভিত্তিক লাইসেন্সিং",
+    "ফাস্ট-ট্র্যাক লাইসেন্সিং"
+   ],
+   "answer": "A",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-08-25",
+     "answer": "A",
+     "confidence": 3,
+     "second_defensible": false
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "key matches verified fact; only one option fits the fact"
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "file": "ca-2026-11.json",
+ "checks": [
+  {
+   "id": "dr-ca-2026-11-01",
+   "q": "2026 সালের ফিডে বিশ্ব দাবা চ্যাম্পিয়নশিপ ম্যাচ 24 নভেম্বর 2026 কোন শহরে শুরু হয়, যেখানে ডি. গুকেশ ও জাভোখির সিন্দারভ মুখোমুখি হন?",
+   "options": [
+    "সিঙ্গাপুর",
+    "জেনিভা",
+    "আসতানা",
+    "চেন্নাই"
+   ],
+   "answer": "B",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-11-01",
+     "answer": "A",
+     "confidence": 1,
+     "second_defensible": false,
+     "issue": "Unverified; venue not known to me, guess"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Solver disagreed (guess); key matches verified fact f-2026-11-world-chess-championship-geneva, single defensible answer"
+  },
+  {
+   "id": "dr-ca-2026-11-02",
+   "q": "2026 গ্রীষ্মকালীন যুব অলিম্পিকে ভারত মোট কতটি পদক জেতে?",
+   "options": [
+    "8টি",
+    "13টি",
+    "12টি",
+    "10টি"
+   ],
+   "answer": "D",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-11-02",
+     "answer": "B",
+     "confidence": 1,
+     "second_defensible": false,
+     "issue": "Unverified guess (Dakar 2026 YOG medal tally)"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Solver disagreed (guess); key matches verified fact f-2026-11-youth-olympics-india-10-medals, single defensible answer"
+  },
+  {
+   "id": "dr-ca-2026-11-03",
+   "q": "11 নভেম্বর 2026 কেন্দ্রীয় মন্ত্রিসভা প্রধানমন্ত্রী মুদ্রা যোজনার অধীন মাইক্রো ইউনিটের ক্রেডিট গ্যারান্টি ফান্ড কত সময় পর্যন্ত চালিয়ে যাওয়ার অনুমোদন দেয়?",
+   "options": [
+    "31 মার্চ 2031",
+    "31 মার্চ 2029",
+    "31 মার্চ 2028",
+    "31 মার্চ 2033"
+   ],
+   "answer": "A",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-11-03",
+     "answer": "A",
+     "confidence": 2,
+     "second_defensible": true,
+     "issue": "Guess aligned to 16th Finance Commission cycle (FY2026-31)"
+    }
+   ],
+   "verdict": "agree",
+   "note": "Solver agreed at low confidence; key matches verified fact f-2026-11-mudra-credit-guarantee-extended, single defensible answer"
+  },
+  {
+   "id": "dr-ca-2026-11-04",
+   "q": "16 নভেম্বর 2026 পশ্চিমবঙ্গের মুখ্যমন্ত্রী রাজ্য সরকারি নিয়োগ পরীক্ষা সংক্রান্ত কোন ঘোষণা করেন?",
+   "options": [
+    "আবেদন ফি অর্ধেক করা হবে",
+    "পরীক্ষা বছরে তিনবার নেওয়া হবে",
+    "আবেদন ফি মকুব করা হবে",
+    "সর্বোচ্চ বয়সসীমা পাঁচ বছর বাড়ানো হবে"
+   ],
+   "answer": "C",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-11-04",
+     "answer": "C",
+     "confidence": 1,
+     "second_defensible": true,
+     "issue": "Unverified guess"
+    }
+   ],
+   "verdict": "agree",
+   "note": "Solver agreed at low confidence; key matches verified fact f-2026-11-wb-exam-fee-waiver-announced, single defensible answer"
+  },
+  {
+   "id": "dr-ca-2026-11-05",
+   "q": "ইউয়েনো ব্যাংক বিপর্যয়ের জেরে রাষ্ট্রপতি সান্তিয়াগো পেনা অভিশংসিত হওয়ার পর 6 নভেম্বর 2026 কে প্যারাগুয়ের রাষ্ট্রপতি হিসেবে শপথ নেন?",
+   "options": [
+    "লুইস আলবের্তো",
+    "পেদ্রো আলিয়ানা",
+    "মারিও আবদো",
+    "হোরাসিও কার্তেস"
+   ],
+   "answer": "B",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-11-05",
+     "answer": "B",
+     "confidence": 3,
+     "second_defensible": false,
+     "issue": "Pedro Alliana is the sitting VP, so constitutional successor; scenario itself unverified"
+    }
+   ],
+   "verdict": "agree",
+   "note": "Solver agreed at low confidence; key matches verified fact f-2026-11-paraguay-alliana-president, single defensible answer"
+  },
+  {
+   "id": "dr-ca-2026-11-06",
+   "q": "17 নভেম্বর 2026 অনুষ্ঠিত 23তম আসিয়ান-ভারত শীর্ষ সম্মেলন কোন শহরে হয়?",
+   "options": [
+    "জাকার্তা",
+    "সিঙ্গাপুর",
+    "ব্যাংকক",
+    "ম্যানিলা"
+   ],
+   "answer": "D",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-11-06",
+     "answer": "D",
+     "confidence": 3,
+     "second_defensible": false,
+     "issue": "Philippines is ASEAN chair for 2026, so Manila is plausible; not verified"
+    }
+   ],
+   "verdict": "agree",
+   "note": "Solver agreed at low confidence; key matches verified fact f-2026-11-asean-india-summit-manila, single defensible answer"
+  }
+ ]
+}

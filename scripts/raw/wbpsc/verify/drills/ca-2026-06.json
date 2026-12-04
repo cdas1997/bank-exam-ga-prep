@@ -1,0 +1,409 @@
+{
+  "file": "ca-2026-06.json",
+  "checks": [
+    {
+      "id": "dr-ca-2026-06-01",
+      "q": "উত্তরপ্রদেশের নয়ডা আন্তর্জাতিক বিমানবন্দরে 15 জুন 2026 থেকে বাণিজ্যিক উড়ান চালুর প্রথম বিমানসংস্থা কোনটি?",
+      "options": [
+        "এয়ার ইন্ডিয়া",
+        "ইন্ডিগো",
+        "আকাসা এয়ার",
+        "স্পাইসজেট"
+      ],
+      "answer": "B",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-06-01",
+          "answer": "B",
+          "confidence": 3,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Key matches verified fact f-2026-06-noida-airport-commercial-ops; exactly one defensible option."
+    },
+    {
+      "id": "dr-ca-2026-06-02",
+      "q": "2 জুন 2026-এ ডিআরডিও ও বায়ুসেনা যে রুদ্রম-II ক্ষেপণাস্ত্রের সফল পরীক্ষা করে, সেটি কোন ধরনের ক্ষেপণাস্ত্র?",
+      "options": [
+        "ভূমি-থেকে-আকাশ (সারফেস-টু-এয়ার)",
+        "জাহাজ-বিধ্বংসী (অ্যান্টি-শিপ)",
+        "আন্তঃমহাদেশীয় ব্যালিস্টিক",
+        "আকাশ-থেকে-ভূমি (এয়ার-টু-সারফেস)"
+      ],
+      "answer": "D",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-06-02",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Solver agreed at high confidence."
+    },
+    {
+      "id": "dr-ca-2026-06-03",
+      "q": "15 জুন 2026-এ পরীক্ষিত লং রেঞ্জ ল্যান্ড অ্যাটাক ক্রুজ মিসাইল (এলআরএলএসিএম)-এর নোডাল গবেষণাগার কোনটি?",
+      "options": [
+        "অ্যারোনটিক্যাল ডেভেলপমেন্ট এস্টাব্লিশমেন্ট (বেঙ্গালুরু)",
+        "রিসার্চ সেন্টার ইমারত (হায়দরাবাদ)",
+        "ডিফেন্স রিসার্চ অ্যান্ড ডেভেলপমেন্ট ল্যাবরেটরি (হায়দরাবাদ)",
+        "গ্যাস টারবাইন রিসার্চ এস্টাব্লিশমেন্ট (বেঙ্গালুরু)"
+      ],
+      "answer": "A",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-06-03",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Solver agreed at high confidence."
+    },
+    {
+      "id": "dr-ca-2026-06-04",
+      "q": "জুন 2026-এ প্রথমবার পরীক্ষিত এনএএসএম-এমআর কোন ধরনের ক্ষেপণাস্ত্র?",
+      "options": [
+        "বায়ুসেনার দূরপাল্লার ভূমি-থেকে-আকাশ ক্ষেপণাস্ত্র",
+        "সেনাবাহিনীর ট্যাংক-বিধ্বংসী ক্ষেপণাস্ত্র",
+        "নৌবাহিনীর মাঝারি পাল্লার জাহাজ-বিধ্বংসী ক্ষেপণাস্ত্র",
+        "সাবমেরিন থেকে নিক্ষেপযোগ্য ব্যালিস্টিক ক্ষেপণাস্ত্র"
+      ],
+      "answer": "C",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-06-04",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Solver agreed at high confidence."
+    },
+    {
+      "id": "dr-ca-2026-06-05",
+      "q": "12 জুন 2026-এ প্রতিরক্ষামন্ত্রী রাজনাথ সিং ডিআরডিও-র যে ল্যাবরেটরিতে অ্যাডভান্সড ওয়েপন সিস্টেম কমপ্লেক্সের উদ্বোধন করেন, সেটি কোন শহরে অবস্থিত?",
+      "options": [
+        "বেঙ্গালুরু",
+        "হায়দরাবাদ",
+        "পুণে",
+        "চেন্নাই"
+      ],
+      "answer": "B",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-06-05",
+          "answer": "B",
+          "confidence": 2,
+          "second_defensible": false,
+          "issue": "The question gives no lab name. Hyderabad (DRDL/RCI) is a guess."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Key matches verified fact f-2026-06-drdl-advanced-weapon-complex; exactly one defensible option."
+    },
+    {
+      "id": "dr-ca-2026-06-06",
+      "q": "21 জুন 2026-এ কমিশন হওয়া প্রজেক্ট 17A স্টেলথ ফ্রিগেট আইএনএস দুনাগিরি কোন শিপইয়ার্ড নির্মাণ করেছে?",
+      "options": [
+        "গার্ডেন রিচ শিপবিল্ডার্স অ্যান্ড ইঞ্জিনিয়ার্স (জিআরএসই)",
+        "মাজাগন ডক শিপবিল্ডার্স",
+        "গোয়া শিপইয়ার্ড লিমিটেড",
+        "কোচিন শিপইয়ার্ড লিমিটেড"
+      ],
+      "answer": "A",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-06-06",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Solver agreed at high confidence."
+    },
+    {
+      "id": "dr-ca-2026-06-07",
+      "q": "3 জুন 2026-এ পশ্চিমবঙ্গে চালু হওয়া 'অন্নপূর্ণা যোজনা'-য় 25 থেকে 60 বছর বয়সি মহিলারা মাসে কত টাকা পান?",
+      "options": [
+        "1,500 টাকা",
+        "2,000 টাকা",
+        "2,500 টাকা",
+        "3,000 টাকা"
+      ],
+      "answer": "D",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-06-07",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "Some sources call the scheme Annapurna Bhandar, not Annapurna Yojana."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Key matches verified fact f-2026-06-wb-annapurna-yojana; exactly one defensible option."
+    },
+    {
+      "id": "dr-ca-2026-06-08",
+      "q": "22 জুন 2026-এ পশ্চিমবঙ্গের 2026-27 অর্থবর্ষের রাজ্য বাজেট কে পেশ করেন?",
+      "options": [
+        "শুভেন্দু অধিকারী",
+        "অগ্নিমিত্রা পল",
+        "ড. স্বপন দাশগুপ্ত",
+        "অমিত মিত্র"
+      ],
+      "answer": "C",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-06-08",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Solver agreed at high confidence."
+    },
+    {
+      "id": "dr-ca-2026-06-09",
+      "q": "21 জুন 2026-এ কলকাতায় আইএনএস দুনাগিরি ও আইএনএস সংশোধকের সঙ্গে আর কোন জিআরএসই-নির্মিত নৌ-জাহাজ কমিশন করা হয়?",
+      "options": [
+        "আইএনএস সমর্থক",
+        "আইএনএস অগ্রয়",
+        "আইএনএস মাহে",
+        "আইএনএস আন্দ্রোথ"
+      ],
+      "answer": "B",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-06-09",
+          "answer": "B",
+          "confidence": 3,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Key matches verified fact f-2026-06-wb-kolkata-warships-commissioned; exactly one defensible option."
+    },
+    {
+      "id": "dr-ca-2026-06-10",
+      "q": "21 জুন 2026-এ পালিত দ্বাদশ আন্তর্জাতিক যোগ দিবসের থিম কী ছিল?",
+      "options": [
+        "সুস্থ বার্ধক্যের জন্য যোগ",
+        "এক পৃথিবী, এক স্বাস্থ্যের জন্য যোগ",
+        "মানবতার জন্য যোগ",
+        "নিজের ও সমাজের জন্য যোগ"
+      ],
+      "answer": "A",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-06-10",
+          "answer": "A",
+          "confidence": 2,
+          "second_defensible": false,
+          "issue": "Not verified: I do not know the 2026 theme. The other three options are themes from earlier years."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Key matches verified fact f-2026-06-iyd-theme-healthy-ageing; exactly one defensible option."
+    },
+    {
+      "id": "dr-ca-2026-06-11",
+      "q": "বিশ্ব পরিবেশ দিবস 2026 (5 জুন)-এর আয়োজক দেশ কোনটি?",
+      "options": [
+        "সৌদি আরব",
+        "দক্ষিণ কোরিয়া",
+        "আজারবাইজান",
+        "আইভরি কোস্ট"
+      ],
+      "answer": "C",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-06-11",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Solver agreed at high confidence."
+    },
+    {
+      "id": "dr-ca-2026-06-12",
+      "q": "জুন 2026-এ কোনো ভারতীয় প্রধানমন্ত্রীর প্রথম স্লোভাকিয়া সফরের সময় স্লোভাকিয়ার প্রধানমন্ত্রী কে?",
+      "options": [
+        "পিটার পেলেগ্রিনি",
+        "আন্দ্রেই বাবিশ",
+        "ভিক্টর অরবান",
+        "রবার্ট ফিৎসো"
+      ],
+      "answer": "D",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-06-12",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Solver agreed at high confidence."
+    },
+    {
+      "id": "dr-ca-2026-06-13",
+      "q": "জুন 2026-এ প্রকাশিত আইএমডি ওয়ার্ল্ড কম্পিটিটিভনেস র‍্যাঙ্কিং 2026-এ 70টি অর্থনীতির মধ্যে কোন দেশ শীর্ষে?",
+      "options": [
+        "সিঙ্গাপুর",
+        "হংকং",
+        "সুইজারল্যান্ড",
+        "ডেনমার্ক"
+      ],
+      "answer": "A",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-06-13",
+          "answer": "C",
+          "confidence": 2,
+          "second_defensible": true,
+          "issue": "Unverified. Singapore could also be the answer."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Key matches verified fact f-2026-06-imd-competitiveness-singapore; exactly one defensible option."
+    },
+    {
+      "id": "dr-ca-2026-06-14",
+      "q": "জুন 2026-এর আরবিআই মুদ্রানীতি কমিটির 61তম বৈঠকে রেপো রেট কত শতাংশে অপরিবর্তিত রাখা হয়?",
+      "options": [
+        "5.00 শতাংশ",
+        "5.25 শতাংশ",
+        "5.50 শতাংশ",
+        "5.75 শতাংশ"
+      ],
+      "answer": "B",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-06-14",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Solver agreed at high confidence."
+    },
+    {
+      "id": "dr-ca-2026-06-15",
+      "q": "জুন 2026-এর মুদ্রানীতিতে আরবিআই 2026-27 অর্থবর্ষে প্রকৃত জিডিপি বৃদ্ধির হার কত হবে বলে পূর্বাভাস দেয়?",
+      "options": [
+        "6.2 শতাংশ",
+        "6.9 শতাংশ",
+        "6.6 শতাংশ",
+        "7.2 শতাংশ"
+      ],
+      "answer": "C",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-06-15",
+          "answer": "B",
+          "confidence": 2,
+          "second_defensible": false,
+          "issue": "Unverified forecast figure"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Key matches verified fact f-2026-06-rbi-gdp-cpi-projection; exactly one defensible option."
+    },
+    {
+      "id": "dr-ca-2026-06-16",
+      "q": "24 জুন 2026-এর আরবিআই নির্দেশিকায় ছোট অঙ্কের ইলেকট্রনিক ব্যাংকিং প্রতারণায় নিট ক্ষতির 85 শতাংশ অথবা কত টাকা, যেটি কম, ক্ষতিপূরণ মিলবে?",
+      "options": [
+        "10,000 টাকা",
+        "50,000 টাকা",
+        "1,00,000 টাকা",
+        "25,000 টাকা"
+      ],
+      "answer": "D",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-06-16",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Solver agreed at high confidence."
+    },
+    {
+      "id": "dr-ca-2026-06-17",
+      "q": "24 জুন 2026-এ আরবিআই আপার লেয়ার এনবিএফসি চিহ্নিত করতে সম্পদের কত টাকার মাপকাঠি ঠিক করে?",
+      "options": [
+        "1,00,000 কোটি টাকা বা তার বেশি",
+        "25,000 কোটি টাকা বা তার বেশি",
+        "50,000 কোটি টাকা বা তার বেশি",
+        "5,00,000 কোটি টাকা বা তার বেশি"
+      ],
+      "answer": "A",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-06-17",
+          "answer": "A",
+          "confidence": 3,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Key matches verified fact f-2026-06-rbi-nbfc-upper-layer; exactly one defensible option."
+    },
+    {
+      "id": "dr-ca-2026-06-18",
+      "q": "কেন্দ্রীয় সরকার 26 জুন 2026 থেকে দু'বছরের জন্য কাকে আরবিআই-এর ডেপুটি গভর্নর পদে পুনর্নিয়োগ করে?",
+      "options": [
+        "টি. রবি শংকর",
+        "স্বামীনাথন জানকীরামন",
+        "পূনম গুপ্ত",
+        "এম. রাজেশ্বর রাও"
+      ],
+      "answer": "B",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-06-18",
+          "answer": "B",
+          "confidence": 3,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Key matches verified fact f-2026-06-rbi-dg-swaminathan-reappointed; exactly one defensible option."
+    },
+    {
+      "id": "dr-ca-2026-06-19",
+      "q": "জুন 2026-এ পেনশন গ্রাহকদের অভিযোগ নিষ্পত্তির জন্য কৃত্রিম বুদ্ধিমত্তা-নির্ভর প্ল্যাটফর্ম 'পেনশন সহায়ক' কোন সংস্থা চালু করে?",
+      "options": [
+        "সেবি (SEBI)",
+        "আইআরডিএআই",
+        "পিএফআরডিএ",
+        "ইপিএফও"
+      ],
+      "answer": "C",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-06-19",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Key matches verified fact f-2026-06-pfrda-pension-sahayak; exactly one defensible option."
+    }
+  ]
+}

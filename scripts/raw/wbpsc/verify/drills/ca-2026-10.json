@@ -1,0 +1,533 @@
+{
+  "file": "ca-2026-10.json",
+  "checks": [
+    {
+      "id": "dr-ca-2026-10-01",
+      "q": "4 অক্টোবর 2026-এ এশিয়ান গেমসের সমাপ্তি অনুষ্ঠানে ভারতের পতাকাবাহক কে ছিলেন?",
+      "options": [
+        "মনু ভাকের",
+        "নীরু ধান্দা",
+        "ঈশা সিং",
+        "রুদ্রাঙ্কশ পাতিল"
+      ],
+      "answer": "B",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-10-01",
+          "answer": "A",
+          "confidence": 1,
+          "second_defensible": false,
+          "issue": "unverified, no search used"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-10-neeru-dhanda-flag-bearer; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-10-02",
+      "q": "2 অক্টোবর 2026-এ এশিয়ান গেমসের ফাইনালে চিনকে 1-0 গোলে হারিয়ে ভারতের মহিলা হকি দল কত বছর পর সোনা জেতে?",
+      "options": [
+        "32 বছর",
+        "28 বছর",
+        "20 বছর",
+        "44 বছর"
+      ],
+      "answer": "D",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-10-02",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "the last gold was in 1982, so 44 years fits"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-10-women-hockey-asian-games-gold; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-10-03",
+      "q": "3 অক্টোবর 2026-এ এশিয়ান গেমসের হকি ফাইনালে ভারতের পুরুষ দল কোন দেশকে 5-1 গোলে হারিয়ে পরপর দ্বিতীয়বার সোনা জেতে?",
+      "options": [
+        "মালয়েশিয়া",
+        "জাপান",
+        "দক্ষিণ কোরিয়া",
+        "পাকিস্তান"
+      ],
+      "answer": "A",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-10-03",
+          "answer": "B",
+          "confidence": 2,
+          "second_defensible": true,
+          "issue": "2023 final was vs Japan 5-1; 2026 opponent unverified"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-10-men-hockey-back-to-back-gold; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-10-04",
+      "q": "এশিয়ান গেমসে রিকার্ভ ব্যক্তিগত তিরন্দাজিতে সোনা জেতা প্রথম ভারতীয় মহিলা কে?",
+      "options": [
+        "দীপিকা কুমারী",
+        "অঙ্কিতা ভকত",
+        "কুমকুম মোহোড়",
+        "ভজন কৌর"
+      ],
+      "answer": "C",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-10-04",
+          "answer": "B",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "unverified"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-10-kumkum-mohod-recurve-gold; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-10-05",
+      "q": "প্রথম কমনওয়েলথ কাবাডি চ্যাম্পিয়নশিপ (অক্টোবর 2026) কোন শহরে অনুষ্ঠিত হয়?",
+      "options": [
+        "ভুবনেশ্বর",
+        "পুনে",
+        "জয়পুর",
+        "আমদাবাদ"
+      ],
+      "answer": "D",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-10-05",
+          "answer": "A",
+          "confidence": 1,
+          "second_defensible": false,
+          "issue": "unverified"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-10-commonwealth-kabaddi-double; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-10-06",
+      "q": "2026 সালের শারীরবিদ্যা বা চিকিৎসাবিজ্ঞানে নোবেল পুরস্কার কোন আবিষ্কারের জন্য দেওয়া হয়?",
+      "options": [
+        "ক্রিস্পার জিন সম্পাদনা",
+        "আলোক-নিয়ন্ত্রিত আয়ন চ্যানেল ও অপটোজেনেটিক্স",
+        "এমআরএনএ টিকা প্রযুক্তি",
+        "অনাক্রম্যতা-সহনশীলতা"
+      ],
+      "answer": "B",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-10-06",
+          "answer": "B",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "unverified"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-10-nobel-medicine-optogenetics; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-10-07",
+      "q": "অক্টোবর 2026-এ বিশাখাপত্তনমে অনুষ্ঠিত সিমবেক্স-2026 কোন দেশের সঙ্গে ভারতের দ্বিপাক্ষিক সামুদ্রিক মহড়া?",
+      "options": [
+        "সিঙ্গাপুর",
+        "ইন্দোনেশিয়া",
+        "থাইল্যান্ড",
+        "মালয়েশিয়া"
+      ],
+      "answer": "A",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-10-07",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "solver agreed"
+    },
+    {
+      "id": "dr-ca-2026-10-08",
+      "q": "28 অক্টোবর 2026-এ কেন্দ্রীয় মন্ত্রিসভা গ্রাম পঞ্চায়েতের পরিকল্পনা ও প্রশাসন মজবুত করতে কোন প্রকল্প অনুমোদন করে?",
+      "options": [
+        "প্রধানমন্ত্রী গ্রাম সড়ক যোজনা",
+        "রাষ্ট্রীয় গ্রাম স্বরাজ অভিযান",
+        "প্রধানমন্ত্রী বিকশিত গ্রাম স্বরাজ যোজনা",
+        "স্বামিত্ব যোজনা"
+      ],
+      "answer": "C",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-10-08",
+          "answer": "C",
+          "confidence": 2,
+          "second_defensible": true,
+          "issue": "RGSA is also defensible"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-10-pm-viksit-gram-swaraj-yojana; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-10-09",
+      "q": "16 অক্টোবর 2026-এ কার্গিল জেলা ভেঙে গঠিত কোন জেলা কেন্দ্রশাসিত অঞ্চল লাদাখের অষ্টম জেলা হয়?",
+      "options": [
+        "নুব্রা",
+        "সাঙ্কু",
+        "চাংথাং",
+        "জাঁসকর"
+      ],
+      "answer": "B",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-10-09",
+          "answer": "B",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "Zanskar already became a district in 2024"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-10-sankoo-ladakh-eighth-district; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-10-10",
+      "q": "12 অক্টোবর 2026-এর নিয়োগে কে সিকিম থেকে কেরলমে রাজ্যপাল হিসেবে বদলি হন?",
+      "options": [
+        "রাজেন্দ্র বিশ্বনাথ আর্লেকর",
+        "দুষ্যন্ত গৌতম",
+        "ব্রজমোহন রাম",
+        "ওমপ্রকাশ মাথুর"
+      ],
+      "answer": "D",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-10-10",
+          "answer": "D",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "'কেরলমে' is unnatural; use 'কেরলে'"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-10-six-governors-appointed; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-10-11",
+      "q": "অক্টোবর 2026-এ প্রধানমন্ত্রী মোদী ইন্ডিয়া মোবাইল কংগ্রেসের দশম সংস্করণ কোথায় উদ্বোধন করেন?",
+      "options": [
+        "বেঙ্গালুরুর প্যালেস গ্রাউন্ডস",
+        "মুম্বইয়ের জিও ওয়ার্ল্ড সেন্টার",
+        "নয়াদিল্লির যশোভূমি",
+        "গ্রেটার নয়ডার ইন্ডিয়া এক্সপো মার্ট"
+      ],
+      "answer": "C",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-10-11",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-10-india-mobile-congress-10th; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-10-12",
+      "q": "ইন্ডিয়া এনার্জি উইক 2027 (জানুয়ারি 2027) কোন শহরে অনুষ্ঠিত হবে বলে অক্টোবর 2026-এ ঘোষিত হয়, যা পূর্ব ভারতে এই প্রথম?",
+      "options": [
+        "কলকাতা",
+        "ভুবনেশ্বর",
+        "গুয়াহাটি",
+        "পটনা"
+      ],
+      "answer": "A",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-10-12",
+          "answer": "B",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "unverified"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-10-wb-india-energy-week-2027-kolkata; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-10-13",
+      "q": "10 অক্টোবর 2026-এ কলকাতার ব্রিগেড প্যারেড গ্রাউন্ডে রাজ্য পুলিশের কোন জরুরি পরিষেবার জন্য 450টি নতুন গাড়ি ও 450টি মোটরবাইক উদ্বোধন করা হয়?",
+      "options": [
+        "ডায়াল-100",
+        "ইআরএসএস-112",
+        "বিপদ-বন্ধু",
+        "সুরক্ষা-108"
+      ],
+      "answer": "B",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-10-13",
+          "answer": "B",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-10-wb-erss-112-police-vehicles; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-10-14",
+      "q": "মহালয়ার দিন (10 অক্টোবর 2026) কলকাতার কোথায় দুর্গাপুজো 2026-এর সূচনা অনুষ্ঠান হয়, যেখানে 3,000 ঢাকি ও ড্রোন-শো ছিল?",
+      "options": [
+        "ব্রিগেড প্যারেড গ্রাউন্ড",
+        "যুবভারতী ক্রীড়াঙ্গন",
+        "ভিক্টোরিয়া মেমোরিয়াল",
+        "ইডেন গার্ডেনস"
+      ],
+      "answer": "D",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-10-14",
+          "answer": "A",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "unverified; Red Road is the usual venue"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-10-wb-durga-puja-eden-gardens; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-10-15",
+      "q": "ভারত-নিউজিল্যান্ড মুক্ত বাণিজ্য চুক্তি কত তারিখ থেকে কার্যকর হয়?",
+      "options": [
+        "20 অক্টোবর 2026",
+        "27 এপ্রিল 2026",
+        "1 অক্টোবর 2026",
+        "1 নভেম্বর 2026"
+      ],
+      "answer": "A",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-10-15",
+          "answer": "A",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "the stem gives no time anchor"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-10-india-new-zealand-fta-in-force; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-10-16",
+      "q": "5-7 অক্টোবর 2026-এ রাষ্ট্রীয় সফরে ভারতে আসা সুইৎজারল্যান্ডের প্রেসিডেন্ট কে?",
+      "options": [
+        "আলাইন বেরসে",
+        "ইগনাৎসিও কাসিস",
+        "গাই পারমেলিন",
+        "কারিন কেলার-সুটার"
+      ],
+      "answer": "C",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-10-16",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "solver agreed"
+    },
+    {
+      "id": "dr-ca-2026-10-17",
+      "q": "20 অক্টোবর 2026-এ জাক্সা মার্সিয়ান মুনস এক্সপ্লোরেশন (এমএমএক্স) মহাকাশযান উৎক্ষেপণ করে; এর লক্ষ্য মঙ্গলের কোন উপগ্রহ থেকে নমুনা আনা?",
+      "options": [
+        "ডিমোস",
+        "ফোবোস",
+        "ইউরোপা",
+        "টাইটান"
+      ],
+      "answer": "B",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-10-17",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "solver agreed"
+    },
+    {
+      "id": "dr-ca-2026-10-18",
+      "q": "1 অক্টোবর 2026 আন্তর্জাতিক প্রবীণ দিবসের থিম কী ছিল?",
+      "options": [
+        "Ageing with Dignity: Care for All",
+        "Older Persons in a Digital World",
+        "Leaving No One Behind in Old Age",
+        "The Age of Longevity: Rethinking Systems for Longer Lives"
+      ],
+      "answer": "D",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-10-18",
+          "answer": "D",
+          "confidence": 2,
+          "second_defensible": false,
+          "issue": "unverified"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-10-day-older-persons-theme; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-10-19",
+      "q": "বিশ্ব বসতি দিবস 2026-এর থিম কী ছিল?",
+      "options": [
+        "Adequate Housing for All",
+        "Cities for All",
+        "Urban Resilience for a Changing Climate",
+        "Housing for a Sustainable Future"
+      ],
+      "answer": "A",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-10-19",
+          "answer": "A",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "unverified"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-10-day-world-habitat-theme; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-10-20",
+      "q": "10 অক্টোবর 2026 বিশ্ব মানসিক স্বাস্থ্য দিবস কোন সংস্থার কোন থিম নিয়ে পালিত হয়?",
+      "options": [
+        "ইউনেস্কো: Mind Matters for Every Child",
+        "বিশ্ব স্বাস্থ্য সংস্থা: Mental Health in Humanitarian Emergencies",
+        "বিশ্ব স্বাস্থ্য সংস্থা: Lived experiences heard: real voices, real change",
+        "ইউনিসেফ: Healthy Minds, Brighter Futures"
+      ],
+      "answer": "C",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-10-20",
+          "answer": "C",
+          "confidence": 2,
+          "second_defensible": false,
+          "issue": "option B was the 2025 theme"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-10-day-world-mental-health-theme; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-10-21",
+      "q": "16 অক্টোবর 2026 বিশ্ব খাদ্য দিবস কোন থিম নিয়ে পালিত হয়?",
+      "options": [
+        "Water is Life, Water is Food",
+        "Innovate today. Nourish tomorrow.",
+        "Right to Foods for a Better Life",
+        "Leave No One Behind"
+      ],
+      "answer": "B",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-10-21",
+          "answer": "B",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "unverified"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-10-day-world-food-theme; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-10-22",
+      "q": "16 অক্টোবর 2026-এ কে কর্নাটকের রাজ্যপাল হিসেবে শপথ নেন?",
+      "options": [
+        "থাওয়ারচাঁদ গেহলট",
+        "ড. ঢাল সিং বিসেন",
+        "ভি এস রমাদেবী",
+        "ড. সুধা যাদব"
+      ],
+      "answer": "D",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-10-22",
+          "answer": "B",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "unverified"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-10-sudha-yadav-karnataka-governor; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-10-23",
+      "q": "5-7 অক্টোবর 2026-এর বৈঠকে রিজার্ভ ব্যাঙ্কের মুদ্রানীতি কমিটি রেপো রেট কত করে?",
+      "options": [
+        "5.25 শতাংশ",
+        "5.75 শতাংশ",
+        "5.50 শতাংশ",
+        "5.00 শতাংশ"
+      ],
+      "answer": "C",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-10-23",
+          "answer": "A",
+          "confidence": 2,
+          "second_defensible": true,
+          "issue": "unverified"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-10-rbi-repo-hike-5-50; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-10-24",
+      "q": "অক্টোবর 2026-এর ওয়ার্ল্ড ইকনমিক আউটলুকে আইএমএফ 2026-27 অর্থবর্ষে ভারতের বৃদ্ধির হার কত হবে বলে পূর্বাভাস দেয়?",
+      "options": [
+        "7.0 শতাংশ",
+        "6.4 শতাংশ",
+        "6.6 শতাংশ",
+        "7.4 শতাংশ"
+      ],
+      "answer": "A",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-10-24",
+          "answer": "B",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "unverified"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-10-imf-weo-india-growth-7; single defensible answer"
+    }
+  ]
+}

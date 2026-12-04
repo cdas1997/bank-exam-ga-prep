@@ -1,0 +1,533 @@
+{
+ "file": "ca-2026-09.json",
+ "checks": [
+  {
+   "id": "dr-ca-2026-09-01",
+   "q": "2026 সালের এশিয়ান গেমসের উদ্বোধনী অনুষ্ঠানে ভারতের পতাকাবাহক হিসেবে মনু ভাকেরের সঙ্গে কোন খেলোয়াড় ছিলেন?",
+   "options": [
+    "পবন সেহরাওয়াত",
+    "নীরজ চোপড়া",
+    "পি. আর. শ্রীজেশ",
+    "সুনীল ছেত্রী"
+   ],
+   "answer": "A",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-09-01",
+     "answer": "B",
+     "confidence": 1,
+     "second_defensible": false,
+     "issue": "Post-cutoff; unverified"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-09-asian-games-opening-flag-bearers; single defensible answer"
+  },
+  {
+   "id": "dr-ca-2026-09-02",
+   "q": "2026 সালের এশিয়ান গেমসের সরকারি মাসকটের নাম কী ছিল?",
+   "options": [
+    "সাকুরা",
+    "হোনোহন",
+    "নাগোয়ান",
+    "মিজুহো"
+   ],
+   "answer": "B",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-09-02",
+     "answer": "B",
+     "confidence": 1,
+     "second_defensible": false,
+     "issue": "Unverified mascot name"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-09-asian-games-host-mascot; single defensible answer"
+  },
+  {
+   "id": "dr-ca-2026-09-03",
+   "q": "2026 এশিয়ান গেমসের ক্রিকেট ফাইনালে ভারতের মহিলা দল কোন দেশকে হারিয়ে সোনা জেতে?",
+   "options": [
+    "পাকিস্তান",
+    "বাংলাদেশ",
+    "শ্রীলঙ্কা",
+    "চিন"
+   ],
+   "answer": "C",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-09-03",
+     "answer": "C",
+     "confidence": 1,
+     "second_defensible": false,
+     "issue": "Post-cutoff; unverified"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-09-asian-games-women-cricket-first-gold; single defensible answer"
+  },
+  {
+   "id": "dr-ca-2026-09-04",
+   "q": "2026 এশিয়ান গেমসে ভারতের মহিলা 4x400 মিটার রিলে দল কত সময়ে দৌড় শেষ করে সোনা জেতে?",
+   "options": [
+    "3 মিনিট 25.10 সেকেন্ড",
+    "3 মিনিট 31.42 সেকেন্ড",
+    "3 মিনিট 34.08 সেকেন্ড",
+    "3 মিনিট 29.69 সেকেন্ড"
+   ],
+   "answer": "D",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-09-04",
+     "answer": "D",
+     "confidence": 1,
+     "second_defensible": false,
+     "issue": "Exact time is a guess"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-09-asian-games-women-4x400-relay-gold; single defensible answer"
+  },
+  {
+   "id": "dr-ca-2026-09-05",
+   "q": "সেপ্টেম্বর 2026-এ সমরখন্দে অনুষ্ঠিত 46তম দাবা অলিম্পিয়াডের ওপেন বিভাগে কোন দেশ সোনা জেতে?",
+   "options": [
+    "উজবেকিস্তান",
+    "ভারত",
+    "চিন",
+    "আর্মেনিয়া"
+   ],
+   "answer": "A",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-09-05",
+     "answer": "B",
+     "confidence": 1,
+     "second_defensible": false,
+     "issue": "Post-cutoff; unverified"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-09-chess-olympiad-gold-uzbekistan-china; single defensible answer"
+  },
+  {
+   "id": "dr-ca-2026-09-06",
+   "q": "সেপ্টেম্বর 2026-এ কে আন্তর্জাতিক দাবা ফেডারেশন (FIDE)-এর সভাপতি নির্বাচিত হন?",
+   "options": [
+    "আরকাদি দভোরকোভিচ",
+    "তিমুর তুরলভ",
+    "ওয়াদিম রোজেনস্টাইন",
+    "বিশ্বনাথন আনন্দ"
+   ],
+   "answer": "B",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-09-06",
+     "answer": "A",
+     "confidence": 2,
+     "second_defensible": false,
+     "issue": "Election result unverified"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-09-fide-president-turlov; single defensible answer"
+  },
+  {
+   "id": "dr-ca-2026-09-07",
+   "q": "প্রথম ওয়ার্ল্ড অ্যাথলেটিক্স আলটিমেট চ্যাম্পিয়নশিপ (সেপ্টেম্বর 2026) কোন শহরে অনুষ্ঠিত হয়?",
+   "options": [
+    "টোকিও",
+    "প্যারিস",
+    "বুদাপেস্ট",
+    "ইউজিন"
+   ],
+   "answer": "C",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-09-07",
+     "answer": "C",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Solver agreed at high confidence"
+  },
+  {
+   "id": "dr-ca-2026-09-08",
+   "q": "2029 বিশ্ব অ্যাথলেটিক্স চ্যাম্পিয়নশিপের আয়োজক হিসেবে কোন শহরকে বেছে নেওয়া হয়, যা আফ্রিকায় এই প্রথম?",
+   "options": [
+    "কায়রো",
+    "জোহানেসবার্গ",
+    "আদিস আবাবা",
+    "নাইরোবি"
+   ],
+   "answer": "D",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-09-08",
+     "answer": "D",
+     "confidence": 2,
+     "second_defensible": false,
+     "issue": "Unverified"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-09-nairobi-2029-world-athletics; single defensible answer"
+  },
+  {
+   "id": "dr-ca-2026-09-09",
+   "q": "72তম জাতীয় চলচ্চিত্র পুরস্কারে (2024 সালের ছবির জন্য) সেরা কাহিনিচিত্রের পুরস্কার কোন ছবি পায়?",
+   "options": [
+    "আর্টিকল 370",
+    "কল্কি 2898 এডি",
+    "লাপাতা লেডিজ",
+    "মঞ্জুম্মেল বয়েজ"
+   ],
+   "answer": "A",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-09-09",
+     "answer": "C",
+     "confidence": 1,
+     "second_defensible": false,
+     "issue": "Unverified"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-09-national-film-awards-best-film; single defensible answer"
+  },
+  {
+   "id": "dr-ca-2026-09-10",
+   "q": "শিক্ষক দিবসে, 5 সেপ্টেম্বর 2026, রাষ্ট্রপতি দ্রৌপদী মুর্মু কতজন বিদ্যালয় শিক্ষককে জাতীয় শিক্ষক পুরস্কার প্রদান করেন?",
+   "options": [
+    "38 জন",
+    "48 জন",
+    "50 জন",
+    "75 জন"
+   ],
+   "answer": "B",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-09-10",
+     "answer": "C",
+     "confidence": 1,
+     "second_defensible": false,
+     "issue": "The count varies each year"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-09-teachers-day-national-awards; single defensible answer"
+  },
+  {
+   "id": "dr-ca-2026-09-11",
+   "q": "2026 সালে 11তম আয়ুর্বেদ দিবসের মূল অনুষ্ঠান আয়ুষ মন্ত্রক কোন শহরে করে?",
+   "options": [
+    "জয়পুর",
+    "ভোপাল",
+    "নাগপুর",
+    "নয়াদিল্লি"
+   ],
+   "answer": "C",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-09-11",
+     "answer": "D",
+     "confidence": 1,
+     "second_defensible": false,
+     "issue": "Unverified"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-09-ayurveda-day-nagpur; single defensible answer"
+  },
+  {
+   "id": "dr-ca-2026-09-12",
+   "q": "16 সেপ্টেম্বর 2026 বিশ্ব ওজোন দিবসের থিম কী ছিল?",
+   "options": [
+    "হিলিং দ্য ওজোন লেয়ার ফর গুড",
+    "ওজোন ফর লাইফ",
+    "রিপেয়ারিং দ্য স্কাই",
+    "গ্লোবাল অ্যাকশন ফর আ কুলার প্ল্যানেট"
+   ],
+   "answer": "D",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-09-12",
+     "answer": "A",
+     "confidence": 1,
+     "second_defensible": false,
+     "issue": "Unverified"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-09-world-ozone-day-theme; single defensible answer"
+  },
+  {
+   "id": "dr-ca-2026-09-13",
+   "q": "12 সেপ্টেম্বর 2026 ব্রিকসের 18তম শীর্ষ সম্মেলনে গৃহীত ঘোষণাপত্রের নাম কী?",
+   "options": [
+    "নয়াদিল্লি ঘোষণাপত্র",
+    "ব্রাসিলিয়া ঘোষণাপত্র",
+    "জোহানেসবার্গ ঘোষণাপত্র",
+    "কাজান ঘোষণাপত্র"
+   ],
+   "answer": "A",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-09-13",
+     "answer": "A",
+     "confidence": 4,
+     "second_defensible": false,
+     "issue": "India chairs BRICS in 2026"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-09-brics-new-delhi-declaration; single defensible answer"
+  },
+  {
+   "id": "dr-ca-2026-09-14",
+   "q": "ভারতীয় বায়ুসেনার বহুজাতিক আকাশ মহড়া 'তরঙ্গ শক্তি'-র দ্বিতীয় সংস্করণ 2026 সালে কোথায় অনুষ্ঠিত হয়?",
+   "options": [
+    "হিন্ডন বায়ুসেনা ঘাঁটি, উত্তরপ্রদেশ",
+    "যোধপুর বায়ুসেনা ঘাঁটি, রাজস্থান",
+    "তেজপুর বায়ুসেনা ঘাঁটি, অসম",
+    "কলাইকুন্ডা বায়ুসেনা ঘাঁটি, পশ্চিমবঙ্গ"
+   ],
+   "answer": "B",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-09-14",
+     "answer": "B",
+     "confidence": 1,
+     "second_defensible": false,
+     "issue": "Unverified"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-09-tarang-shakti; single defensible answer"
+  },
+  {
+   "id": "dr-ca-2026-09-15",
+   "q": "জাতীয় শিক্ষক পুরস্কার 2026-এ পশ্চিমবঙ্গের দুই প্রাপক পলাশ চৌধুরী ও শান্তনু পাত্র কোন কোন জেলার শিক্ষক?",
+   "options": [
+    "হুগলি ও বাঁকুড়া",
+    "নদিয়া ও পুরুলিয়া",
+    "পূর্ব বর্ধমান ও ঝাড়গ্রাম",
+    "দার্জিলিং ও কোচবিহার"
+   ],
+   "answer": "C",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-09-15",
+     "answer": "B",
+     "confidence": 1,
+     "second_defensible": false,
+     "issue": "Too obscure"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-09-wb-national-teachers-award-winners; single defensible answer"
+  },
+  {
+   "id": "dr-ca-2026-09-17",
+   "q": "পিএম বিশ্বকর্মা প্রকল্পের তিন বছর পূর্তির জাতীয় অনুষ্ঠান 17 সেপ্টেম্বর 2026 কোথায় অনুষ্ঠিত হয়?",
+   "options": [
+    "কলকাতা",
+    "নয়াদিল্লি",
+    "মুম্বই",
+    "আহমেদাবাদ"
+   ],
+   "answer": "A",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-09-17",
+     "answer": "B",
+     "confidence": 1,
+     "second_defensible": false,
+     "issue": "Unverified"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-09-wb-pm-vishwakarma-kolkata; single defensible answer"
+  },
+  {
+   "id": "dr-ca-2026-09-18",
+   "q": "সেপ্টেম্বর 2026-এ এসসিও-র রাষ্ট্রপ্রধান পরিষদের 26তম বৈঠক কোন শহরে হয়?",
+   "options": [
+    "তাসখন্দ",
+    "বিশকেক",
+    "অস্তানা",
+    "দুশানবে"
+   ],
+   "answer": "B",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-09-18",
+     "answer": "B",
+     "confidence": 3,
+     "second_defensible": false,
+     "issue": "Kyrgyzstan chairs SCO 2025-26"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-09-sco-summit-bishkek; single defensible answer"
+  },
+  {
+   "id": "dr-ca-2026-09-19",
+   "q": "রাষ্ট্রসংঘ সাধারণ সভার 81তম অধিবেশন কত তারিখে শুরু হয়?",
+   "options": [
+    "1 সেপ্টেম্বর 2026",
+    "15 সেপ্টেম্বর 2026",
+    "8 সেপ্টেম্বর 2026",
+    "22 সেপ্টেম্বর 2026"
+   ],
+   "answer": "C",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-09-19",
+     "answer": "C",
+     "confidence": 4,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Solver agreed at high confidence"
+  },
+  {
+   "id": "dr-ca-2026-09-20",
+   "q": "4 সেপ্টেম্বর 2026 রাষ্ট্রসংঘ সাধারণ সভার 'কারেক্ট দ্য ম্যাপ' প্রস্তাবে মার্কেটর প্রক্ষেপের বদলে কোন মানচিত্র প্রক্ষেপ ব্যবহারে উৎসাহ দেওয়া হয়?",
+   "options": [
+    "রবিনসন",
+    "মলভাইড",
+    "পিটার্স",
+    "ইকুয়াল আর্থ"
+   ],
+   "answer": "D",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-09-20",
+     "answer": "D",
+     "confidence": 4,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Solver agreed at high confidence"
+  },
+  {
+   "id": "dr-ca-2026-09-21",
+   "q": "সেপ্টেম্বর 2026-এ বিশ্বব্যাংক গোষ্ঠীর মুখ্য অর্থনীতিবিদ পদে কাকে নিয়োগ করা হয়?",
+   "options": [
+    "মাইকেল ক্রেমার",
+    "পিয়ের-অলিভিয়ে গুরিনশা",
+    "ইন্দরমিত গিল",
+    "এস্থার দুফলো"
+   ],
+   "answer": "A",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-09-21",
+     "answer": "A",
+     "confidence": 1,
+     "second_defensible": false,
+     "issue": "Unverified"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-09-world-bank-chief-economist-kremer; single defensible answer"
+  },
+  {
+   "id": "dr-ca-2026-09-22",
+   "q": "সেপ্টেম্বর 2026-এ বিশ্ব খাদ্য কর্মসূচি (WFP)-র পরবর্তী এক্সিকিউটিভ ডিরেক্টর হিসেবে কাকে নিযুক্ত করা হয়?",
+   "options": [
+    "সিন্ডি ম্যাককেন",
+    "লুক জে. লিন্ডবার্গ",
+    "ডেভিড বিজলি",
+    "কু দোংইউ"
+   ],
+   "answer": "B",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-09-22",
+     "answer": "B",
+     "confidence": 1,
+     "second_defensible": false,
+     "issue": "Unverified"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-09-wfp-executive-director-lindberg; single defensible answer"
+  },
+  {
+   "id": "dr-ca-2026-09-23",
+   "q": "সেপ্টেম্বর 2026-এর অন্তর্বর্তী পূর্বাভাসে ওইসিডি 2026-27 অর্থবর্ষে ভারতের জিডিপি বৃদ্ধির হার কত অনুমান করে?",
+   "options": [
+    "6.3%",
+    "6.8%",
+    "7.1%",
+    "7.6%"
+   ],
+   "answer": "C",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-09-23",
+     "answer": "B",
+     "confidence": 1,
+     "second_defensible": false,
+     "issue": "Unverified"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-09-oecd-india-growth-forecast; single defensible answer"
+  },
+  {
+   "id": "dr-ca-2026-09-24",
+   "q": "সপ্তম গ্লোবাল ফিনটেক ফেস্ট (GFF 2026) 8 থেকে 11 সেপ্টেম্বর 2026 কোন শহরে অনুষ্ঠিত হয়?",
+   "options": [
+    "বেঙ্গালুরু",
+    "হায়দরাবাদ",
+    "গান্ধীনগর",
+    "মুম্বই"
+   ],
+   "answer": "D",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-09-24",
+     "answer": "D",
+     "confidence": 4,
+     "second_defensible": false,
+     "issue": ""
+    }
+   ],
+   "verdict": "agree",
+   "note": "Solver agreed at high confidence"
+  },
+  {
+   "id": "dr-ca-2026-09-25",
+   "q": "8 সেপ্টেম্বর 2026 প্রয়াত তুং চি-হোয়া কোন পদে আসীন হওয়া প্রথম ব্যক্তি ছিলেন?",
+   "options": [
+    "হংকংয়ের চিফ এগজিকিউটিভ",
+    "তাইওয়ানের প্রেসিডেন্ট",
+    "সিঙ্গাপুরের প্রধানমন্ত্রী",
+    "মাকাওয়ের গভর্নর"
+   ],
+   "answer": "A",
+   "checkers": [
+    {
+     "id": "dr-ca-2026-09-25",
+     "answer": "A",
+     "confidence": 5,
+     "second_defensible": false,
+     "issue": "Death date unverified; the role is certain"
+    }
+   ],
+   "verdict": "kept-writer",
+   "note": "Key matches verified fact f-2026-09-tung-chee-hwa-death; single defensible answer"
+  }
+ ]
+}

@@ -1,0 +1,475 @@
+{
+  "file": "ca-2026-05.json",
+  "checks": [
+    {
+      "id": "dr-ca-2026-05-01",
+      "q": "2026 সালের 4 মে ঘোষিত পশ্চিমবঙ্গ বিধানসভা নির্বাচনের ফলে 294 আসনের বিধানসভায় বিজেপি প্রাথমিকভাবে কতটি আসন পায়?",
+      "options": [
+        "207টি",
+        "190টি",
+        "215টি",
+        "178টি"
+      ],
+      "answer": "A",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-05-01",
+          "answer": "A",
+          "confidence": 2,
+          "second_defensible": false,
+          "issue": "unverified"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-05-wb-assembly-result-bjp-207; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-05-02",
+      "q": "2026 সালের 15 মে কে বিনা প্রতিদ্বন্দ্বিতায় পশ্চিমবঙ্গ বিধানসভার স্পিকার নির্বাচিত হন?",
+      "options": [
+        "বিমান বন্দ্যোপাধ্যায়",
+        "রথীন্দ্র বসু",
+        "দিলীপ ঘোষ",
+        "নিশীথ প্রামাণিক"
+      ],
+      "answer": "B",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-05-02",
+          "answer": "B",
+          "confidence": 2,
+          "second_defensible": false,
+          "issue": "unverified"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-05-wb-speaker-rathindra-bose; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-05-03",
+      "q": "2026 সালের মে মাসে পশ্চিমবঙ্গ সরকারের বিজ্ঞপ্তি অনুযায়ী লক্ষ্মীর ভাণ্ডারের জায়গা নেওয়া কোন প্রকল্পে 25 থেকে 60 বছর বয়সী মহিলারা 1 জুন থেকে মাসে 3,000 টাকা পাবেন?",
+      "options": [
+        "কন্যাশ্রী প্রকল্প",
+        "স্বাস্থ্যসাথী প্রকল্প",
+        "অন্নপূর্ণা যোজনা",
+        "রূপশ্রী প্রকল্প"
+      ],
+      "answer": "C",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-05-03",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-05-wb-annapurna-yojana; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-05-04",
+      "q": "2026 সালের 23 মে মুখ্যমন্ত্রী শুভেন্দু অধিকারী ঘোষণা করেন, পরিবারপিছু বছরে কত টাকা পর্যন্ত স্বাস্থ্যবিমার আয়ুষ্মান ভারত প্রকল্প জুলাই থেকে পশ্চিমবঙ্গে চালু হবে?",
+      "options": [
+        "2 লক্ষ টাকা",
+        "3 লক্ষ টাকা",
+        "10 লক্ষ টাকা",
+        "5 লক্ষ টাকা"
+      ],
+      "answer": "D",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-05-04",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "solver agreed, confidence>=4, no flags"
+    },
+    {
+      "id": "dr-ca-2026-05-05",
+      "q": "2026 সালের 12 মে গুয়াহাটির খানাপাড়ায় কে টানা দ্বিতীয়বার অসমের মুখ্যমন্ত্রী হিসেবে শপথ নেন?",
+      "options": [
+        "সর্বানন্দ সোনোয়াল",
+        "গৌরব গগৈ",
+        "হিমন্ত বিশ্বশর্মা",
+        "পবিত্র মার্গেরিটা"
+      ],
+      "answer": "C",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-05-05",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "solver agreed, confidence>=4, no flags"
+    },
+    {
+      "id": "dr-ca-2026-05-06",
+      "q": "2026 সালের 19 মে তৃতীয় ভারত-নর্ডিক শীর্ষ সম্মেলন কোন শহরে অনুষ্ঠিত হয়?",
+      "options": [
+        "অসলো",
+        "স্টকহোম",
+        "কোপেনহেগেন",
+        "হেলসিঙ্কি"
+      ],
+      "answer": "A",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-05-06",
+          "answer": "A",
+          "confidence": 3,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-05-india-nordic-summit-oslo; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-05-07",
+      "q": "2026 সালের 14-15 মে নয়াদিল্লিতে ব্রিকস বিদেশমন্ত্রীদের বৈঠকে কে সভাপতিত্ব করেন?",
+      "options": [
+        "রাজনাথ সিং",
+        "অমিত শাহ",
+        "নরেন্দ্র মোদী",
+        "এস জয়শংকর"
+      ],
+      "answer": "D",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-05-07",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "solver agreed, confidence>=4, no flags"
+    },
+    {
+      "id": "dr-ca-2026-05-08",
+      "q": "2026 সালের 27 মে সুপ্রিম কোর্ট নির্বাচন কমিশনের কোন প্রক্রিয়াকে বৈধ বলে রায় দেয়?",
+      "options": [
+        "ইলেক্টোরাল বন্ড প্রকল্প",
+        "ভোটার তালিকার বিশেষ নিবিড় সংশোধন (এসআইআর)",
+        "এক দেশ এক নির্বাচন ব্যবস্থা",
+        "ভোটার কার্ডের সঙ্গে আধার সংযোগ"
+      ],
+      "answer": "B",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-05-08",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "solver agreed, confidence>=4, no flags"
+    },
+    {
+      "id": "dr-ca-2026-05-09",
+      "q": "2026 সালের 2 মে কে প্রসার ভারতীর চেয়ারম্যান নিযুক্ত হন?",
+      "options": [
+        "নবনীত কুমার সেহগল",
+        "প্রসূন জোশী",
+        "শশী শেখর ভেম্পতি",
+        "জাভেদ আখতার"
+      ],
+      "answer": "B",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-05-09",
+          "answer": "B",
+          "confidence": 2,
+          "second_defensible": true,
+          "issue": "Sehgal was chairman from 2024; unsure of new appointee"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-05-prasoon-joshi-prasar-bharati; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-05-10",
+      "q": "2026 সালের 70তম ইউরোভিশন সং কনটেস্টে (ভিয়েনা) কোন দেশ প্রথমবার জয়ী হয়?",
+      "options": [
+        "ইজরায়েল",
+        "রোমানিয়া",
+        "অস্ট্রিয়া",
+        "বুলগেরিয়া"
+      ],
+      "answer": "D",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-05-10",
+          "answer": "D",
+          "confidence": 2,
+          "second_defensible": true,
+          "issue": "unverified; Romania also never won"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-05-eurovision-2026-bulgaria; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-05-11",
+      "q": "2026 সালের মে মাসে 79তম বিশ্ব স্বাস্থ্য পরিষদ (ওয়ার্ল্ড হেলথ অ্যাসেম্বলি) কোন শহরে অনুষ্ঠিত হয়?",
+      "options": [
+        "জেনিভা",
+        "নিউইয়র্ক",
+        "প্যারিস",
+        "ভিয়েনা"
+      ],
+      "answer": "A",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-05-11",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "solver agreed, confidence>=4, no flags"
+    },
+    {
+      "id": "dr-ca-2026-05-12",
+      "q": "2026 সালের 26 মে নয়াদিল্লিতে কোয়াড বিদেশমন্ত্রীদের বৈঠকে কোন কাঠামো ঘোষিত হয়?",
+      "options": [
+        "কোয়াড ভ্যাকসিন ফ্রেমওয়ার্ক",
+        "কোয়াড সাইবার সিকিউরিটি চার্টার",
+        "কোয়াড ক্রিটিক্যাল মিনারেলস ফ্রেমওয়ার্ক",
+        "কোয়াড ক্লাইমেট অ্যাকর্ড"
+      ],
+      "answer": "C",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-05-12",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "solver agreed, confidence>=4, no flags"
+    },
+    {
+      "id": "dr-ca-2026-05-13",
+      "q": "2026 সালের 28-31 মে নয়াদিল্লিতে নির্ধারিত চতুর্থ ভারত-আফ্রিকা ফোরাম শীর্ষ সম্মেলন কী কারণে স্থগিত করা হয়?",
+      "options": [
+        "আফ্রিকার কয়েকটি দেশে গৃহযুদ্ধ",
+        "ভারতে সাধারণ নির্বাচনের প্রস্তুতি",
+        "বিশ্বব্যাপী জ্বালানি সংকট",
+        "আফ্রিকার কিছু অংশে ইবোলা সংক্রমণের স্বাস্থ্য পরিস্থিতি"
+      ],
+      "answer": "D",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-05-13",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "solver agreed, confidence>=4, no flags"
+    },
+    {
+      "id": "dr-ca-2026-05-15",
+      "q": "2026 সালের 12 মে আন্তর্জাতিক নার্স দিবসে রাষ্ট্রপতি দ্রৌপদী মুর্মু কতজন নার্সিং পেশাদারকে জাতীয় ফ্লোরেন্স নাইটিঙ্গেল পুরস্কার 2026 প্রদান করেন?",
+      "options": [
+        "15 জন",
+        "10 জন",
+        "25 জন",
+        "51 জন"
+      ],
+      "answer": "A",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-05-15",
+          "answer": "A",
+          "confidence": 3,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-05-florence-nightingale-awards; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-05-16",
+      "q": "2026 সালের 31 মে আইপিএল ফাইনালে গুজরাট টাইটান্সকে 5 উইকেটে হারিয়ে কোন দল খেতাব ধরে রাখে?",
+      "options": [
+        "চেন্নাই সুপার কিংস",
+        "রয়্যাল চ্যালেঞ্জার্স বেঙ্গালুরু",
+        "মুম্বই ইন্ডিয়ান্স",
+        "কলকাতা নাইট রাইডার্স"
+      ],
+      "answer": "B",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-05-16",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "solver agreed, confidence>=4, no flags"
+    },
+    {
+      "id": "dr-ca-2026-05-17",
+      "q": "2026 সালের 3 মে ডেনমার্কের হর্সেন্সে ফাইনালে চিনকে 3-1-এ হারিয়ে কোন দেশ উবের কাপ জেতে?",
+      "options": [
+        "জাপান",
+        "ইন্দোনেশিয়া",
+        "দক্ষিণ কোরিয়া",
+        "থাইল্যান্ড"
+      ],
+      "answer": "C",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-05-17",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": true,
+          "issue": "unverified"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-05-uber-cup-south-korea; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-05-19",
+      "q": "2026 সালের বিশ্ব স্নুকার চ্যাম্পিয়নশিপের ফাইনালে শন মারফিকে 18-17 ফ্রেমে হারিয়ে কে চ্যাম্পিয়ন হন?",
+      "options": [
+        "ঝাও শিনতং",
+        "উ ইজে",
+        "জাড ট্রাম্প",
+        "রনি ও'সুলিভান"
+      ],
+      "answer": "B",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-05-19",
+          "answer": "B",
+          "confidence": 2,
+          "second_defensible": true,
+          "issue": "unverified"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-05-wu-yize-world-snooker-champion; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-05-20",
+      "q": "2026 সালের 30 মে বুদাপেস্টে ফাইনালে টাইব্রেকারে আর্সেনালকে হারিয়ে কোন ক্লাব উয়েফা চ্যাম্পিয়ন্স লিগ খেতাব ধরে রাখে?",
+      "options": [
+        "রিয়াল মাদ্রিদ",
+        "বার্সেলোনা",
+        "ম্যাঞ্চেস্টার সিটি",
+        "প্যারিস সাঁ-জাঁ (পিএসজি)"
+      ],
+      "answer": "D",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-05-20",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "solver agreed, confidence>=4, no flags"
+    },
+    {
+      "id": "dr-ca-2026-05-22",
+      "q": "2026 সালের 17 মে ইতালিয়ান ওপেনের ফাইনালে ক্যাসপার রুডকে হারিয়ে কে খেতাব জেতেন এবং 'কেরিয়ার গোল্ডেন মাস্টার্স' সম্পূর্ণ করেন?",
+      "options": [
+        "কার্লোস আলকারাজ",
+        "নোভাক জকোভিচ",
+        "আলেকজান্ডার জেরেভ",
+        "জানিক সিনার"
+      ],
+      "answer": "D",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-05-22",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "solver agreed, confidence>=4, no flags"
+    },
+    {
+      "id": "dr-ca-2026-05-23",
+      "q": "2026 সালের বিশ্ব সংবাদমাধ্যম স্বাধীনতা দিবসের (3 মে) ইউনেস্কোর বিশ্ব সম্মেলন কোন দেশের লুসাকায় অনুষ্ঠিত হয়?",
+      "options": [
+        "জাম্বিয়া",
+        "কেনিয়া",
+        "নামিবিয়া",
+        "জিম্বাবোয়ে"
+      ],
+      "answer": "A",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-05-23",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "solver agreed, confidence>=4, no flags"
+    },
+    {
+      "id": "dr-ca-2026-05-24",
+      "q": "2026 সালের 22 মে রিজার্ভ ব্যাঙ্কের কেন্দ্রীয় বোর্ড 2025-26 সালের জন্য কেন্দ্রীয় সরকারকে রেকর্ড কত টাকা উদ্বৃত্ত হস্তান্তরের অনুমোদন দেয়?",
+      "options": [
+        "2.10 লক্ষ কোটি টাকা",
+        "2.69 লক্ষ কোটি টাকা",
+        "2.86 লক্ষ কোটি টাকা",
+        "3.25 লক্ষ কোটি টাকা"
+      ],
+      "answer": "C",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-05-24",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "2.69 was the previous year's figure"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-05-rbi-record-surplus-transfer; single defensible answer"
+    },
+    {
+      "id": "dr-ca-2026-05-25",
+      "q": "2026 সালের 22 মে আন্তর্জাতিক জীববৈচিত্র্য দিবস কোন থিমে পালিত হয়?",
+      "options": [
+        "ব্লুপ্রিন্ট ফর সাকসেস: অ্যাক্ট নাউ",
+        "হারমনি উইথ নেচার",
+        "বিল্ডিং আ শেয়ার্ড ফিউচার ফর অল লাইফ",
+        "অ্যাক্টিং লোকালি ফর গ্লোবাল ইমপ্যাক্ট"
+      ],
+      "answer": "D",
+      "checkers": [
+        {
+          "id": "dr-ca-2026-05-25",
+          "answer": "D",
+          "confidence": 2,
+          "second_defensible": true,
+          "issue": "2026 theme unverified"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "key matches verified fact f-2026-05-biodiversity-day-theme; single defensible answer"
+    }
+  ]
+}
