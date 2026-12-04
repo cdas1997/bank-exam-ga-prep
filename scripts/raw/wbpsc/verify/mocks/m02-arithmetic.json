@@ -155,7 +155,7 @@
         "90"
       ],
       "answer": "B",
-      "spare": false,
+      "spare": true,
       "checkers": [
         {
           "id": "m02a07",
@@ -539,7 +539,7 @@
         "19%"
       ],
       "answer": "D",
-      "spare": false,
+      "spare": true,
       "checkers": [
         {
           "id": "m02a23",
@@ -731,7 +731,7 @@
         "576"
       ],
       "answer": "C",
-      "spare": true,
+      "spare": false,
       "checkers": [
         {
           "id": "m02a31",
@@ -779,7 +779,7 @@
         "18%"
       ],
       "answer": "B",
-      "spare": true,
+      "spare": false,
       "checkers": [
         {
           "id": "m02a33",

@@ -1,1056 +1,1056 @@
 {
- "file": "m10-english.json",
- "checks": [
-  {
-   "id": "m10e01",
-   "q": "Mr. Paul is very proud ___ his son's success.",
-   "options": [
-    "for",
-    "of",
-    "with",
-    "at"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
+  "file": "m10-english.json",
+  "checks": [
     {
-     "id": "m10e01",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "proud of"
+      "id": "m10e01",
+      "q": "Mr. Paul is very proud ___ his son's success.",
+      "options": [
+        "for",
+        "of",
+        "with",
+        "at"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e01",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "proud of"
+        },
+        {
+          "id": "m10e01",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "proud of"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e01",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "proud of"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e02",
-   "q": "The old farmer refused to part ___ his ancestral land.",
-   "options": [
-    "from",
-    "off",
-    "away",
-    "with"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e02",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "part with (a thing)"
+      "id": "m10e02",
+      "q": "The old farmer refused to part ___ his ancestral land.",
+      "options": [
+        "from",
+        "off",
+        "away",
+        "with"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e02",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "part with (a thing)"
+        },
+        {
+          "id": "m10e02",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "part with (a thing)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e02",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "part with (a thing)"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e03",
-   "q": "Every student is expected to participate ___ the annual sports of the school.",
-   "options": [
-    "in",
-    "on",
-    "at",
-    "with"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e03",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "participate in"
+      "id": "m10e03",
+      "q": "Every student is expected to participate ___ the annual sports of the school.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "with"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e03",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "participate in"
+        },
+        {
+          "id": "m10e03",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "participate in"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e03",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "participate in"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e04",
-   "q": "After much persuasion, we prevailed ___ our uncle to stay for dinner.",
-   "options": [
-    "over",
-    "against",
-    "upon",
-    "at"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e04",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "prevail upon = persuade"
+      "id": "m10e04",
+      "q": "After much persuasion, we prevailed ___ our uncle to stay for dinner.",
+      "options": [
+        "over",
+        "against",
+        "upon",
+        "at"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e04",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "prevail upon = persuade"
+        },
+        {
+          "id": "m10e04",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "prevail upon = persuade"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e04",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "prevail upon = persuade"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e05",
-   "q": "I cannot put up with his rude behaviour any longer.\nHere 'put up with' means",
-   "options": [
-    "postpone",
-    "support",
-    "tolerate",
-    "report"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e05",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "put up with = tolerate"
+      "id": "m10e05",
+      "q": "I cannot put up with his rude behaviour any longer.\nHere 'put up with' means",
+      "options": [
+        "postpone",
+        "support",
+        "tolerate",
+        "report"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e05",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "put up with = tolerate"
+        },
+        {
+          "id": "m10e05",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "put up with = tolerate"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e05",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "put up with = tolerate"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e06",
-   "q": "The patient was critically ill for a week, but he ___ because of the doctors' constant care.",
-   "options": [
-    "pulled up",
-    "pulled down",
-    "pulled out",
-    "pulled through"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e06",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "pull through = recover"
+      "id": "m10e06",
+      "q": "The patient was critically ill for a week, but he ___ because of the doctors' constant care.",
+      "options": [
+        "pulled up",
+        "pulled down",
+        "pulled out",
+        "pulled through"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e06",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "pull through = recover"
+        },
+        {
+          "id": "m10e06",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "pull through = recover"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e06",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "pull through = recover"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e07",
-   "q": "Having been the captain for years, Pranab was unwilling to play second fiddle in the new team.\nHere 'play second fiddle' means",
-   "options": [
-    "to take a less important position under someone else",
-    "to get a second chance",
-    "to play a musical instrument badly",
-    "to cheat one's own teammates"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e07",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "subordinate role"
+      "id": "m10e07",
+      "q": "Having been the captain for years, Pranab was unwilling to play second fiddle in the new team.\nHere 'play second fiddle' means",
+      "options": [
+        "to take a less important position under someone else",
+        "to get a second chance",
+        "to play a musical instrument badly",
+        "to cheat one's own teammates"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e07",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "subordinate role"
+        },
+        {
+          "id": "m10e07",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "subordinate role"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e07",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "subordinate role"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e08",
-   "q": "He walks two kilometres to save five rupees on vegetables but wastes thousands on useless gadgets; he is penny wise and pound ___.",
-   "options": [
-    "careless",
-    "foolish",
-    "clever",
-    "poor"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e08",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "penny wise pound foolish"
+      "id": "m10e08",
+      "q": "He walks two kilometres to save five rupees on vegetables but wastes thousands on useless gadgets; he is penny wise and pound ___.",
+      "options": [
+        "careless",
+        "foolish",
+        "clever",
+        "poor"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e08",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "penny wise pound foolish"
+        },
+        {
+          "id": "m10e08",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "penny wise pound foolish"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e08",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "penny wise pound foolish"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e09",
-   "q": "Do not take his words seriously; he is only pulling your leg.\nHere 'pulling your leg' means",
-   "options": [
-    "insulting you",
-    "helping you",
-    "teasing you playfully",
-    "dragging you along"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e09",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "pull leg = tease"
+      "id": "m10e09",
+      "q": "Do not take his words seriously; he is only pulling your leg.\nHere 'pulling your leg' means",
+      "options": [
+        "insulting you",
+        "helping you",
+        "teasing you playfully",
+        "dragging you along"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e09",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "pull leg = tease"
+        },
+        {
+          "id": "m10e09",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "tease playfully"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e09",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "tease playfully"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e10",
-   "q": "A synonym of the word 'Prudent' is",
-   "options": [
-    "Rash",
-    "Proud",
-    "Prudish",
-    "Wise"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e10",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "prudent = wise"
+      "id": "m10e10",
+      "q": "A synonym of the word 'Prudent' is",
+      "options": [
+        "Rash",
+        "Proud",
+        "Prudish",
+        "Wise"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e10",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "prudent = wise"
+        },
+        {
+          "id": "m10e10",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "prudent = wise"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e10",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "prudent = wise"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e11",
-   "q": "A synonym of the word 'Placid' is",
-   "options": [
-    "Calm",
-    "Restless",
-    "Pallid",
-    "Plain"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e11",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "placid = calm"
+      "id": "m10e11",
+      "q": "A synonym of the word 'Placid' is",
+      "options": [
+        "Calm",
+        "Restless",
+        "Pallid",
+        "Plain"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e11",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "placid = calm"
+        },
+        {
+          "id": "m10e11",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "placid = calm"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e11",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "placid = calm"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e12",
-   "q": "A synonym of the word 'Pensive' is",
-   "options": [
-    "Expensive",
-    "Thoughtful",
-    "Cheerful",
-    "Painful"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e12",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "pensive = thoughtful"
+      "id": "m10e12",
+      "q": "A synonym of the word 'Pensive' is",
+      "options": [
+        "Expensive",
+        "Thoughtful",
+        "Cheerful",
+        "Painful"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e12",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "pensive = thoughtful"
+        },
+        {
+          "id": "m10e12",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "pensive = thoughtful"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e12",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "pensive = thoughtful"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e13",
-   "q": "An antonym of the word 'Permanent' is",
-   "options": [
-    "Lasting",
-    "Stable",
-    "Temporary",
-    "Perpetual"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e13",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "permanent vs temporary"
+      "id": "m10e13",
+      "q": "An antonym of the word 'Permanent' is",
+      "options": [
+        "Lasting",
+        "Stable",
+        "Temporary",
+        "Perpetual"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e13",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "permanent vs temporary"
+        },
+        {
+          "id": "m10e13",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "temporary"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e13",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "temporary"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e14",
-   "q": "An antonym of the word 'Pacify' is",
-   "options": [
-    "Soothe",
-    "Appease",
-    "Placate",
-    "Provoke"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e14",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "pacify vs provoke"
+      "id": "m10e14",
+      "q": "An antonym of the word 'Pacify' is",
+      "options": [
+        "Soothe",
+        "Appease",
+        "Placate",
+        "Provoke"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e14",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "pacify vs provoke"
+        },
+        {
+          "id": "m10e14",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "provoke"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e14",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "provoke"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e15",
-   "q": "A person who collects postage stamps is called a/an",
-   "options": [
-    "Philatelist",
-    "Numismatist",
-    "Philologist",
-    "Pathologist"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e15",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "philatelist"
+      "id": "m10e15",
+      "q": "A person who collects postage stamps is called a/an",
+      "options": [
+        "Philatelist",
+        "Numismatist",
+        "Philologist",
+        "Pathologist"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e15",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "philatelist"
+        },
+        {
+          "id": "m10e15",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "philatelist"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e15",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "philatelist"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e16",
-   "q": "A remedy for all diseases or difficulties is called a/an",
-   "options": [
-    "Antidote",
-    "Panacea",
-    "Placebo",
-    "Antiseptic"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e16",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "panacea"
+      "id": "m10e16",
+      "q": "A remedy for all diseases or difficulties is called a/an",
+      "options": [
+        "Antidote",
+        "Panacea",
+        "Placebo",
+        "Antiseptic"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e16",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "panacea"
+        },
+        {
+          "id": "m10e16",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "panacea"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e16",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "panacea"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e17",
-   "q": "Choose the correctly spelt word.",
-   "options": [
-    "Priviledge",
-    "Privelege",
-    "Privilege",
-    "Privilage"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e17",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "privilege"
+      "id": "m10e17",
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Priviledge",
+        "Privelege",
+        "Privilege",
+        "Privilage"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e17",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "privilege"
+        },
+        {
+          "id": "m10e17",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "privilege"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e17",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "privilege"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e18",
-   "q": "Our school ___ gave away the prizes on Annual Day.",
-   "options": [
-    "principle",
-    "principled",
-    "principality",
-    "principal"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e18",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "principal = head"
+      "id": "m10e18",
+      "q": "Our school ___ gave away the prizes on Annual Day.",
+      "options": [
+        "principle",
+        "principled",
+        "principality",
+        "principal"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e18",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "principal = head"
+        },
+        {
+          "id": "m10e18",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "principal = head"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e18",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "principal = head"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e19",
-   "q": "Change the voice: They elected him captain.",
-   "options": [
-    "He was elected captain by them.",
-    "He is elected captain by them.",
-    "Captain was elected him by them.",
-    "He was being elected captain by them."
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e19",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "past simple passive"
+      "id": "m10e19",
+      "q": "Change the voice: They elected him captain.",
+      "options": [
+        "He was elected captain by them.",
+        "He is elected captain by them.",
+        "Captain was elected him by them.",
+        "He was being elected captain by them."
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e19",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "past simple passive"
+        },
+        {
+          "id": "m10e19",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "past simple passive"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e19",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "past simple passive"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e20",
-   "q": "Change the voice: Please help me.",
-   "options": [
-    "You were requested to help me.",
-    "You are requested to help me.",
-    "I am requested to be helped by you.",
-    "You are ordered to help me."
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e20",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "request imperative passive"
+      "id": "m10e20",
+      "q": "Change the voice: Please help me.",
+      "options": [
+        "You were requested to help me.",
+        "You are requested to help me.",
+        "I am requested to be helped by you.",
+        "You are ordered to help me."
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e20",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "request imperative passive"
+        },
+        {
+          "id": "m10e20",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "imperative request -> You are requested to"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e20",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "imperative request -> You are requested to"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e21",
-   "q": "Choose the correct indirect form: Puja said, 'I am writing a letter now.'",
-   "options": [
-    "Puja said that she is writing a letter now.",
-    "Puja told that she was writing a letter then.",
-    "Puja said that she was writing a letter then.",
-    "Puja said that she had written a letter then."
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e21",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "am->was, now->then, said that"
+      "id": "m10e21",
+      "q": "Choose the correct indirect form: Puja said, 'I am writing a letter now.'",
+      "options": [
+        "Puja said that she is writing a letter now.",
+        "Puja told that she was writing a letter then.",
+        "Puja said that she was writing a letter then.",
+        "Puja said that she had written a letter then."
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e21",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "am->was, now->then, said that"
+        },
+        {
+          "id": "m10e21",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "am->was, now->then, said that"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e21",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "am->was, now->then, said that"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e22",
-   "q": "Pradip could not come to school because he was ill. \u2014 This is a/an",
-   "options": [
-    "Simple sentence",
-    "Compound sentence",
-    "Exclamatory sentence",
-    "Complex sentence"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e22",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "because-clause subordinate"
+      "id": "m10e22",
+      "q": "Pradip could not come to school because he was ill. — This is a/an",
+      "options": [
+        "Simple sentence",
+        "Compound sentence",
+        "Exclamatory sentence",
+        "Complex sentence"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e22",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "because-clause subordinate"
+        },
+        {
+          "id": "m10e22",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "because-clause subordinate"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e22",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "because-clause subordinate"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e23",
-   "q": "Change into a negative sentence without changing the meaning: Prabir always speaks the truth.",
-   "options": [
-    "Prabir never tells a lie.",
-    "Prabir does not always speak the truth.",
-    "Prabir never speaks the truth.",
-    "Prabir does not tell the truth."
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e23",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "always truth = never lie"
+      "id": "m10e23",
+      "q": "Change into a negative sentence without changing the meaning: Prabir always speaks the truth.",
+      "options": [
+        "Prabir never tells a lie.",
+        "Prabir does not always speak the truth.",
+        "Prabir never speaks the truth.",
+        "Prabir does not tell the truth."
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e23",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "always truth = never lie"
+        },
+        {
+          "id": "m10e23",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "never tells a lie"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e23",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "never tells a lie"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e24",
-   "q": "The weather is pretty cold today. \u2014 The word 'pretty' in this sentence is a/an",
-   "options": [
-    "Adjective",
-    "Adverb",
-    "Noun",
-    "Verb"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e24",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "modifies adjective cold"
+      "id": "m10e24",
+      "q": "The weather is pretty cold today. — The word 'pretty' in this sentence is a/an",
+      "options": [
+        "Adjective",
+        "Adverb",
+        "Noun",
+        "Verb"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e24",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "modifies adjective cold"
+        },
+        {
+          "id": "m10e24",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "modifies adjective cold"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e24",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "modifies adjective cold"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e25",
-   "q": "A pair of shoes ___ lying under the bed.",
-   "options": [
-    "are",
-    "were",
-    "is",
-    "have been"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e25",
-     "answer": "C",
-     "confidence": 4,
-     "second_defensible": false,
-     "issue": "'was' absent; 'is' only singular present",
-     "working": "a pair takes singular"
+      "id": "m10e25",
+      "q": "A pair of shoes ___ lying under the bed.",
+      "options": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e25",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "'was' absent; 'is' only singular present",
+          "working": "a pair takes singular"
+        },
+        {
+          "id": "m10e25",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "a pair is singular"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Checker confidence 4 only noted no past-singular option; 'a pair of' takes singular verb, 'is' is the sole correct choice."
     },
     {
-     "id": "m10e25",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "a pair is singular"
-    }
-   ],
-   "verdict": "kept-writer",
-   "note": "Checker confidence 4 only noted no past-singular option; 'a pair of' takes singular verb, 'is' is the sole correct choice."
-  },
-  {
-   "id": "m10e26",
-   "q": "Pinki ___ in the kitchen for an hour when the guests arrived.",
-   "options": [
-    "was cooking",
-    "has been cooking",
-    "is cooking",
-    "had been cooking"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e26",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "past perfect continuous with 'for an hour when'"
+      "id": "m10e26",
+      "q": "Pinki ___ in the kitchen for an hour when the guests arrived.",
+      "options": [
+        "was cooking",
+        "has been cooking",
+        "is cooking",
+        "had been cooking"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e26",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "past perfect continuous with 'for an hour when'"
+        },
+        {
+          "id": "m10e26",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "past perfect continuous with for + when"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e26",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "past perfect continuous with for + when"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e27",
-   "q": "The ___ son squandered all his father's wealth on gambling and luxury.",
-   "options": [
-    "prodigal",
-    "pious",
-    "prompt",
-    "punctual"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e27",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "prodigal = wasteful"
+      "id": "m10e27",
+      "q": "The ___ son squandered all his father's wealth on gambling and luxury.",
+      "options": [
+        "prodigal",
+        "pious",
+        "prompt",
+        "punctual"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e27",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "prodigal = wasteful"
+        },
+        {
+          "id": "m10e27",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "prodigal son"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e27",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "prodigal son"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e28",
-   "q": "When he was young, my grandfather ___ swim across the river.",
-   "options": [
-    "can",
-    "could",
-    "may",
-    "must"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e28",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "past ability"
+      "id": "m10e28",
+      "q": "When he was young, my grandfather ___ swim across the river.",
+      "options": [
+        "can",
+        "could",
+        "may",
+        "must"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e28",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "past ability"
+        },
+        {
+          "id": "m10e28",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "past ability could"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e28",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "past ability could"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e29",
-   "q": "The feminine gender of 'Peacock' is",
-   "options": [
-    "Peafowl",
-    "Peachick",
-    "Peahen",
-    "Peacockess"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e29",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "peahen"
+      "id": "m10e29",
+      "q": "The feminine gender of 'Peacock' is",
+      "options": [
+        "Peafowl",
+        "Peachick",
+        "Peahen",
+        "Peacockess"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e29",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "peahen"
+        },
+        {
+          "id": "m10e29",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "peahen"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e29",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "peahen"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e30",
-   "q": "My grandfather passed away last winter. \u2014 The figure of speech used here is",
-   "options": [
-    "Hyperbole",
-    "Irony",
-    "Metaphor",
-    "Euphemism"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m10e30",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "passed away = euphemism for died"
+      "id": "m10e30",
+      "q": "My grandfather passed away last winter. — The figure of speech used here is",
+      "options": [
+        "Hyperbole",
+        "Irony",
+        "Metaphor",
+        "Euphemism"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10e30",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "passed away = euphemism for died"
+        },
+        {
+          "id": "m10e30",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "passed away = euphemism"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e30",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "passed away = euphemism"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e31",
-   "q": "Low-lying areas of the city are prone ___ flooding during the monsoon.",
-   "options": [
-    "to",
-    "for",
-    "of",
-    "with"
-   ],
-   "answer": "A",
-   "spare": true,
-   "checkers": [
-    {
-     "id": "m10e31",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "prone to"
+      "id": "m10e31",
+      "q": "Low-lying areas of the city are prone ___ flooding during the monsoon.",
+      "options": [
+        "to",
+        "for",
+        "of",
+        "with"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m10e31",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "prone to"
+        },
+        {
+          "id": "m10e31",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "prone to"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e31",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "prone to"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e32",
-   "q": "The school provides every student ___ free textbooks.",
-   "options": [
-    "to",
-    "with",
-    "for",
-    "by"
-   ],
-   "answer": "B",
-   "spare": true,
-   "checkers": [
-    {
-     "id": "m10e32",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "provide someone with"
+      "id": "m10e32",
+      "q": "The school provides every student ___ free textbooks.",
+      "options": [
+        "to",
+        "with",
+        "for",
+        "by"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m10e32",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "provide someone with"
+        },
+        {
+          "id": "m10e32",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "provide someone with"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e32",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "provide someone with"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e33",
-   "q": "The party won the election, but it was a Pyrrhic victory, for it lost most of its senior leaders in the process.\nHere 'a Pyrrhic victory' means",
-   "options": [
-    "a victory won at too great a cost",
-    "an easy victory",
-    "a victory won by cheating",
-    "a victory celebrated with fireworks"
-   ],
-   "answer": "A",
-   "spare": true,
-   "checkers": [
-    {
-     "id": "m10e33",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "Pyrrhic = too costly"
+      "id": "m10e33",
+      "q": "The party won the election, but it was a Pyrrhic victory, for it lost most of its senior leaders in the process.\nHere 'a Pyrrhic victory' means",
+      "options": [
+        "a victory won at too great a cost",
+        "an easy victory",
+        "a victory won by cheating",
+        "a victory celebrated with fireworks"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m10e33",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Pyrrhic = too costly"
+        },
+        {
+          "id": "m10e33",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "at too great a cost"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e33",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "at too great a cost"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e34",
-   "q": "A synonym of the word 'Perilous' is",
-   "options": [
-    "Precious",
-    "Dangerous",
-    "Safe",
-    "Perfect"
-   ],
-   "answer": "B",
-   "spare": true,
-   "checkers": [
-    {
-     "id": "m10e34",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "perilous = dangerous"
+      "id": "m10e34",
+      "q": "A synonym of the word 'Perilous' is",
+      "options": [
+        "Precious",
+        "Dangerous",
+        "Safe",
+        "Perfect"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m10e34",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "perilous = dangerous"
+        },
+        {
+          "id": "m10e34",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "perilous = dangerous"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     },
     {
-     "id": "m10e34",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "perilous = dangerous"
+      "id": "m10e35",
+      "q": "A synonym of the word 'Prolific' is",
+      "options": [
+        "Profitable",
+        "Barren",
+        "Productive",
+        "Proficient"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m10e35",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "prolific = productive"
+        },
+        {
+          "id": "m10e35",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "prolific = productive"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers matched key with confidence 5."
     }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  },
-  {
-   "id": "m10e35",
-   "q": "A synonym of the word 'Prolific' is",
-   "options": [
-    "Profitable",
-    "Barren",
-    "Productive",
-    "Proficient"
-   ],
-   "answer": "C",
-   "spare": true,
-   "checkers": [
-    {
-     "id": "m10e35",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "prolific = productive"
-    },
-    {
-     "id": "m10e35",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "prolific = productive"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers matched key with confidence 5."
-  }
- ]
+  ]
 }

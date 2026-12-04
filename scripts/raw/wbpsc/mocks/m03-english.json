@@ -45,20 +45,6 @@
       "difficulty": 1
     },
     {
-      "id": "m03e31",
-      "topic": "en-prepositions",
-      "q": "He insisted ___ paying the bill himself.",
-      "options": [
-        "at",
-        "for",
-        "to",
-        "on"
-      ],
-      "answer": "D",
-      "explanation": "The verb 'insist' takes **on** (or 'upon'). 'Insisted for' and 'insisted to' are incorrect.",
-      "difficulty": 1
-    },
-    {
       "id": "m03e05",
       "topic": "en-phrasal-verbs",
       "q": "The match was ___ because of heavy rain.",
@@ -395,20 +381,6 @@
       "difficulty": 2
     },
     {
-      "id": "m03e29",
-      "topic": "en-misc",
-      "q": "'The camel is the ship of the desert.' — The figure of speech used here is",
-      "options": [
-        "Simile",
-        "Personification",
-        "Hyperbole",
-        "Metaphor"
-      ],
-      "answer": "D",
-      "explanation": "The camel is directly called a ship without 'like' or 'as', so it is a **metaphor**. A simile would say 'the camel is like a ship'.",
-      "difficulty": 1
-    },
-    {
       "id": "m03e30",
       "topic": "en-misc",
       "q": "The feminine gender of 'colt' is",
@@ -434,8 +406,7 @@
       ],
       "answer": "A",
       "explanation": "The adjective 'addicted' always takes **to**. 'Addicted of' and 'addicted with' are wrong.",
-      "difficulty": 1,
-      "spare": true
+      "difficulty": 1
     },
     {
       "id": "m03e33",
@@ -449,6 +420,35 @@
       ],
       "answer": "B",
       "explanation": "**A cock-and-bull story** is a silly, improbable story offered as an excuse or explanation. It has nothing to do with animals, despite the words.",
+      "difficulty": 1
+    },
+    {
+      "id": "m03e31",
+      "topic": "en-prepositions",
+      "q": "He insisted ___ paying the bill himself.",
+      "options": [
+        "at",
+        "for",
+        "to",
+        "on"
+      ],
+      "answer": "D",
+      "explanation": "The verb 'insist' takes **on** (or 'upon'). 'Insisted for' and 'insisted to' are incorrect.",
+      "difficulty": 1,
+      "spare": true
+    },
+    {
+      "id": "m03e29",
+      "topic": "en-misc",
+      "q": "'The camel is the ship of the desert.' — The figure of speech used here is",
+      "options": [
+        "Simile",
+        "Personification",
+        "Hyperbole",
+        "Metaphor"
+      ],
+      "answer": "D",
+      "explanation": "The camel is directly called a ship without 'like' or 'as', so it is a **metaphor**. A simile would say 'the camel is like a ship'.",
       "difficulty": 1,
       "spare": true
     },

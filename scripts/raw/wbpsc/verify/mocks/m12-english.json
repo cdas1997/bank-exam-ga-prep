@@ -1,1058 +1,1058 @@
 {
- "file": "m12-english.json",
- "checks": [
-  {
-   "id": "m12e01",
-   "q": "The teacher was fully satisfied ___ the progress of the class.",
-   "options": [
-    "of",
-    "with",
-    "by",
-    "at"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
+  "file": "m12-english.json",
+  "checks": [
     {
-     "id": "m12e01",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "satisfied with"
+      "id": "m12e01",
+      "q": "The teacher was fully satisfied ___ the progress of the class.",
+      "options": [
+        "of",
+        "with",
+        "by",
+        "at"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e01",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "satisfied with"
+        },
+        {
+          "id": "m12e01",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "satisfied with"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e01",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "satisfied with"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e02",
-   "q": "The old man has been suffering ___ chronic asthma for years.",
-   "options": [
-    "from",
-    "with",
-    "of",
-    "by"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e02",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "suffer from a disease"
+      "id": "m12e02",
+      "q": "The old man has been suffering ___ chronic asthma for years.",
+      "options": [
+        "from",
+        "with",
+        "of",
+        "by"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e02",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "suffer from a disease"
+        },
+        {
+          "id": "m12e02",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "suffer from a disease"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e02",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "suffer from a disease"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e03",
-   "q": "In mathematics, Anil is far superior ___ his younger brother.",
-   "options": [
-    "than",
-    "from",
-    "over",
-    "to"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e03",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "superior to"
+      "id": "m12e03",
+      "q": "In mathematics, Anil is far superior ___ his younger brother.",
+      "options": [
+        "than",
+        "from",
+        "over",
+        "to"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e03",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "superior to"
+        },
+        {
+          "id": "m12e03",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "superior to"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e03",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "superior to"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e04",
-   "q": "The clerk was strongly suspected ___ stealing the money from the cash box.",
-   "options": [
-    "for",
-    "with",
-    "of",
-    "about"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e04",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "suspected of"
+      "id": "m12e04",
+      "q": "The clerk was strongly suspected ___ stealing the money from the cash box.",
+      "options": [
+        "for",
+        "with",
+        "of",
+        "about"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e04",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "suspected of"
+        },
+        {
+          "id": "m12e04",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "suspected of"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e04",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "suspected of"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e05",
-   "q": "After the scandal became public, the Chairman decided to ___ from his post.",
-   "options": [
-    "step up",
-    "step down",
-    "step in",
-    "step out"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e05",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "step down = resign"
+      "id": "m12e05",
+      "q": "After the scandal became public, the Chairman decided to ___ from his post.",
+      "options": [
+        "step up",
+        "step down",
+        "step in",
+        "step out"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e05",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "step down = resign"
+        },
+        {
+          "id": "m12e05",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "step down = resign"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e05",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "step down = resign"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e06",
-   "q": "Early in the morning the pilgrims ___ for Gangasagar.",
-   "options": [
-    "set up",
-    "set in",
-    "set out",
-    "set aside"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e06",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "set out = start a journey"
+      "id": "m12e06",
+      "q": "Early in the morning the pilgrims ___ for Gangasagar.",
+      "options": [
+        "set up",
+        "set in",
+        "set out",
+        "set aside"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e06",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "set out = start a journey"
+        },
+        {
+          "id": "m12e06",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "set out = start a journey"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e06",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "set out = start a journey"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e07",
-   "q": "Rina said she did not want the prize, but it was only sour grapes; she had failed to win it. Here 'sour grapes' means",
-   "options": [
-    "a bitter quarrel over a small matter",
-    "a feeling of sincere regret",
-    "an unexpected gain",
-    "pretending to despise what one cannot have"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e07",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "Aesop fox and grapes"
+      "id": "m12e07",
+      "q": "Rina said she did not want the prize, but it was only sour grapes; she had failed to win it. Here 'sour grapes' means",
+      "options": [
+        "a bitter quarrel over a small matter",
+        "a feeling of sincere regret",
+        "an unexpected gain",
+        "pretending to despise what one cannot have"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e07",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Aesop fox and grapes"
+        },
+        {
+          "id": "m12e07",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "sour grapes = pretending to despise what one cannot get"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e07",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "sour grapes = pretending to despise what one cannot get"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e08",
-   "q": "Behind the respectable front of that family lies a skeleton in the cupboard. Here 'a skeleton in the cupboard' means",
-   "options": [
-    "a shameful family secret kept hidden",
-    "a very old piece of furniture",
-    "a sign of great wealth",
-    "a useless possession"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e08",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "hidden shameful secret"
+      "id": "m12e08",
+      "q": "Behind the respectable front of that family lies a skeleton in the cupboard. Here 'a skeleton in the cupboard' means",
+      "options": [
+        "a shameful family secret kept hidden",
+        "a very old piece of furniture",
+        "a sign of great wealth",
+        "a useless possession"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e08",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "hidden shameful secret"
+        },
+        {
+          "id": "m12e08",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "hidden shameful secret"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e08",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "hidden shameful secret"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e09",
-   "q": "Our school is only a stone's throw from the railway station. Here 'a stone's throw' means",
-   "options": [
-    "a long and tiring distance",
-    "a very short distance",
-    "a sudden attack",
-    "a dangerous place"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e09",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "very short distance"
+      "id": "m12e09",
+      "q": "Our school is only a stone's throw from the railway station. Here 'a stone's throw' means",
+      "options": [
+        "a long and tiring distance",
+        "a very short distance",
+        "a sudden attack",
+        "a dangerous place"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e09",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "very short distance"
+        },
+        {
+          "id": "m12e09",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "very short distance"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e09",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "very short distance"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e10",
-   "q": "A synonym of the word 'Sluggish' is",
-   "options": [
-    "Swift",
-    "Sharp",
-    "Slow",
-    "Stubborn"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e10",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "sluggish = slow"
+      "id": "m12e10",
+      "q": "A synonym of the word 'Sluggish' is",
+      "options": [
+        "Swift",
+        "Sharp",
+        "Slow",
+        "Stubborn"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e10",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "sluggish = slow"
+        },
+        {
+          "id": "m12e10",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "sluggish = slow"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e10",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "sluggish = slow"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e11",
-   "q": "A synonym of the word 'Succinct' is",
-   "options": [
-    "Brief",
-    "Lengthy",
-    "Vague",
-    "Clumsy"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e11",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "succinct = brief"
+      "id": "m12e11",
+      "q": "A synonym of the word 'Succinct' is",
+      "options": [
+        "Brief",
+        "Lengthy",
+        "Vague",
+        "Clumsy"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e11",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "succinct = brief"
+        },
+        {
+          "id": "m12e11",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "succinct = brief"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e11",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "succinct = brief"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e12",
-   "q": "A synonym of the word 'Solace' is",
-   "options": [
-    "Sorrow",
-    "Silence",
-    "Solitude",
-    "Comfort"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e12",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "solace = comfort"
+      "id": "m12e12",
+      "q": "A synonym of the word 'Solace' is",
+      "options": [
+        "Sorrow",
+        "Silence",
+        "Solitude",
+        "Comfort"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e12",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "solace = comfort"
+        },
+        {
+          "id": "m12e12",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "solace = comfort"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e12",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "solace = comfort"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e13",
-   "q": "An antonym of the word 'Spacious' is",
-   "options": [
-    "Vast",
-    "Cramped",
-    "Broad",
-    "Empty"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e13",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "spacious vs cramped"
+      "id": "m12e13",
+      "q": "An antonym of the word 'Spacious' is",
+      "options": [
+        "Vast",
+        "Cramped",
+        "Broad",
+        "Empty"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e13",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "spacious vs cramped"
+        },
+        {
+          "id": "m12e13",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "spacious vs cramped"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e13",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "spacious vs cramped"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e14",
-   "q": "An antonym of the word 'Superficial' is",
-   "options": [
-    "Shallow",
-    "Trivial",
-    "Profound",
-    "Slight"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e14",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "superficial vs profound"
+      "id": "m12e14",
+      "q": "An antonym of the word 'Superficial' is",
+      "options": [
+        "Shallow",
+        "Trivial",
+        "Profound",
+        "Slight"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e14",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "superficial vs profound"
+        },
+        {
+          "id": "m12e14",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "superficial vs profound"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e14",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "superficial vs profound"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e15",
-   "q": "A speech in which an actor on the stage speaks his thoughts aloud to himself is called a",
-   "options": [
-    "Soliloquy",
-    "Monologue",
-    "Dialogue",
-    "Prologue"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e15",
-     "answer": "A",
-     "confidence": 4,
-     "second_defensible": false,
-     "issue": "Monologue is a near distractor but soliloquy is the specific term for speaking alone to oneself",
-     "working": "soliloquy = thoughts aloud to oneself"
+      "id": "m12e15",
+      "q": "A speech in which an actor on the stage speaks his thoughts aloud to himself is called a",
+      "options": [
+        "Soliloquy",
+        "Monologue",
+        "Dialogue",
+        "Prologue"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e15",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "Monologue is a near distractor but soliloquy is the specific term for speaking alone to oneself",
+          "working": "soliloquy = thoughts aloud to oneself"
+        },
+        {
+          "id": "m12e15",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "Monologue is close but 'to himself' points to soliloquy",
+          "working": "soliloquy = speaking thoughts alone on stage"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Both checkers agree; 'speaks thoughts aloud to himself' is the defining sense of soliloquy, monologue may be addressed to others. Key certain."
     },
     {
-     "id": "m12e15",
-     "answer": "A",
-     "confidence": 4,
-     "second_defensible": false,
-     "issue": "Monologue is close but 'to himself' points to soliloquy",
-     "working": "soliloquy = speaking thoughts alone on stage"
-    }
-   ],
-   "verdict": "kept-writer",
-   "note": "Both checkers agree; 'speaks thoughts aloud to himself' is the defining sense of soliloquy, monologue may be addressed to others. Key certain."
-  },
-  {
-   "id": "m12e16",
-   "q": "A person who walks in his sleep is called a",
-   "options": [
-    "Insomniac",
-    "Sceptic",
-    "Spendthrift",
-    "Somnambulist"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e16",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "somnambulist = sleepwalker"
+      "id": "m12e16",
+      "q": "A person who walks in his sleep is called a",
+      "options": [
+        "Insomniac",
+        "Sceptic",
+        "Spendthrift",
+        "Somnambulist"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e16",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "somnambulist = sleepwalker"
+        },
+        {
+          "id": "m12e16",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "somnambulist = sleepwalker"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e16",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "somnambulist = sleepwalker"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e17",
-   "q": "Choose the correctly spelt word.",
-   "options": [
-    "Seperate",
-    "Separate",
-    "Separete",
-    "Seprate"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e17",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "separate"
+      "id": "m12e17",
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Seperate",
+        "Separate",
+        "Separete",
+        "Seprate"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e17",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "separate"
+        },
+        {
+          "id": "m12e17",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Separate"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e17",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "Separate"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e18",
-   "q": "The shopkeeper sells pens, pencils, notebooks and other ___.",
-   "options": [
-    "stationery",
-    "stationary",
-    "stationer",
-    "stationing"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e18",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "stationery = writing materials"
+      "id": "m12e18",
+      "q": "The shopkeeper sells pens, pencils, notebooks and other ___.",
+      "options": [
+        "stationery",
+        "stationary",
+        "stationer",
+        "stationing"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e18",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "stationery = writing materials"
+        },
+        {
+          "id": "m12e18",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "stationery = writing materials"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e18",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "stationery = writing materials"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e19",
-   "q": "Change the voice: The students sang the national anthem.",
-   "options": [
-    "The national anthem is sung by the students.",
-    "The national anthem has been sung by the students.",
-    "The students were sung by the national anthem.",
-    "The national anthem was sung by the students."
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e19",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "past simple to was sung"
+      "id": "m12e19",
+      "q": "Change the voice: The students sang the national anthem.",
+      "options": [
+        "The national anthem is sung by the students.",
+        "The national anthem has been sung by the students.",
+        "The students were sung by the national anthem.",
+        "The national anthem was sung by the students."
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e19",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "past simple to was sung"
+        },
+        {
+          "id": "m12e19",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "past simple -> was sung"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e19",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "past simple -> was sung"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e20",
-   "q": "Change the voice: Have they sold the old house?",
-   "options": [
-    "Was the old house sold by them?",
-    "Has the old house sold by them?",
-    "Has the old house been sold by them?",
-    "Had the old house been sold by them?"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e20",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "present perfect passive: has been sold"
+      "id": "m12e20",
+      "q": "Change the voice: Have they sold the old house?",
+      "options": [
+        "Was the old house sold by them?",
+        "Has the old house sold by them?",
+        "Has the old house been sold by them?",
+        "Had the old house been sold by them?"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e20",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "present perfect passive: has been sold"
+        },
+        {
+          "id": "m12e20",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "present perfect -> has been sold"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e20",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "present perfect -> has been sold"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e21",
-   "q": "Choose the correct indirect form: Sumit said to his mother, 'I shall visit you tomorrow.'",
-   "options": [
-    "Sumit told his mother that he will visit her tomorrow.",
-    "Sumit said to his mother that he would visit you the next day.",
-    "Sumit told his mother that he would visit her the next day.",
-    "Sumit told his mother that I would visit her the next day."
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e21",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "told, her, would, the next day"
+      "id": "m12e21",
+      "q": "Choose the correct indirect form: Sumit said to his mother, 'I shall visit you tomorrow.'",
+      "options": [
+        "Sumit told his mother that he will visit her tomorrow.",
+        "Sumit said to his mother that he would visit you the next day.",
+        "Sumit told his mother that he would visit her the next day.",
+        "Sumit told his mother that I would visit her the next day."
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e21",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "told, her, would, the next day"
+        },
+        {
+          "id": "m12e21",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "said to->told, I->he, shall->would, tomorrow->next day"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e21",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "said to->told, I->he, shall->would, tomorrow->next day"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e22",
-   "q": "She spoke so softly that nobody could hear her. — This is a/an",
-   "options": [
-    "Simple sentence",
-    "Complex sentence",
-    "Compound sentence",
-    "Exclamatory sentence"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e22",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "so...that adverb clause, so complex"
+      "id": "m12e22",
+      "q": "She spoke so softly that nobody could hear her. — This is a/an",
+      "options": [
+        "Simple sentence",
+        "Complex sentence",
+        "Compound sentence",
+        "Exclamatory sentence"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e22",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "so...that adverb clause, so complex"
+        },
+        {
+          "id": "m12e22",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "so...that clause is subordinate -> complex"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e22",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "so...that clause is subordinate -> complex"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e23",
-   "q": "Change into the positive degree: Silver is more precious than iron.",
-   "options": [
-    "Iron is as precious as silver.",
-    "Silver is not as precious as iron.",
-    "Silver is as precious as iron.",
-    "Iron is not as precious as silver."
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e23",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "Iron is not as precious as silver"
+      "id": "m12e23",
+      "q": "Change into the positive degree: Silver is more precious than iron.",
+      "options": [
+        "Iron is as precious as silver.",
+        "Silver is not as precious as iron.",
+        "Silver is as precious as iron.",
+        "Iron is not as precious as silver."
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e23",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Iron is not as precious as silver"
+        },
+        {
+          "id": "m12e23",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Iron is not as precious as silver"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e23",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "Iron is not as precious as silver"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e24",
-   "q": "She is still sleeping in her room. The word 'still' in this sentence is a/an",
-   "options": [
-    "Adverb",
-    "Adjective",
-    "Noun",
-    "Conjunction"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e24",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "still = yet, modifies the verb"
+      "id": "m12e24",
+      "q": "She is still sleeping in her room. The word 'still' in this sentence is a/an",
+      "options": [
+        "Adverb",
+        "Adjective",
+        "Noun",
+        "Conjunction"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e24",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "still = yet, modifies the verb"
+        },
+        {
+          "id": "m12e24",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "still modifies verb (continuing) -> adverb"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e24",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "still modifies verb (continuing) -> adverb"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e25",
-   "q": "A number of students ___ absent from school today.",
-   "options": [
-    "is",
-    "has",
-    "are",
-    "being"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e25",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "a number of takes a plural verb"
+      "id": "m12e25",
+      "q": "A number of students ___ absent from school today.",
+      "options": [
+        "is",
+        "has",
+        "are",
+        "being"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e25",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "a number of takes a plural verb"
+        },
+        {
+          "id": "m12e25",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "a number of + plural verb"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e25",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "a number of + plural verb"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e26",
-   "q": "The train ___ by the time we reached the station.",
-   "options": [
-    "had left",
-    "has left",
-    "would leave",
-    "is leaving"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e26",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "the earlier past action takes past perfect"
+      "id": "m12e26",
+      "q": "The train ___ by the time we reached the station.",
+      "options": [
+        "had left",
+        "has left",
+        "would leave",
+        "is leaving"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e26",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "the earlier past action takes past perfect"
+        },
+        {
+          "id": "m12e26",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "earlier past action -> past perfect"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e26",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "earlier past action -> past perfect"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e27",
-   "q": "Rahul has taken ___ M.Sc. in Physics from Calcutta University.",
-   "options": [
-    "a",
-    "the",
-    "some",
-    "an"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e27",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "M is pronounced 'em', vowel sound, so 'an'"
+      "id": "m12e27",
+      "q": "Rahul has taken ___ M.Sc. in Physics from Calcutta University.",
+      "options": [
+        "a",
+        "the",
+        "some",
+        "an"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e27",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "M is pronounced 'em', vowel sound, so 'an'"
+        },
+        {
+          "id": "m12e27",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "M is pronounced 'em' -> an"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e27",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "M is pronounced 'em' -> an"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e28",
-   "q": "It is getting dark here. ___ I switch on the light?",
-   "options": [
-    "Must",
-    "Shall",
-    "Ought",
-    "Dare"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e28",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "shall I is an offer"
+      "id": "m12e28",
+      "q": "It is getting dark here. ___ I switch on the light?",
+      "options": [
+        "Must",
+        "Shall",
+        "Ought",
+        "Dare"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e28",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "shall I is an offer"
+        },
+        {
+          "id": "m12e28",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "offer with I -> Shall"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e28",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "offer with I -> Shall"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e29",
-   "q": "The feminine gender of 'Sultan' is",
-   "options": [
-    "Sultaness",
-    "Sultana",
-    "Sultanee",
-    "Sultanress"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e29",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "Sultana"
+      "id": "m12e29",
+      "q": "The feminine gender of 'Sultan' is",
+      "options": [
+        "Sultaness",
+        "Sultana",
+        "Sultanee",
+        "Sultanress"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e29",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Sultana"
+        },
+        {
+          "id": "m12e29",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Sultan -> Sultana"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e29",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "Sultan -> Sultana"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e30",
-   "q": "The sun smiled down on the little village. — The figure of speech used here is",
-   "options": [
-    "Simile",
-    "Metaphor",
-    "Personification",
-    "Hyperbole"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m12e30",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "the sun is given a human action"
+      "id": "m12e30",
+      "q": "The sun smiled down on the little village. — The figure of speech used here is",
+      "options": [
+        "Simile",
+        "Metaphor",
+        "Personification",
+        "Hyperbole"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12e30",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "the sun is given a human action"
+        },
+        {
+          "id": "m12e30",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "sun given human action -> personification"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e30",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "sun given human action -> personification"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e31",
-   "q": "The young soldier stuck ___ his decision even under heavy pressure.",
-   "options": [
-    "to",
-    "on",
-    "with",
-    "at"
-   ],
-   "answer": "A",
-   "spare": true,
-   "checkers": [
-    {
-     "id": "m12e31",
-     "answer": "A",
-     "confidence": 4,
-     "second_defensible": false,
-     "issue": "'stuck with' is also heard informally, but 'stick to a decision' is the standard form",
-     "working": "stick to one's decision"
+      "id": "m12e31",
+      "q": "The young soldier stuck ___ his decision even under heavy pressure.",
+      "options": [
+        "to",
+        "on",
+        "with",
+        "at"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m12e31",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "'stuck with' is also heard informally, but 'stick to a decision' is the standard form",
+          "working": "stick to one's decision"
+        },
+        {
+          "id": "m12e31",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "stick to a decision"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Spare; both checkers agree; 'stick to a decision' is the standard collocation."
     },
     {
-     "id": "m12e31",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "stick to a decision"
-    }
-   ],
-   "verdict": "kept-writer",
-   "note": "Spare; both checkers agree; 'stick to a decision' is the standard collocation."
-  },
-  {
-   "id": "m12e32",
-   "q": "At the end of the lecture, the professor ___ the main points of the lesson.",
-   "options": [
-    "summed in",
-    "summed on",
-    "summed out",
-    "summed up"
-   ],
-   "answer": "D",
-   "spare": true,
-   "checkers": [
-    {
-     "id": "m12e32",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "sum up"
+      "id": "m12e32",
+      "q": "At the end of the lecture, the professor ___ the main points of the lesson.",
+      "options": [
+        "summed in",
+        "summed on",
+        "summed out",
+        "summed up"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m12e32",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "sum up"
+        },
+        {
+          "id": "m12e32",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "sum up = summarise"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e32",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "sum up = summarise"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e33",
-   "q": "Beware of Kamal; he is a snake in the grass. Here 'a snake in the grass' means",
-   "options": [
-    "a very poor person",
-    "a person who is easily frightened",
-    "a treacherous person who pretends to be a friend",
-    "a lazy and careless person"
-   ],
-   "answer": "C",
-   "spare": true,
-   "checkers": [
-    {
-     "id": "m12e33",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "hidden enemy"
+      "id": "m12e33",
+      "q": "Beware of Kamal; he is a snake in the grass. Here 'a snake in the grass' means",
+      "options": [
+        "a very poor person",
+        "a person who is easily frightened",
+        "a treacherous person who pretends to be a friend",
+        "a lazy and careless person"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m12e33",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "hidden enemy"
+        },
+        {
+          "id": "m12e33",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "hidden treacherous enemy"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e33",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "hidden treacherous enemy"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e34",
-   "q": "A synonym of the word 'Sporadic' is",
-   "options": [
-    "Constant",
-    "Occasional",
-    "Frequent",
-    "Sudden"
-   ],
-   "answer": "B",
-   "spare": true,
-   "checkers": [
-    {
-     "id": "m12e34",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "sporadic = occasional"
+      "id": "m12e34",
+      "q": "A synonym of the word 'Sporadic' is",
+      "options": [
+        "Constant",
+        "Occasional",
+        "Frequent",
+        "Sudden"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m12e34",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "sporadic = occasional"
+        },
+        {
+          "id": "m12e34",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "sporadic = occasional"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     },
     {
-     "id": "m12e34",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "sporadic = occasional"
+      "id": "m12e35",
+      "q": "The ___ of the lake was so calm that we could see our faces in it.",
+      "options": [
+        "service",
+        "surplus",
+        "summit",
+        "surface"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m12e35",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "surface of the lake"
+        },
+        {
+          "id": "m12e35",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "surface of the lake"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key at confidence 5."
     }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m12e35",
-   "q": "The ___ of the lake was so calm that we could see our faces in it.",
-   "options": [
-    "service",
-    "surplus",
-    "summit",
-    "surface"
-   ],
-   "answer": "D",
-   "spare": true,
-   "checkers": [
-    {
-     "id": "m12e35",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "surface of the lake"
-    },
-    {
-     "id": "m12e35",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "surface of the lake"
-    }
-   ],
-   "verdict": "agree",
-   "note": "All checkers agree with key at confidence 5."
-  }
- ]
+  ]
 }

@@ -35,7 +35,7 @@
         "7"
       ],
       "answer": "C",
-      "spare": false,
+      "spare": true,
       "checkers": [
         {
           "id": "m03a02",
@@ -155,7 +155,7 @@
         "60"
       ],
       "answer": "D",
-      "spare": false,
+      "spare": true,
       "checkers": [
         {
           "id": "m03a07",
@@ -299,7 +299,7 @@
         "9 : 12 : 7"
       ],
       "answer": "A",
-      "spare": false,
+      "spare": true,
       "checkers": [
         {
           "id": "m03a13",
@@ -587,7 +587,7 @@
         "1 কিমি./ঘণ্টা"
       ],
       "answer": "A",
-      "spare": false,
+      "spare": true,
       "checkers": [
         {
           "id": "m03a25",
@@ -707,7 +707,7 @@
         "5°"
       ],
       "answer": "C",
-      "spare": false,
+      "spare": true,
       "checkers": [
         {
           "id": "m03a30",
@@ -731,7 +731,7 @@
         "5"
       ],
       "answer": "B",
-      "spare": true,
+      "spare": false,
       "checkers": [
         {
           "id": "m03a31",
@@ -755,7 +755,7 @@
         "18000"
       ],
       "answer": "D",
-      "spare": true,
+      "spare": false,
       "checkers": [
         {
           "id": "m03a32",
@@ -779,7 +779,7 @@
         "5400 টাকা"
       ],
       "answer": "A",
-      "spare": true,
+      "spare": false,
       "checkers": [
         {
           "id": "m03a33",
@@ -803,7 +803,7 @@
         "12 কিমি."
       ],
       "answer": "C",
-      "spare": true,
+      "spare": false,
       "checkers": [
         {
           "id": "m03a34",
@@ -827,7 +827,7 @@
         "24 দিনে"
       ],
       "answer": "B",
-      "spare": true,
+      "spare": false,
       "checkers": [
         {
           "id": "m03a35",

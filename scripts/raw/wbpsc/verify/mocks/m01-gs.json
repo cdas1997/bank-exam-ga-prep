@@ -1,0 +1,1439 @@
+{
+  "file": "m01-gs.json",
+  "checks": [
+    {
+      "id": "m01g01",
+      "q": "অক্টোবর 2026-এ কর্ণাটকের কারওয়ারে ভারতীয় নৌবাহিনীর প্রথম দেশীয় মাল্টি-পারপাস ভেসেল হিসেবে কোনটি কমিশন করা হয়?",
+      "options": [
+        "আইএনএস সমর্থক",
+        "আইএনএস সন্ধায়ক",
+        "আইএনএস নিস্তার",
+        "আইএনএস আরনালা"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g01",
+          "answer": "A",
+          "confidence": 2,
+          "second_defensible": true,
+          "issue": "Unverified; similar 2025 events; possible year shift",
+          "working": "Samarthak is the first indigenous MPV in the series"
+        },
+        {
+          "id": "m01g01",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "INS Samarthak was commissioned on 16 Oct 2026 at Karwar. https://www.manoramayearbook.in/current-affairs/india/2026/10/17/navy-commissions-ins-samarthak.html"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Checker 1 was unsure (conf 2); checker 2 cited a source for 16 Oct 2026 commissioning at Karwar."
+    },
+    {
+      "id": "m01g02",
+      "q": "30 অক্টোবর 2026-এ ইসরো-র GSLV-F18 রকেট শ্রীহরিকোটা থেকে কোন নেভিগেশন উপগ্রহটিকে জিওসিঙ্ক্রোনাস ট্রান্সফার কক্ষপথে স্থাপন করে?",
+      "options": [
+        "আইআরএনএসএস-1আই",
+        "এনভিএস-03",
+        "এনভিএস-01",
+        "এনভিএস-02"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g02",
+          "answer": "B",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "",
+          "working": "NVS-02 went up in 2025 on GSLV-F15, so the next is NVS-03"
+        },
+        {
+          "id": "m01g02",
+          "answer": "B",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "unsourced",
+          "working": "Not verified (search budget used up). NVS-02 already flew on GSLV-F15 in 2025, so NVS-03 is the next in the series. https://www.isro.gov.in"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Adjudicator confirmed: ISRO mission page GSLV-F18/NVS-03, launched 30 Oct 2026."
+    },
+    {
+      "id": "m01g03",
+      "q": "অক্টোবর 2026-এ কোন জলাভূমি চণ্ডীগড়ের প্রথম রামসার সাইট হিসেবে স্বীকৃতি পায়?",
+      "options": [
+        "উলার হ্রদ",
+        "সম্বর হ্রদ",
+        "সুখনা হ্রদ",
+        "হারিকে জলাভূমি"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g03",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Sukhna Lake is in Chandigarh"
+        },
+        {
+          "id": "m01g03",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "unsourced",
+          "working": "Not verified. Sukhna is the only Chandigarh wetland among the options. https://rsis.ramsar.org"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Adjudicator confirmed: Sukhna listed 15 Oct 2026 as Chandigarh first Ramsar site (Tribune, ThePrint)."
+    },
+    {
+      "id": "m01g04",
+      "q": "31 অক্টোবর 2026-এ এ. পি. সিংয়ের স্থলাভিষিক্ত হয়ে ভারতীয় বায়ুসেনার 29তম প্রধান (Chief of the Air Staff) হিসেবে কে দায়িত্ব নেন?",
+      "options": [
+        "বিবেক রাম চৌধুরী",
+        "রাকেশ কুমার সিং ভাদৌরিয়া",
+        "সন্দীপ সিং",
+        "অশুতোষ দীক্ষিত"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g04",
+          "answer": "D",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "Unverifiable; after my knowledge cutoff",
+          "working": "Guess; Chaudhari and Bhadauria are former chiefs"
+        },
+        {
+          "id": "m01g04",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://newsonair.gov.in/air-chief-marshal-ashutosh-dixit-takes-charge-as-29th-chief-of-air-staff/"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Checker 1 guessed; checker 2 cited News On AIR (Ashutosh Dixit, 29th CAS)."
+    },
+    {
+      "id": "m01g05",
+      "q": "14 অক্টোবর 2026-এ কেন্দ্রীয় মন্ত্রিসভা কোন কর্মসূচির নাম বদলে 'প্রধানমন্ত্রী সামাজিক সহায়তা যোজনা' রাখে?",
+      "options": [
+        "জাতীয় সামাজিক সহায়তা কর্মসূচি (NSAP)",
+        "জাতীয় গ্রামীণ জীবিকা মিশন",
+        "প্রধানমন্ত্রী আবাস যোজনা (গ্রামীণ)",
+        "অন্ত্যোদয় অন্ন যোজনা"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g05",
+          "answer": "A",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "",
+          "working": "NSAP is the social assistance programme"
+        },
+        {
+          "id": "m01g05",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://www.manoramayearbook.in/current-affairs/india/2026/10/15/nsap-renamed-to-pradhan-mantri-samajik-sahayata-yojana.html"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Checker 2 cited source for NSAP renaming."
+    },
+    {
+      "id": "m01g06",
+      "q": "2026 সালের অক্টোবরে জীববৈচিত্র্য সনদ (CBD)-এর 17তম কনফারেন্স অফ দ্য পার্টিস (COP-17) কোন শহরে অনুষ্ঠিত হয়?",
+      "options": [
+        "কালি",
+        "ইয়েরেভান",
+        "মন্ট্রিয়াল",
+        "কুনমিং"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g06",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "",
+          "working": "CBD COP17 is set for Yerevan, Armenia"
+        },
+        {
+          "id": "m01g06",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "unsourced",
+          "working": "Armenia (Yerevan) was named host of CBD COP17 at COP16. Not re-checked online. https://www.cbd.int/conferences/2026"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Both agree (conf 4): Yerevan hosts CBD COP17."
+    },
+    {
+      "id": "m01g07",
+      "q": "14 অক্টোবর 2026-এ ভারতের বৃহত্তম ফেনল ও অ্যাসিটোন উৎপাদন কেন্দ্র পশ্চিমবঙ্গের কোথায় উদ্বোধন করা হয়?",
+      "options": [
+        "দুর্গাপুর",
+        "খড়্গপুর",
+        "হলদিয়া",
+        "শিলিগুড়ি"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g07",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Haldia petrochemical hub"
+        },
+        {
+          "id": "m01g07",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "unsourced",
+          "working": "Not verified. Haldia petrochemicals hub is the plausible location; needs a PIB check."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Adjudicator confirmed: Haldia phenol-acetone plant inaugurated 14 Oct 2026 (Hydrocarbon Processing, GKToday)."
+    },
+    {
+      "id": "m01g08",
+      "q": "জাপানের আইচি-নাগোয়ায় 2026 এশিয়ান গেমসে ভারত মোট কতটি পদক জিতে পদক তালিকায় চতুর্থ স্থান পায়?",
+      "options": [
+        "70",
+        "100",
+        "106",
+        "85"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g08",
+          "answer": "C",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "Unverifiable; 106 was the 2023 tally, so the year may be confused",
+          "working": "Guess"
+        },
+        {
+          "id": "m01g08",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "85 medals (21 gold, 27 silver, 37 bronze), 4th place. https://www.outlookindia.com/sports/others/india-final-medal-tally-asian-games-2026-fourth-place-standings-gold-silver-bronze-count-aichi-nagoya"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Checker 1 guessed 106 (2023 tally); checker 2 sourced 85 medals, 4th place."
+    },
+    {
+      "id": "m01g09",
+      "q": "2026 এশিয়ান গেমসের ফাইনালে 19 রানে হারিয়ে ভারতের পুরুষ ক্রিকেট দল কোন দেশকে সোনা জেতে?",
+      "options": [
+        "পাকিস্তান",
+        "শ্রীলঙ্কা",
+        "বাংলাদেশ",
+        "আফগানিস্তান"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g09",
+          "answer": "B",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "Unverifiable",
+          "working": "Guess"
+        },
+        {
+          "id": "m01g09",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://www.icc-cricket.com/news/india-defeat-pakistan-to-clinch-asian-games-gold"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Checker 1 guessed; checker 2 cited ICC: India beat Pakistan."
+    },
+    {
+      "id": "m01g10",
+      "q": "2026 সালের পুরুষদের ব্যালন ডি'অর পুরস্কার কে জিতেছেন?",
+      "options": [
+        "লামিন ইয়ামাল",
+        "হ্যারি কেন",
+        "ওউসমান দেম্বেলে",
+        "কিলিয়ান এমবাপে"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g10",
+          "answer": "A",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "Dembele won in 2025; check that the year is not swapped",
+          "working": "Guess"
+        },
+        {
+          "id": "m01g10",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Harry Kane won on 26 Oct 2026. https://www.thescore.com/news/3635375/2026-ballon-d-or-kane-ends-englands-drought-putellas-claims-3-rd-trophy"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Checker 1 guessed; checker 2 sourced Harry Kane, 26 Oct 2026."
+    },
+    {
+      "id": "m01g11",
+      "q": "এশিয়ান গেমসে ব্যক্তিগত গল্ফে সোনা জেতা প্রথম ভারতীয় মহিলা কে (2026, আইচি-নাগোয়া)?",
+      "options": [
+        "অদিতি অশোক",
+        "দীক্ষা ডাগার",
+        "প্রণবী সারথ উর্স",
+        "অবনী প্রশান্ত"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m01g11",
+          "answer": "A",
+          "confidence": 2,
+          "second_defensible": true,
+          "issue": "Unverifiable",
+          "working": "Aditi Ashok took silver in 2023"
+        },
+        {
+          "id": "m01g11",
+          "answer": "C",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "unsourced",
+          "working": "A search found no women's golf gold for India. The premise may be false; recommend dropping this question."
+        }
+      ],
+      "verdict": "replaced",
+      "note": "Checkers split (A vs C), low confidence; premise unconfirmed. Dropped to spare and replaced by m01g43."
+    },
+    {
+      "id": "m01g12",
+      "q": "2026 সালের নোবেল শান্তি পুরস্কার কে পেয়েছেন?",
+      "options": [
+        "নার্গিস মোহাম্মাদি",
+        "মারিয়া রেসা",
+        "আবি আহমেদ",
+        "নাভানেথেম (নাভি) পিল্লে"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g12",
+          "answer": "D",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "Unverified",
+          "working": "The other three options are past winners"
+        },
+        {
+          "id": "m01g12",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://www.nobelprize.org/prizes/info/all-nobel-prizes/"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Checker 2 sourced from nobelprize.org."
+    },
+    {
+      "id": "m01g13",
+      "q": "2026 সালে সাহিত্যে নোবেলজয়ী অ্যান কারসন কোন দেশের লেখক?",
+      "options": [
+        "কানাডা",
+        "যুক্তরাষ্ট্র",
+        "যুক্তরাজ্য",
+        "অস্ট্রেলিয়া"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g13",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Anne Carson is Canadian"
+        },
+        {
+          "id": "m01g13",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "unsourced",
+          "working": "Anne Carson is Canadian. The 2026 prize itself was not re-checked. https://www.nobelprize.org/prizes/literature/"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Both agree; Anne Carson is Canadian."
+    },
+    {
+      "id": "m01g14",
+      "q": "আইসকিউব নিউট্রিনো মানমন্দিরে অবদানের জন্য 2026 সালে পদার্থবিজ্ঞানে নোবেল পুরস্কার কে পেয়েছেন?",
+      "options": [
+        "তাকাআকি কাজিতা",
+        "ফ্রান্সিস হালজেন",
+        "রজার পেনরোজ",
+        "পিয়ের আগোস্তিনি"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g14",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Halzen led IceCube"
+        },
+        {
+          "id": "m01g14",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://www.nobelprize.org/prizes/info/all-nobel-prizes/"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g15",
+      "q": "2026 সালে রসায়নে নোবেল পুরস্কার ফ্রান্সের হেনরি বি. কাগানের সঙ্গে যৌথভাবে কে পেয়েছেন?",
+      "options": [
+        "জেনিফার ডাউডনা",
+        "ক্যারোলিন বের্টোজ্জি",
+        "কেনসো সোয়াই",
+        "বেঞ্জামিন লিস্ট"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g15",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Kagan and Soai both worked on nonlinear chirality and autocatalysis"
+        },
+        {
+          "id": "m01g15",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Kagan and Soai. https://www.nobelprize.org/uploads/2026/11/Slideshow_All_NobelPrizes_2026_NobelPrizeLessons.pdf"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Both agree; checker 2 sourced."
+    },
+    {
+      "id": "m01g16",
+      "q": "বিশ্বের বৃহত্তম দ্বীপ কোনটি?",
+      "options": [
+        "মাদাগাস্কার",
+        "বোর্নিও",
+        "নিউ গিনি",
+        "গ্রিনল্যান্ড"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g16",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Greenland"
+        },
+        {
+          "id": "m01g16",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Standard fact (NCERT geography)."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g17",
+      "q": "সমুদ্রপৃষ্ঠের সবচেয়ে গভীর স্থান মারিয়ানা খাত কোন মহাসাগরে অবস্থিত?",
+      "options": [
+        "প্রশান্ত মহাসাগর",
+        "আটলান্টিক মহাসাগর",
+        "ভারত মহাসাগর",
+        "উত্তর মহাসাগর"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g17",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Pacific Ocean"
+        },
+        {
+          "id": "m01g17",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Standard fact (NCERT)."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g18",
+      "q": "কোন দেশকে 'উদীয়মান সূর্যের দেশ' (Land of the Rising Sun) বলা হয়?",
+      "options": [
+        "চিন",
+        "জাপান",
+        "দক্ষিণ কোরিয়া",
+        "থাইল্যান্ড"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g18",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Japan"
+        },
+        {
+          "id": "m01g18",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Standard fact."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g19",
+      "q": "বিশ্বের সর্বনিম্ন স্থলভাগ (সমুদ্রপৃষ্ঠের নিচে প্রায় 430 মিটার) কোন জলাশয়ের তীর?",
+      "options": [
+        "কাস্পিয়ান সাগর",
+        "লোহিত সাগর",
+        "মৃত সাগর",
+        "আরল সাগর"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g19",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Dead Sea"
+        },
+        {
+          "id": "m01g19",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Standard fact."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g20",
+      "q": "বিশ্বের সর্বোচ্চ পর্বতশৃঙ্গ মাউন্ট এভারেস্ট কোন দুটি দেশের সীমান্তে অবস্থিত?",
+      "options": [
+        "ভারত ও নেপাল",
+        "ভারত ও চিন",
+        "নেপাল ও ভুটান",
+        "নেপাল ও চিন"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g20",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Nepal and China"
+        },
+        {
+          "id": "m01g20",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Standard fact."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g21",
+      "q": "বিশ্বের গভীরতম হ্রদ বৈকাল কোন দেশে অবস্থিত?",
+      "options": [
+        "রাশিয়া",
+        "কাজাখস্তান",
+        "কানাডা",
+        "চিন"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g21",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Russia"
+        },
+        {
+          "id": "m01g21",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Standard fact."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g22",
+      "q": "কলিঙ্গ যুদ্ধের (খ্রিস্টপূর্ব 261) ভয়াবহতা দেখে মৌর্য সম্রাট অশোক কোন ধর্ম গ্রহণ করেন?",
+      "options": [
+        "জৈন ধর্ম",
+        "বৌদ্ধ ধর্ম",
+        "আজীবিক ধর্ম",
+        "শৈব ধর্ম"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g22",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Buddhism"
+        },
+        {
+          "id": "m01g22",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT history."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g23",
+      "q": "মুহম্মদ ঘুরি তরাইনের দ্বিতীয় যুদ্ধে পৃথ্বীরাজ চৌহানকে কোন সালে পরাজিত করেন?",
+      "options": [
+        "1191",
+        "1206",
+        "1192",
+        "1175"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g23",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "1192"
+        },
+        {
+          "id": "m01g23",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT: 1192."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g24",
+      "q": "1857 সালের মহাবিদ্রোহ প্রথম কোথায় শুরু হয় (10 মে)?",
+      "options": [
+        "ব্যারাকপুর",
+        "কানপুর",
+        "ঝাঁসি",
+        "মিরাট"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g24",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Meerut"
+        },
+        {
+          "id": "m01g24",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT: Meerut, 10 May 1857."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g25",
+      "q": "1929 সালের লাহোর অধিবেশনে, যেখানে 'পূর্ণ স্বরাজ'-এর প্রস্তাব নেওয়া হয়, কংগ্রেসের সভাপতি কে ছিলেন?",
+      "options": [
+        "জওহরলাল নেহরু",
+        "মহাত্মা গান্ধি",
+        "সুভাষচন্দ্র বসু",
+        "মতিলাল নেহরু"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g25",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Jawaharlal Nehru"
+        },
+        {
+          "id": "m01g25",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g26",
+      "q": "1932 সালের পুনা চুক্তিতে দলিত (অনগ্রসর) শ্রেণির পক্ষে কে স্বাক্ষর করেন?",
+      "options": [
+        "জগজীবন রাম",
+        "বি. আর. আম্বেদকর",
+        "এম. সি. রাজা",
+        "মহম্মদ আলি জিন্নাহ"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g26",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Ambedkar"
+        },
+        {
+          "id": "m01g26",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g27",
+      "q": "ব্রহ্মপুত্র নদ তিব্বতে কী নামে পরিচিত?",
+      "options": [
+        "সিন্ধু",
+        "কোসি",
+        "সাংপো (ইয়ারলুং সাংপো)",
+        "তিস্তা"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g27",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Yarlung Tsangpo"
+        },
+        {
+          "id": "m01g27",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT geography."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g28",
+      "q": "শ্রীনগর ও লেহ্-কে সংযুক্তকারী জাতীয় সড়ক কোন গিরিপথ দিয়ে গেছে?",
+      "options": [
+        "নাথু লা",
+        "শিপকি লা",
+        "বানিহাল",
+        "জোজি লা"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g28",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Zoji La"
+        },
+        {
+          "id": "m01g28",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT: Zoji La on NH1."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g29",
+      "q": "পূর্বঘাট ও পশ্চিমঘাট পর্বতমালা যেখানে এসে মিলিত হয়েছে, সেই পাহাড় কোনটি?",
+      "options": [
+        "নীলগিরি",
+        "আরাবল্লী",
+        "সাতপুরা",
+        "বিন্ধ্য"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g29",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Nilgiri"
+        },
+        {
+          "id": "m01g29",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g30",
+      "q": "হিমালয়ের সবচেয়ে দক্ষিণের ও সবচেয়ে নিচু পর্বতশ্রেণি কোনটি?",
+      "options": [
+        "হিমাদ্রি",
+        "শিবালিক",
+        "হিমাচল",
+        "ট্রান্স-হিমালয়"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g30",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Shivalik"
+        },
+        {
+          "id": "m01g30",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g31",
+      "q": "পশ্চিমবঙ্গের রাজ্য প্রাণী কোনটি?",
+      "options": [
+        "রয়েল বেঙ্গল টাইগার",
+        "একশৃঙ্গ গন্ডার",
+        "মেছো বিড়াল",
+        "হাতি"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g31",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Fishing cat"
+        },
+        {
+          "id": "m01g31",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "WB state animal is the fishing cat (WB Forest Dept)."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g32",
+      "q": "পশ্চিমবঙ্গের কোন শহর একসময় ফরাসি উপনিবেশ ছিল?",
+      "options": [
+        "শ্রীরামপুর",
+        "বর্ধমান",
+        "কৃষ্ণনগর",
+        "চন্দননগর"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g32",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Chandannagar"
+        },
+        {
+          "id": "m01g32",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Standard fact."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g33",
+      "q": "1757 সালের পলাশীর যুদ্ধ পশ্চিমবঙ্গের কোন জেলায় সংঘটিত হয়?",
+      "options": [
+        "নদিয়া",
+        "মুর্শিদাবাদ",
+        "হুগলি",
+        "বীরভূম"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m01g33",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": true,
+          "issue": "Plassey is in Nadia today but sits near the Murshidabad border; some sources say Murshidabad",
+          "working": "Palashi, Nadia"
+        },
+        {
+          "id": "m01g33",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": true,
+          "issue": "ambiguous",
+          "working": "Palashi is in present-day Nadia district. Some books say Murshidabad because the battle was near Murshidabad."
+        }
+      ],
+      "verdict": "replaced",
+      "note": "Both checkers flagged Nadia vs Murshidabad ambiguity. Dropped to spare and replaced by m01g46."
+    },
+    {
+      "id": "m01g34",
+      "q": "পশ্চিমবঙ্গের জনপ্রিয় সমুদ্রসৈকত দীঘা কোন জেলায় অবস্থিত?",
+      "options": [
+        "দক্ষিণ 24 পরগনা",
+        "পূর্ব মেদিনীপুর",
+        "উত্তর 24 পরগনা",
+        "হাওড়া"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g34",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Purba Medinipur"
+        },
+        {
+          "id": "m01g34",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Standard fact."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g35",
+      "q": "1976 সালে কোন কমিটির সুপারিশে ভারতের সংবিধানে মৌলিক কর্তব্য যুক্ত হয়?",
+      "options": [
+        "বলবন্ত রাই মেহতা কমিটি",
+        "সরকারিয়া কমিশন",
+        "স্বরণ সিং কমিটি",
+        "অশোক মেহতা কমিটি"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g35",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Swaran Singh Committee"
+        },
+        {
+          "id": "m01g35",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT polity."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g36",
+      "q": "বর্তমানে ভারতের সংবিধানে মৌলিক কর্তব্যের সংখ্যা কত?",
+      "options": [
+        "10",
+        "9",
+        "12",
+        "11"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g36",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "11"
+        },
+        {
+          "id": "m01g36",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Article 51A: 11 duties."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g37",
+      "q": "ভারতের সংবিধানের প্রস্তাবনা কোন প্রস্তাবের আদর্শের ভিত্তিতে রচিত?",
+      "options": [
+        "জওহরলাল নেহরু উত্থাপিত উদ্দেশ্য প্রস্তাব (1946)",
+        "আগস্ট প্রস্তাব (1940)",
+        "লাহোর প্রস্তাব (1940)",
+        "ক্যাবিনেট মিশন প্রস্তাব"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g37",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Objectives Resolution"
+        },
+        {
+          "id": "m01g37",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g38",
+      "q": "ভারতে পণ্য ও পরিষেবা কর (GST) কোন সালের 1 জুলাই কার্যকর হয়?",
+      "options": [
+        "2015",
+        "2017",
+        "2016",
+        "2019"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g38",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "2017"
+        },
+        {
+          "id": "m01g38",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "GST took effect 1 July 2017."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g39",
+      "q": "মানবদেহের বৃহত্তম গ্রন্থি কোনটি?",
+      "options": [
+        "অগ্ন্যাশয়",
+        "থাইরয়েড",
+        "যকৃৎ",
+        "লালাগ্রন্থি"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g39",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Liver"
+        },
+        {
+          "id": "m01g39",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT biology."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g40",
+      "q": "প্রাপ্তবয়স্ক মানুষের লোহিত রক্তকণিকা প্রধানত কোথায় তৈরি হয়?",
+      "options": [
+        "প্লীহায়",
+        "যকৃতে",
+        "বৃক্কে",
+        "অস্থিমজ্জায়"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g40",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Bone marrow"
+        },
+        {
+          "id": "m01g40",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT biology."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g41",
+      "q": "অক্টোবর 2026-এ অন্ধ্রপ্রদেশ-ইয়ানাম উপকূলে কাকিনাডার কাছে আছড়ে পড়া অতি তীব্র ঘূর্ণিঝড়ের নাম কী?",
+      "options": [
+        "মোন্থা",
+        "আরনাব",
+        "ডানা",
+        "মিগজাউম"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m01g41",
+          "answer": "A",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "Cyclone Montha hit Kakinada in October 2025, not 2026; the year looks wrong",
+          "working": "Montha"
+        },
+        {
+          "id": "m01g41",
+          "answer": "B",
+          "confidence": 2,
+          "second_defensible": true,
+          "issue": "unsourced",
+          "working": "Not verified. Montha hit near Kakinada in Oct 2025, not 2026. Arnab is a later name on the IMD list. Check the IMD page before keeping this question. https://mausam.imd.gov.in"
+        }
+      ],
+      "verdict": "unverified",
+      "note": "Spare, not used: checkers split and year doubtful."
+    },
+    {
+      "id": "m01g42",
+      "q": "2026 সালে আইএমএফ ও বিশ্বব্যাংক গোষ্ঠীর বার্ষিক সভা কোন শহরে অনুষ্ঠিত হয়?",
+      "options": [
+        "ওয়াশিংটন ডি.সি.",
+        "মারাকেশ",
+        "ব্যাংকক",
+        "টোকিও"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m01g42",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Bangkok hosts the 2026 Annual Meetings"
+        },
+        {
+          "id": "m01g42",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://www.imf.org/en/meetings/2026/annual"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g43",
+      "q": "2030 সালে 21তম এশিয়ান গেমস কোন শহরে অনুষ্ঠিত হবে?",
+      "options": [
+        "রিয়াদ",
+        "জাকার্তা",
+        "হ্যাংঝৌ",
+        "দোহা"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g43",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Doha 2030"
+        },
+        {
+          "id": "m01g43",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "OCA awarded the 2030 Games to Doha."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Clean spare promoted to replace m01g11 (sports)."
+    },
+    {
+      "id": "m01g44",
+      "q": "2026 সালে অর্থনীতিতে নোবেল স্মারক পুরস্কার রবার্ট হলের সঙ্গে যৌথভাবে কে পেয়েছেন?",
+      "options": [
+        "মাইকেল উডফোর্ড",
+        "বেন বার্ন্যাঙ্কি",
+        "পল ক্রুগম্যান",
+        "ক্লডিয়া গোল্ডিন"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m01g44",
+          "answer": "A",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "Unverified",
+          "working": "Hall and Woodford fit a joint macro prize"
+        },
+        {
+          "id": "m01g44",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://www.nobelprize.org/prizes/info/all-nobel-prizes/"
+        }
+      ],
+      "verdict": "unverified",
+      "note": "Spare, not used."
+    },
+    {
+      "id": "m01g45",
+      "q": "বিশ্বের উচ্চতম জলপ্রপাত অ্যাঞ্জেল জলপ্রপাত কোন দেশে অবস্থিত?",
+      "options": [
+        "ব্রাজিল",
+        "ভেনেজুয়েলা",
+        "যুক্তরাষ্ট্র",
+        "জিম্বাবোয়ে"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m01g45",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Venezuela"
+        },
+        {
+          "id": "m01g45",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Standard fact."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with the key at high confidence."
+    },
+    {
+      "id": "m01g46",
+      "q": "বাংলার শেষ স্বাধীন নবাব কে ছিলেন?",
+      "options": [
+        "মীর জাফর",
+        "আলিবর্দি খাঁ",
+        "সিরাজউদ্দৌলা",
+        "মীর কাশিম"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m01g46",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "",
+          "working": "Siraj-ud-Daulah"
+        },
+        {
+          "id": "m01g46",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Standard fact."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Clean spare promoted to replace m01g33 (West Bengal)."
+    }
+  ]
+}

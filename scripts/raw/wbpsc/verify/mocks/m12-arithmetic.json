@@ -1,810 +1,810 @@
 {
- "file": "m12-arithmetic.json",
- "checks": [
-  {
-   "id": "m12a01",
-   "q": "83*47 সংখ্যাটি 11 দ্বারা বিভাজ্য হলে * চিহ্নিত স্থানের অঙ্কটি কত?",
-   "options": [
-    "3",
-    "1",
-    "5",
-    "7"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
+  "file": "m12-arithmetic.json",
+  "checks": [
     {
-     "id": "m12a01",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "8-3+x-4+7=8+x divisible by 11 → x=3"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a02",
-   "q": "তিন অঙ্কের বৃহত্তম যে সংখ্যাটি 13 দ্বারা বিভাজ্য, সেটি কত?",
-   "options": [
-    "989",
-    "975",
-    "988",
-    "986"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
+      "id": "m12a01",
+      "q": "83*47 সংখ্যাটি 11 দ্বারা বিভাজ্য হলে * চিহ্নিত স্থানের অঙ্কটি কত?",
+      "options": [
+        "3",
+        "1",
+        "5",
+        "7"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a01",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "8-3+x-4+7=8+x divisible by 11 → x=3"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a02",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "13×76=988"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a03",
-   "q": "একজন ব্যক্তি তাঁর সম্পত্তির {{frac:1/3}} অংশ ছেলেকে দিলেন এবং বাকি অংশের {{frac:1/4}} অংশ মেয়েকে দিলেন। এরপর তাঁর কাছে 90000 টাকা রইল। তাঁর মোট সম্পত্তির মূল্য কত ছিল?",
-   "options": [
-    "120000 টাকা",
-    "135000 টাকা",
-    "180000 টাকা",
-    "150000 টাকা"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
+      "id": "m12a02",
+      "q": "তিন অঙ্কের বৃহত্তম যে সংখ্যাটি 13 দ্বারা বিভাজ্য, সেটি কত?",
+      "options": [
+        "989",
+        "975",
+        "988",
+        "986"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a02",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "13×76=988"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a03",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "left = 2/3×3/4 = 1/2 → 180000"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a04",
-   "q": "0.{{dot:8}} × 0.{{dot:3}} ÷ 0.{{dot:4}}-এর মান কত?",
-   "options": [
-    "{{frac:8/27}}",
-    "{{frac:3/2}}",
-    "{{frac:2/3}}",
-    "{{frac:4/9}}"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
+      "id": "m12a03",
+      "q": "একজন ব্যক্তি তাঁর সম্পত্তির {{frac:1/3}} অংশ ছেলেকে দিলেন এবং বাকি অংশের {{frac:1/4}} অংশ মেয়েকে দিলেন। এরপর তাঁর কাছে 90000 টাকা রইল। তাঁর মোট সম্পত্তির মূল্য কত ছিল?",
+      "options": [
+        "120000 টাকা",
+        "135000 টাকা",
+        "180000 টাকা",
+        "150000 টাকা"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a03",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "left = 2/3×3/4 = 1/2 → 180000"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a04",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "(8/9)(3/9)÷(4/9)=2/3"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a05",
-   "q": "(9.6 × 9.6 − 2.4 × 2.4) ÷ (9.6 − 2.4)-এর মান কত?",
-   "options": [
-    "7.2",
-    "14.4",
-    "12",
-    "6"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
+      "id": "m12a04",
+      "q": "0.{{dot:8}} × 0.{{dot:3}} ÷ 0.{{dot:4}}-এর মান কত?",
+      "options": [
+        "{{frac:8/27}}",
+        "{{frac:3/2}}",
+        "{{frac:2/3}}",
+        "{{frac:4/9}}"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a04",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "(8/9)(3/9)÷(4/9)=2/3"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a05",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "a+b=12"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a06",
-   "q": "√(31 + √(21 + √16))-এর মান কত?",
-   "options": [
-    "5",
-    "7",
-    "6",
-    "4"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
+      "id": "m12a05",
+      "q": "(9.6 × 9.6 − 2.4 × 2.4) ÷ (9.6 − 2.4)-এর মান কত?",
+      "options": [
+        "7.2",
+        "14.4",
+        "12",
+        "6"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a05",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "a+b=12"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a06",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "√16=4, √25=5, √36=6"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a07",
-   "q": "কোন ক্ষুদ্রতম সংখ্যাকে 6, 8 ও 12 দিয়ে ভাগ করলে প্রতিক্ষেত্রে ভাগশেষ 5 থাকে, কিন্তু সংখ্যাটি 7 দ্বারা নিঃশেষে বিভাজ্য?",
-   "options": [
-    "53",
-    "77",
-    "101",
-    "29"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
+      "id": "m12a06",
+      "q": "√(31 + √(21 + √16))-এর মান কত?",
+      "options": [
+        "5",
+        "7",
+        "6",
+        "4"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a06",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "√16=4, √25=5, √36=6"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a07",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "24k+5: 29, 53, 77; 77=7×11"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a08",
-   "q": "একজন মিষ্টি-বিক্রেতার কাছে 144টি রসগোল্লা, 180টি সন্দেশ ও 216টি লাড্ডু আছে। তিনি এগুলি সমান সংখ্যার বাক্সে এমনভাবে সাজাতে চান যাতে প্রতি বাক্সে একই ধরনের মিষ্টি থাকে এবং প্রতি বাক্সে মিষ্টির সংখ্যা সমান হয়। প্রতি বাক্সে সর্বাধিক কটি মিষ্টি রাখা যাবে?",
-   "options": [
-    "12",
-    "36",
-    "24",
-    "18"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
+      "id": "m12a07",
+      "q": "কোন ক্ষুদ্রতম সংখ্যাকে 6, 8 ও 12 দিয়ে ভাগ করলে প্রতিক্ষেত্রে ভাগশেষ 5 থাকে, কিন্তু সংখ্যাটি 7 দ্বারা নিঃশেষে বিভাজ্য?",
+      "options": [
+        "53",
+        "77",
+        "101",
+        "29"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a07",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "24k+5: 29, 53, 77; 77=7×11"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a08",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "HCF(144,180,216)=36"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a09",
-   "q": "চার অঙ্কের বৃহত্তম যে সংখ্যাকে 12, 15 ও 18 দিয়ে ভাগ করলে প্রতিক্ষেত্রে ভাগশেষ 5 থাকে, সেটি কত?",
-   "options": [
-    "9900",
-    "9725",
-    "9905",
-    "9965"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
+      "id": "m12a08",
+      "q": "একজন মিষ্টি-বিক্রেতার কাছে 144টি রসগোল্লা, 180টি সন্দেশ ও 216টি লাড্ডু আছে। তিনি এগুলি সমান সংখ্যার বাক্সে এমনভাবে সাজাতে চান যাতে প্রতি বাক্সে একই ধরনের মিষ্টি থাকে এবং প্রতি বাক্সে মিষ্টির সংখ্যা সমান হয়। প্রতি বাক্সে সর্বাধিক কটি মিষ্টি রাখা যাবে?",
+      "options": [
+        "12",
+        "36",
+        "24",
+        "18"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a08",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "HCF(144,180,216)=36"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a09",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "LCM 180; 180×55=9900; 9900+5=9905"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a10",
-   "q": "ক, খ ও গ তিনজন অংশীদার যথাক্রমে 8000 টাকা 12 মাসের জন্য, 12000 টাকা 9 মাসের জন্য এবং 6000 টাকা 8 মাসের জন্য ব্যবসায় খাটায়। বছরের শেষে মোট লাভ 10500 টাকা হলে খ-এর অংশ কত?",
-   "options": [
-    "4000 টাকা",
-    "4500 টাকা",
-    "3600 টাকা",
-    "5000 টাকা"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
+      "id": "m12a09",
+      "q": "চার অঙ্কের বৃহত্তম যে সংখ্যাকে 12, 15 ও 18 দিয়ে ভাগ করলে প্রতিক্ষেত্রে ভাগশেষ 5 থাকে, সেটি কত?",
+      "options": [
+        "9900",
+        "9725",
+        "9905",
+        "9965"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a09",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "LCM 180; 180×55=9900; 9900+5=9905"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a10",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "96000:108000:48000=8:9:4; 9/21×10500=4500"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a11",
-   "q": "7 জন ব্যক্তির গড় বয়স 36 বছর। তাদের মধ্যে 48 বছর বয়সী একজন চলে গিয়ে নতুন একজন এলে গড় বয়স 35 বছর হয়। নতুন ব্যক্তির বয়স কত?",
-   "options": [
-    "40 বছর",
-    "41 বছর",
-    "43 বছর",
-    "35 বছর"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
+      "id": "m12a10",
+      "q": "ক, খ ও গ তিনজন অংশীদার যথাক্রমে 8000 টাকা 12 মাসের জন্য, 12000 টাকা 9 মাসের জন্য এবং 6000 টাকা 8 মাসের জন্য ব্যবসায় খাটায়। বছরের শেষে মোট লাভ 10500 টাকা হলে খ-এর অংশ কত?",
+      "options": [
+        "4000 টাকা",
+        "4500 টাকা",
+        "3600 টাকা",
+        "5000 টাকা"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a10",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "96000:108000:48000=8:9:4; 9/21×10500=4500"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a11",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "252-48=204; 245-204=41"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a12",
-   "q": "প্রথম পাঁচটি মৌলিক সংখ্যার গড় কত?",
-   "options": [
-    "5",
-    "6.2",
-    "5.8",
-    "5.6"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
+      "id": "m12a11",
+      "q": "7 জন ব্যক্তির গড় বয়স 36 বছর। তাদের মধ্যে 48 বছর বয়সী একজন চলে গিয়ে নতুন একজন এলে গড় বয়স 35 বছর হয়। নতুন ব্যক্তির বয়স কত?",
+      "options": [
+        "40 বছর",
+        "41 বছর",
+        "43 বছর",
+        "35 বছর"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a11",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "252-48=204; 245-204=41"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a12",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "(2+3+5+7+11)/5=5.6"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a13",
-   "q": "1560 টাকা তিন ভাইয়ের মধ্যে {{frac:1/2}} : {{frac:1/3}} : {{frac:1/4}} অনুপাতে ভাগ করা হল। সবচেয়ে কম অংশ কত টাকা?",
-   "options": [
-    "480 টাকা",
-    "720 টাকা",
-    "520 টাকা",
-    "360 টাকা"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
+      "id": "m12a12",
+      "q": "প্রথম পাঁচটি মৌলিক সংখ্যার গড় কত?",
+      "options": [
+        "5",
+        "6.2",
+        "5.8",
+        "5.6"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a12",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "(2+3+5+7+11)/5=5.6"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a13",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "6:4:3, total 13 parts; 1560/13=120; 3×120=360"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a14",
-   "q": "x : 18 = 32 : x হলে x-এর ধনাত্মক মান কত?",
-   "options": [
-    "18",
-    "32",
-    "36",
-    "24"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
+      "id": "m12a13",
+      "q": "1560 টাকা তিন ভাইয়ের মধ্যে {{frac:1/2}} : {{frac:1/3}} : {{frac:1/4}} অনুপাতে ভাগ করা হল। সবচেয়ে কম অংশ কত টাকা?",
+      "options": [
+        "480 টাকা",
+        "720 টাকা",
+        "520 টাকা",
+        "360 টাকা"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a13",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "6:4:3, total 13 parts; 1560/13=120; 3×120=360"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a14",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "x²=576, x=24"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a15",
-   "q": "ক-এর আয় খ-এর আয়ের 80% এবং খ-এর আয় গ-এর আয়ের 50%। গ-এর আয় 25000 টাকা হলে ক-এর আয় কত?",
-   "options": [
-    "12500 টাকা",
-    "20000 টাকা",
-    "8000 টাকা",
-    "10000 টাকা"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
+      "id": "m12a14",
+      "q": "x : 18 = 32 : x হলে x-এর ধনাত্মক মান কত?",
+      "options": [
+        "18",
+        "32",
+        "36",
+        "24"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a14",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "x²=576, x=24"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a15",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "খ=12500; ক=0.8×12500=10000"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a16",
-   "q": "একটি দ্রব্যের দাম 25% বাড়ল। মাসিক খরচ অপরিবর্তিত রাখতে ওই দ্রব্যের ব্যবহার কত শতাংশ কমাতে হবে?",
-   "options": [
-    "25%",
-    "20%",
-    "15%",
-    "{{frac:80/3}}%"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
+      "id": "m12a15",
+      "q": "ক-এর আয় খ-এর আয়ের 80% এবং খ-এর আয় গ-এর আয়ের 50%। গ-এর আয় 25000 টাকা হলে ক-এর আয় কত?",
+      "options": [
+        "12500 টাকা",
+        "20000 টাকা",
+        "8000 টাকা",
+        "10000 টাকা"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a15",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "খ=12500; ক=0.8×12500=10000"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a16",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "25/125=20%"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a17",
-   "q": "একটি ঝুড়ির আমের 12% পচা। ভালো আমের সংখ্যা 440 হলে ঝুড়িতে মোট আম কটি ছিল?",
-   "options": [
-    "500",
-    "528",
-    "450",
-    "520"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
+      "id": "m12a16",
+      "q": "একটি দ্রব্যের দাম 25% বাড়ল। মাসিক খরচ অপরিবর্তিত রাখতে ওই দ্রব্যের ব্যবহার কত শতাংশ কমাতে হবে?",
+      "options": [
+        "25%",
+        "20%",
+        "15%",
+        "{{frac:80/3}}%"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a16",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "25/125=20%"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a17",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "440/0.88=500"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a18",
-   "q": "বার্ষিক 4% সরল সুদের হারে কত টাকা 5 বছরে সুদে-আসলে 7200 টাকা হবে?",
-   "options": [
-    "6000 টাকা",
-    "5760 টাকা",
-    "6200 টাকা",
-    "5000 টাকা"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
+      "id": "m12a17",
+      "q": "একটি ঝুড়ির আমের 12% পচা। ভালো আমের সংখ্যা 440 হলে ঝুড়িতে মোট আম কটি ছিল?",
+      "options": [
+        "500",
+        "528",
+        "450",
+        "520"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a17",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "440/0.88=500"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a18",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "7200/1.2=6000"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a19",
-   "q": "বার্ষিক 5% সরল সুদের হারে 4000 টাকার 2 বছর 3 মাসের সুদ কত?",
-   "options": [
-    "450 টাকা",
-    "400 টাকা",
-    "500 টাকা",
-    "460 টাকা"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
+      "id": "m12a18",
+      "q": "বার্ষিক 4% সরল সুদের হারে কত টাকা 5 বছরে সুদে-আসলে 7200 টাকা হবে?",
+      "options": [
+        "6000 টাকা",
+        "5760 টাকা",
+        "6200 টাকা",
+        "5000 টাকা"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a18",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "7200/1.2=6000"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a19",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "4000×0.05×2.25=450"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a20",
-   "q": "12500 টাকার বার্ষিক 8% চক্রবৃদ্ধি হারে 2 বছরের চক্রবৃদ্ধি সুদ কত?",
-   "options": [
-    "2000 টাকা",
-    "2080 টাকা",
-    "14580 টাকা",
-    "1980 টাকা"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
+      "id": "m12a19",
+      "q": "বার্ষিক 5% সরল সুদের হারে 4000 টাকার 2 বছর 3 মাসের সুদ কত?",
+      "options": [
+        "450 টাকা",
+        "400 টাকা",
+        "500 টাকা",
+        "460 টাকা"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a19",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "4000×0.05×2.25=450"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a20",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "12500×1.1664=14580; CI=2080"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a21",
-   "q": "একটি জিনিস 20% ক্ষতিতে 960 টাকায় বিক্রি করা হল। জিনিসটি 25% লাভে বিক্রি করতে হলে বিক্রয়মূল্য কত হওয়া উচিত?",
-   "options": [
-    "1200 টাকা",
-    "1500 টাকা",
-    "1320 টাকা",
-    "1440 টাকা"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
+      "id": "m12a20",
+      "q": "12500 টাকার বার্ষিক 8% চক্রবৃদ্ধি হারে 2 বছরের চক্রবৃদ্ধি সুদ কত?",
+      "options": [
+        "2000 টাকা",
+        "2080 টাকা",
+        "14580 টাকা",
+        "1980 টাকা"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a20",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "12500×1.1664=14580; CI=2080"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a21",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "CP=960/0.8=1200; 1200×1.25=1500"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a22",
-   "q": "একজন ফল-বিক্রেতা ডজন প্রতি 96 টাকা দরে কমলালেবু কিনে প্রতিটি 10 টাকা দরে বিক্রি করলেন। তাঁর শতকরা লাভ কত?",
-   "options": [
-    "20%",
-    "15%",
-    "{{frac:100/3}}%",
-    "25%"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
+      "id": "m12a21",
+      "q": "একটি জিনিস 20% ক্ষতিতে 960 টাকায় বিক্রি করা হল। জিনিসটি 25% লাভে বিক্রি করতে হলে বিক্রয়মূল্য কত হওয়া উচিত?",
+      "options": [
+        "1200 টাকা",
+        "1500 টাকা",
+        "1320 টাকা",
+        "1440 টাকা"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a21",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "CP=960/0.8=1200; 1200×1.25=1500"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a22",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "CP 8 each, SP 10 → 25%"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a23",
-   "q": "একটি সাইকেল 3600 টাকায় কিনে মেরামতের জন্য 400 টাকা খরচ করে 4800 টাকায় বিক্রি করা হল। শতকরা লাভ কত?",
-   "options": [
-    "25%",
-    "15%",
-    "22%",
-    "20%"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
+      "id": "m12a22",
+      "q": "একজন ফল-বিক্রেতা ডজন প্রতি 96 টাকা দরে কমলালেবু কিনে প্রতিটি 10 টাকা দরে বিক্রি করলেন। তাঁর শতকরা লাভ কত?",
+      "options": [
+        "20%",
+        "15%",
+        "{{frac:100/3}}%",
+        "25%"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a22",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "CP 8 each, SP 10 → 25%"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a23",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "CP 4000, profit 800 → 20%"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a24",
-   "q": "150 মিটার লম্বা একটি ট্রেন ঘণ্টায় 90 কিমি. বেগে চলে 350 মিটার লম্বা একটি সেতু সম্পূর্ণ পার হতে কত সময় নেবে?",
-   "options": [
-    "20 সেকেন্ড",
-    "14 সেকেন্ড",
-    "24 সেকেন্ড",
-    "16 সেকেন্ড"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
+      "id": "m12a23",
+      "q": "একটি সাইকেল 3600 টাকায় কিনে মেরামতের জন্য 400 টাকা খরচ করে 4800 টাকায় বিক্রি করা হল। শতকরা লাভ কত?",
+      "options": [
+        "25%",
+        "15%",
+        "22%",
+        "20%"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a23",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "CP 4000, profit 800 → 20%"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a24",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "500 m ÷ 25 m/s = 20 s"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a25",
-   "q": "রবি ঘণ্টায় 12 কিমি. বেগে সাইকেলে একটি পথে রওনা দিলেন। 2 ঘণ্টা পরে সুজয় একই স্থান থেকে একই পথে ঘণ্টায় 20 কিমি. বেগে মোটরসাইকেলে রওনা দিলেন। সুজয় রওনা দেওয়ার কত ঘণ্টা পরে রবিকে ধরবেন?",
-   "options": [
-    "4 ঘণ্টা",
-    "5 ঘণ্টা",
-    "3 ঘণ্টা",
-    "2 ঘণ্টা"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
+      "id": "m12a24",
+      "q": "150 মিটার লম্বা একটি ট্রেন ঘণ্টায় 90 কিমি. বেগে চলে 350 মিটার লম্বা একটি সেতু সম্পূর্ণ পার হতে কত সময় নেবে?",
+      "options": [
+        "20 সেকেন্ড",
+        "14 সেকেন্ড",
+        "24 সেকেন্ড",
+        "16 সেকেন্ড"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a24",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "500 m ÷ 25 m/s = 20 s"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a25",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "24 km lead ÷ 8 km/h = 3 h"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a26",
-   "q": "একটি গাড়ি 45 মিনিটে 36 কিমি. যায়। একই বেগে 2 ঘণ্টা 30 মিনিটে গাড়িটি কত কিমি. যাবে?",
-   "options": [
-    "120 কিমি.",
-    "108 কিমি.",
-    "96 কিমি.",
-    "144 কিমি."
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
+      "id": "m12a25",
+      "q": "রবি ঘণ্টায় 12 কিমি. বেগে সাইকেলে একটি পথে রওনা দিলেন। 2 ঘণ্টা পরে সুজয় একই স্থান থেকে একই পথে ঘণ্টায় 20 কিমি. বেগে মোটরসাইকেলে রওনা দিলেন। সুজয় রওনা দেওয়ার কত ঘণ্টা পরে রবিকে ধরবেন?",
+      "options": [
+        "4 ঘণ্টা",
+        "5 ঘণ্টা",
+        "3 ঘণ্টা",
+        "2 ঘণ্টা"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a25",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "24 km lead ÷ 8 km/h = 3 h"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a26",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "48 km/h × 2.5 h = 120"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a27",
-   "q": "ক একা একটি কাজ 15 দিনে এবং খ একা ওই কাজ 10 দিনে করতে পারেন। তাঁরা পর্যায়ক্রমে একদিন করে কাজ করেন; প্রথম দিন ক শুরু করেন। কাজটি কত দিনে শেষ হবে?",
-   "options": [
-    "12 দিন",
-    "11 দিন",
-    "13 দিন",
-    "6 দিন"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
+      "id": "m12a26",
+      "q": "একটি গাড়ি 45 মিনিটে 36 কিমি. যায়। একই বেগে 2 ঘণ্টা 30 মিনিটে গাড়িটি কত কিমি. যাবে?",
+      "options": [
+        "120 কিমি.",
+        "108 কিমি.",
+        "96 কিমি.",
+        "144 কিমি."
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a26",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "48 km/h × 2.5 h = 120"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a27",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "each 2-day pair does 1/6 of the work; 6 pairs = 12 days"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a28",
-   "q": "12 জন শ্রমিক একটি কাজ 10 দিনে শেষ করতে পারে। 4 দিন কাজ করার পর 4 জন শ্রমিক চলে গেল। বাকি কাজ শেষ করতে আরও কত দিন লাগবে?",
-   "options": [
-    "12 দিন",
-    "6 দিন",
-    "7{{frac:1/2}} দিন",
-    "9 দিন"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
+      "id": "m12a27",
+      "q": "ক একা একটি কাজ 15 দিনে এবং খ একা ওই কাজ 10 দিনে করতে পারেন। তাঁরা পর্যায়ক্রমে একদিন করে কাজ করেন; প্রথম দিন ক শুরু করেন। কাজটি কত দিনে শেষ হবে?",
+      "options": [
+        "12 দিন",
+        "11 দিন",
+        "13 দিন",
+        "6 দিন"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a27",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "each 2-day pair does 1/6 of the work; 6 pairs = 12 days"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a28",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "120 man-days total; 72 left; 72/8=9"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a29",
-   "q": "8 মিটার লম্বা ও 6 মিটার চওড়া একটি ঘরের মেঝে 40 সেমি. বাহুবিশিষ্ট বর্গাকার টাইল দিয়ে মুড়তে কতগুলি টাইল লাগবে?",
-   "options": [
-    "120",
-    "240",
-    "480",
-    "300"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
+      "id": "m12a28",
+      "q": "12 জন শ্রমিক একটি কাজ 10 দিনে শেষ করতে পারে। 4 দিন কাজ করার পর 4 জন শ্রমিক চলে গেল। বাকি কাজ শেষ করতে আরও কত দিন লাগবে?",
+      "options": [
+        "12 দিন",
+        "6 দিন",
+        "7{{frac:1/2}} দিন",
+        "9 দিন"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a28",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "120 man-days total; 72 left; 72/8=9"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a29",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "480000/1600=300"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a30",
-   "q": "একটি ঘড়ি প্রতি ঘণ্টায় 3 মিনিট করে ধীরে চলে। সকাল 8টায় ঘড়িটি ঠিক সময়ে মেলানো হল। আসল সময় যখন বেলা 2টা, তখন ঘড়িটিতে কটা বাজবে?",
-   "options": [
-    "1টা 42 মিনিট",
-    "2টা 18 মিনিট",
-    "1টা 18 মিনিট",
-    "1টা 48 মিনিট"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
+      "id": "m12a29",
+      "q": "8 মিটার লম্বা ও 6 মিটার চওড়া একটি ঘরের মেঝে 40 সেমি. বাহুবিশিষ্ট বর্গাকার টাইল দিয়ে মুড়তে কতগুলি টাইল লাগবে?",
+      "options": [
+        "120",
+        "240",
+        "480",
+        "300"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a29",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "480000/1600=300"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a30",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "6 h × 57 min = 342 min = 5 h 42 min after 8 → 1:42"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a31",
-   "q": "দুটি সংখ্যার অনুপাত 4 : 7 এবং তাদের ল.সা.গু. 420। সংখ্যা দুটির গ.সা.গু. কত?",
-   "options": [
-    "15",
-    "10",
-    "12",
-    "20"
-   ],
-   "answer": "A",
-   "spare": true,
-   "checkers": [
+      "id": "m12a30",
+      "q": "একটি ঘড়ি প্রতি ঘণ্টায় 3 মিনিট করে ধীরে চলে। সকাল 8টায় ঘড়িটি ঠিক সময়ে মেলানো হল। আসল সময় যখন বেলা 2টা, তখন ঘড়িটিতে কটা বাজবে?",
+      "options": [
+        "1টা 42 মিনিট",
+        "2টা 18 মিনিট",
+        "1টা 18 মিনিট",
+        "1টা 48 মিনিট"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m12a30",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "6 h × 57 min = 342 min = 5 h 42 min after 8 → 1:42"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a31",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "28k=420, k=15"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a32",
-   "q": "20 লিটার দ্রবণে 15% লবণ আছে। কত লিটার জল বাষ্পীভূত হলে দ্রবণে লবণের পরিমাণ 20% হবে?",
-   "options": [
-    "4 লিটার",
-    "5 লিটার",
-    "3 লিটার",
-    "6 লিটার"
-   ],
-   "answer": "B",
-   "spare": true,
-   "checkers": [
+      "id": "m12a31",
+      "q": "দুটি সংখ্যার অনুপাত 4 : 7 এবং তাদের ল.সা.গু. 420। সংখ্যা দুটির গ.সা.গু. কত?",
+      "options": [
+        "15",
+        "10",
+        "12",
+        "20"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m12a31",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "28k=420, k=15"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a32",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "salt 3 L; 3/0.2=15 L; 20-15=5"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a33",
-   "q": "একটি ঘড়ি 12% ক্ষতিতে বিক্রি করা হল। 330 টাকা বেশি দামে বিক্রি করলে 10% লাভ হত। ঘড়িটির ক্রয়মূল্য কত?",
-   "options": [
-    "1650 টাকা",
-    "1320 টাকা",
-    "1500 টাকা",
-    "1800 টাকা"
-   ],
-   "answer": "C",
-   "spare": true,
-   "checkers": [
+      "id": "m12a32",
+      "q": "20 লিটার দ্রবণে 15% লবণ আছে। কত লিটার জল বাষ্পীভূত হলে দ্রবণে লবণের পরিমাণ 20% হবে?",
+      "options": [
+        "4 লিটার",
+        "5 লিটার",
+        "3 লিটার",
+        "6 লিটার"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m12a32",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "salt 3 L; 3/0.2=15 L; 20-15=5"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a33",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "22% of CP = 330 → CP 1500"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a34",
-   "q": "একটি ট্রেন নির্দিষ্ট দূরত্ব যেতে যে সময় নেয়, তার বেগ 25% বাড়ালে সময় লাগে তার চেয়ে 1 ঘণ্টা কম। ট্রেনটির সাধারণ সময় কত?",
-   "options": [
-    "4 ঘণ্টা",
-    "5 ঘণ্টা",
-    "6 ঘণ্টা",
-    "4.5 ঘণ্টা"
-   ],
-   "answer": "B",
-   "spare": true,
-   "checkers": [
+      "id": "m12a33",
+      "q": "একটি ঘড়ি 12% ক্ষতিতে বিক্রি করা হল। 330 টাকা বেশি দামে বিক্রি করলে 10% লাভ হত। ঘড়িটির ক্রয়মূল্য কত?",
+      "options": [
+        "1650 টাকা",
+        "1320 টাকা",
+        "1500 টাকা",
+        "1800 টাকা"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m12a33",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "22% of CP = 330 → CP 1500"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a34",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "t - t/1.25 = 1 → 0.2t=1 → t=5"
-    }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  },
-  {
-   "id": "m12a35",
-   "q": "A ও B নল দুটি আলাদাভাবে একটি চৌবাচ্চা যথাক্রমে 12 মিনিট ও 15 মিনিটে ভরতে পারে, আর C নল পূর্ণ চৌবাচ্চা 20 মিনিটে খালি করতে পারে। তিনটি নল একসঙ্গে খুলে দিলে খালি চৌবাচ্চা কত মিনিটে ভরবে?",
-   "options": [
-    "12 মিনিট",
-    "8 মিনিট",
-    "10 মিনিট",
-    "15 মিনিট"
-   ],
-   "answer": "C",
-   "spare": true,
-   "checkers": [
+      "id": "m12a34",
+      "q": "একটি ট্রেন নির্দিষ্ট দূরত্ব যেতে যে সময় নেয়, তার বেগ 25% বাড়ালে সময় লাগে তার চেয়ে 1 ঘণ্টা কম। ট্রেনটির সাধারণ সময় কত?",
+      "options": [
+        "4 ঘণ্টা",
+        "5 ঘণ্টা",
+        "6 ঘণ্টা",
+        "4.5 ঘণ্টা"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m12a34",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "t - t/1.25 = 1 → 0.2t=1 → t=5"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
+    },
     {
-     "id": "m12a35",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "working": "1/12+1/15-1/20=6/60=1/10 → 10 min"
+      "id": "m12a35",
+      "q": "A ও B নল দুটি আলাদাভাবে একটি চৌবাচ্চা যথাক্রমে 12 মিনিট ও 15 মিনিটে ভরতে পারে, আর C নল পূর্ণ চৌবাচ্চা 20 মিনিটে খালি করতে পারে। তিনটি নল একসঙ্গে খুলে দিলে খালি চৌবাচ্চা কত মিনিটে ভরবে?",
+      "options": [
+        "12 মিনিট",
+        "8 মিনিট",
+        "10 মিনিট",
+        "15 মিনিট"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m12a35",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "1/12+1/15-1/20=6/60=1/10 → 10 min"
+        }
+      ],
+      "verdict": "agree",
+      "note": "checker agrees with key, confidence 5, no flags"
     }
-   ],
-   "verdict": "agree",
-   "note": "checker agrees with key, confidence 5, no flags"
-  }
- ]
+  ]
 }

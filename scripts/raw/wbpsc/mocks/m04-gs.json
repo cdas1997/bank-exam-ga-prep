@@ -228,22 +228,6 @@
       "fact": "f-2026-07-ipho-india-five-golds"
     },
     {
-      "id": "m04g16",
-      "topic": "gs-static",
-      "q": "বিশ্বের দীর্ঘতম নদী কোনটি?",
-      "options": [
-        "আমাজন",
-        "মিসিসিপি",
-        "ইয়াংৎসি",
-        "নীল"
-      ],
-      "answer": "D",
-      "explanation": "নীল নদ (প্রায় 6,650 কিমি) বিশ্বের দীর্ঘতম; এটি ভূমধ্যসাগরে পড়েছে। জলপ্রবাহের পরিমাণে আমাজন বৃহত্তম।",
-      "difficulty": 1,
-      "source": "Encyclopaedia Britannica, Nile River; NCERT Class 6 Geography",
-      "spare": true
-    },
-    {
       "id": "m04g17",
       "topic": "gs-static",
       "q": "বিশ্বের বৃহত্তম মহাসাগর কোনটি?",
@@ -604,6 +588,37 @@
       "source": "NCERT Class 8 Science, Ch.6 Combustion and Flame"
     },
     {
+      "id": "m04g45",
+      "topic": "gs-geography",
+      "q": "কাবেরী নদীর উপর নির্মিত মেট্টুর বাঁধ ভারতের কোন রাজ্যে অবস্থিত?",
+      "options": [
+        "কর্ণাটক",
+        "কেরল",
+        "তামিলনাডু",
+        "অন্ধ্রপ্রদেশ"
+      ],
+      "answer": "C",
+      "explanation": "মেট্টুর বাঁধ (স্ট্যানলি জলাধার) তামিলনাডুর সালেম জেলায়; কর্ণাটকে কাবেরীর উপর কৃষ্ণরাজসাগর বাঁধ।",
+      "difficulty": 2,
+      "source": "Britannica, Mettur Dam; NCERT Class 9 Geography, Ch.3"
+    },
+    {
+      "id": "m04g16",
+      "topic": "gs-static",
+      "q": "বিশ্বের দীর্ঘতম নদী কোনটি?",
+      "options": [
+        "আমাজন",
+        "মিসিসিপি",
+        "ইয়াংৎসি",
+        "নীল"
+      ],
+      "answer": "D",
+      "explanation": "নীল নদ (প্রায় 6,650 কিমি) বিশ্বের দীর্ঘতম; এটি ভূমধ্যসাগরে পড়েছে। জলপ্রবাহের পরিমাণে আমাজন বৃহত্তম।",
+      "difficulty": 1,
+      "source": "Encyclopaedia Britannica, Nile River; NCERT Class 6 Geography",
+      "spare": true
+    },
+    {
       "id": "m04g41",
       "topic": "gs-current",
       "q": "2026 সালের 9 জুলাই মেলবোর্নে তৃতীয় ভারত-অস্ট্রেলিয়া বার্ষিক শীর্ষ সম্মেলনে নরেন্দ্র মোদীর সঙ্গে কোন অস্ট্রেলীয় প্রধানমন্ত্রী বৈঠক করেন?",
@@ -666,21 +681,6 @@
       "difficulty": 2,
       "spare": true,
       "fact": "f-2026-07-s-janaki-dies"
-    },
-    {
-      "id": "m04g45",
-      "topic": "gs-geography",
-      "q": "কাবেরী নদীর উপর নির্মিত মেট্টুর বাঁধ ভারতের কোন রাজ্যে অবস্থিত?",
-      "options": [
-        "কর্ণাটক",
-        "কেরল",
-        "তামিলনাডু",
-        "অন্ধ্রপ্রদেশ"
-      ],
-      "answer": "C",
-      "explanation": "মেট্টুর বাঁধ (স্ট্যানলি জলাধার) তামিলনাডুর সালেম জেলায়; কর্ণাটকে কাবেরীর উপর কৃষ্ণরাজসাগর বাঁধ।",
-      "difficulty": 2,
-      "source": "Britannica, Mettur Dam; NCERT Class 9 Geography, Ch.3"
     },
     {
       "id": "m04g46",

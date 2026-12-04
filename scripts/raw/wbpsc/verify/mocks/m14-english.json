@@ -1,985 +1,985 @@
 {
- "file": "m14-english.json",
- "checks": [
-  {
-   "id": "m14e01",
-   "q": "The villagers were quite unaware ___ the approaching flood.",
-   "options": [
-    "about",
-    "of",
-    "for",
-    "with"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
+  "file": "m14-english.json",
+  "checks": [
     {
-     "id": "m14e01",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e01",
+      "q": "The villagers were quite unaware ___ the approaching flood.",
+      "options": [
+        "about",
+        "of",
+        "for",
+        "with"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e01",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e01",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e01",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e02",
-   "q": "The match was postponed owing ___ heavy rain.",
-   "options": [
-    "of",
-    "for",
-    "by",
-    "to"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e02",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e02",
+      "q": "The match was postponed owing ___ heavy rain.",
+      "options": [
+        "of",
+        "for",
+        "by",
+        "to"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e02",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e02",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e02",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e03",
-   "q": "Eggs are usually sold ___ the dozen.",
-   "options": [
-    "by",
-    "in",
-    "on",
-    "for"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e03",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e03",
+      "q": "Eggs are usually sold ___ the dozen.",
+      "options": [
+        "by",
+        "in",
+        "on",
+        "for"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e03",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e03",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e03",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e04",
-   "q": "The thief was caught ___ the very act of stealing.",
-   "options": [
-    "at",
-    "on",
-    "in",
-    "during"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e04",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e04",
+      "q": "The thief was caught ___ the very act of stealing.",
+      "options": [
+        "at",
+        "on",
+        "in",
+        "during"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e04",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e04",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e04",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e05",
-   "q": "I can vouch for his honesty; he has never cheated anyone. Here 'vouch for' means",
-   "options": [
-    "give assurance about",
-    "complain about",
-    "search for",
-    "make fun of"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e05",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e05",
+      "q": "I can vouch for his honesty; he has never cheated anyone. Here 'vouch for' means",
+      "options": [
+        "give assurance about",
+        "complain about",
+        "search for",
+        "make fun of"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e05",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e05",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e05",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e06",
-   "q": "We have used up all the sugar, so please buy some more. Here 'used up' means",
-   "options": [
-    "bought in bulk",
-    "stored safely",
-    "shared equally",
-    "finished completely"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e06",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e06",
+      "q": "We have used up all the sugar, so please buy some more. Here 'used up' means",
+      "options": [
+        "bought in bulk",
+        "stored safely",
+        "shared equally",
+        "finished completely"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e06",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e06",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e06",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e07",
-   "q": "She could not come to the party because she was feeling under the weather. Here 'under the weather' means",
-   "options": [
-    "very angry",
-    "slightly unwell",
-    "badly dressed",
-    "cheerful"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e07",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e07",
+      "q": "She could not come to the party because she was feeling under the weather. Here 'under the weather' means",
+      "options": [
+        "very angry",
+        "slightly unwell",
+        "badly dressed",
+        "cheerful"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e07",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e07",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e07",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e08",
-   "q": "Poverty and illiteracy form a vicious circle in many villages. Here 'a vicious circle' means",
-   "options": [
-    "a cruel gang of criminals",
-    "a round field with a fence",
-    "a situation in which one problem causes another that worsens the first",
-    "a series of cheerful events"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e08",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e08",
+      "q": "Poverty and illiteracy form a vicious circle in many villages. Here 'a vicious circle' means",
+      "options": [
+        "a cruel gang of criminals",
+        "a round field with a fence",
+        "a situation in which one problem causes another that worsens the first",
+        "a series of cheerful events"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e08",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e08",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e08",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e09",
-   "q": "After the long debate, the opposition gained the upper hand. Here 'the upper hand' means",
-   "options": [
-    "control or advantage",
-    "a higher salary",
-    "a difficult task",
-    "sudden fear"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e09",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e09",
+      "q": "After the long debate, the opposition gained the upper hand. Here 'the upper hand' means",
+      "options": [
+        "control or advantage",
+        "a higher salary",
+        "a difficult task",
+        "sudden fear"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e09",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e09",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e09",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e10",
-   "q": "Choose the word nearest in meaning to 'Vanquish'.",
-   "options": [
-    "Vanish",
-    "Punish",
-    "Value",
-    "Defeat"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e10",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e10",
+      "q": "Choose the word nearest in meaning to 'Vanquish'.",
+      "options": [
+        "Vanish",
+        "Punish",
+        "Value",
+        "Defeat"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e10",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e10",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e10",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e11",
-   "q": "Choose the word nearest in meaning to 'Venerable'.",
-   "options": [
-    "Vengeful",
-    "Valuable",
-    "Revered",
-    "Variable"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e11",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e11",
+      "q": "Choose the word nearest in meaning to 'Venerable'.",
+      "options": [
+        "Vengeful",
+        "Valuable",
+        "Revered",
+        "Variable"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e11",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e11",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e11",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e12",
-   "q": "Choose the word nearest in meaning to 'Vigilant'.",
-   "options": [
-    "Violent",
-    "Watchful",
-    "Valiant",
-    "Vacant"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e12",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e12",
+      "q": "Choose the word nearest in meaning to 'Vigilant'.",
+      "options": [
+        "Violent",
+        "Watchful",
+        "Valiant",
+        "Vacant"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e12",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e12",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e12",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e13",
-   "q": "Choose the word opposite in meaning to 'Valiant'.",
-   "options": [
-    "Brave",
-    "Clever",
-    "Careless",
-    "Cowardly"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e13",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e13",
+      "q": "Choose the word opposite in meaning to 'Valiant'.",
+      "options": [
+        "Brave",
+        "Clever",
+        "Careless",
+        "Cowardly"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e13",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e13",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e13",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e14",
-   "q": "Choose the word opposite in meaning to 'Voluntary'.",
-   "options": [
-    "Compulsory",
-    "Willing",
-    "Generous",
-    "Casual"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e14",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e14",
+      "q": "Choose the word opposite in meaning to 'Voluntary'.",
+      "options": [
+        "Compulsory",
+        "Willing",
+        "Generous",
+        "Casual"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e14",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e14",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e14",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e15",
-   "q": "One word for: having no equal; the only one of its kind",
-   "options": [
-    "Universal",
-    "Unique",
-    "Unanimous",
-    "Uniform"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e15",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e15",
+      "q": "One word for: having no equal; the only one of its kind",
+      "options": [
+        "Universal",
+        "Unique",
+        "Unanimous",
+        "Uniform"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e15",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e15",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e15",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e16",
-   "q": "One word for: the wilful destruction of public or private property",
-   "options": [
-    "Vengeance",
-    "Vagrancy",
-    "Vandalism",
-    "Vanity"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e16",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e16",
+      "q": "One word for: the wilful destruction of public or private property",
+      "options": [
+        "Vengeance",
+        "Vagrancy",
+        "Vandalism",
+        "Vanity"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e16",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e16",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e16",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e17",
-   "q": "Choose the correctly spelt word.",
-   "options": [
-    "Unecessary",
-    "Unnecesary",
-    "Unnecessery",
-    "Unnecessary"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e17",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e17",
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Unecessary",
+        "Unnecesary",
+        "Unnecessery",
+        "Unnecessary"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e17",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e17",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e17",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e18",
-   "q": "A weather ___ on the roof shows the direction of the wind.",
-   "options": [
-    "vane",
-    "vain",
-    "vein",
-    "veil"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e18",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e18",
+      "q": "A weather ___ on the roof shows the direction of the wind.",
+      "options": [
+        "vane",
+        "vain",
+        "vein",
+        "veil"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e18",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e18",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e18",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e19",
-   "q": "Change the voice: The villagers have elected a new headman.",
-   "options": [
-    "A new headman is elected by the villagers.",
-    "A new headman had been elected by the villagers.",
-    "A new headman has been elected by the villagers.",
-    "A new headman has elected the villagers."
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e19",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e19",
+      "q": "Change the voice: The villagers have elected a new headman.",
+      "options": [
+        "A new headman is elected by the villagers.",
+        "A new headman had been elected by the villagers.",
+        "A new headman has been elected by the villagers.",
+        "A new headman has elected the villagers."
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e19",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e19",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e19",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e20",
-   "q": "Change the voice: Why did the manager reject the application?",
-   "options": [
-    "Why is the application rejected by the manager?",
-    "Why was the application rejected by the manager?",
-    "Why the application was rejected by the manager?",
-    "Why had the application been rejected by the manager?"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e20",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e20",
+      "q": "Change the voice: Why did the manager reject the application?",
+      "options": [
+        "Why is the application rejected by the manager?",
+        "Why was the application rejected by the manager?",
+        "Why the application was rejected by the manager?",
+        "Why had the application been rejected by the manager?"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e20",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e20",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e20",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e21",
-   "q": "Choose the correct indirect form: Udit said to his mother, 'I am leaving for Delhi now.'",
-   "options": [
-    "Udit told his mother that he was leaving for Delhi then.",
-    "Udit told his mother that he is leaving for Delhi now.",
-    "Udit told his mother that he had been leaving for Delhi then.",
-    "Udit told his mother that I was leaving for Delhi then."
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e21",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e21",
+      "q": "Choose the correct indirect form: Udit said to his mother, 'I am leaving for Delhi now.'",
+      "options": [
+        "Udit told his mother that he was leaving for Delhi then.",
+        "Udit told his mother that he is leaving for Delhi now.",
+        "Udit told his mother that he had been leaving for Delhi then.",
+        "Udit told his mother that I was leaving for Delhi then."
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e21",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e21",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e21",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e22",
-   "q": "Unless you work hard, you will not pass. — This is a/an",
-   "options": [
-    "Simple sentence",
-    "Compound sentence",
-    "Exclamatory sentence",
-    "Complex sentence"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e22",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e22",
+      "q": "Unless you work hard, you will not pass. — This is a/an",
+      "options": [
+        "Simple sentence",
+        "Compound sentence",
+        "Exclamatory sentence",
+        "Complex sentence"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e22",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e22",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e22",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e23",
-   "q": "Change into an interrogative sentence: Nobody can deny this fact.",
-   "options": [
-    "Can nobody deny this fact?",
-    "Who can deny this fact?",
-    "Who cannot deny this fact?",
-    "Why can nobody deny this fact?"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e23",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e23",
+      "q": "Change into an interrogative sentence: Nobody can deny this fact.",
+      "options": [
+        "Can nobody deny this fact?",
+        "Who can deny this fact?",
+        "Who cannot deny this fact?",
+        "Why can nobody deny this fact?"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e23",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e23",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e23",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e24",
-   "q": "Everybody was present except Ravi. In this sentence 'except' is a/an",
-   "options": [
-    "Conjunction",
-    "Adverb",
-    "Preposition",
-    "Verb"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e24",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e24",
+      "q": "Everybody was present except Ravi. In this sentence 'except' is a/an",
+      "options": [
+        "Conjunction",
+        "Adverb",
+        "Preposition",
+        "Verb"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e24",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e24",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e24",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e25",
-   "q": "Five hundred rupees ___ a fair price for this bag.",
-   "options": [
-    "is",
-    "are",
-    "were",
-    "have been"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e25",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e25",
+      "q": "Five hundred rupees ___ a fair price for this bag.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have been"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e25",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e25",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e25",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e26",
-   "q": "By the time the ambulance arrived, the patient ___.",
-   "options": [
-    "has died",
-    "had died",
-    "would die",
-    "is dying"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e26",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e26",
+      "q": "By the time the ambulance arrived, the patient ___.",
+      "options": [
+        "has died",
+        "had died",
+        "would die",
+        "is dying"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e26",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e26",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e26",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e27",
-   "q": "She is ___ European.",
-   "options": [
-    "an",
-    "the",
-    "no article",
-    "a"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e27",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e27",
+      "q": "She is ___ European.",
+      "options": [
+        "an",
+        "the",
+        "no article",
+        "a"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e27",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e27",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e27",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e28",
-   "q": "He worked hard so that he ___ pass the examination.",
-   "options": [
-    "may",
-    "must",
-    "might",
-    "shall"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e28",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e28",
+      "q": "He worked hard so that he ___ pass the examination.",
+      "options": [
+        "may",
+        "must",
+        "might",
+        "shall"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e28",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e28",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e28",
-     "answer": "C",
-     "confidence": 4,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e29",
-   "q": "The masculine gender of 'Widow' is",
-   "options": [
-    "Widower",
-    "Widowman",
-    "Widow-boy",
-    "Widowist"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e29",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e29",
+      "q": "The masculine gender of 'Widow' is",
+      "options": [
+        "Widower",
+        "Widowman",
+        "Widow-boy",
+        "Widowist"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e29",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e29",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e29",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e30",
-   "q": "The noun form of 'Valid' is",
-   "options": [
-    "Validate",
-    "Validly",
-    "Valuable",
-    "Validity"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m14e30",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e30",
+      "q": "The noun form of 'Valid' is",
+      "options": [
+        "Validate",
+        "Validly",
+        "Valuable",
+        "Validity"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14e30",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e30",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e30",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e31",
-   "q": "He was absent ___ school yesterday.",
-   "options": [
-    "at",
-    "from",
-    "in",
-    "of"
-   ],
-   "answer": "B",
-   "spare": true,
-   "checkers": [
-    {
-     "id": "m14e31",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e31",
+      "q": "He was absent ___ school yesterday.",
+      "options": [
+        "at",
+        "from",
+        "in",
+        "of"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m14e31",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e31",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e31",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e32",
-   "q": "He succeeded ___ passing the examination in the first attempt.",
-   "options": [
-    "at",
-    "on",
-    "in",
-    "with"
-   ],
-   "answer": "C",
-   "spare": true,
-   "checkers": [
-    {
-     "id": "m14e32",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e32",
+      "q": "He succeeded ___ passing the examination in the first attempt.",
+      "options": [
+        "at",
+        "on",
+        "in",
+        "with"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m14e32",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e32",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e32",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e33",
-   "q": "Every life has its ups and downs. Here 'ups and downs' means",
-   "options": [
-    "stairs and slopes",
-    "hills and valleys",
-    "rises in price",
-    "good and bad times"
-   ],
-   "answer": "D",
-   "spare": true,
-   "checkers": [
-    {
-     "id": "m14e33",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e33",
+      "q": "Every life has its ups and downs. Here 'ups and downs' means",
+      "options": [
+        "stairs and slopes",
+        "hills and valleys",
+        "rises in price",
+        "good and bad times"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m14e33",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e33",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e33",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e34",
-   "q": "Choose the word nearest in meaning to 'Ubiquitous'.",
-   "options": [
-    "Omnipresent",
-    "Ugly",
-    "Rare",
-    "Unusual"
-   ],
-   "answer": "A",
-   "spare": true,
-   "checkers": [
-    {
-     "id": "m14e34",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e34",
+      "q": "Choose the word nearest in meaning to 'Ubiquitous'.",
+      "options": [
+        "Omnipresent",
+        "Ugly",
+        "Rare",
+        "Unusual"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m14e34",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e34",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     },
     {
-     "id": "m14e34",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14e35",
+      "q": "One word for: a person who wanders from place to place with no fixed home",
+      "options": [
+        "Veteran",
+        "Vagabond",
+        "Vendor",
+        "Victim"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m14e35",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m14e35",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agreed with the key"
     }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  },
-  {
-   "id": "m14e35",
-   "q": "One word for: a person who wanders from place to place with no fixed home",
-   "options": [
-    "Veteran",
-    "Vagabond",
-    "Vendor",
-    "Victim"
-   ],
-   "answer": "B",
-   "spare": true,
-   "checkers": [
-    {
-     "id": "m14e35",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    },
-    {
-     "id": "m14e35",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agreed with the key"
-  }
- ]
+  ]
 }

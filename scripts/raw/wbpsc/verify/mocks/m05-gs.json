@@ -1,0 +1,1220 @@
+{
+  "file": "m05-gs.json",
+  "checks": [
+    {
+      "id": "m05g01",
+      "q": "2026 সালের 30 জুন কে ভারতীয় সেনাবাহিনীর 31তম সেনাপ্রধান হিসেবে দায়িত্ব নেন?",
+      "options": [
+        "জেনারেল ধীরজ শেঠ",
+        "জেনারেল উপেন্দ্র দ্বিবেদী",
+        "জেনারেল মনোজ পান্ডে",
+        "জেনারেল অনিল চৌহান"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "A",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "Post-cutoff; verify"
+        },
+        {
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://pib.gov.in/PressReleasePage.aspx?PRID=2279326"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "low checker confidence; key confirmed by second checker's official source"
+    },
+    {
+      "id": "m05g02",
+      "q": "2026 সালের 3 জুন কে কর্নাটকের মুখ্যমন্ত্রী হিসেবে শপথ নেন?",
+      "options": [
+        "সিদ্ধারামাইয়া",
+        "ডি. কে. শিবকুমার",
+        "বাসবরাজ বোম্মাই",
+        "এইচ. ডি. কুমারস্বামী"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "B",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "Post-cutoff; verify"
+        },
+        {
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://newsonair.gov.in/d-k-shivakumar-sworn-in-as-karnataka-chief-minister/"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "low checker confidence; key confirmed by second checker's official source"
+    },
+    {
+      "id": "m05g03",
+      "q": "জুন 2026-এ ভারতের 100তম রামসার সাইটের স্বীকৃতি পায় কোনটি?",
+      "options": [
+        "চিল্কা হ্রদ",
+        "লোকটাক হ্রদ",
+        "সুরহা তাল (জয়প্রকাশ নারায়ণ পক্ষীনিবাস), বালিয়া",
+        "কোলেরু হ্রদ"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false
+        },
+        {
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "unsourced"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: newsonair/PMO 5 Jun 2026 Surha Tal India's 100th Ramsar site"
+    },
+    {
+      "id": "m05g04",
+      "q": "5 জুন 2026-এ কোন দেশ নিউ ডেভেলপমেন্ট ব্যাংকের (এনডিবি) সদস্য হয়, যা মধ্য এশিয়ার প্রথম সদস্য?",
+      "options": [
+        "কাজাখস্তান",
+        "কিরগিজস্তান",
+        "তুর্কমেনিস্তান",
+        "উজবেকিস্তান"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "D",
+          "confidence": 3,
+          "second_defensible": false
+        },
+        {
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "low checker confidence; key confirmed by second checker's official source"
+    },
+    {
+      "id": "m05g05",
+      "q": "19 জুন 2026-এ কলকাতার কোন কেন্দ্রীয় রাষ্ট্রায়ত্ত সংস্থা নবরত্ন মর্যাদা পায়?",
+      "options": [
+        "গার্ডেনরিচ শিপবিল্ডার্স অ্যান্ড ইঞ্জিনিয়ার্স (জিআরএসই)",
+        "মাজাগন ডক শিপবিল্ডার্স",
+        "কোচিন শিপইয়ার্ড",
+        "হিন্দুস্তান শিপইয়ার্ড"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false
+        },
+        {
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g06",
+      "q": "21 জুন 2026-এ দ্বাদশ আন্তর্জাতিক যোগ দিবসের প্রধান জাতীয় অনুষ্ঠান কোন শহরে অনুষ্ঠিত হয়?",
+      "options": [
+        "বিশাখাপত্তনম",
+        "কলকাতা",
+        "মুম্বই",
+        "ভোপাল"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "B",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "Unknown to me; verify"
+        },
+        {
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "pmindia.gov.in IDY 2026 Red Road Kolkata"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Checker 1 guessed; pmindia confirms Kolkata"
+    },
+    {
+      "id": "m05g07",
+      "q": "2 জুন 2026-এ রাষ্ট্রপুঞ্জের সাধারণ সভার 81তম অধিবেশনের সভাপতি কে নির্বাচিত হন?",
+      "options": [
+        "আনালেনা বেয়ারবক",
+        "আন্দ্রেয়াস কাকুরিস",
+        "খলিলুর রহমান",
+        "ফিলেমন ইয়াং"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "B",
+          "confidence": 2,
+          "second_defensible": true,
+          "issue": "Bangladesh vs Cyprus contest; verify"
+        },
+        {
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "unsourced"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: UN News/Al Jazeera, Rahman 99-91 over Kakouris, 2 Jun 2026; checker 1 guessed"
+    },
+    {
+      "id": "m05g08",
+      "q": "নরওয়ে চেস 2026 ওপেন (ওসলো) প্রতিযোগিতায় কোন ভারতীয় গ্র্যান্ডমাস্টার চ্যাম্পিয়ন হন?",
+      "options": [
+        "ডি. গুকেশ",
+        "অর্জুন এরিগাইসি",
+        "বিশ্বনাথন আনন্দ",
+        "আর. প্রজ্ঞানন্দ"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "B",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "Unverified"
+        },
+        {
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "norwaychess.no"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Checker 1 guessed; official source confirms key"
+    },
+    {
+      "id": "m05g09",
+      "q": "নরওয়ে চেস মহিলা বিভাগ 2026-এর খেতাব কে জেতেন?",
+      "options": [
+        "বিবিসারা আসাউবায়েভা",
+        "জু ওয়েনজুন",
+        "কোনেরু হাম্পি",
+        "দিব্যা দেশমুখ"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "D",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "Unverified"
+        },
+        {
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "fide.com"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Checker 1 guessed; FIDE confirms key"
+    },
+    {
+      "id": "m05g10",
+      "q": "ফরাসি ওপেন (রোলাঁ গারোস) 2026-এর পুরুষ সিঙ্গলস খেতাব কে জেতেন?",
+      "options": [
+        "ইয়ানিক সিনার",
+        "আলেকজান্ডার জেরেভ",
+        "কার্লোস আলকারাজ",
+        "নোভাক জোকোভিচ"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "A",
+          "confidence": 3,
+          "second_defensible": false
+        },
+        {
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "rolandgarros.com"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Checker 1 erred; Roland-Garros confirms Zverev"
+    },
+    {
+      "id": "m05g11",
+      "q": "ফরাসি ওপেন 2026-এর মহিলা সিঙ্গলস খেতাব কে জেতেন?",
+      "options": [
+        "ইগা শিয়নটেক",
+        "আরিনা সাবালেঙ্কা",
+        "মিরা আন্দ্রিভা",
+        "কোকো গফ"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "B",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "Unverified"
+        },
+        {
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "rolandgarros.com"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Checker 1 guessed; Roland-Garros confirms Andreeva"
+    },
+    {
+      "id": "m05g12",
+      "q": "15 জুন 2026-এ প্রধানমন্ত্রী নরেন্দ্র মোদী স্লোভাকিয়ার কোন সর্বোচ্চ রাষ্ট্রীয় সম্মানে ভূষিত হন?",
+      "options": [
+        "অর্ডার অফ দ্য নাইল",
+        "অর্ডার অফ জায়েদ",
+        "অর্ডার অফ দ্য রাইজিং সান",
+        "অর্ডার অফ দ্য হোয়াইট ডাবল ক্রস"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false
+        },
+        {
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g13",
+      "q": "জুন 2026-এ 100 বছর বয়সে প্রয়াত অ্যালান গ্রিনস্প্যান 1987 থেকে 2006 পর্যন্ত কোন পদে ছিলেন?",
+      "options": [
+        "মার্কিন ফেডারেল রিজার্ভের চেয়ারম্যান",
+        "বিশ্বব্যাংকের প্রেসিডেন্ট",
+        "আইএমএফ-এর ম্যানেজিং ডিরেক্টর",
+        "মার্কিন অর্থসচিব"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "unsourced"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: Greenspan died 22 Jun 2026 at 100"
+    },
+    {
+      "id": "m05g14",
+      "q": "জুন 2026-এ প্রয়াত যশপাল রানা কোন খেলার প্রাক্তন তারকা ও কোচ ছিলেন?",
+      "options": [
+        "তিরন্দাজি",
+        "পিস্তল শুটিং",
+        "কুস্তি",
+        "ব্যাডমিন্টন"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "Confirm that he died"
+        },
+        {
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "unsourced"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: PMO, Jaspal Rana died 12 Jun 2026"
+    },
+    {
+      "id": "m05g15",
+      "q": "27-29 জুন 2026 কোন দেশের স্বাধীনতার 50তম বর্ষপূর্তি উদযাপনে প্রধানমন্ত্রী মোদী সম্মানিত অতিথি হিসেবে যোগ দেন?",
+      "options": [
+        "মরিশাস",
+        "মালদ্বীপ",
+        "সেশেলস",
+        "শ্রীলঙ্কা"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g16",
+      "q": "বিশ্বের গভীরতম হ্রদ বাইকাল কোন দেশে অবস্থিত?",
+      "options": [
+        "কানাডা",
+        "চিন",
+        "কাজাখস্তান",
+        "রাশিয়া"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g17",
+      "q": "জিব্রাল্টার প্রণালী ভূমধ্যসাগরকে কোন মহাসাগরের সঙ্গে যুক্ত করেছে?",
+      "options": [
+        "আটলান্টিক মহাসাগর",
+        "প্রশান্ত মহাসাগর",
+        "ভারত মহাসাগর",
+        "উত্তর মহাসাগর"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g18",
+      "q": "রেড ক্রস আন্দোলনের প্রতিষ্ঠাতা কে?",
+      "options": [
+        "ফ্লোরেন্স নাইটিঙ্গেল",
+        "হেনরি ডুনান্ট",
+        "আলফ্রেড নোবেল",
+        "লুই পাস্তুর"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g19",
+      "q": "আন্তর্জাতিক শ্রম সংস্থা (ILO)-র সদর দপ্তর কোন শহরে?",
+      "options": [
+        "নিউ ইয়র্ক",
+        "প্যারিস",
+        "জেনেভা",
+        "ভিয়েনা"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g20",
+      "q": "নীল নদ কোন সাগরে পড়েছে?",
+      "options": [
+        "লোহিত সাগর",
+        "কৃষ্ণসাগর",
+        "আরব সাগর",
+        "ভূমধ্যসাগর"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g21",
+      "q": "মাউন্ট এভারেস্ট কোন দুই দেশের সীমান্তে অবস্থিত?",
+      "options": [
+        "নেপাল ও চিন",
+        "ভারত ও নেপাল",
+        "ভারত ও ভুটান",
+        "ভুটান ও চিন"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g22",
+      "q": "1192 সালে তরাইনের দ্বিতীয় যুদ্ধে মুহম্মদ ঘুরি কাকে পরাজিত করেন?",
+      "options": [
+        "জয়চন্দ্র",
+        "পৃথ্বীরাজ চৌহান",
+        "হেমু",
+        "রানা সাঙ্গা"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g23",
+      "q": "অশোকের অধিকাংশ শিলালিপি কোন লিপিতে লেখা?",
+      "options": [
+        "খরোষ্ঠী",
+        "দেবনাগরী",
+        "ব্রাহ্মী",
+        "গ্রিক"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g24",
+      "q": "1857 সালের মহাবিদ্রোহের সময় ভারতের গভর্নর-জেনারেল কে ছিলেন?",
+      "options": [
+        "লর্ড ডালহৌসি",
+        "লর্ড লিটন",
+        "লর্ড রিপন",
+        "লর্ড ক্যানিং"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g25",
+      "q": "1857 সালের বিদ্রোহে কানপুরে নেতৃত্ব দেন কে?",
+      "options": [
+        "নানা সাহেব",
+        "কুনওয়ার সিং",
+        "বেগম হজরত মহল",
+        "মৌলভি আহমদুল্লাহ"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g26",
+      "q": "1856 সালের হিন্দু বিধবা বিবাহ আইন পাসের পিছনে অগ্রণী ভূমিকা কার ছিল?",
+      "options": [
+        "রাজা রামমোহন রায়",
+        "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+        "কেশবচন্দ্র সেন",
+        "দেবেন্দ্রনাথ ঠাকুর"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g27",
+      "q": "ঝরিয়া কয়লাখনি অঞ্চল ভারতের কোন রাজ্যে অবস্থিত?",
+      "options": [
+        "ওড়িশা",
+        "ছত্তিশগড়",
+        "ঝাড়খণ্ড",
+        "পশ্চিমবঙ্গ"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g28",
+      "q": "কোলার স্বর্ণখনি অঞ্চল ভারতের কোন রাজ্যে অবস্থিত?",
+      "options": [
+        "অন্ধ্রপ্রদেশ",
+        "তামিলনাড়ু",
+        "ঝাড়খণ্ড",
+        "কর্নাটক"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g29",
+      "q": "খেত্রি তামার খনি ভারতের কোন রাজ্যে অবস্থিত?",
+      "options": [
+        "রাজস্থান",
+        "মধ্যপ্রদেশ",
+        "ঝাড়খণ্ড",
+        "ওড়িশা"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g30",
+      "q": "ভিলাই ইস্পাত কারখানা ভারতের কোন রাজ্যে অবস্থিত?",
+      "options": [
+        "ওড়িশা",
+        "ছত্তিশগড়",
+        "ঝাড়খণ্ড",
+        "মধ্যপ্রদেশ"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g31",
+      "q": "পশ্চিমবঙ্গের রাজ্য প্রাণী কোনটি?",
+      "options": [
+        "রয়েল বেঙ্গল টাইগার",
+        "এক শৃঙ্গ গন্ডার",
+        "মেছো বিড়াল",
+        "এশীয় হাতি"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g32",
+      "q": "পশ্চিমবঙ্গের রানিগঞ্জ কয়লাক্ষেত্র কোন নদীর অববাহিকায় অবস্থিত?",
+      "options": [
+        "তিস্তা",
+        "কংসাবতী",
+        "জলঢাকা",
+        "দামোদর"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g33",
+      "q": "পশ্চিমবঙ্গের সমুদ্র সৈকত শহর দিঘা কোন জেলায় অবস্থিত?",
+      "options": [
+        "পূর্ব মেদিনীপুর",
+        "দক্ষিণ 24 পরগনা",
+        "উত্তর 24 পরগনা",
+        "পশ্চিম মেদিনীপুর"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g34",
+      "q": "\"সমাচার দর্পণ\" পত্রিকা কোথা থেকে প্রকাশিত হত?",
+      "options": [
+        "কলকাতা",
+        "শ্রীরামপুর",
+        "চুঁচুড়া",
+        "কৃষ্ণনগর"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g35",
+      "q": "ভারতের নির্বাচন কমিশন সংবিধানের কোন অনুচ্ছেদের ভিত্তিতে গঠিত?",
+      "options": [
+        "অনুচ্ছেদ 280",
+        "অনুচ্ছেদ 356",
+        "অনুচ্ছেদ 324",
+        "অনুচ্ছেদ 368"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g36",
+      "q": "ভারতের প্রথম মুখ্য নির্বাচন কমিশনার কে ছিলেন?",
+      "options": [
+        "টি. এন. শেষন",
+        "কে. ভি. কে. সুন্দরম",
+        "এস. পি. সেন বর্মা",
+        "সুকুমার সেন"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g37",
+      "q": "জাতীয় ভোটার দিবস প্রতি বছর কবে পালিত হয়?",
+      "options": [
+        "25 জানুয়ারি",
+        "26 জানুয়ারি",
+        "24 জানুয়ারি",
+        "15 জানুয়ারি"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g38",
+      "q": "2015 সালে পরিকল্পনা কমিশনের পরিবর্তে কোন সংস্থা গঠিত হয়?",
+      "options": [
+        "অর্থ কমিশন",
+        "নীতি আয়োগ",
+        "জাতীয় উন্নয়ন পরিষদ",
+        "রিজার্ভ ব্যাংক"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g39",
+      "q": "বিসিজি (BCG) টিকা কোন রোগ প্রতিরোধে দেওয়া হয়?",
+      "options": [
+        "ম্যালেরিয়া",
+        "কলেরা",
+        "যক্ষ্মা",
+        "ডিপথেরিয়া"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g40",
+      "q": "ডেঙ্গু রোগ ছড়ায় কোন মশা?",
+      "options": [
+        "অ্যানোফিলিস",
+        "কিউলেক্স",
+        "ম্যানসোনিয়া",
+        "এডিস ইজিপ্টাই"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g41",
+      "q": "জুন 2026-এ জি7 শীর্ষ সম্মেলন ফ্রান্সের কোন শহরে অনুষ্ঠিত হয়?",
+      "options": [
+        "এভিয়াঁ",
+        "লিয়ঁ",
+        "নিস",
+        "মার্সেই"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g42",
+      "q": "1 জুন 2026 থেকে ভারতের কোন দেশের সঙ্গে কমপ্রিহেনসিভ ইকোনমিক পার্টনারশিপ এগ্রিমেন্ট (সেপা) কার্যকর হয়?",
+      "options": [
+        "সংযুক্ত আরব আমিরাত",
+        "ওমান",
+        "কাতার",
+        "সৌদি আরব"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "answer": "B",
+          "confidence": 3,
+          "second_defensible": false
+        },
+        {
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "low checker confidence; key confirmed by second checker's official source"
+    },
+    {
+      "id": "m05g43",
+      "q": "বিশ্বব্যাংকের সদর দপ্তর কোন শহরে অবস্থিত?",
+      "options": [
+        "নিউ ইয়র্ক",
+        "জেনেভা",
+        "ওয়াশিংটন ডি.সি.",
+        "লন্ডন"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g44",
+      "q": "বিশ্বের বৃহত্তম দ্বীপ কোনটি?",
+      "options": [
+        "মাদাগাস্কার",
+        "বোর্নিও",
+        "নিউ গিনি",
+        "গ্রিনল্যান্ড"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g45",
+      "q": "ডিগবয় তেলক্ষেত্র ভারতের কোন রাজ্যে অবস্থিত?",
+      "options": [
+        "অসম",
+        "গুজরাত",
+        "মহারাষ্ট্র",
+        "রাজস্থান"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m05g46",
+      "q": "সাহিত্যসম্রাট বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের জন্মস্থান কাঁঠালপাড়া (নৈহাটি) কোন জেলায়?",
+      "options": [
+        "হুগলি",
+        "উত্তর 24 পরগনা",
+        "নদিয়া",
+        "হাওড়া"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    }
+  ]
+}

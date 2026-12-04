@@ -1,0 +1,1385 @@
+{
+  "file": "m10-gs.json",
+  "checks": [
+    {
+      "id": "m10g01",
+      "q": "2026 সালের জানুয়ারিতে কে বিজেপির জাতীয় সভাপতি ঘোষিত হন?",
+      "options": [
+        "জে পি নাড্ডা",
+        "নীতিন নবীন",
+        "অমিত শাহ",
+        "ভূপেন্দ্র যাদব"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g01",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g01",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g02",
+      "q": "ভারতের প্রথম বন্দে ভারত স্লিপার ট্রেনের সূচনা 2026 সালের জানুয়ারিতে পশ্চিমবঙ্গের কোন স্টেশন থেকে হয়?",
+      "options": [
+        "হাওড়া",
+        "নিউ জলপাইগুড়ি",
+        "শিয়ালদহ",
+        "মালদা টাউন"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m10g02",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "Flagged off at Malda Town; Howrah could confuse"
+        },
+        {
+          "id": "m10g02",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Both checkers match key; low confidence/issue only, key sourced and consistent"
+    },
+    {
+      "id": "m10g03",
+      "q": "2026 সালের 77তম প্রজাতন্ত্র দিবসে প্রধান অতিথি হিসেবে কারা উপস্থিত ছিলেন?",
+      "options": [
+        "ফ্রান্সের রাষ্ট্রপতি ইমানুয়েল মাকরঁ",
+        "ইন্দোনেশিয়ার রাষ্ট্রপতি প্রাবোও সুবিয়ান্তো",
+        "ইউরোপীয় কাউন্সিলের সভাপতি আন্তোনিও কস্তা ও ইউরোপীয় কমিশনের সভাপতি উর্সুলা ফন ডার লায়েন",
+        "জাপানের প্রধানমন্ত্রী"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g03",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g03",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g04",
+      "q": "2026 সালের 78তম সেনা দিবসের কুচকাওয়াজ কোন শহরে অনুষ্ঠিত হয়?",
+      "options": [
+        "পুণে",
+        "জয়পুর",
+        "লখনউ",
+        "বেঙ্গালুরু"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g04",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g04",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g05",
+      "q": "2026 সালের জানুয়ারিতে ভারত কোন সংস্থা বা জোটের সঙ্গে মুক্ত বাণিজ্য চুক্তির আলোচনা সম্পন্ন করে?",
+      "options": [
+        "মার্কোসুর",
+        "আফ্রিকান ইউনিয়ন",
+        "ইউরোপীয় ইউনিয়ন",
+        "সাংহাই সহযোগিতা সংস্থা"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g05",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g05",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g06",
+      "q": "2026 সালের 1 জানুয়ারি কোন দেশ ইউরো গ্রহণ করে ইউরো এলাকার 21তম সদস্য হয়?",
+      "options": [
+        "রোমানিয়া",
+        "বুলগেরিয়া",
+        "পোল্যান্ড",
+        "ক্রোয়েশিয়া"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m10g06",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g06",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g07",
+      "q": "2026 সালের 49তম আন্তর্জাতিক কলকাতা বইমেলার থিম দেশ কোনটি ছিল?",
+      "options": [
+        "ব্রাজিল",
+        "জার্মানি",
+        "আর্জেন্টিনা",
+        "ফ্রান্স"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g07",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g07",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Both checkers match key; low confidence/issue only, key sourced and consistent"
+    },
+    {
+      "id": "m10g08",
+      "q": "2026 অস্ট্রেলিয়ান ওপেনের মহিলা এককের ফাইনালে আরিনা সাবালেঙ্কাকে হারিয়ে কে চ্যাম্পিয়ন হন?",
+      "options": [
+        "ইগা শিয়নটেক",
+        "কোকো গফ",
+        "মাদিসন কিজ",
+        "এলেনা রিবাকিনা"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g08",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g08",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g09",
+      "q": "ষষ্ঠ খেলো ইন্ডিয়া শীতকালীন গেমস 2026 কোথায় অনুষ্ঠিত হয়?",
+      "options": [
+        "লেহ (লাদাখ)",
+        "গুলমার্গ (জম্মু ও কাশ্মীর)",
+        "মানালি (হিমাচলপ্রদেশ)",
+        "আউলি (উত্তরাখণ্ড)"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m10g09",
+          "answer": "B",
+          "confidence": 2,
+          "second_defensible": true,
+          "issue": "ambiguous: Leh (ice) and Gulmarg (snow) phases"
+        },
+        {
+          "id": "m10g09",
+          "answer": "A",
+          "confidence": 2,
+          "second_defensible": true,
+          "issue": ""
+        }
+      ],
+      "verdict": "replaced",
+      "note": "Two defensible venues (Leh/Gulmarg); replaced by m10g44"
+    },
+    {
+      "id": "m10g10",
+      "q": "নতুন দিল্লিতে ইন্ডিয়া ওপেন সুপার 750 (জানুয়ারি 2026) ব্যাডমিন্টনে পুরুষ এককে চ্যাম্পিয়ন হন কোন খেলোয়াড়?",
+      "options": [
+        "লক্ষ্য সেন (ভারত)",
+        "লিন চুন-ই (তাইওয়ান)",
+        "ভিক্টর অ্যাক্সেলসেন (ডেনমার্ক)",
+        "কিদাম্বি শ্রীকান্ত (ভারত)"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g10",
+          "answer": "B",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g10",
+          "answer": "B",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Both checkers match key; low confidence/issue only, key sourced and consistent"
+    },
+    {
+      "id": "m10g11",
+      "q": "2026 সালের পদ্ম পুরস্কারে ক্রিকেটার রোহিত শর্মা ও হরমনপ্রীত কৌর কোন সম্মানের জন্য মনোনীত হন?",
+      "options": [
+        "পদ্মশ্রী",
+        "পদ্মভূষণ",
+        "পদ্মবিভূষণ",
+        "মেজর ধ্যানচাঁদ খেলরত্ন"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g11",
+          "answer": "A",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g11",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Both checkers match key; low confidence/issue only, key sourced and consistent"
+    },
+    {
+      "id": "m10g12",
+      "q": "2026 সালের জন্য রাষ্ট্রপতি মোট কতটি পদ্ম পুরস্কার অনুমোদন করেন?",
+      "options": [
+        "139",
+        "132",
+        "106",
+        "131"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g12",
+          "answer": "D",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g12",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Both checkers match key; low confidence/issue only, key sourced and consistent"
+    },
+    {
+      "id": "m10g13",
+      "q": "2026 সালে পদ্মবিভূষণ প্রাপকদের মধ্যে কে কেরলের প্রাক্তন মুখ্যমন্ত্রী ছিলেন?",
+      "options": [
+        "কে টি টমাস",
+        "এন রাজম",
+        "পি নারায়ণন",
+        "ভি এস অচ্যুতানন্দন"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g13",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "posthumous award"
+        },
+        {
+          "id": "m10g13",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Both checkers match key; low confidence/issue only, key sourced and consistent"
+    },
+    {
+      "id": "m10g14",
+      "q": "কোন টেনিস খেলোয়াড় 2026 সালে পদ্মভূষণ সম্মান পান?",
+      "options": [
+        "রোহন বোপান্না",
+        "বিজয় অমৃতরাজ",
+        "সুমিত নাগাল",
+        "মহেশ ভূপতি"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g14",
+          "answer": "B",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g14",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Both checkers match key; low confidence/issue only, key sourced and consistent"
+    },
+    {
+      "id": "m10g15",
+      "q": "মহাকাশচারী গ্রুপ ক্যাপ্টেন শুভাংশু শুক্লা 2026 সালের প্রজাতন্ত্র দিবসের প্রাক্কালে কোন বীরত্ব পুরস্কার পান?",
+      "options": [
+        "কীর্তি চক্র",
+        "শৌর্য চক্র",
+        "পরমবীর চক্র",
+        "অশোক চক্র"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g15",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g15",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g16",
+      "q": "টেলিফোন যন্ত্রের উদ্ভাবক হিসেবে কে স্বীকৃত?",
+      "options": [
+        "টমাস আলভা এডিসন",
+        "মাইকেল ফ্যারাডে",
+        "আলেকজান্ডার গ্রাহাম বেল",
+        "গুলিয়েলমো মার্কনি"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g16",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g16",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g17",
+      "q": "ইউরোপে চলমান হরফে মুদ্রণযন্ত্র (printing press) উদ্ভাবন করেন কে?",
+      "options": [
+        "জোহানেস গুটেনবার্গ",
+        "উইলিয়াম ক্যাক্সটন",
+        "লুই পাস্তুর",
+        "গ্যালিলিও গ্যালিলেই"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g17",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g17",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g18",
+      "q": "1903 সালে প্রথম চালিত ও নিয়ন্ত্রিত বিমান-উড়ান সম্পন্ন করেন কারা?",
+      "options": [
+        "মন্টগোলফিয়ে ভ্রাতৃদ্বয়",
+        "রাইট ভ্রাতৃদ্বয় (অরভিল ও উইলবার)",
+        "লুমিয়ের ভ্রাতৃদ্বয়",
+        "কাউন্ট ফেরডিনান্ড ফন জেপেলিন"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g18",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g18",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g19",
+      "q": "1825 সালে বিশ্বের প্রথম সর্বসাধারণের জন্য বাষ্পচালিত রেলপথ স্টকটন-ডার্লিংটন রেলওয়ে কোন দেশে চালু হয়?",
+      "options": [
+        "ইংল্যান্ড (ব্রিটেন)",
+        "ফ্রান্স",
+        "জার্মানি",
+        "মার্কিন যুক্তরাষ্ট্র"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g19",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g19",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g20",
+      "q": "বিশ্বের বৃহত্তম বৌদ্ধ স্মৃতিসৌধ বলে পরিচিত বরোবুদুর মন্দির কোন দেশে অবস্থিত?",
+      "options": [
+        "ইন্দোনেশিয়া",
+        "থাইল্যান্ড",
+        "কম্বোডিয়া",
+        "মিয়ানমার"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g20",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g20",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g21",
+      "q": "আলফ্রেড নোবেল কোন বিস্ফোরক আবিষ্কার করে খ্যাতিলাভ করেন, যা পরে নোবেল পুরস্কারের তহবিলের উৎস হয়?",
+      "options": [
+        "টিএনটি",
+        "গানপাউডার",
+        "ডাইনামাইট",
+        "নাইট্রোগ্লিসারিন"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g21",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g21",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g22",
+      "q": "গৌতম বুদ্ধ তাঁর প্রথম উপদেশ (ধর্মচক্রপ্রবর্তন) কোথায় প্রদান করেন?",
+      "options": [
+        "বোধগয়া",
+        "সারনাথ",
+        "কুশীনগর",
+        "রাজগৃহ"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g22",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g22",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g23",
+      "q": "জৈন ধর্মের চব্বিশতম (শেষ) তীর্থঙ্কর কে?",
+      "options": [
+        "পার্শ্বনাথ",
+        "ঋষভনাথ",
+        "নেমিনাথ",
+        "মহাবীর (বর্ধমান)"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g23",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g23",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g24",
+      "q": "1853 সালে ভারতের প্রথম যাত্রীবাহী ট্রেন কোন দুটি স্থানের মধ্যে চলে?",
+      "options": [
+        "হাওড়া ও হুগলি",
+        "বোম্বে (বোরি বন্দর) ও থানে",
+        "মাদ্রাজ ও আরাক্কোনাম",
+        "দিল্লি ও মিরাট"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g24",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g24",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g25",
+      "q": "ভারতে স্থানীয় স্বায়ত্তশাসনের জনক কাকে বলা হয়, যাঁর 1882 সালের প্রস্তাব স্থানীয় সংস্থাগুলিকে গুরুত্ব দেয়?",
+      "options": [
+        "লর্ড রিপন",
+        "লর্ড কার্জন",
+        "লর্ড ডালহৌসি",
+        "লর্ড কর্নওয়ালিস"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g25",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g25",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g26",
+      "q": "1919 সালের জালিয়ানওয়ালা বাগ হত্যাকাণ্ড কোন শহরে ঘটে?",
+      "options": [
+        "লাহোর",
+        "দিল্লি",
+        "লখনউ",
+        "অমৃতসর"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g26",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g26",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g27",
+      "q": "কাশ্মীর থেকে কন্যাকুমারী পর্যন্ত বিস্তৃত ভারতের দীর্ঘতম জাতীয় সড়কটি কোনটি?",
+      "options": [
+        "NH 44",
+        "NH 48",
+        "NH 19",
+        "NH 27"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g27",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g27",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g28",
+      "q": "জওহরলাল নেহরু বন্দর (নাভা শেভা) ভারতের কোন রাজ্যে অবস্থিত?",
+      "options": [
+        "মহারাষ্ট্র",
+        "গুজরাট",
+        "তামিলনাড়ু",
+        "কেরল"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g28",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g28",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g29",
+      "q": "ভারত ও শ্রীলঙ্কাকে পৃথক করেছে কোন প্রণালী?",
+      "options": [
+        "মালাক্কা প্রণালী",
+        "পক প্রণালী",
+        "হরমুজ প্রণালী",
+        "বাব-এল-মান্দেব"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g29",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g29",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g30",
+      "q": "দীনদয়াল বন্দর (পূর্বতন কান্ডলা বন্দর) ভারতের কোন রাজ্যে অবস্থিত?",
+      "options": [
+        "গুজরাট",
+        "মহারাষ্ট্র",
+        "গোয়া",
+        "কর্ণাটক"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g30",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g30",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g31",
+      "q": "পশ্চিমবঙ্গের ত্রিস্তর পঞ্চায়েত ব্যবস্থার মধ্যবর্তী স্তর (ব্লক স্তর) কোনটি?",
+      "options": [
+        "গ্রাম পঞ্চায়েত",
+        "জেলা পরিষদ",
+        "পঞ্চায়েত সমিতি",
+        "গ্রাম সংসদ"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g31",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g31",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g32",
+      "q": "প্রাচীন বন্দরনগরী তাম্রলিপ্ত (তমলুক) বর্তমান পশ্চিমবঙ্গের কোন জেলায় অবস্থিত?",
+      "options": [
+        "পশ্চিম মেদিনীপুর",
+        "পূর্ব মেদিনীপুর",
+        "দক্ষিণ 24 পরগনা",
+        "হুগলি"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g32",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g32",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g33",
+      "q": "পশ্চিমবঙ্গের সর্বোচ্চ শৃঙ্গ কোনটি?",
+      "options": [
+        "টাইগার হিল",
+        "ফালুট",
+        "সবরগ্রাম",
+        "সান্দাকফু"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g33",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g33",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g34",
+      "q": "মুর্শিদাবাদের বিখ্যাত হাজারদুয়ারি প্রাসাদ কোন নবাবের আমলে নির্মিত?",
+      "options": [
+        "সিরাজউদ্দৌলা",
+        "আলিবর্দি খাঁ",
+        "নবাব নাজিম হুমায়ুন জাহ",
+        "মুর্শিদকুলি খাঁ"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g34",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g34",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g35",
+      "q": "সংবিধানের কোন তফসিলে পঞ্চায়েতের ক্ষমতা ও দায়িত্বের 29টি বিষয় তালিকাভুক্ত আছে?",
+      "options": [
+        "নবম তফসিল",
+        "দশম তফসিল",
+        "দ্বাদশ তফসিল",
+        "একাদশ তফসিল"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g35",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g35",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g36",
+      "q": "ভারতের সংবিধানের 74তম সংশোধনী (1992) কোন স্থানীয় সংস্থার সঙ্গে সম্পর্কিত?",
+      "options": [
+        "পৌরসভা (নগরপালিকা)",
+        "গ্রাম পঞ্চায়েত",
+        "জেলা পরিষদ",
+        "ক্যান্টনমেন্ট বোর্ড"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g36",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g36",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g37",
+      "q": "সংবিধানের নির্দেশমূলক নীতির কোন অনুচ্ছেদে রাষ্ট্রকে গ্রাম পঞ্চায়েত গঠনের নির্দেশ দেওয়া হয়েছে?",
+      "options": [
+        "অনুচ্ছেদ 39",
+        "অনুচ্ছেদ 40",
+        "অনুচ্ছেদ 44",
+        "অনুচ্ছেদ 51"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g37",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g37",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g38",
+      "q": "2015 সালের 1 জানুয়ারি কোন প্রতিষ্ঠান পরিকল্পনা কমিশনের স্থলাভিষিক্ত হয়?",
+      "options": [
+        "অর্থ কমিশন",
+        "জাতীয় উন্নয়ন পরিষদ",
+        "নীতি আয়োগ",
+        "ভারতীয় রিজার্ভ ব্যাংক"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g38",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g38",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g39",
+      "q": "পেনিসিলিন নামক প্রথম অ্যান্টিবায়োটিক কে আবিষ্কার করেন?",
+      "options": [
+        "লুই পাস্তুর",
+        "এডওয়ার্ড জেনার",
+        "আলেকজান্ডার ফ্লেমিং",
+        "রবার্ট কখ"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g39",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g39",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g40",
+      "q": "এক্স-রশ্মি (X-ray) আবিষ্কার করেন কোন বিজ্ঞানী?",
+      "options": [
+        "হেনরি বেকারেল",
+        "উইলহেল্ম রন্টগেন",
+        "জে জে টমসন",
+        "মারি কুরি"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g40",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g40",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g41",
+      "q": "2026 সালের 12 জানুয়ারি শ্রীহরিকোটা থেকে ইসরোর কোন রকেটের উৎক্ষেপণে তৃতীয় পর্যায়ের শেষে ত্রুটি দেখা দেয়?",
+      "options": [
+        "PSLV-C62",
+        "GSLV-F16",
+        "LVM3-M6",
+        "SSLV-D3"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g41",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g41",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g42",
+      "q": "প্রধানমন্ত্রী মোদি 2026 সালের 16 জানুয়ারি জাতীয় স্টার্টআপ দিবসে কোন উদ্যোগের দশ বছর পূর্তি উপলক্ষে ভাষণ দেন?",
+      "options": [
+        "মেক ইন ইন্ডিয়া",
+        "ডিজিটাল ইন্ডিয়া",
+        "স্কিল ইন্ডিয়া",
+        "স্টার্টআপ ইন্ডিয়া"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g42",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g42",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g43",
+      "q": "নতুন দিল্লিতে ইন্ডিয়া ওপেন সুপার 750 (জানুয়ারি 2026) ব্যাডমিন্টনে মহিলা এককে চ্যাম্পিয়ন হন কে?",
+      "options": [
+        "পি ভি সিন্ধু (ভারত)",
+        "তাই জু-ইং (তাইওয়ান)",
+        "আন সে-ইয়ং (দক্ষিণ কোরিয়া)",
+        "আকানে ইয়ামাগুচি (জাপান)"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m10g43",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g43",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Both checkers match key; low confidence/issue only, key sourced and consistent"
+    },
+    {
+      "id": "m10g44",
+      "q": "আন্তর্জাতিক তারিখরেখা (International Date Line) মোটামুটি কোন দ্রাঘিমারেখা অনুসরণ করে?",
+      "options": [
+        "0°",
+        "90° পূর্ব",
+        "180°",
+        "90° পশ্চিম"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m10g44",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g44",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g45",
+      "q": "কোন গিরিপথ দিয়ে শতদ্রু নদী ভারতে প্রবেশ করেছে?",
+      "options": [
+        "শিপকি লা",
+        "নাথু লা",
+        "জোজি লা",
+        "রোহতাং"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m10g45",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m10g45",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m10g46",
+      "q": "পশ্চিমবঙ্গের কোন শৈলশহরকে 'শৈলশহরের রানি' (Queen of the Hills) বলা হয়?",
+      "options": [
+        "কালিম্পং",
+        "কার্শিয়াং",
+        "মিরিক",
+        "দার্জিলিং"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m10g46",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "Kalimpong sometimes given similar epithets"
+        },
+        {
+          "id": "m10g46",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Both checkers match key; low confidence/issue only, key sourced and consistent"
+    }
+  ]
+}

@@ -1,0 +1,1379 @@
+{
+  "file": "m03-gs.json",
+  "checks": [
+    {
+      "id": "m03g01",
+      "q": "কেরল রাজ্যের নতুন সরকারি নাম কী, যা 25 আগস্ট 2026 থেকে আনুষ্ঠানিকভাবে কার্যকর হয়েছে?",
+      "options": [
+        "কেরলা",
+        "কেরলম",
+        "মালাবার",
+        "কেরলভূমি"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g01",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Keralam renaming"
+        },
+        {
+          "id": "m03g01",
+          "answer": "B",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "unsourced",
+          "working": "The Kerala Assembly resolution asked for the name Keralam. I could not open the gazette notification for 25 Aug 2026, so this comes from memory only."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: MHA notification under Kerala (Alteration of Name) Act 2026, effective 25 Aug 2026 (Onmanorama, TNM)."
+    },
+    {
+      "id": "m03g02",
+      "q": "3 আগস্ট 2026 ঘোষিত অরুণাচল প্রদেশের প্রথম রামসার সাইট (ভারতের 101তম) কোনটি?",
+      "options": [
+        "সেলা হ্রদ",
+        "চিল্কা হ্রদ",
+        "লোকটাক হ্রদ",
+        "গ্লাও হ্রদ"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g02",
+          "answer": "D",
+          "confidence": 2,
+          "second_defensible": false,
+          "working": "Glaw lake, Lohit; not web-verified"
+        },
+        {
+          "id": "m03g02",
+          "answer": "A",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "unsourced",
+          "working": "Sela lake is in Arunachal Pradesh. Chilika and Loktak are in other states and are already Ramsar sites. My one web search did not return the Ramsar listing."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: Glaw Lake, Lohit, 101st Ramsar site, 3 Aug 2026 (newsonair.gov.in). Checker 2 erred."
+    },
+    {
+      "id": "m03g03",
+      "q": "17 আগস্ট 2026 কে নীতি আয়োগের মুখ্য কার্যনির্বাহী আধিকারিক (সিইও) পদে দায়িত্ব নেন?",
+      "options": [
+        "অনুরাগ জৈন",
+        "অমিতাভ কান্ত",
+        "পরমেশ্বরন আইয়ার",
+        "বি ভি আর সুব্রহ্মণ্যম"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g03",
+          "answer": "A",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "post-cutoff, unverified",
+          "working": "guess"
+        },
+        {
+          "id": "m03g03",
+          "answer": "A",
+          "confidence": 2,
+          "second_defensible": false,
+          "issue": "unsourced",
+          "working": "BVR Subrahmanyam has been CEO since 2023, and Kant and Iyer are former CEOs, so the new appointee is most likely Anurag Jain. Searching niti.gov.in did not confirm the name."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: Anurag Jain assumed charge 17 Aug 2026 (niti.gov.in, Business Today)."
+    },
+    {
+      "id": "m03g04",
+      "q": "6 আগস্ট 2026 কেন্দ্রীয় মন্ত্রিসভা 23,731 কোটি টাকা বরাদ্দে কম্প্রেসড বায়োগ্যাস উৎপাদন প্রায় দশগুণ বাড়ানোর কোন জাতীয় প্রকল্প অনুমোদন করে?",
+      "options": [
+        "ভব্য-রসায়ন",
+        "উজ্জ্বলা",
+        "প্রধানমন্ত্রী কুসুম",
+        "গোবরধন"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g04",
+          "answer": "D",
+          "confidence": 3,
+          "second_defensible": false,
+          "working": "GOBARdhan is CBG scheme"
+        },
+        {
+          "id": "m03g04",
+          "answer": "D",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "unsourced",
+          "working": "Compressed biogas falls under the GOBARdhan programme. The PIB release could not be fetched."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: Cabinet approved GOBARdhan, Rs 23,731 cr, 6 Aug 2026 (PIB/pmindia)."
+    },
+    {
+      "id": "m03g05",
+      "q": "আগস্ট 2026-এ রাষ্ট্রপতির সম্মতিপ্রাপ্ত আইন অনুযায়ী প্রধান বিচারপতি-সহ সুপ্রিম কোর্টের অনুমোদিত বিচারপতির সংখ্যা কত হয়েছে?",
+      "options": [
+        "34",
+        "35",
+        "40",
+        "38"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g05",
+          "answer": "D",
+          "confidence": 2,
+          "second_defensible": true,
+          "issue": "unverified",
+          "working": "34 raised by 4 guess"
+        },
+        {
+          "id": "m03g05",
+          "answer": "D",
+          "confidence": 2,
+          "second_defensible": false,
+          "issue": "unsourced",
+          "working": "The current strength is 34, so the new figure should be higher than that. 38 is the likely answer, but the Act was not checked."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: SC (Number of Judges) Amendment Act 2026 raises strength 34 to 38 (LiveLaw)."
+    },
+    {
+      "id": "m03g06",
+      "q": "1 আগস্ট 2026 প্রধানমন্ত্রী মোদী অন্ধ্রপ্রদেশের কোন জেলার ভোগাপুরমে আল্লুরি সীতারাম রাজু আন্তর্জাতিক বিমানবন্দরের উদ্বোধন করেন?",
+      "options": [
+        "বিশাখাপত্তনম",
+        "শ্রীকাকুলাম",
+        "বিজয়নগরম",
+        "গুন্টুর"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g06",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Bhogapuram in Vizianagaram"
+        },
+        {
+          "id": "m03g06",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Bhogapuram is in Vizianagaram district. This is well-established fact."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g07",
+      "q": "14 আগস্ট 2026 মুখ্যমন্ত্রী শুভেন্দু অধিকারী কন্যাশ্রীর জায়গায় চালু কোন প্রকল্পে উচ্চশিক্ষার এককালীন অনুদান 25,000 থেকে বাড়িয়ে 50,000 টাকা করার ঘোষণা করেন?",
+      "options": [
+        "লক্ষ্মীর ভাণ্ডার",
+        "রূপশ্রী",
+        "কন্যারত্ন",
+        "অন্নপূর্ণা যোজনা"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g07",
+          "answer": "C",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "unverified",
+          "working": "guess"
+        },
+        {
+          "id": "m03g07",
+          "answer": "C",
+          "confidence": 1,
+          "second_defensible": false,
+          "issue": "unsourced",
+          "working": "This is the only option that is not an existing scheme. I could not verify it."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: Kanyashree renamed Kanyaratna, 14 Aug 2026 (newsonair, newkerala)."
+    },
+    {
+      "id": "m03g08",
+      "q": "2030 সালের শতবর্ষ সংস্করণ কমনওয়েলথ গেমস ভারতের কোন শহরে অনুষ্ঠিত হবে?",
+      "options": [
+        "নয়াদিল্লি",
+        "আমদাবাদ",
+        "মুম্বই",
+        "ভুবনেশ্বর"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g08",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Ahmedabad awarded CWG 2030"
+        },
+        {
+          "id": "m03g08",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Commonwealth Sport awarded the 2030 Games to Ahmedabad in Nov 2025 (thecgf.com)."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g09",
+      "q": "30 আগস্ট 2026 ফাইনালে স্পেনকে 1-0 গোলে হারিয়ে কোন দেশ এফআইএইচ পুরুষ হকি বিশ্বকাপ জিতেছে?",
+      "options": [
+        "জার্মানি",
+        "নেদারল্যান্ডস",
+        "বেলজিয়াম",
+        "অস্ট্রেলিয়া"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g09",
+          "answer": "B",
+          "confidence": 2,
+          "second_defensible": true,
+          "issue": "unverified",
+          "working": "guess"
+        },
+        {
+          "id": "m03g09",
+          "answer": "B",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "unsourced",
+          "working": "Not verified. Germany and Belgium are equally plausible."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: Germany beat Spain 1-0 in Wavre, 30 Aug 2026 (newsonair). Checkers erred."
+    },
+    {
+      "id": "m03g10",
+      "q": "2026 সালের আগস্টে গ্র্যান্ড চেস ট্যুর ফাইনালসে ফাবিয়ানো কারুয়ানাকে হারিয়ে প্রথম ভারতীয় হিসেবে গ্র্যান্ড চেস ট্যুর জেতেন কে?",
+      "options": [
+        "ডি. গুকেশ",
+        "অর্জুন এরিগাইসি",
+        "বিশ্বনাথন আনন্দ",
+        "আর. প্রজ্ঞানন্দ"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g10",
+          "answer": "D",
+          "confidence": 2,
+          "second_defensible": true,
+          "issue": "unverified",
+          "working": "Pragg strong GCT 2025-26"
+        },
+        {
+          "id": "m03g10",
+          "answer": "D",
+          "confidence": 2,
+          "second_defensible": true,
+          "issue": "unsourced",
+          "working": "Praggnanandhaa was the strongest GCT performer in 2025. I could not verify the 2026 result, and Gukesh is also possible."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: Praggnanandhaa beat Caruana 15-13, first Indian GCT champion (grandchesstour.org, FIDE)."
+    },
+    {
+      "id": "m03g11",
+      "q": "23 আগস্ট 2026 কলকাতায় 135তম ডুরান্ড কাপের ফাইনালে মোহনবাগান সুপার জায়ান্টকে 4-1 গোলে হারিয়ে কোন ক্লাব খেতাব জেতে?",
+      "options": [
+        "মহমেডান স্পোর্টিং",
+        "এফসি গোয়া",
+        "জামশেদপুর এফসি",
+        "ইস্টবেঙ্গল"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g11",
+          "answer": "D",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "unverified",
+          "working": "guess"
+        },
+        {
+          "id": "m03g11",
+          "answer": "D",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "unsourced",
+          "working": "My one web search returned nothing on this. Treat it as a guess."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: East Bengal 4-1 Mohun Bagan, 135th Durand Cup final 23 Aug 2026 (newsonair)."
+    },
+    {
+      "id": "m03g12",
+      "q": "18 আগস্ট 2026 ঘোষিত জাতীয় ক্রীড়া পুরস্কার 2025-এ নিচের কোন পুরস্কারের জন্য কারও নাম ঘোষিত হয়নি?",
+      "options": [
+        "মেজর ধ্যানচাঁদ খেলরত্ন",
+        "অর্জুন পুরস্কার",
+        "দ্রোণাচার্য পুরস্কার",
+        "রাষ্ট্রীয় খেল প্রোৎসাহন পুরস্কার"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g12",
+          "answer": "A",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "unverified",
+          "working": "guess"
+        },
+        {
+          "id": "m03g12",
+          "answer": "A",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "unsourced",
+          "working": "Not verified. Check the yas.gov.in / PIB press release."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: no Khel Ratna in National Sports Awards 2025, announced 18 Aug 2026 (Deccan Chronicle, Outlook)."
+    },
+    {
+      "id": "m03g13",
+      "q": "30 আগস্ট 2026 উজবেকিস্তানের প্রেসিডেন্ট প্রধানমন্ত্রী মোদীকে দেশের কোন সর্বোচ্চ রাষ্ট্রীয় সম্মান প্রদান করেন?",
+      "options": [
+        "অলিই দারাজালি দুস্তলিক অর্ডার",
+        "অর্ডার অফ দ্য নাইল",
+        "অর্ডার অফ জায়েদ",
+        "অর্ডার অফ দ্য ড্রুক গিয়ালপো"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g13",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Oliy Darajali Do'stlik is Uzbek order; others other countries"
+        },
+        {
+          "id": "m03g13",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "This is the only Uzbek order among the options. The others are Egyptian, UAE and Bhutanese."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g14",
+      "q": "12 আগস্ট 2026 প্রধানমন্ত্রী মোদী কোন প্রাক্তন রাষ্ট্রপতির আত্মজীবনী 'ট্রায়াম্ফ অব দ্য ইন্ডিয়ান রিপাবলিক: মাই লাইফ, মাই স্ট্রাগলস' প্রকাশ করেন?",
+      "options": [
+        "প্রণব মুখোপাধ্যায়",
+        "প্রতিভা পাটিল",
+        "রামনাথ কোবিন্দ",
+        "এ পি জে আবদুল কালাম"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g14",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false,
+          "working": "Kovind memoir"
+        },
+        {
+          "id": "m03g14",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "unsourced",
+          "working": "Pranab Mukherjee and Kalam have died. The 'Struggles' framing fits Kovind."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: PM released Ram Nath Kovind's autobiography 12 Aug 2026 (DD News, Rupa)."
+    },
+    {
+      "id": "m03g15",
+      "q": "8 আগস্ট 2026 ঘোষিত আইসিটিপি ডিরাক পদক 2026-এর চার জয়ীর মধ্যে কোন ভারতীয় পদার্থবিদ আছেন?",
+      "options": [
+        "জয়ন্ত নারলিকার",
+        "রাজা রামান্না",
+        "দীপক ধর",
+        "অনিল কাকোদকর"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g15",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false,
+          "working": "Deepak Dhar statistical physicist"
+        },
+        {
+          "id": "m03g15",
+          "answer": "D",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "unsourced",
+          "working": "Of the options, only Deepak Dhar is a theoretical physicist of the kind the Dirac Medal goes to. ictp.it was not fetched."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: Dhar, Derrida, Mezard, Sompolinsky won 2026 Dirac Medal (ictp.it). Checker 2 erred."
+    },
+    {
+      "id": "m03g16",
+      "q": "আমাজন নদী কোন মহাসাগরে পড়েছে?",
+      "options": [
+        "প্রশান্ত মহাসাগর",
+        "ভারত মহাসাগর",
+        "আটলান্টিক মহাসাগর",
+        "উত্তর মহাসাগর"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g16",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Atlantic"
+        },
+        {
+          "id": "m03g16",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Standard geography fact."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g17",
+      "q": "আন্তর্জাতিক মুদ্রা তহবিল (IMF)-এর সদর দপ্তর কোন শহরে অবস্থিত?",
+      "options": [
+        "নিউ ইয়র্ক",
+        "জেনিভা",
+        "ওয়াশিংটন ডি.সি.",
+        "লন্ডন"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g17",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Washington DC"
+        },
+        {
+          "id": "m03g17",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "imf.org"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g18",
+      "q": "ব্রাজিলের রাজধানী কোন শহর?",
+      "options": [
+        "রিও ডি জেনেইরো",
+        "সাও পাউলো",
+        "বুয়েনস আইরেস",
+        "ব্রাসিলিয়া"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g18",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Brasilia"
+        },
+        {
+          "id": "m03g18",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Standard fact."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g19",
+      "q": "সুইজারল্যান্ডের মুদ্রার নাম কী?",
+      "options": [
+        "ইউরো",
+        "ক্রোনা",
+        "পাউন্ড",
+        "সুইস ফ্রাঁ"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g19",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Swiss franc"
+        },
+        {
+          "id": "m03g19",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Standard fact."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g20",
+      "q": "বিশ্বের সর্বোচ্চ শৃঙ্গ মাউন্ট এভারেস্ট কোন দুটি দেশের সীমান্তে অবস্থিত?",
+      "options": [
+        "নেপাল ও চীন",
+        "ভারত ও নেপাল",
+        "ভারত ও চীন",
+        "নেপাল ও ভুটান"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g20",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Nepal-China(Tibet)"
+        },
+        {
+          "id": "m03g20",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Standard fact."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g21",
+      "q": "কোন দেশকে 'উদীয়মান সূর্যের দেশ' বলা হয়?",
+      "options": [
+        "চীন",
+        "জাপান",
+        "দক্ষিণ কোরিয়া",
+        "থাইল্যান্ড"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g21",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Japan"
+        },
+        {
+          "id": "m03g21",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Standard fact."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g22",
+      "q": "হরপ্পা সভ্যতার বিখ্যাত বৃহৎ স্নানাগার (Great Bath) কোন স্থানে আবিষ্কৃত হয়েছে?",
+      "options": [
+        "মহেঞ্জোদারো",
+        "হরপ্পা",
+        "কালিবঙ্গান",
+        "লোথাল"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g22",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Mohenjo-daro"
+        },
+        {
+          "id": "m03g22",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT History."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g23",
+      "q": "ঋগ্বেদ কয়টি মণ্ডলে বিভক্ত?",
+      "options": [
+        "4",
+        "8",
+        "12",
+        "10"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g23",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "10 mandalas"
+        },
+        {
+          "id": "m03g23",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT History."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g24",
+      "q": "'করেঙ্গে ইয়া মরেঙ্গে' ('Do or Die') স্লোগান গান্ধিজি কোন আন্দোলনে দেন?",
+      "options": [
+        "অসহযোগ আন্দোলন",
+        "আইন অমান্য আন্দোলন",
+        "ভারত ছাড়ো আন্দোলন",
+        "খিলাফত আন্দোলন"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g24",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Quit India 1942"
+        },
+        {
+          "id": "m03g24",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "1942, NCERT."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g26",
+      "q": "1793 সালে বাংলায় চিরস্থায়ী বন্দোবস্ত কোন গভর্নর জেনারেল চালু করেন?",
+      "options": [
+        "ওয়ারেন হেস্টিংস",
+        "লর্ড কর্নওয়ালিস",
+        "লর্ড ওয়েলেসলি",
+        "লর্ড ডালহৌসি"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g26",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Cornwallis"
+        },
+        {
+          "id": "m03g26",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT History."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g27",
+      "q": "কোন ধরনের মাটি তুলা চাষের জন্য সবচেয়ে উপযোগী?",
+      "options": [
+        "লাল মাটি",
+        "ল্যাটেরাইট মাটি",
+        "কালো মাটি (রেগুর)",
+        "মরুভূমির মাটি"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g27",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Regur"
+        },
+        {
+          "id": "m03g27",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT Geography."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g28",
+      "q": "ভারতের সবচেয়ে বিস্তৃত মৃত্তিকা কোনটি?",
+      "options": [
+        "কালো মাটি",
+        "পলিমাটি",
+        "লাল মাটি",
+        "ল্যাটেরাইট মাটি"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g28",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Alluvial"
+        },
+        {
+          "id": "m03g28",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT Geography."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g29",
+      "q": "নিচের কোনটি রবি ফসল?",
+      "options": [
+        "ধান",
+        "গম",
+        "ভুট্টা",
+        "তুলা"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g29",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Wheat"
+        },
+        {
+          "id": "m03g29",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT Geography."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g30",
+      "q": "লাল মাটির রং লাল হওয়ার প্রধান কারণ কী?",
+      "options": [
+        "আয়রন অক্সাইডের উপস্থিতি",
+        "ক্যালশিয়াম কার্বনেটের উপস্থিতি",
+        "প্রচুর হিউমাস",
+        "সিলিকার আধিক্য"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g30",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Iron oxide"
+        },
+        {
+          "id": "m03g30",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT Geography."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g31",
+      "q": "হাওড়া ও কলকাতাকে যুক্ত করা রবীন্দ্র সেতু (হাওড়া ব্রিজ) কোন নদীর উপর অবস্থিত?",
+      "options": [
+        "দামোদর",
+        "হুগলি",
+        "রূপনারায়ণ",
+        "অজয়"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g31",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Hooghly"
+        },
+        {
+          "id": "m03g31",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Standard fact."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g32",
+      "q": "পশ্চিমবঙ্গের রাজ্য পশু কোনটি?",
+      "options": [
+        "মেছো বিড়াল",
+        "রয়্যাল বেঙ্গল টাইগার",
+        "একশৃঙ্গ গন্ডার",
+        "এশীয় হাতি"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g32",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Fishing cat"
+        },
+        {
+          "id": "m03g32",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "WB Forest Dept: the fishing cat is the state animal."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g33",
+      "q": "জনপ্রিয় সমুদ্রসৈকত শহর দিঘা পশ্চিমবঙ্গের কোন জেলায় অবস্থিত?",
+      "options": [
+        "দক্ষিণ 24 পরগনা",
+        "পশ্চিম মেদিনীপুর",
+        "হাওড়া",
+        "পূর্ব মেদিনীপুর"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g33",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Purba Medinipur"
+        },
+        {
+          "id": "m03g33",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Standard fact."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g34",
+      "q": "'আনন্দমঠ'-এর লেখক বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের জন্মস্থান কাঁঠালপাড়া (নৈহাটি) পশ্চিমবঙ্গের কোন জেলায় অবস্থিত?",
+      "options": [
+        "হুগলি",
+        "নদিয়া",
+        "উত্তর 24 পরগনা",
+        "দক্ষিণ 24 পরগনা"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g34",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Naihati, N 24 Pgs"
+        },
+        {
+          "id": "m03g34",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Naihati is in North 24 Parganas."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g35",
+      "q": "ভারতের সংবিধানের কোন অনুচ্ছেদে সুপ্রিম কোর্টের প্রতিষ্ঠা ও গঠনের কথা বলা আছে?",
+      "options": [
+        "অনুচ্ছেদ 32",
+        "অনুচ্ছেদ 214",
+        "অনুচ্ছেদ 124",
+        "অনুচ্ছেদ 226"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g35",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Art 124"
+        },
+        {
+          "id": "m03g35",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Constitution of India."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g36",
+      "q": "সুপ্রিম কোর্টের বিচারপতিরা কত বছর বয়সে অবসর নেন?",
+      "options": [
+        "65 বছর",
+        "60 বছর",
+        "62 বছর",
+        "67 বছর"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g36",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "65"
+        },
+        {
+          "id": "m03g36",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Art 124(2)."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g37",
+      "q": "রাষ্ট্রপতি আইনগত বা জনগুরুত্বপূর্ণ প্রশ্নে সুপ্রিম কোর্টের পরামর্শ চাইতে পারেন সংবিধানের কোন অনুচ্ছেদ অনুযায়ী?",
+      "options": [
+        "অনুচ্ছেদ 32",
+        "অনুচ্ছেদ 124",
+        "অনুচ্ছেদ 226",
+        "অনুচ্ছেদ 143"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g37",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Art 143"
+        },
+        {
+          "id": "m03g37",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Constitution of India."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g38",
+      "q": "ভারতে পণ্য ও পরিষেবা কর (জিএসটি) কবে কার্যকর হয়?",
+      "options": [
+        "1 এপ্রিল 2016",
+        "1 জুলাই 2017",
+        "1 এপ্রিল 2018",
+        "26 জানুয়ারি 2017"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g38",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "1 Jul 2017"
+        },
+        {
+          "id": "m03g38",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "cbic.gov.in"
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g39",
+      "q": "শব্দ কোন মাধ্যমে চলতে পারে না?",
+      "options": [
+        "বায়ু",
+        "শূন্যস্থান (ভ্যাকুয়াম)",
+        "জল",
+        "ইস্পাত"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g39",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Vacuum"
+        },
+        {
+          "id": "m03g39",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT Science."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g40",
+      "q": "আকাশ নীল দেখায় কোন ঘটনার কারণে?",
+      "options": [
+        "আলোর বিক্ষেপণ",
+        "আলোর প্রতিফলন",
+        "আলোর প্রতিসরণ",
+        "আলোর ব্যতিচার"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g40",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Rayleigh scattering"
+        },
+        {
+          "id": "m03g40",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Rayleigh scattering (বিক্ষেপণ)."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g41",
+      "q": "রাষ্ট্রপুঞ্জের মরুকরণ প্রতিরোধ কনভেনশনের (ইউএনসিসিডি) কপ17 সম্মেলন (17-28 আগস্ট 2026) কোন শহরে অনুষ্ঠিত হয়?",
+      "options": [
+        "রিয়াধ",
+        "উলানবাটোর",
+        "বন",
+        "নাইরোবি"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m03g41",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Mongolia hosts COP17"
+        },
+        {
+          "id": "m03g41",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "UNCCD named Mongolia as host of COP17 (unccd.int)."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g42",
+      "q": "আগস্ট 2026-এ জাতীয় সংসদে প্রতিদ্বন্দ্বিতামূলক নির্বাচনে জিতে কে বাংলাদেশের 23তম রাষ্ট্রপতি হন?",
+      "options": [
+        "মহম্মদ শাহাবুদ্দিন",
+        "মুহাম্মদ ইউনূস",
+        "তারেক রহমান",
+        "মির্জা ফখরুল ইসলাম আলমগির"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m03g42",
+          "answer": "D",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "unverified; post-cutoff",
+          "working": "guess BNP figure"
+        },
+        {
+          "id": "m03g42",
+          "answer": "D",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "unsourced",
+          "working": "Shahabuddin is the outgoing president and Tarique Rahman is PM. Mirza Fakhrul is my guess only."
+        }
+      ],
+      "verdict": "unverified",
+      "note": "Unused spare, flagged by checkers; not verified."
+    },
+    {
+      "id": "m03g43",
+      "q": "2026 সালে নয়াদিল্লিতে বিডব্লিউএফ বিশ্ব চ্যাম্পিয়নশিপের পুরুষ সিঙ্গলসে জিতে প্রথম ফরাসি বিশ্বচ্যাম্পিয়ন কে হন?",
+      "options": [
+        "ভিক্টর আক্সেলসেন",
+        "কুনলাভুট ভিটিডসর",
+        "অ্যালেক্স লানিয়ে",
+        "শি ইউকি"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m03g43",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false,
+          "working": "Lanier is French"
+        },
+        {
+          "id": "m03g43",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "unsourced",
+          "working": "Lanier is the only French player among the options."
+        }
+      ],
+      "verdict": "unverified",
+      "note": "Unused spare, flagged by checkers; not verified."
+    },
+    {
+      "id": "m03g44",
+      "q": "জাতীয় ক্রীড়া পুরস্কার 2025-এ নেহা নন্দকুমার চহ্বাণ কোন খেলার কোচ হিসেবে দ্রোণাচার্য পুরস্কার (নিয়মিত) পেয়েছেন?",
+      "options": [
+        "শুটিং",
+        "অ্যাথলেটিক্স",
+        "বক্সিং",
+        "ব্যাডমিন্টন"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m03g44",
+          "answer": "A",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "unverified",
+          "working": "guess"
+        },
+        {
+          "id": "m03g44",
+          "answer": "C",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "unsourced",
+          "working": "Not verified. Check the PIB awards list."
+        }
+      ],
+      "verdict": "unverified",
+      "note": "Unused spare, flagged by checkers; not verified."
+    },
+    {
+      "id": "m03g45",
+      "q": "মিশরের রাজধানী কোন শহর?",
+      "options": [
+        "আলেকজান্দ্রিয়া",
+        "কায়রো",
+        "খার্তুম",
+        "ত্রিপোলি"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m03g45",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Cairo"
+        },
+        {
+          "id": "m03g45",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Standard fact."
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
+    {
+      "id": "m03g46",
+      "q": "কোন ফসলকে 'সোনালি তন্তু' (Golden Fibre) বলা হয়?",
+      "options": [
+        "পাট",
+        "তুলা",
+        "শণ",
+        "নারকেল"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m03g46",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Jute"
+        },
+        {
+          "id": "m03g46",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Standard fact."
+        }
+      ],
+      "verdict": "replaced",
+      "note": "Clean spare promoted to replace m03g25 (premise \"left Congress\" is inaccurate in 1939: Forward Bloc began as a bloc within Congress). m03g25 removed."
+    }
+  ]
+}

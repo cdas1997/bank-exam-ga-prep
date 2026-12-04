@@ -1,0 +1,1293 @@
+{
+  "file": "m08-gs.json",
+  "checks": [
+    {
+      "id": "m08g01",
+      "q": "নির্বাচন কমিশন ঘোষিত সূচি অনুযায়ী 2026 সালের পশ্চিমবঙ্গ বিধানসভা নির্বাচন কত দফায় অনুষ্ঠিত হয়?",
+      "options": [
+        "2 দফায়",
+        "4 দফায়",
+        "6 দফায়",
+        "8 দফায়"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g01",
+          "answer": "A",
+          "confidence": 3,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g01",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key; low confidence on recent fact, other checker/sourced confirmation supports key."
+    },
+    {
+      "id": "m08g02",
+      "q": "2026 সালের 5 মার্চ নেপালের সাধারণ নির্বাচনে 275টির মধ্যে 182টি আসন জিতে কোন দল সংখ্যাগরিষ্ঠতা পায়?",
+      "options": [
+        "নেপালি কংগ্রেস",
+        "রাষ্ট্রীয় স্বতন্ত্র পার্টি (আরএসপি)",
+        "নেপালের কমিউনিস্ট পার্টি (ইউএমএল)",
+        "নেপালের কমিউনিস্ট পার্টি (মাওবাদী কেন্দ্র)"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g02",
+          "answer": "B",
+          "confidence": 3,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g02",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key; low confidence on recent fact, other checker/sourced confirmation supports key."
+    },
+    {
+      "id": "m08g03",
+      "q": "বিশ্ব সুখ প্রতিবেদন 2026-এ টানা নবমবার কোন দেশ সবচেয়ে সুখী দেশের স্থান পায়?",
+      "options": [
+        "ডেনমার্ক",
+        "আইসল্যান্ড",
+        "ফিনল্যান্ড",
+        "সুইডেন"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g03",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g03",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g04",
+      "q": "কেন্দ্রীয় সরকার নকশালবাদ (মাওবাদী সন্ত্রাস) নির্মূলের জন্য কোন তারিখকে সময়সীমা হিসেবে স্থির করেছিল?",
+      "options": [
+        "31 ডিসেম্বর 2025",
+        "26 জানুয়ারি 2026",
+        "15 অগস্ট 2026",
+        "31 মার্চ 2026"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g04",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g04",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g05",
+      "q": "2026 সালের 24 মার্চ ইউরোপীয় ইউনিয়ন কোন দেশের সঙ্গে মুক্ত বাণিজ্য চুক্তির আলোচনা সম্পন্ন করে?",
+      "options": [
+        "কানাডা",
+        "অস্ট্রেলিয়া",
+        "জাপান",
+        "নিউজিল্যান্ড"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g05",
+          "answer": "B",
+          "confidence": 3,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g05",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key; low confidence on recent fact, other checker/sourced confirmation supports key."
+    },
+    {
+      "id": "m08g06",
+      "q": "আন্তর্জাতিক নারী দিবস 2026 (8 মার্চ)-এর জাতিসংঘ-নির্ধারিত প্রতিপাদ্য কোনটি?",
+      "options": [
+        "অধিকার। সমতা। ক্ষমতায়ন। সব নারী ও কন্যার জন্য",
+        "নারীর জন্য বিনিয়োগ: অগ্রগতি ত্বরান্বিত করুন",
+        "অধিকার। ন্যায়বিচার। পদক্ষেপ। সব নারী ও কন্যার জন্য",
+        "অন্তর্ভুক্তিকে অনুপ্রাণিত করুন"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g06",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g06",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key; low confidence on recent fact, other checker/sourced confirmation supports key."
+    },
+    {
+      "id": "m08g07",
+      "q": "বিশ্ব জল দিবস 2026 (22 মার্চ)-এর জাতিসংঘের প্রতিপাদ্য কোন বিষয়ে জোর দেয়?",
+      "options": [
+        "হিমবাহ সংরক্ষণ",
+        "শান্তির জন্য জল",
+        "ভূগর্ভস্থ জল",
+        "জল ও লিঙ্গ সমতা"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g07",
+          "answer": "D",
+          "confidence": 3,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g07",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key; low confidence on recent fact, other checker/sourced confirmation supports key."
+    },
+    {
+      "id": "m08g08",
+      "q": "অল ইংল্যান্ড ওপেন 2026-এর পুরুষ এককের ফাইনালে ভারতের লক্ষ্য সেনকে হারিয়ে চ্যাম্পিয়ন হন কে?",
+      "options": [
+        "লিন চুন-ই (চাইনিজ তাইপে)",
+        "ভিক্টর অ্যাক্সেলসেন (ডেনমার্ক)",
+        "শি ইউকি (চীন)",
+        "কুনলাভুত ভিটিদসার (থাইল্যান্ড)"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g08",
+          "answer": "A",
+          "confidence": 3,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g08",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key; low confidence on recent fact, other checker/sourced confirmation supports key."
+    },
+    {
+      "id": "m08g09",
+      "q": "2026 সালের ফর্মুলা ওয়ান মরসুমের উদ্বোধনী অস্ট্রেলিয়ান গ্র্যান্ড প্রিঁ (8 মার্চ) কে জেতেন?",
+      "options": [
+        "ল্যান্ডো নরিস",
+        "ম্যাক্স ভার্স্টাপেন",
+        "জর্জ রাসেল",
+        "শার্ল লেক্লের"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g09",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g09",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key; low confidence on recent fact, other checker/sourced confirmation supports key."
+    },
+    {
+      "id": "m08g10",
+      "q": "2028 সালের বিশ্ব অ্যাথলেটিক্স ইনডোর চ্যাম্পিয়নশিপ ভারতের কোন শহরে অনুষ্ঠিত হবে?",
+      "options": [
+        "নয়াদিল্লি",
+        "চেন্নাই",
+        "আহমেদাবাদ",
+        "ভুবনেশ্বর"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g10",
+          "answer": "D",
+          "confidence": 3,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g10",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key; low confidence on recent fact, other checker/sourced confirmation supports key."
+    },
+    {
+      "id": "m08g11",
+      "q": "28 মার্চ 2026 বেঙ্গালুরুতে আইপিএল 2026-এর উদ্বোধনী ম্যাচে সানরাইজার্স হায়দরাবাদের প্রতিপক্ষ কোন দল ছিল?",
+      "options": [
+        "রয়্যাল চ্যালেঞ্জার্স বেঙ্গালুরু",
+        "চেন্নাই সুপার কিংস",
+        "মুম্বই ইন্ডিয়ান্স",
+        "কলকাতা নাইট রাইডার্স"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g11",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g11",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g12",
+      "q": "বিসিসিআই নমন অ্যাওয়ার্ডসে (15 মার্চ 2026) 2024-25 মরসুমের সেরা আন্তর্জাতিক পুরুষ ক্রিকেটার হিসেবে পলি উমরিগড় পুরস্কার কে পান?",
+      "options": [
+        "যশপ্রীত বুমরা",
+        "শুভমান গিল",
+        "বিরাট কোহলি",
+        "রোহিত শর্মা"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g12",
+          "answer": "B",
+          "confidence": 3,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g12",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key; low confidence on recent fact, other checker/sourced confirmation supports key."
+    },
+    {
+      "id": "m08g13",
+      "q": "বাংলা উপন্যাস 'হরপার্বতী কথা'-র জন্য 2025 সালের 35তম সরস্বতী সম্মানে মনোনীত হন কোন লেখক?",
+      "options": [
+        "শীর্ষেন্দু মুখোপাধ্যায়",
+        "সমরেশ মজুমদার",
+        "অমর মিত্র",
+        "রামকুমার মুখোপাধ্যায়"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g13",
+          "answer": "D",
+          "confidence": 3,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g13",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key; low confidence on recent fact, other checker/sourced confirmation supports key."
+    },
+    {
+      "id": "m08g14",
+      "q": "2026 সালের বিশ্ব খাদ্য পুরস্কারের বিজয়ী নেদারল্যান্ডসের খাদ্য নিরাপত্তা বিজ্ঞানী কে?",
+      "options": [
+        "হুব লেলিভেল্ড",
+        "এম. এস. স্বামীনাথন",
+        "নরম্যান বোরলগ",
+        "বর্গিজ কুরিয়েন"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g14",
+          "answer": "A",
+          "confidence": 3,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g14",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key; low confidence on recent fact, other checker/sourced confirmation supports key."
+    },
+    {
+      "id": "m08g15",
+      "q": "সাহিত্য অকাদেমি পুরস্কার 2025-এ ইংরেজি ভাষায় 'ক্রিমসন স্প্রিং'-এর জন্য পুরস্কার পান কোন লেখক?",
+      "options": [
+        "অমিতাভ ঘোষ",
+        "নবতেজ সারনা",
+        "ঝুম্পা লাহিড়ী",
+        "রাস্কিন বন্ড"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g15",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g15",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g16",
+      "q": "কোন দেশকে 'বজ্র-ড্রাগনের দেশ' বলা হয়?",
+      "options": [
+        "নেপাল",
+        "মায়ানমার",
+        "ভুটান",
+        "শ্রীলঙ্কা"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g16",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g16",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g17",
+      "q": "তুরস্কের রাজধানী কোন শহর?",
+      "options": [
+        "আঙ্কারা",
+        "ইস্তানবুল",
+        "ইজমির",
+        "বুরসা"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g17",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g17",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g18",
+      "q": "আয়তনে বিশ্বের ক্ষুদ্রতম মহাসাগর কোনটি?",
+      "options": [
+        "ভারত মহাসাগর",
+        "উত্তর (আর্কটিক) মহাসাগর",
+        "দক্ষিণ (অ্যান্টার্কটিক) মহাসাগর",
+        "আটলান্টিক মহাসাগর"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g18",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g18",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g19",
+      "q": "আয়তনের বিচারে বিশ্বের বৃহত্তম হ্রদ (অন্তর্দেশীয় জলাশয়) কোনটি?",
+      "options": [
+        "সুপিরিয়র হ্রদ",
+        "ভিক্টোরিয়া হ্রদ",
+        "কাস্পিয়ান সাগর",
+        "বৈকাল হ্রদ"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g19",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g19",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g20",
+      "q": "বিশ্ব পরিবেশ দিবস প্রতি বছর কোন তারিখে পালিত হয়?",
+      "options": [
+        "22 এপ্রিল",
+        "16 সেপ্টেম্বর",
+        "11 জুলাই",
+        "5 জুন"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g20",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g20",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g21",
+      "q": "নীল নদ কোন জলাশয়ে গিয়ে পড়েছে?",
+      "options": [
+        "লোহিত সাগর",
+        "ভূমধ্যসাগর",
+        "আটলান্টিক মহাসাগর",
+        "ভারত মহাসাগর"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g21",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g21",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g22",
+      "q": "হরপ্পা সভ্যতার কোন কেন্দ্রে একটি প্রাচীন ডকইয়ার্ড আবিষ্কৃত হয়েছে?",
+      "options": [
+        "মহেঞ্জোদারো",
+        "কালিবঙ্গান",
+        "লোথাল",
+        "রোপার"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g22",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g22",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g23",
+      "q": "দিল্লির কুতুব চত্বরের 'আলাই দরওয়াজা' কোন সুলতান নির্মাণ করান?",
+      "options": [
+        "কুতুবউদ্দিন আইবক",
+        "ইলতুৎমিস",
+        "মুহম্মদ বিন তুঘলক",
+        "আলাউদ্দিন খলজি"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g23",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g23",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g24",
+      "q": "1917 সালে ভারতে গান্ধিজির প্রথম সত্যাগ্রহ হিসেবে পরিচিত চম্পারন (বিহার) সত্যাগ্রহ কোন ফসল চাষে বাধ্যতার বিরুদ্ধে হয়েছিল?",
+      "options": [
+        "নীল",
+        "তুলা",
+        "আফিম",
+        "ধান"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g24",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g24",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g25",
+      "q": "গান্ধি-আরউইন চুক্তি কোন সালে স্বাক্ষরিত হয়?",
+      "options": [
+        "1930",
+        "1932",
+        "1931",
+        "1935"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g25",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g25",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g26",
+      "q": "গান্ধিজি দক্ষিণ আফ্রিকা থেকে স্থায়ীভাবে ভারতে ফিরে আসেন কোন সালে?",
+      "options": [
+        "1910",
+        "1917",
+        "1920",
+        "1915"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g26",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g26",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g27",
+      "q": "নাগাল্যান্ডের রাজধানী কোন শহর?",
+      "options": [
+        "কোহিমা",
+        "দিমাপুর",
+        "ইম্ফল",
+        "আইজল"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g27",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g27",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g28",
+      "q": "মিজোরামের রাজধানী কোন শহর?",
+      "options": [
+        "শিলং",
+        "আইজল",
+        "আগরতলা",
+        "ইটানগর"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g28",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g28",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g29",
+      "q": "আয়তনের বিচারে ভারতের ক্ষুদ্রতম রাজ্য কোনটি?",
+      "options": [
+        "সিকিম",
+        "ত্রিপুরা",
+        "মণিপুর",
+        "গোয়া"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g29",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g29",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g30",
+      "q": "2011 সালের জনগণনা অনুযায়ী ভারতের কোন রাজ্যে সাক্ষরতার হার সর্বাধিক?",
+      "options": [
+        "কেরল",
+        "গোয়া",
+        "মিজোরাম",
+        "ত্রিপুরা"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g30",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g30",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g31",
+      "q": "পশ্চিমবঙ্গের রাজ্য মাছ কোনটি?",
+      "options": [
+        "রুই",
+        "ইলিশ",
+        "কাতলা",
+        "ভেটকি"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g31",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g31",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g32",
+      "q": "রবীন্দ্রনাথ ঠাকুর কোন সালে সাহিত্যে নোবেল পুরস্কার পান?",
+      "options": [
+        "1901",
+        "1910",
+        "1913",
+        "1921"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g32",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g32",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g33",
+      "q": "সুন্দরবন জাতীয় উদ্যান ইউনেস্কোর বিশ্ব ঐতিহ্যবাহী স্থানের স্বীকৃতি পায় কোন সালে?",
+      "options": [
+        "1987",
+        "1985",
+        "1992",
+        "2000"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g33",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g33",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g34",
+      "q": "'বন্দে মাতরম'-এর রচয়িতা বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের জন্মস্থান কাঁঠালপাড়া (নৈহাটি) পশ্চিমবঙ্গের কোন জেলায়?",
+      "options": [
+        "হুগলি",
+        "উত্তর 24 পরগনা",
+        "নদিয়া",
+        "হাওড়া"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g34",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g34",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g35",
+      "q": "সংবিধানের কোন অনুচ্ছেদ অনুযায়ী রাষ্ট্রপতি জাতীয় জরুরি অবস্থা ঘোষণা করতে পারেন?",
+      "options": [
+        "অনুচ্ছেদ 32",
+        "অনুচ্ছেদ 356",
+        "অনুচ্ছেদ 352",
+        "অনুচ্ছেদ 360"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g35",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g35",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g36",
+      "q": "রাজ্যে সাংবিধানিক ব্যবস্থা ভেঙে পড়লে রাষ্ট্রপতি শাসন জারির ক্ষমতা সংবিধানের কোন অনুচ্ছেদে আছে?",
+      "options": [
+        "অনুচ্ছেদ 352",
+        "অনুচ্ছেদ 360",
+        "অনুচ্ছেদ 370",
+        "অনুচ্ছেদ 356"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g36",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g36",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g37",
+      "q": "44তম সংবিধান সংশোধনীর (1978) পর জরুরি অবস্থাতেও কোন দুটি অনুচ্ছেদের অধীন মৌলিক অধিকার স্থগিত করা যায় না?",
+      "options": [
+        "অনুচ্ছেদ 14 ও 15",
+        "অনুচ্ছেদ 20 ও 21",
+        "অনুচ্ছেদ 19 ও 22",
+        "অনুচ্ছেদ 25 ও 26"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g37",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g37",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g38",
+      "q": "ভারতের শেয়ার বাজার ও সিকিউরিটিজ বাজার নিয়ন্ত্রণকারী সংস্থা কোনটি?",
+      "options": [
+        "রিজার্ভ ব্যাঙ্ক অফ ইন্ডিয়া",
+        "আইআরডিএআই (IRDAI)",
+        "সেবি (SEBI)",
+        "নাবার্ড (NABARD)"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g38",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g38",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g39",
+      "q": "রাতকানা রোগ প্রধানত কোন ভিটামিনের অভাবে হয়?",
+      "options": [
+        "ভিটামিন B1",
+        "ভিটামিন D",
+        "ভিটামিন K",
+        "ভিটামিন A"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g39",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g39",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g40",
+      "q": "সূর্যালোকের সংস্পর্শে আমাদের ত্বকে কোন ভিটামিন তৈরি হয়?",
+      "options": [
+        "ভিটামিন D",
+        "ভিটামিন A",
+        "ভিটামিন B1",
+        "ভিটামিন C"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m08g40",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g40",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g41",
+      "q": "2026 সালের ইন্ডিয়ান ওয়েলস (বিএনপি পারিবা ওপেন) পুরুষ এককে মেদভেদেভকে হারিয়ে প্রথমবার শিরোপা জেতেন কে?",
+      "options": [
+        "কার্লোস আলকারাজ",
+        "নোভাক জকোভিচ",
+        "ইয়ানিক সিনার",
+        "আলেকজান্ডার জ্বেরেভ"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m08g41",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g41",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key; low confidence on recent fact, other checker/sourced confirmation supports key."
+    },
+    {
+      "id": "m08g42",
+      "q": "মিলান-কর্তিনা 2026 শীতকালীন প্যারালিম্পিকসে (6-15 মার্চ) পদক তালিকায় শীর্ষে থাকে কোন দেশ?",
+      "options": [
+        "যুক্তরাষ্ট্র",
+        "রাশিয়া",
+        "ইউক্রেন",
+        "চীন"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m08g42",
+          "answer": "D",
+          "confidence": 2,
+          "second_defensible": true
+        },
+        {
+          "id": "m08g42",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker 1 unsure (conf 2); checker 2 cited paralympic.org medal standings: China topped (15 gold). Key confirmed."
+    },
+    {
+      "id": "m08g43",
+      "q": "অল ইংল্যান্ড ওপেন 2026-এর মহিলা এককের ফাইনালে চীনের ওয়াং ঝিই বিশ্বের এক নম্বর কোন খেলোয়াড়কে হারান?",
+      "options": [
+        "আন সে-ইয়ং (দক্ষিণ কোরিয়া)",
+        "ক্যারোলিনা মারিন (স্পেন)",
+        "পি. ভি. সিন্ধু (ভারত)",
+        "চেন ইউফেই (চীন)"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m08g43",
+          "answer": "A",
+          "confidence": 3,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g43",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key; low confidence on recent fact, other checker/sourced confirmation supports key."
+    },
+    {
+      "id": "m08g44",
+      "q": "মিশরের রাজধানী কোন শহর?",
+      "options": [
+        "আলেকজান্দ্রিয়া",
+        "কায়রো",
+        "গিজা",
+        "লুক্সর"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m08g44",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g44",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g45",
+      "q": "ত্রিপুরার রাজধানী কোন শহর?",
+      "options": [
+        "আইজল",
+        "শিলং",
+        "দিসপুর",
+        "আগরতলা"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m08g45",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g45",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    },
+    {
+      "id": "m08g46",
+      "q": "সাঁওতাল বিদ্রোহ (হুল) কোন সালে শুরু হয়?",
+      "options": [
+        "1855",
+        "1832",
+        "1857",
+        "1860"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m08g46",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m08g46",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key."
+    }
+  ]
+}

@@ -348,21 +348,6 @@
       "source": "https://www.britannica.com/topic/Brahmi-script"
     },
     {
-      "id": "m05g24",
-      "topic": "gs-history-modern",
-      "q": "1857 সালের মহাবিদ্রোহের সময় ভারতের গভর্নর-জেনারেল কে ছিলেন?",
-      "options": [
-        "লর্ড ডালহৌসি",
-        "লর্ড লিটন",
-        "লর্ড রিপন",
-        "লর্ড ক্যানিং"
-      ],
-      "answer": "D",
-      "explanation": "বিদ্রোহের সময় গভর্নর-জেনারেল ছিলেন **লর্ড ক্যানিং**; 1858-এর আইনে তিনি ভারতের প্রথম ভাইসরয় হন। ডালহৌসি 1856 পর্যন্ত ছিলেন।",
-      "difficulty": 1,
-      "source": "https://www.britannica.com/biography/Charles-John-Canning-Earl-Canning"
-    },
-    {
       "id": "m05g25",
       "topic": "gs-history-modern",
       "q": "1857 সালের বিদ্রোহে কানপুরে নেতৃত্ব দেন কে?",
@@ -615,8 +600,23 @@
       "answer": "A",
       "explanation": "সম্মেলন হয় **এভিয়াঁতে** (15-17 জুন); ভারত আমন্ত্রিত অংশীদার হিসেবে যোগ দেয় এবং মোদীর এটি টানা সপ্তম অংশগ্রহণ। (সূত্র: Élysée, জুন 2026)",
       "difficulty": 2,
-      "spare": true,
       "fact": "f-2026-06-g7-summit-evian"
+    },
+    {
+      "id": "m05g24",
+      "topic": "gs-history-modern",
+      "q": "1857 সালের মহাবিদ্রোহের সময় ভারতের গভর্নর-জেনারেল কে ছিলেন?",
+      "options": [
+        "লর্ড ডালহৌসি",
+        "লর্ড লিটন",
+        "লর্ড রিপন",
+        "লর্ড ক্যানিং"
+      ],
+      "answer": "D",
+      "explanation": "বিদ্রোহের সময় গভর্নর-জেনারেল ছিলেন **লর্ড ক্যানিং**; 1858-এর আইনে তিনি ভারতের প্রথম ভাইসরয় হন। ডালহৌসি 1856 পর্যন্ত ছিলেন।",
+      "difficulty": 1,
+      "source": "https://www.britannica.com/biography/Charles-John-Canning-Earl-Canning",
+      "spare": true
     },
     {
       "id": "m05g42",

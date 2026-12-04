@@ -1,0 +1,1401 @@
+{
+  "file": "m06-gs.json",
+  "checks": [
+    {
+      "id": "m06g01",
+      "q": "2026 সালের 9 মে কলকাতার ব্রিগেড প্যারেড গ্রাউন্ডে কে পশ্চিমবঙ্গের প্রথম বিজেপি মুখ্যমন্ত্রী হিসেবে শপথ নেন?",
+      "options": [
+        "দিলীপ ঘোষ",
+        "সুকান্ত মজুমদার",
+        "নিশীথ প্রামাণিক",
+        "শুভেন্দু অধিকারী"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g01",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Suvendu Adhikari sworn in as first BJP CM of WB"
+        },
+        {
+          "id": "m06g01",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Suvendu Adhikari sworn in as WB's first BJP CM, Brigade, 9 May 2026 (from memory; no search)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g02",
+      "q": "2026 সালের 10 মে তামিলাগা ভেত্রি কাজাগম (টিভিকে)-এর প্রতিষ্ঠাতা কে তামিলনাড়ুর মুখ্যমন্ত্রী হিসেবে শপথ নেন?",
+      "options": [
+        "এম কে স্ট্যালিন",
+        "এডাপ্পাডি কে পলানিস্বামী",
+        "উদয়নিধি স্ট্যালিন",
+        "সি জোসেফ বিজয়"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g02",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "TVK founder Vijay became TN CM"
+        },
+        {
+          "id": "m06g02",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "C. Joseph Vijay (TVK) sworn in as TN CM (from memory)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g03",
+      "q": "2026 সালের মে মাসে কোন রাজ্য উত্তর-পূর্ব ভারতের প্রথম রাজ্য হিসেবে অভিন্ন দেওয়ানি বিধি (ইউসিসি) আইন পাস করে?",
+      "options": [
+        "ত্রিপুরা",
+        "অসম",
+        "মণিপুর",
+        "মেঘালয়"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g03",
+          "answer": "B",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "not verified by web search",
+          "working": "Assam passed a UCC law in 2026"
+        },
+        {
+          "id": "m06g03",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://www.tribuneindia.com/news/india/assam-first-state-in-north-east-to-pass-ucc-tribals-exempt/ (passed 27 May 2026)"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Sourced checker confirms."
+    },
+    {
+      "id": "m06g04",
+      "q": "2026 সালের 31 মে ভারতের তৃতীয় চিফ অফ ডিফেন্স স্টাফ (সিডিএস) হিসেবে কে দায়িত্ব নেন?",
+      "options": [
+        "জেনারেল উপেন্দ্র দ্বিবেদী",
+        "অ্যাডমিরাল দীনেশ কুমার ত্রিপাঠী",
+        "জেনারেল এন এস রাজা সুব্রমণি",
+        "জেনারেল মনোজ পাণ্ডে"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g04",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "not verified by web search",
+          "working": "Gen N S Raja Subramani succeeded Gen Anil Chauhan as CDS"
+        },
+        {
+          "id": "m06g04",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://pib.gov.in/PressReleasePage.aspx?PRID=2267339 Gen NS Raja Subramani third CDS, 31 May 2026"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Sourced checker confirms (PIB)."
+    },
+    {
+      "id": "m06g05",
+      "q": "2026 সালের 9 মে কে হাঙ্গেরির প্রধানমন্ত্রী হিসেবে শপথ নেন, যার ফলে ভিক্তর অরবানের টানা 16 বছরের শাসনের অবসান হয়?",
+      "options": [
+        "ফেরেন্স গিউরচানি",
+        "ইয়ানোস আদের",
+        "লাসলো কভের",
+        "পিটার মাগিয়ার"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g05",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Peter Magyar's Tisza party beat Orban"
+        },
+        {
+          "id": "m06g05",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Peter Magyar (Tisza) succeeded Orban (from memory)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g06",
+      "q": "2026 সালের 1 জুলাই থেকে কার্যকর হওয়া ভিবি-জি রাম জি আইন, 2025 কোন আইন বাতিল করেছে?",
+      "options": [
+        "এমজিএনরেগা, 2005",
+        "জাতীয় খাদ্য নিরাপত্তা আইন, 2013",
+        "তথ্য জানার অধিকার আইন, 2005",
+        "ভূমি অধিগ্রহণ আইন, 2013"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g06",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "The VB-G RAM G Act replaces MGNREGA"
+        },
+        {
+          "id": "m06g06",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "VB-G RAM G Act 2025 repealed MGNREGA 2005 (from memory)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g07",
+      "q": "2026 সালের 18 মে তিরুবনন্তপুরমে কে কেরলম (কেরল)-এর মুখ্যমন্ত্রী হিসেবে শপথ নেন?",
+      "options": [
+        "ভি ডি সতীশন",
+        "পিনারাই বিজয়ন",
+        "কে সি বেণুগোপাল",
+        "রমেশ চেন্নিথালা"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g07",
+          "answer": "A",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "not verified; the 'কেরলম' spelling is unusual",
+          "working": "V D Satheesan led the UDF win in Kerala"
+        },
+        {
+          "id": "m06g07",
+          "answer": "A",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "unsourced",
+          "working": "V D Satheesan as UDF CM (from memory, not web-verified)"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: newsonair 18 May 2026, Satheesan sworn in as Keralam CM."
+    },
+    {
+      "id": "m06g08",
+      "q": "2026 সালের 21 মে কলকাতায় ইন্টার কাশীকে 2-1 গোলে হারিয়ে কোন ক্লাব 2025-26 ইন্ডিয়ান সুপার লিগ চ্যাম্পিয়ন হয়?",
+      "options": [
+        "মোহনবাগান সুপার জায়ান্ট",
+        "বেঙ্গালুরু এফসি",
+        "এফসি গোয়া",
+        "ইস্টবেঙ্গল এফসি"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g08",
+          "answer": "A",
+          "confidence": 2,
+          "second_defensible": true,
+          "issue": "unverified; could be East Bengal",
+          "working": "Guess: Mohun Bagan SG"
+        },
+        {
+          "id": "m06g08",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://www.indiatodayne.in/sport/story/east-bengal-end-22-year-wait-for-national-league-crown-with-dramatic-isl-triumph-1395692-2026-05-22"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Checker 1 guessed; sourced checker confirms East Bengal ISL 2025-26 champions."
+    },
+    {
+      "id": "m06g09",
+      "q": "2026 সালের টমাস কাপ ব্যাডমিন্টনের ফাইনালে ফ্রান্সকে 3-1-এ হারিয়ে কোন দেশ চ্যাম্পিয়ন হয়?",
+      "options": [
+        "চিন",
+        "ভারত",
+        "ইন্দোনেশিয়া",
+        "ডেনমার্ক"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g09",
+          "answer": "A",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "unverified",
+          "working": "China won the Thomas Cup"
+        },
+        {
+          "id": "m06g09",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://badmintonasia.org/2026/05/04/thomas-cup-2026-china-retain-thomas-cup-for-12th-time-as-frances-historic-run-ends/"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Sourced checker confirms."
+    },
+    {
+      "id": "m06g10",
+      "q": "2026 সালের মে মাসে মিউনিখে আইএসএসএফ বিশ্বকাপে মহিলাদের 25 মিটার পিস্তলে বিশ্বরেকর্ড গড়ে সোনা জেতেন কোন ভারতীয় শ্যুটার?",
+      "options": [
+        "মনু ভাকের",
+        "সিফট কৌর সামরা",
+        "এশা সিং",
+        "রাহি সরনোবত"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g10",
+          "answer": "C",
+          "confidence": 2,
+          "second_defensible": true,
+          "issue": "unverified",
+          "working": "Guess: Esha Singh"
+        },
+        {
+          "id": "m06g10",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://issf-sports.org/news/5186 ; newsonair Esha Singh WR 27 May 2026"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Sourced checker confirms (ISSF)."
+    },
+    {
+      "id": "m06g11",
+      "q": "আইপিএল 2026-এ 776 রান করে সর্বকনিষ্ঠ অরেঞ্জ ক্যাপ বিজয়ী হন কোন খেলোয়াড়?",
+      "options": [
+        "বৈভব সূর্যবংশী",
+        "যশস্বী জয়সওয়াল",
+        "রজত পাতিদার",
+        "শুভমান গিল"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g11",
+          "answer": "A",
+          "confidence": 3,
+          "second_defensible": false,
+          "working": "Youngest Orange Cap winner: Vaibhav Suryavanshi"
+        },
+        {
+          "id": "m06g11",
+          "answer": "A",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "unsourced",
+          "working": "Vaibhav Sooryavanshi orange cap 776 (from memory, not verified)"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: Sooryavanshi 776 runs, youngest Orange Cap (Tribune, RR site)."
+    },
+    {
+      "id": "m06g12",
+      "q": "2026 সালের 25 মে রাষ্ট্রপতি ভবনে পদ্ম পুরস্কারের অনুষ্ঠানে কোন অভিনেতাকে মরণোত্তর পদ্মবিভূষণ প্রদান করা হয়?",
+      "options": [
+        "রাজেশ খান্না",
+        "ধর্মেন্দ্র",
+        "দেব আনন্দ",
+        "দিলীপ কুমার"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g12",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Dharmendra died in Nov 2025; posthumous Padma Vibhushan"
+        },
+        {
+          "id": "m06g12",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Dharmendra posthumous Padma Vibhushan 2026 (from memory)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g13",
+      "q": "2026 সালের 20 মে রোমে খাদ্য ও কৃষি সংস্থা (এফএও)-র সর্বোচ্চ সম্মান ‘অ্যাগ্রিকোলা পদক’ গ্রহণ করেন কে?",
+      "options": [
+        "দ্রৌপদী মুর্মু",
+        "অমিত শাহ",
+        "নরেন্দ্র মোদী",
+        "শিবরাজ সিং চৌহান"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g13",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "unverified",
+          "working": "PM Modi received the FAO Agricola Medal"
+        },
+        {
+          "id": "m06g13",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "unsourced",
+          "working": "PM Modi received FAO Agricola Medal in Rome (from memory)"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: FAO newsroom/PMIndia, Modi received Agricola Medal in Rome 20 May 2026."
+    },
+    {
+      "id": "m06g14",
+      "q": "'ডিজিটাল অ্যারেস্ট' নিয়ে প্রতিবেদন 'trAPPed'-এর জন্য 2026 সালের পুলিৎজার পুরস্কার পান কোন ভারতীয় সাংবাদিক?",
+      "options": [
+        "রবীশ কুমার",
+        "বরখা দত্ত",
+        "আনন্দ আরকে",
+        "রাজদীপ সরদেসাই"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g14",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "unverified",
+          "working": "Anand RK (Bloomberg) for trAPPed"
+        },
+        {
+          "id": "m06g14",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "unsourced",
+          "working": "Anand RK, trAPPed, Pulitzer 2026 (from memory)"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: pulitzer.org, Anand RK (with Suparna Sharma) won Illustrated Reporting for trAPPed."
+    },
+    {
+      "id": "m06g15",
+      "q": "জাতীয় পঞ্চায়েত পুরস্কার 2025-এ (ঘোষণা 9 মে 2026) সবচেয়ে বেশি 6টি পুরস্কার কোন রাজ্য পায়?",
+      "options": [
+        "কেরল",
+        "গুজরাট",
+        "কর্নাটক",
+        "পশ্চিমবঙ্গ"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g15",
+          "answer": "B",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "unknown; needs verification",
+          "working": "Guess"
+        },
+        {
+          "id": "m06g15",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://pib.gov.in/PressReleasePage.aspx?PRID=2259360 Karnataka 6 awards"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Checker 1 guessed; PIB release confirms Karnataka 6 awards."
+    },
+    {
+      "id": "m06g16",
+      "q": "বিশ্বের বৃহত্তম দ্বীপ কোনটি?",
+      "options": [
+        "মাদাগাস্কার",
+        "বোর্নিও",
+        "সুমাত্রা",
+        "গ্রিনল্যান্ড"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g16",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Greenland"
+        },
+        {
+          "id": "m06g16",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Greenland, standard geography"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g17",
+      "q": "ভূমধ্যসাগর ও আটলান্টিক মহাসাগরকে যুক্ত করেছে কোন প্রণালী?",
+      "options": [
+        "বেরিং প্রণালী",
+        "মালাক্কা প্রণালী",
+        "হরমুজ প্রণালী",
+        "জিব্রাল্টার প্রণালী"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g17",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Gibraltar"
+        },
+        {
+          "id": "m06g17",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Strait of Gibraltar"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g18",
+      "q": "ব্রাজিলের রাজধানী কোন শহর?",
+      "options": [
+        "ব্রাসিলিয়া",
+        "রিও ডি জেনেইরো",
+        "সাও পাউলো",
+        "বুয়েনস আয়ার্স"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g18",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Brasilia"
+        },
+        {
+          "id": "m06g18",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Brasilia"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g19",
+      "q": "থাইল্যান্ডের মুদ্রার নাম কী?",
+      "options": [
+        "রিঙ্গিত",
+        "বাত",
+        "ডং",
+        "রুপিয়া"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g19",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Baht"
+        },
+        {
+          "id": "m06g19",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Thai baht"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g20",
+      "q": "আয়তনের বিচারে বিশ্বের ক্ষুদ্রতম মহাদেশ কোনটি?",
+      "options": [
+        "ইউরোপ",
+        "অ্যান্টার্কটিকা",
+        "দক্ষিণ আমেরিকা",
+        "অস্ট্রেলিয়া (ওশেনিয়া)"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g20",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Australia"
+        },
+        {
+          "id": "m06g20",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Australia smallest continent"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g21",
+      "q": "বিশ্বের সর্বোচ্চ শৃঙ্গ মাউন্ট এভারেস্ট নেপাল ও কোন দেশের সীমান্তে অবস্থিত?",
+      "options": [
+        "ভারত",
+        "চিন",
+        "ভুটান",
+        "পাকিস্তান"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g21",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "China (Tibet)"
+        },
+        {
+          "id": "m06g21",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Nepal-China (Tibet) border"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g22",
+      "q": "কোন যুদ্ধের ভয়াবহতা দেখে মৌর্য সম্রাট অশোক বৌদ্ধধর্ম গ্রহণ করেন?",
+      "options": [
+        "পানিপথের প্রথম যুদ্ধ",
+        "কলিঙ্গ যুদ্ধ",
+        "তরাইনের প্রথম যুদ্ধ",
+        "হাইডাসপিসের যুদ্ধ"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g22",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Kalinga"
+        },
+        {
+          "id": "m06g22",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Kalinga war, NCERT"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g23",
+      "q": "চিনা পরিব্রাজক ফা-হিয়েন কোন গুপ্ত সম্রাটের শাসনকালে ভারতে আসেন?",
+      "options": [
+        "সমুদ্রগুপ্ত",
+        "দ্বিতীয় চন্দ্রগুপ্ত (বিক্রমাদিত্য)",
+        "কুমারগুপ্ত",
+        "স্কন্দগুপ্ত"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g23",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Chandragupta II"
+        },
+        {
+          "id": "m06g23",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Chandragupta II, NCERT"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g24",
+      "q": "1793 সালে বাংলায় চিরস্থায়ী বন্দোবস্ত প্রবর্তন করেন কোন গভর্নর-জেনারেল?",
+      "options": [
+        "ওয়ারেন হেস্টিংস",
+        "লর্ড কর্নওয়ালিস",
+        "লর্ড ওয়েলেসলি",
+        "লর্ড ডালহৌসি"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m06g24",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Cornwallis"
+        },
+        {
+          "id": "m06g24",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Cornwallis, NCERT"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g25",
+      "q": "ঈশ্বরচন্দ্র বিদ্যাসাগরের উদ্যোগে 1856 সালে হিন্দু বিধবা পুনর্বিবাহ আইন কোন গভর্নর-জেনারেলের আমলে পাস হয়?",
+      "options": [
+        "লর্ড উইলিয়াম বেন্টিঙ্ক",
+        "লর্ড ডালহৌসি",
+        "লর্ড ক্যানিং",
+        "লর্ড রিপন"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g25",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": true,
+          "issue": "Act passed in July 1856 under Canning; Dalhousie left in Feb 1856, but some sources credit him",
+          "working": "Canning"
+        },
+        {
+          "id": "m06g25",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Act XV of 1856, passed July 1856 under Canning"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Act XV of 1856 passed 26 July 1856 under Canning (Dalhousie left Feb 1856); single answer."
+    },
+    {
+      "id": "m06g26",
+      "q": "'করেঙ্গে ইয়া মরেঙ্গে' (করব অথবা মরব) স্লোগানটি গান্ধিজি কোন আন্দোলনের সময় দেন?",
+      "options": [
+        "অসহযোগ আন্দোলন",
+        "ভারত ছাড়ো আন্দোলন",
+        "আইন অমান্য আন্দোলন",
+        "খিলাফত আন্দোলন"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g26",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Quit India 1942"
+        },
+        {
+          "id": "m06g26",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Quit India 1942"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g27",
+      "q": "ভারতের প্রথম জাতীয় উদ্যান (1936) জিম করবেট জাতীয় উদ্যান কোন রাজ্যে অবস্থিত?",
+      "options": [
+        "হিমাচলপ্রদেশ",
+        "উত্তরপ্রদেশ",
+        "মধ্যপ্রদেশ",
+        "উত্তরাখণ্ড"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g27",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Uttarakhand"
+        },
+        {
+          "id": "m06g27",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Uttarakhand"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g28",
+      "q": "বাঘের জন্য বিখ্যাত রণথম্ভোর জাতীয় উদ্যান ভারতের কোন রাজ্যে অবস্থিত?",
+      "options": [
+        "রাজস্থান",
+        "গুজরাট",
+        "মধ্যপ্রদেশ",
+        "মহারাষ্ট্র"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g28",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Rajasthan"
+        },
+        {
+          "id": "m06g28",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Rajasthan"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g29",
+      "q": "সাইলেন্ট ভ্যালি জাতীয় উদ্যান ভারতের কোন রাজ্যে অবস্থিত?",
+      "options": [
+        "তামিলনাড়ু",
+        "কর্নাটক",
+        "কেরল",
+        "অন্ধ্রপ্রদেশ"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g29",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Kerala"
+        },
+        {
+          "id": "m06g29",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Kerala (Palakkad)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g30",
+      "q": "নামদাফা জাতীয় উদ্যান ভারতের কোন রাজ্যে অবস্থিত?",
+      "options": [
+        "অরুণাচল প্রদেশ",
+        "অসম",
+        "নাগাল্যান্ড",
+        "মণিপুর"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g30",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Arunachal Pradesh"
+        },
+        {
+          "id": "m06g30",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Arunachal Pradesh"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g31",
+      "q": "'আনন্দমঠ' উপন্যাসের রচয়িতা কে?",
+      "options": [
+        "শরৎচন্দ্র চট্টোপাধ্যায়",
+        "মাইকেল মধুসূদন দত্ত",
+        "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+        "রমেশচন্দ্র দত্ত"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g31",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Bankim Chandra"
+        },
+        {
+          "id": "m06g31",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Bankim Chandra"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g32",
+      "q": "হাওড়া ব্রিজ (রবীন্দ্র সেতু) কোন নদীর উপর অবস্থিত?",
+      "options": [
+        "দামোদর",
+        "ময়ূরাক্ষী",
+        "রূপনারায়ণ",
+        "হুগলি"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g32",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Hooghly"
+        },
+        {
+          "id": "m06g32",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Hooghly"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g33",
+      "q": "ঐতিহাসিক আদিনা মসজিদ পশ্চিমবঙ্গের কোন জেলায় অবস্থিত?",
+      "options": [
+        "মুর্শিদাবাদ",
+        "নদিয়া",
+        "মালদহ",
+        "হুগলি"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g33",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Malda (Pandua)"
+        },
+        {
+          "id": "m06g33",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Malda (Pandua)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g34",
+      "q": "ভারতের প্রথম মেট্রো রেল (1984) কোন শহরে চালু হয়?",
+      "options": [
+        "দিল্লি",
+        "কলকাতা",
+        "মুম্বই",
+        "চেন্নাই"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g34",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Kolkata"
+        },
+        {
+          "id": "m06g34",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Kolkata 24 Oct 1984"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g35",
+      "q": "ভারতের সংবিধানের কোন ভাগে নির্দেশমূলক নীতিগুলি (DPSP) বর্ণিত আছে?",
+      "options": [
+        "ভাগ IV",
+        "ভাগ III",
+        "ভাগ V",
+        "ভাগ IX"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g35",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Part IV"
+        },
+        {
+          "id": "m06g35",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Part IV"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g36",
+      "q": "ভারতীয় সংবিধানের নির্দেশমূলক নীতির ধারণা কোন দেশের সংবিধান থেকে নেওয়া হয়েছে?",
+      "options": [
+        "যুক্তরাষ্ট্র",
+        "যুক্তরাজ্য",
+        "আয়ারল্যান্ড",
+        "কানাডা"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g36",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Ireland"
+        },
+        {
+          "id": "m06g36",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Ireland"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g37",
+      "q": "সংবিধানের কোন অনুচ্ছেদে রাষ্ট্রকে বিচার বিভাগকে শাসন বিভাগ থেকে পৃথক করার নির্দেশ দেওয়া হয়েছে?",
+      "options": [
+        "অনুচ্ছেদ 50",
+        "অনুচ্ছেদ 40",
+        "অনুচ্ছেদ 44",
+        "অনুচ্ছেদ 48"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g37",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Article 50"
+        },
+        {
+          "id": "m06g37",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Article 50"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g38",
+      "q": "2015 সালে পরিকল্পনা কমিশনের জায়গায় কোন সংস্থা গঠিত হয়?",
+      "options": [
+        "অর্থ কমিশন",
+        "রিজার্ভ ব্যাঙ্ক",
+        "নির্বাচন কমিশন",
+        "নীতি আয়োগ"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g38",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NITI Aayog"
+        },
+        {
+          "id": "m06g38",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NITI Aayog 1 Jan 2015"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g39",
+      "q": "আলোকবর্ষ (light-year) কীসের একক?",
+      "options": [
+        "সময়",
+        "দূরত্ব",
+        "বেগ",
+        "উজ্জ্বলতা"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g39",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Distance"
+        },
+        {
+          "id": "m06g39",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "distance"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g40",
+      "q": "চাপের SI একক কোনটি?",
+      "options": [
+        "প্যাসকেল",
+        "নিউটন",
+        "জুল",
+        "ওয়াট"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g40",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Pascal"
+        },
+        {
+          "id": "m06g40",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "pascal"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g41",
+      "q": "2026 সালের 13 মে রেকর্ড পঞ্চমবার পুদুচেরির মুখ্যমন্ত্রী হিসেবে শপথ নেন কে?",
+      "options": [
+        "ভি নারায়ণস্বামী",
+        "এন রঙ্গস্বামী",
+        "এ নমঃশিবায়ম",
+        "কে লক্ষ্মীনারায়ণন"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m06g41",
+          "answer": "B",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "unverified",
+          "working": "N Rangasamy"
+        },
+        {
+          "id": "m06g41",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "N Rangasamy fifth term (from memory)"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Key confirmed."
+    },
+    {
+      "id": "m06g42",
+      "q": "2026 সালের 31 মে ভারতীয় নৌসেনার 27তম প্রধান হিসেবে কে দায়িত্ব নেন?",
+      "options": [
+        "অ্যাডমিরাল আর হরি কুমার",
+        "অ্যাডমিরাল করমবীর সিং",
+        "অ্যাডমিরাল কৃষ্ণ স্বামীনাথন",
+        "অ্যাডমিরাল সুনীল লাম্বা"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m06g42",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "unverified",
+          "working": "Krishna Swaminathan succeeded Adm Tripathi"
+        },
+        {
+          "id": "m06g42",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://newsonair.gov.in/admiral-krishna-swaminathan-assumes-charge-as-27th-chief-of-the-naval-staff/"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Key confirmed."
+    },
+    {
+      "id": "m06g43",
+      "q": "2026 সালের 17 মে 32তম বার মাউন্ট এভারেস্টে উঠে নিজের রেকর্ড ভাঙেন কোন শেরপা?",
+      "options": [
+        "তেনজিং নোরগে",
+        "পাসাং দাওয়া শেরপা",
+        "লাকপা শেরপা",
+        "কামি রিতা"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m06g43",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Kami Rita: 31 climbs in 2025, 32 in 2026"
+        },
+        {
+          "id": "m06g43",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Kami Rita Sherpa 32nd summit (from memory)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g44",
+      "q": "জাপানের সংসদের নাম কী?",
+      "options": [
+        "ডায়েট",
+        "কংগ্রেস",
+        "নেসেট",
+        "ডুমা"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m06g44",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Diet"
+        },
+        {
+          "id": "m06g44",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "National Diet"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g45",
+      "q": "বান্দিপুর জাতীয় উদ্যান ভারতের কোন রাজ্যে অবস্থিত?",
+      "options": [
+        "কেরল",
+        "কর্নাটক",
+        "তামিলনাড়ু",
+        "অন্ধ্রপ্রদেশ"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m06g45",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Karnataka"
+        },
+        {
+          "id": "m06g45",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Karnataka"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    },
+    {
+      "id": "m06g46",
+      "q": "চা-বাগানের জন্য বিখ্যাত ডুয়ার্স অঞ্চল পশ্চিমবঙ্গের কোন অংশে অবস্থিত?",
+      "options": [
+        "দক্ষিণবঙ্গ",
+        "পশ্চিমের মালভূমি অঞ্চল",
+        "উত্তরবঙ্গ",
+        "সুন্দরবন অঞ্চল"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m06g46",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "North Bengal"
+        },
+        {
+          "id": "m06g46",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "North Bengal (Jalpaiguri/Alipurduar)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree."
+    }
+  ]
+}

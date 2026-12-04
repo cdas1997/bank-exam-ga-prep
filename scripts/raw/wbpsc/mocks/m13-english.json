@@ -3,21 +3,6 @@
   "section": "english",
   "questions": [
     {
-      "id": "m13e01",
-      "topic": "en-prepositions",
-      "q": "The Principal congratulated Anita ___ her brilliant result.",
-      "options": [
-        "on",
-        "for",
-        "at",
-        "with"
-      ],
-      "answer": "A",
-      "explanation": "One congratulates a person 'on' an achievement. 'Congratulate for' is a common slip but is not the standard form.",
-      "difficulty": 1,
-      "spare": true
-    },
-    {
       "id": "m13e02",
       "topic": "en-prepositions",
       "q": "The old miser was totally devoid ___ pity for the poor.",
@@ -436,6 +421,21 @@
       "answer": "A",
       "explanation": "'Talent' takes 'for': a talent for music. The other prepositions are not idiomatic here.",
       "difficulty": 1
+    },
+    {
+      "id": "m13e01",
+      "topic": "en-prepositions",
+      "q": "The Principal congratulated Anita ___ her brilliant result.",
+      "options": [
+        "on",
+        "for",
+        "at",
+        "with"
+      ],
+      "answer": "A",
+      "explanation": "One congratulates a person 'on' an achievement. 'Congratulate for' is a common slip but is not the standard form.",
+      "difficulty": 1,
+      "spare": true
     },
     {
       "id": "m13e32",

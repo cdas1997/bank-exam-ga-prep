@@ -1,986 +1,986 @@
 {
- "file": "m15-english.json",
- "checks": [
-  {
-   "id": "m15e01",
-   "q": "The villagers protested ___ the closure of the only school in the area.",
-   "options": [
-    "for",
-    "against",
-    "with",
-    "to"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
+  "file": "m15-english.json",
+  "checks": [
     {
-     "id": "m15e01",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e01",
+      "q": "The villagers protested ___ the closure of the only school in the area.",
+      "options": [
+        "for",
+        "against",
+        "with",
+        "to"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e01",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e01",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e01",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e02",
-   "q": "Arun is deeply attached ___ his native village.",
-   "options": [
-    "with",
-    "for",
-    "to",
-    "by"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e02",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e02",
+      "q": "Arun is deeply attached ___ his native village.",
+      "options": [
+        "with",
+        "for",
+        "to",
+        "by"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e02",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e02",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e02",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e03",
-   "q": "The teacher was angry ___ the boys for making a noise in the corridor.",
-   "options": [
-    "to",
-    "for",
-    "from",
-    "with"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e03",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e03",
+      "q": "The teacher was angry ___ the boys for making a noise in the corridor.",
+      "options": [
+        "to",
+        "for",
+        "from",
+        "with"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e03",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e03",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e03",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e04",
-   "q": "A small child is wholly dependent ___ its parents.",
-   "options": [
-    "on",
-    "to",
-    "from",
-    "at"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e04",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e04",
+      "q": "A small child is wholly dependent ___ its parents.",
+      "options": [
+        "on",
+        "to",
+        "from",
+        "at"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e04",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e04",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e04",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e05",
-   "q": "The company decided to wind up its business after three years of heavy losses. Here 'wind up' means",
-   "options": [
-    "close down",
-    "start afresh",
-    "expand",
-    "sell for profit"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e05",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e05",
+      "q": "The company decided to wind up its business after three years of heavy losses. Here 'wind up' means",
+      "options": [
+        "close down",
+        "start afresh",
+        "expand",
+        "sell for profit"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e05",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e05",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e05",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e06",
-   "q": "The effect of the anaesthetic will ___ after two hours, and you will feel the pain again.",
-   "options": [
-    "wear out",
-    "wear in",
-    "wear off",
-    "wear on"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e06",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e06",
+      "q": "The effect of the anaesthetic will ___ after two hours, and you will feel the pain again.",
+      "options": [
+        "wear out",
+        "wear in",
+        "wear off",
+        "wear on"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e06",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e06",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e06",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e07",
-   "q": "The huge stadium built for one tournament has become a white elephant for the small town. Here 'white elephant' means",
-   "options": [
-    "a rare treasure",
-    "a sacred monument",
-    "a source of great pride",
-    "a costly possession of little use"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e07",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e07",
+      "q": "The huge stadium built for one tournament has become a white elephant for the small town. Here 'white elephant' means",
+      "options": [
+        "a rare treasure",
+        "a sacred monument",
+        "a source of great pride",
+        "a costly possession of little use"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e07",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e07",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e07",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e08",
-   "q": "We spent the whole day on a wild-goose chase, looking for an address that did not exist. Here 'a wild-goose chase' means",
-   "options": [
-    "a thrilling hunt",
-    "a foolish and fruitless search",
-    "a well-planned journey",
-    "a short walk"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e08",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e08",
+      "q": "We spent the whole day on a wild-goose chase, looking for an address that did not exist. Here 'a wild-goose chase' means",
+      "options": [
+        "a thrilling hunt",
+        "a foolish and fruitless search",
+        "a well-planned journey",
+        "a short walk"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e08",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e08",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e08",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e09",
-   "q": "Do not invite Rahul to the picnic; he is such a wet blanket. Here 'a wet blanket' means",
-   "options": [
-    "a very generous person",
-    "a lazy person",
-    "a person who loves rain",
-    "a person who spoils others' enjoyment"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e09",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e09",
+      "q": "Do not invite Rahul to the picnic; he is such a wet blanket. Here 'a wet blanket' means",
+      "options": [
+        "a very generous person",
+        "a lazy person",
+        "a person who loves rain",
+        "a person who spoils others' enjoyment"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e09",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e09",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e09",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e10",
-   "q": "A synonym of the word 'Wily' is",
-   "options": [
-    "Cunning",
-    "Foolish",
-    "Honest",
-    "Gentle"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e10",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e10",
+      "q": "A synonym of the word 'Wily' is",
+      "options": [
+        "Cunning",
+        "Foolish",
+        "Honest",
+        "Gentle"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e10",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e10",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e10",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e11",
-   "q": "A synonym of the word 'Wrath' is",
-   "options": [
-    "Mercy",
-    "Anger",
-    "Sorrow",
-    "Delight"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e11",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e11",
+      "q": "A synonym of the word 'Wrath' is",
+      "options": [
+        "Mercy",
+        "Anger",
+        "Sorrow",
+        "Delight"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e11",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e11",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e11",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e12",
-   "q": "A synonym of the word 'Wretched' is",
-   "options": [
-    "Cheerful",
-    "Wealthy",
-    "Miserable",
-    "Sturdy"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e12",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e12",
+      "q": "A synonym of the word 'Wretched' is",
+      "options": [
+        "Cheerful",
+        "Wealthy",
+        "Miserable",
+        "Sturdy"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e12",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e12",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e12",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e13",
-   "q": "An antonym of the word 'Wane' is",
-   "options": [
-    "Decline",
-    "Dwindle",
-    "Increase",
-    "Fade"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e13",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e13",
+      "q": "An antonym of the word 'Wane' is",
+      "options": [
+        "Decline",
+        "Dwindle",
+        "Increase",
+        "Fade"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e13",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e13",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e13",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e14",
-   "q": "An antonym of the word 'Zenith' is",
-   "options": [
-    "Summit",
-    "Nadir",
-    "Peak",
-    "Apex"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e14",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e14",
+      "q": "An antonym of the word 'Zenith' is",
+      "options": [
+        "Summit",
+        "Nadir",
+        "Peak",
+        "Apex"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e14",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e14",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e14",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e15",
-   "q": "A person who dislikes or fears foreigners is called a/an",
-   "options": [
-    "Xenophobe",
-    "Misanthrope",
-    "Misogynist",
-    "Philanthropist"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e15",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e15",
+      "q": "A person who dislikes or fears foreigners is called a/an",
+      "options": [
+        "Xenophobe",
+        "Misanthrope",
+        "Misogynist",
+        "Philanthropist"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e15",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e15",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e15",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e16",
-   "q": "A scientist who studies animals is called a/an",
-   "options": [
-    "Botanist",
-    "Geologist",
-    "Biologist",
-    "Zoologist"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e16",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e16",
+      "q": "A scientist who studies animals is called a/an",
+      "options": [
+        "Botanist",
+        "Geologist",
+        "Biologist",
+        "Zoologist"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e16",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e16",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e16",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e17",
-   "q": "Choose the correctly spelt word.",
-   "options": [
-    "Wierd",
-    "Weird",
-    "Wried",
-    "Weerd"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e17",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e17",
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Wierd",
+        "Weird",
+        "Wried",
+        "Weerd"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e17",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e17",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e17",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e18",
-   "q": "Choose the correctly spelt word.",
-   "options": [
-    "Wensday",
-    "Wendesday",
-    "Wedensday",
-    "Wednesday"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e18",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e18",
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Wensday",
+        "Wendesday",
+        "Wedensday",
+        "Wednesday"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e18",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e18",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e18",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e19",
-   "q": "Change the voice: The teacher has punished the boys.",
-   "options": [
-    "The boys were punished by the teacher.",
-    "The boys had been punished by the teacher.",
-    "The boys have been punished by the teacher.",
-    "The boys are being punished by the teacher."
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e19",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e19",
+      "q": "Change the voice: The teacher has punished the boys.",
+      "options": [
+        "The boys were punished by the teacher.",
+        "The boys had been punished by the teacher.",
+        "The boys have been punished by the teacher.",
+        "The boys are being punished by the teacher."
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e19",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e19",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e19",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e20",
-   "q": "Change the voice: Who wrote this letter?",
-   "options": [
-    "By whom was this letter written?",
-    "By whom is this letter written?",
-    "By whom this letter was written?",
-    "Whom was this letter written?"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e20",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e20",
+      "q": "Change the voice: Who wrote this letter?",
+      "options": [
+        "By whom was this letter written?",
+        "By whom is this letter written?",
+        "By whom this letter was written?",
+        "Whom was this letter written?"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e20",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e20",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e20",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e21",
-   "q": "Choose the correct indirect form: He said to her, 'I will help you tomorrow.'",
-   "options": [
-    "He said to her that he will help you tomorrow.",
-    "He told her that he will help her tomorrow.",
-    "He told her that he would help you the next day.",
-    "He told her that he would help her the next day."
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e21",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e21",
+      "q": "Choose the correct indirect form: He said to her, 'I will help you tomorrow.'",
+      "options": [
+        "He said to her that he will help you tomorrow.",
+        "He told her that he will help her tomorrow.",
+        "He told her that he would help you the next day.",
+        "He told her that he would help her the next day."
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e21",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e21",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e21",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e22",
-   "q": "I shall help you if I can. — This is a/an",
-   "options": [
-    "Simple sentence",
-    "Compound sentence",
-    "Complex sentence",
-    "Exclamatory sentence"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e22",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e22",
+      "q": "I shall help you if I can. — This is a/an",
+      "options": [
+        "Simple sentence",
+        "Compound sentence",
+        "Complex sentence",
+        "Exclamatory sentence"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e22",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e22",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e22",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e23",
-   "q": "Change into an assertive sentence: How beautiful the rose is!",
-   "options": [
-    "The rose is very beautiful.",
-    "The rose is not beautiful.",
-    "Is the rose beautiful?",
-    "What a beautiful rose!"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e23",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e23",
+      "q": "Change into an assertive sentence: How beautiful the rose is!",
+      "options": [
+        "The rose is very beautiful.",
+        "The rose is not beautiful.",
+        "Is the rose beautiful?",
+        "What a beautiful rose!"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e23",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e23",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e23",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e24",
-   "q": "Wow! That was a marvellous catch. The word 'Wow' in this sentence is a/an",
-   "options": [
-    "Adverb",
-    "Interjection",
-    "Conjunction",
-    "Noun"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e24",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e24",
+      "q": "Wow! That was a marvellous catch. The word 'Wow' in this sentence is a/an",
+      "options": [
+        "Adverb",
+        "Interjection",
+        "Conjunction",
+        "Noun"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e24",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e24",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e24",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e25",
-   "q": "Many a student ___ failed in this test.",
-   "options": [
-    "has",
-    "have",
-    "are",
-    "were"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e25",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e25",
+      "q": "Many a student ___ failed in this test.",
+      "options": [
+        "has",
+        "have",
+        "are",
+        "were"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e25",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e25",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e25",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e26",
-   "q": "No sooner had he seen the police than he ___ away.",
-   "options": [
-    "runs",
-    "has run",
-    "had run",
-    "ran"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e26",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e26",
+      "q": "No sooner had he seen the police than he ___ away.",
+      "options": [
+        "runs",
+        "has run",
+        "had run",
+        "ran"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e26",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e26",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e26",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e27",
-   "q": "___ Ganga is the holiest river of India.",
-   "options": [
-    "A",
-    "The",
-    "An",
-    "No article"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e27",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e27",
+      "q": "___ Ganga is the holiest river of India.",
+      "options": [
+        "A",
+        "The",
+        "An",
+        "No article"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e27",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e27",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e27",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e28",
-   "q": "Be ___ of strangers who offer you free gifts on the street.",
-   "options": [
-    "weary",
-    "wiry",
-    "wary",
-    "wry"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e28",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e28",
+      "q": "Be ___ of strangers who offer you free gifts on the street.",
+      "options": [
+        "weary",
+        "wiry",
+        "wary",
+        "wry"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e28",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e28",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e28",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e29",
-   "q": "The feminine gender of 'Wizard' is",
-   "options": [
-    "Wizardess",
-    "Wifey",
-    "Witch",
-    "Waitress"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e29",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e29",
+      "q": "The feminine gender of 'Wizard' is",
+      "options": [
+        "Wizardess",
+        "Wifey",
+        "Witch",
+        "Waitress"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e29",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e29",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e29",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e30",
-   "q": "'Many are called, but few are chosen.' — The figure of speech used here is",
-   "options": [
-    "Antithesis",
-    "Climax",
-    "Irony",
-    "Pun"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m15e30",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e30",
+      "q": "'Many are called, but few are chosen.' — The figure of speech used here is",
+      "options": [
+        "Antithesis",
+        "Climax",
+        "Irony",
+        "Pun"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m15e30",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e30",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "Also often classed as epigram (not an option)"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Both checkers agree; epigram not offered, so antithesis is the only defensible option."
     },
     {
-     "id": "m15e30",
-     "answer": "A",
-     "confidence": 4,
-     "second_defensible": false,
-     "issue": "Also often classed as epigram (not an option)"
-    }
-   ],
-   "verdict": "kept-writer",
-   "note": "Both checkers agree; epigram not offered, so antithesis is the only defensible option."
-  },
-  {
-   "id": "m15e31",
-   "q": "The beggar was clad ___ torn rags.",
-   "options": [
-    "with",
-    "in",
-    "by",
-    "of"
-   ],
-   "answer": "B",
-   "spare": true,
-   "checkers": [
-    {
-     "id": "m15e31",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e31",
+      "q": "The beggar was clad ___ torn rags.",
+      "options": [
+        "with",
+        "in",
+        "by",
+        "of"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m15e31",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e31",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e31",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e32",
-   "q": "The friendly stranger turned out to be a wolf in sheep's clothing. Here the idiom means",
-   "options": [
-    "a very kind shepherd",
-    "a brave person",
-    "a person who feels cold",
-    "a harmful person who looks harmless"
-   ],
-   "answer": "D",
-   "spare": true,
-   "checkers": [
-    {
-     "id": "m15e32",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e32",
+      "q": "The friendly stranger turned out to be a wolf in sheep's clothing. Here the idiom means",
+      "options": [
+        "a very kind shepherd",
+        "a brave person",
+        "a person who feels cold",
+        "a harmful person who looks harmless"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m15e32",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e32",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e32",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e33",
-   "q": "A synonym of the word 'Zealous' is",
-   "options": [
-    "Lazy",
-    "Enthusiastic",
-    "Careless",
-    "Timid"
-   ],
-   "answer": "B",
-   "spare": true,
-   "checkers": [
-    {
-     "id": "m15e33",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e33",
+      "q": "A synonym of the word 'Zealous' is",
+      "options": [
+        "Lazy",
+        "Enthusiastic",
+        "Careless",
+        "Timid"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m15e33",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e33",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e33",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e34",
-   "q": "Change the voice: The farmers are harvesting the wheat.",
-   "options": [
-    "The wheat is being harvested by the farmers.",
-    "The wheat has been harvested by the farmers.",
-    "The wheat was being harvested by the farmers.",
-    "The wheat is harvested by the farmers."
-   ],
-   "answer": "A",
-   "spare": true,
-   "checkers": [
-    {
-     "id": "m15e34",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e34",
+      "q": "Change the voice: The farmers are harvesting the wheat.",
+      "options": [
+        "The wheat is being harvested by the farmers.",
+        "The wheat has been harvested by the farmers.",
+        "The wheat was being harvested by the farmers.",
+        "The wheat is harvested by the farmers."
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m15e34",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e34",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     },
     {
-     "id": "m15e34",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m15e35",
+      "q": "I ___ him since my childhood.",
+      "options": [
+        "know",
+        "knew",
+        "am knowing",
+        "have known"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m15e35",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m15e35",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers agree with key at confidence 5."
     }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  },
-  {
-   "id": "m15e35",
-   "q": "I ___ him since my childhood.",
-   "options": [
-    "know",
-    "knew",
-    "am knowing",
-    "have known"
-   ],
-   "answer": "D",
-   "spare": true,
-   "checkers": [
-    {
-     "id": "m15e35",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    },
-    {
-     "id": "m15e35",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers agree with key at confidence 5."
-  }
- ]
+  ]
 }

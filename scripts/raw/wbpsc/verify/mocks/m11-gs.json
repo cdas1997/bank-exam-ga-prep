@@ -1,0 +1,1296 @@
+{
+  "file": "m11-gs.json",
+  "checks": [
+    {
+      "id": "m11g01",
+      "q": "2025 সালের 15 ডিসেম্বর রাষ্ট্রপতি ভবনে কে ভারতের মুখ্য তথ্য কমিশনার হিসেবে শপথ নেন?",
+      "options": [
+        "হীরালাল সামারিয়া",
+        "জ্ঞানেশ কুমার",
+        "রাজ কুমার গোয়েল",
+        "সঞ্জয় মালহোত্রা"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g01",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g01",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "key confirmed by both checkers; confidence 4 only on recency, fact verified"
+    },
+    {
+      "id": "m11g02",
+      "q": "2025 সালের ডিসেম্বরে সংসদে পাস হওয়া 'ভিবি-জি রাম জি' আইনে গ্রামীণ পরিবারের জন্য বছরে কত দিনের কাজের আইনি নিশ্চয়তা দেওয়া হয়েছে?",
+      "options": [
+        "100 দিন",
+        "150 দিন",
+        "200 দিন",
+        "125 দিন"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g02",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g02",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g03",
+      "q": "2025 সালের ডিসেম্বরে সংসদে পাস হওয়া বিমা আইন সংশোধন বিলে বিমা ক্ষেত্রে সরাসরি বিদেশি বিনিয়োগের (এফডিআই) সীমা বাড়িয়ে কত করা হয়?",
+      "options": [
+        "74%",
+        "51%",
+        "49%",
+        "100%"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g03",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g03",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g04",
+      "q": "2025 সালের 15 ডিসেম্বর উন্মোচিত ভারতের প্রথম দেশীয় 64-বিট ডুয়াল-কোর RISC-V মাইক্রোপ্রসেসর 'ধ্রুব64' কোন সংস্থা তৈরি করেছে?",
+      "options": [
+        "সি-ড্যাক (C-DAC)",
+        "ইসরো",
+        "ডিআরডিও",
+        "ভারত ইলেকট্রনিক্স লিমিটেড"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g04",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g04",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g05",
+      "q": "2025 সালের 24 ডিসেম্বর ইসরোর এলভিএম3-এম6 রকেট কোন মার্কিন সংস্থার ব্লুবার্ড ব্লক-2 যোগাযোগ উপগ্রহকে কক্ষপথে স্থাপন করে?",
+      "options": [
+        "স্পেসএক্স",
+        "ওয়ানওয়েব",
+        "এএসটি স্পেসমোবাইল",
+        "আমাজন"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g05",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g05",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g06",
+      "q": "2025 সালের 5 ডিসেম্বর রিজার্ভ ব্যাঙ্ক অফ ইন্ডিয়া রেপো রেট 25 বেসিস পয়েন্ট কমিয়ে কত শতাংশ করে?",
+      "options": [
+        "5.50%",
+        "5.25%",
+        "5.00%",
+        "5.75%"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g06",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g06",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g07",
+      "q": "2025 সালের 18 ডিসেম্বর প্রধানমন্ত্রী মোদীর সফরকালে মাস্কাটে কোন দেশের সঙ্গে ভারত ব্যাপক অর্থনৈতিক অংশীদারিত্ব চুক্তি (সিইপিএ) স্বাক্ষর করে?",
+      "options": [
+        "কাতার",
+        "সৌদি আরব",
+        "ওমান",
+        "কুয়েত"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g07",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g07",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g08",
+      "q": "2025 সালের 14 ডিসেম্বর চেন্নাইয়ে ডব্লিউএসএফ স্কোয়াশ বিশ্বকাপের ফাইনালে ভারত শীর্ষ বাছাই কোন দলকে 3-0 ব্যবধানে হারিয়ে প্রথমবার শিরোপা জেতে?",
+      "options": [
+        "মিশর",
+        "ইংল্যান্ড",
+        "হংকং (চিন)",
+        "অস্ট্রেলিয়া"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g08",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g08",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "key confirmed by both checkers; confidence 4 only on recency, fact verified"
+    },
+    {
+      "id": "m11g09",
+      "q": "2025 সালের ডিসেম্বরে চেন্নাইয়ে এফআইএইচ পুরুষ জুনিয়র হকি বিশ্বকাপের ফাইনালে শুটআউটে স্পেনকে হারিয়ে কোন দেশ রেকর্ড অষ্টমবার শিরোপা জেতে?",
+      "options": [
+        "জার্মানি",
+        "ভারত",
+        "আর্জেন্টিনা",
+        "নেদারল্যান্ডস"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g09",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g09",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "key confirmed by both checkers; confidence 4 only on recency, fact verified"
+    },
+    {
+      "id": "m11g10",
+      "q": "2025 সালের ডিসেম্বরে দোহায় ফিডে বিশ্ব ব্লিৎজ চ্যাম্পিয়নশিপের ওপেন বিভাগে কোন ভারতীয় গ্র্যান্ডমাস্টার ব্রোঞ্জ পদক পান?",
+      "options": [
+        "ডি গুকেশ",
+        "আর প্রজ্ঞানন্দ",
+        "অর্জুন এরিগাইসি",
+        "বিদিত গুজরাথি"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g10",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g10",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "key confirmed by both checkers; confidence 4 only on recency, fact verified"
+    },
+    {
+      "id": "m11g11",
+      "q": "2025 সালের 21 ডিসেম্বর দুবাইয়ে অনূর্ধ্ব-19 এশিয়া কাপের ফাইনালে কোন দেশ ভারতকে 191 রানে হারিয়ে শিরোপা জেতে?",
+      "options": [
+        "বাংলাদেশ",
+        "পাকিস্তান",
+        "শ্রীলঙ্কা",
+        "আফগানিস্তান"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g11",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g11",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g12",
+      "q": "2025 সালের 10 ডিসেম্বর কোন ভারতীয় উৎসব ইউনেস্কোর মানবতার অধরা সাংস্কৃতিক ঐতিহ্যের প্রতিনিধিত্বমূলক তালিকায় অন্তর্ভুক্ত হয়?",
+      "options": [
+        "হোলি",
+        "ছট পুজো",
+        "রথযাত্রা",
+        "দীপাবলি"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g12",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g12",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g13",
+      "q": "স্ট্যাচু অফ ইউনিটির নকশাকার কোন ভাস্কর 2025 সালের 17 ডিসেম্বর 100 বছর বয়সে প্রয়াত হন?",
+      "options": [
+        "নেক চাঁদ",
+        "রাম ভানজি সুতার",
+        "দেবীপ্রসাদ রায়চৌধুরী",
+        "রামকিঙ্কর বেইজ"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g13",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g13",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g14",
+      "q": "2025 সালের 23 ডিসেম্বর প্রয়াত কোন হিন্দি সাহিত্যিক 59তম জ্ঞানপীঠ পুরস্কার পেয়েছিলেন?",
+      "options": [
+        "বিনোদ কুমার শুক্ল",
+        "গুলজার",
+        "নির্মল বর্মা",
+        "কেদারনাথ সিং"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g14",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g14",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g15",
+      "q": "2025 সালের 7 ডিসেম্বর প্রয়াত অভিনেতা কল্যাণ চট্টোপাধ্যায় 'আপনজন' (1968) ছবিতে অভিষেক করেন। ছবিটির পরিচালক কে?",
+      "options": [
+        "সত্যজিৎ রায়",
+        "তপন সিংহ",
+        "মৃণাল সেন",
+        "ঋত্বিক ঘটক"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g15",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g15",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "key confirmed by both checkers; confidence 4 only on recency, fact verified"
+    },
+    {
+      "id": "m11g16",
+      "q": "বিশ্বের বৃহত্তম প্রবালপ্রাচীর 'গ্রেট ব্যারিয়ার রিফ' কোন দেশের উপকূলে অবস্থিত?",
+      "options": [
+        "অস্ট্রেলিয়া",
+        "ইন্দোনেশিয়া",
+        "ফিলিপিন্স",
+        "নিউজিল্যান্ড"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g16",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g16",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g17",
+      "q": "তুরস্কের রাজধানী কোন শহর?",
+      "options": [
+        "ইস্তানবুল",
+        "ইজমির",
+        "বুর্সা",
+        "আঙ্কারা"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g17",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g17",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g18",
+      "q": "রাশিয়ার মুদ্রার নাম কী?",
+      "options": [
+        "রুবল",
+        "ডলার",
+        "ইউয়ান",
+        "জ্লটি"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g18",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g18",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g19",
+      "q": "আফ্রিকার বৃহত্তম হ্রদ (আয়তনে) কোনটি?",
+      "options": [
+        "তাঙ্গানিকা হ্রদ",
+        "চাদ হ্রদ",
+        "ভিক্টোরিয়া হ্রদ",
+        "মালাউই হ্রদ"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g19",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g19",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g20",
+      "q": "নোবেল শান্তি পুরস্কার প্রতি বছর কোন শহরে প্রদান করা হয়?",
+      "options": [
+        "স্টকহোম",
+        "অসলো",
+        "জেনেভা",
+        "দ্য হেগ"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g20",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g20",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g21",
+      "q": "জাপানের সর্বোচ্চ পর্বত মাউন্ট ফুজি কোন দেশে অবস্থিত?",
+      "options": [
+        "চিন",
+        "দক্ষিণ কোরিয়া",
+        "ফিলিপিন্স",
+        "জাপান"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m11g21",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "Stem says 'Japan's highest mountain', so it gives the answer away"
+        },
+        {
+          "id": "m11g21",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "stem gives away answer"
+        }
+      ],
+      "verdict": "replaced",
+      "note": "stem gives away answer; replaced by spare m11g45 (gs-static), now spare"
+    },
+    {
+      "id": "m11g22",
+      "q": "চন্দ্রগুপ্ত মৌর্যের রাজসভায় আগত গ্রিক দূত মেগাস্থিনিস কোন গ্রন্থ রচনা করেন?",
+      "options": [
+        "অর্থশাস্ত্র",
+        "ইন্ডিকা",
+        "মুদ্রারাক্ষস",
+        "রাজতরঙ্গিণী"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g22",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g22",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g23",
+      "q": "মোগল সম্রাট আকবরের সভাসদ কে 'আইন-ই-আকবরি' গ্রন্থ রচনা করেন?",
+      "options": [
+        "বদাউনি",
+        "ফৈজি",
+        "আবুল ফজল",
+        "তানসেন"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g23",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g23",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g24",
+      "q": "1943 সালের 21 অক্টোবর সুভাষচন্দ্র বসু আজাদ হিন্দ সরকার (অস্থায়ী সরকার) কোন শহরে প্রতিষ্ঠা করেন?",
+      "options": [
+        "সিঙ্গাপুর",
+        "রেঙ্গুন",
+        "টোকিও",
+        "ব্যাংকক"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g24",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g24",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g25",
+      "q": "আজাদ হিন্দ ফৌজের (আইএনএ) নারী বাহিনী 'ঝাঁসির রানি রেজিমেন্ট'-এর অধিনায়ক কে ছিলেন?",
+      "options": [
+        "সরোজিনী নাইডু",
+        "লক্ষ্মী স্বামীনাথন (সায়গল)",
+        "অরুণা আসফ আলি",
+        "কস্তুরবা গান্ধি"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g25",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g25",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g26",
+      "q": "1945 সালের আজাদ হিন্দ ফৌজের অফিসারদের বিখ্যাত বিচার (আইএনএ ট্রায়াল) কোথায় অনুষ্ঠিত হয়?",
+      "options": [
+        "কলকাতার ফোর্ট উইলিয়াম",
+        "মুম্বইয়ের গেটওয়ে",
+        "দিল্লির লালকেল্লা",
+        "লাহোর দুর্গ"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g26",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g26",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g27",
+      "q": "ভারতের উচ্চতম বাঁধ টেহরি বাঁধ কোন নদীর উপর নির্মিত?",
+      "options": [
+        "সাতলজ",
+        "চম্বল",
+        "মহানদী",
+        "ভাগীরথী"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g27",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g27",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g28",
+      "q": "নাগার্জুন সাগর বাঁধ কোন নদীর উপর অবস্থিত?",
+      "options": [
+        "গোদাবরী",
+        "কৃষ্ণা",
+        "কাবেরী",
+        "নর্মদা"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g28",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g28",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g29",
+      "q": "বাঘ সংরক্ষণ প্রকল্প ও বিশ্ব ঐতিহ্যস্থল মানস জাতীয় উদ্যান ভারতের কোন রাজ্যে অবস্থিত?",
+      "options": [
+        "অরুণাচল প্রদেশ",
+        "আসাম",
+        "মেঘালয়",
+        "নাগাল্যান্ড"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g29",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g29",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g30",
+      "q": "সিমলিপাল জাতীয় উদ্যান ও বায়োস্ফিয়ার রিজার্ভ ভারতের কোন রাজ্যে অবস্থিত?",
+      "options": [
+        "ঝাড়খণ্ড",
+        "ছত্তিশগড়",
+        "পশ্চিমবঙ্গ",
+        "ওড়িশা"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g30",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g30",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g31",
+      "q": "সিঙ্গালিলা জাতীয় উদ্যান, যেখানে লাল পান্ডা দেখা যায়, পশ্চিমবঙ্গের কোন জেলায় অবস্থিত?",
+      "options": [
+        "দার্জিলিং",
+        "জলপাইগুড়ি",
+        "আলিপুরদুয়ার",
+        "কালিম্পং"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g31",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g31",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g32",
+      "q": "তিস্তা ব্যারেজ প্রকল্পের গজলডোবা ব্যারেজ পশ্চিমবঙ্গের কোন জেলায় অবস্থিত?",
+      "options": [
+        "কোচবিহার",
+        "মালদা",
+        "জলপাইগুড়ি",
+        "উত্তর দিনাজপুর"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g32",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g32",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g33",
+      "q": "বক্সা ব্যাঘ্র প্রকল্প পশ্চিমবঙ্গের কোন জেলায় অবস্থিত?",
+      "options": [
+        "জলপাইগুড়ি",
+        "দার্জিলিং",
+        "আলিপুরদুয়ার",
+        "কোচবিহার"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g33",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": true,
+          "issue": "Before 2014 it was in Jalpaiguri district"
+        },
+        {
+          "id": "m11g33",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Buxa TR lies in Alipurduar district (created 2014); question asks present location, explanation already notes former Jalpaiguri; unique answer"
+    },
+    {
+      "id": "m11g34",
+      "q": "সুন্দরবনের সজনেখালি অভয়ারণ্য পশ্চিমবঙ্গের কোন জেলায় অবস্থিত?",
+      "options": [
+        "উত্তর 24 পরগনা",
+        "পূর্ব মেদিনীপুর",
+        "হাওড়া",
+        "দক্ষিণ 24 পরগনা"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g34",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g34",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g35",
+      "q": "পৌরসভাকে (নগর স্থানীয় স্বায়ত্তশাসন) সাংবিধানিক মর্যাদা দেয় কোন সংবিধান সংশোধনী?",
+      "options": [
+        "74তম",
+        "73তম",
+        "42তম",
+        "86তম"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g35",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g35",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g36",
+      "q": "দলত্যাগ বিরোধী আইন (দশম তফসিল) সংবিধানে যুক্ত হয় কোন সংশোধনীতে?",
+      "options": [
+        "52তম",
+        "44তম",
+        "61তম",
+        "91তম"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g36",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g36",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g37",
+      "q": "পণ্য ও পরিষেবা কর (জিএসটি) চালুর পথ খুলে দেয় কোন সংবিধান সংশোধনী?",
+      "options": [
+        "100তম",
+        "103তম",
+        "97তম",
+        "101তম"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g37",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g37",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g38",
+      "q": "ভারতে সরকারি অর্থবর্ষ প্রতি বছর কোন তারিখ থেকে শুরু হয়?",
+      "options": [
+        "1 জানুয়ারি",
+        "1 এপ্রিল",
+        "1 জুলাই",
+        "1 অক্টোবর"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g38",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g38",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g39",
+      "q": "কোন স্তন্যপায়ী প্রাণী ডিম পাড়ে?",
+      "options": [
+        "বাদুড়",
+        "তিমি",
+        "ক্যাঙ্গারু",
+        "প্লাটিপাস"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g39",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g39",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g40",
+      "q": "মরুভূমির উদ্ভিদের (যেমন ফণীমনসা) পাতা কাঁটায় রূপান্তরিত হয় কেন?",
+      "options": [
+        "বাষ্পমোচন কমাতে",
+        "বেশি আলো শোষণ করতে",
+        "বেশি জল শোষণ করতে",
+        "পরাগযোগের সুবিধায়"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g40",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g40",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g41",
+      "q": "23তম ভারত-রাশিয়া বার্ষিক শীর্ষ সম্মেলনের জন্য 2025 সালের 4-5 ডিসেম্বর কে রাষ্ট্রীয় সফরে নয়াদিল্লিতে আসেন?",
+      "options": [
+        "শি জিনপিং",
+        "ডোনাল্ড ট্রাম্প",
+        "সের্গেই লাভরভ",
+        "ভ্লাদিমির পুতিন"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m11g41",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g41",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g42",
+      "q": "2025 সালের 29 ডিসেম্বর সেলাই করা পালতোলা জাহাজ আইএনএসভি কৌণ্ডিণ্য প্রথম বিদেশ যাত্রায় গুজরাটের কোন বন্দর থেকে ওমানের মাস্কাটের উদ্দেশে রওনা দেয়?",
+      "options": [
+        "পোরবন্দর",
+        "কান্ডলা",
+        "মুন্দ্রা",
+        "সুরাত"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m11g42",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g42",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "key confirmed by both checkers; confidence 4 only on recency, fact verified"
+    },
+    {
+      "id": "m11g43",
+      "q": "2026 ফিফা বিশ্বকাপের জন্য 2025 সালের 5 ডিসেম্বর ওয়াশিংটন ডি.সি.-তে হওয়া ড্রয়ে মোট কতটি দলকে গ্রুপে ভাগ করা হয়, যা বিশ্বকাপের ইতিহাসে সর্বাধিক?",
+      "options": [
+        "32",
+        "48",
+        "40",
+        "64"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m11g43",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g43",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g44",
+      "q": "ইউনেস্কোর অধরা সাংস্কৃতিক ঐতিহ্য বিষয়ক আন্তঃসরকারি কমিটির 20তম অধিবেশন ভারত প্রথমবার 2025 সালে কোথায় আয়োজন করে?",
+      "options": [
+        "আগ্রা দুর্গ",
+        "জয়পুরের আমের দুর্গ",
+        "নয়াদিল্লির লালকেল্লা",
+        "কলকাতার ভিক্টোরিয়া মেমোরিয়াল"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m11g44",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g44",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g45",
+      "q": "ইতালির রাজধানী কোন শহর?",
+      "options": [
+        "মিলান",
+        "রোম",
+        "ভেনিস",
+        "নেপলস"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m11g45",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g45",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    },
+    {
+      "id": "m11g46",
+      "q": "গান্ধী সাগর বাঁধ কোন নদীর উপর নির্মিত?",
+      "options": [
+        "চম্বল",
+        "নর্মদা",
+        "তাপ্তি",
+        "বেতোয়া"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m11g46",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m11g46",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers matched key"
+    }
+  ]
+}

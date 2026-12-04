@@ -363,21 +363,6 @@
       "source": "NCERT Class 12 Themes in Indian History III, Ch.13: https://ncert.nic.in/textbook.php"
     },
     {
-      "id": "m03g25",
-      "topic": "gs-history-modern",
-      "q": "1939 সালে সুভাষচন্দ্র বসু কংগ্রেস ত্যাগ করে কোন রাজনৈতিক দল গঠন করেন?",
-      "options": [
-        "স্বরাজ্য পার্টি",
-        "ফরওয়ার্ড ব্লক",
-        "মুসলিম লিগ",
-        "কংগ্রেস সোশ্যালিস্ট পার্টি"
-      ],
-      "answer": "B",
-      "explanation": "সুভাষচন্দ্র বসু 1939 সালে **ফরওয়ার্ড ব্লক** গঠন করেন। স্বরাজ্য পার্টি গঠিত হয় 1923 সালে চিত্তরঞ্জন দাশ ও মতিলাল নেহরুর উদ্যোগে।",
-      "difficulty": 2,
-      "source": "Britannica, Subhas Chandra Bose: https://www.britannica.com/biography/Subhas-Chandra-Bose"
-    },
-    {
       "id": "m03g26",
       "topic": "gs-history-modern",
       "q": "1793 সালে বাংলায় চিরস্থায়ী বন্দোবস্ত কোন গভর্নর জেনারেল চালু করেন?",
@@ -603,6 +588,21 @@
       "source": "NCERT Class 10 Science, Ch.10 Light, Human Eye and Colourful World: https://ncert.nic.in/textbook.php"
     },
     {
+      "id": "m03g46",
+      "topic": "gs-geography",
+      "q": "কোন ফসলকে 'সোনালি তন্তু' (Golden Fibre) বলা হয়?",
+      "options": [
+        "পাট",
+        "তুলা",
+        "শণ",
+        "নারকেল"
+      ],
+      "answer": "A",
+      "explanation": "**পাট**কে সোনালি তন্তু বলা হয়; ভারতে পশ্চিমবঙ্গ পাট উৎপাদনে অন্যতম প্রধান রাজ্য। পাট খারিফ ফসল, জন্মায় পলিমাটিতে।",
+      "difficulty": 1,
+      "source": "NCERT Class 10 Geography Contemporary India II, Ch.4 Agriculture: https://ncert.nic.in/textbook.php"
+    },
+    {
       "id": "m03g41",
       "topic": "gs-current",
       "q": "রাষ্ট্রপুঞ্জের মরুকরণ প্রতিরোধ কনভেনশনের (ইউএনসিসিডি) কপ17 সম্মেলন (17-28 আগস্ট 2026) কোন শহরে অনুষ্ঠিত হয়?",
@@ -681,22 +681,6 @@
       "difficulty": 1,
       "spare": true,
       "source": "Britannica, Cairo: https://www.britannica.com/place/Cairo"
-    },
-    {
-      "id": "m03g46",
-      "topic": "gs-geography",
-      "q": "কোন ফসলকে 'সোনালি তন্তু' (Golden Fibre) বলা হয়?",
-      "options": [
-        "পাট",
-        "তুলা",
-        "শণ",
-        "নারকেল"
-      ],
-      "answer": "A",
-      "explanation": "**পাট**কে সোনালি তন্তু বলা হয়; ভারতে পশ্চিমবঙ্গ পাট উৎপাদনে অন্যতম প্রধান রাজ্য। পাট খারিফ ফসল, জন্মায় পলিমাটিতে।",
-      "difficulty": 1,
-      "spare": true,
-      "source": "NCERT Class 10 Geography Contemporary India II, Ch.4 Agriculture: https://ncert.nic.in/textbook.php"
     }
   ]
 }

@@ -1,0 +1,1385 @@
+{
+  "file": "m09-gs.json",
+  "checks": [
+    {
+      "id": "m09g01",
+      "q": "কেন্দ্রীয় বাজেট 2026-27-এ সরকারি মূলধনী ব্যয় (capital expenditure) কত ধরা হয়েছে?",
+      "options": [
+        "10.2 লক্ষ কোটি টাকা",
+        "11.2 লক্ষ কোটি টাকা",
+        "12.2 লক্ষ কোটি টাকা",
+        "13.2 লক্ষ কোটি টাকা"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g01",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g01",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g02",
+      "q": "2026 সালের ফেব্রুয়ারির মুদ্রানীতি বৈঠকে ভারতীয় রিজার্ভ ব্যাংকের মুদ্রানীতি কমিটি (MPC) রেপো রেট কত শতাংশে অপরিবর্তিত রাখে?",
+      "options": [
+        "5.00%",
+        "5.25%",
+        "5.50%",
+        "6.00%"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g02",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g02",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g03",
+      "q": "2026 সালের 4 ফেব্রুয়ারি রাষ্ট্রপতি শাসন প্রত্যাহারের পর কে মণিপুরের মুখ্যমন্ত্রী হিসেবে শপথ নেন?",
+      "options": [
+        "ইউমনাম খেমচাঁদ সিং",
+        "এন বীরেন সিং",
+        "ওকরাম ইবোবি সিং",
+        "থোকচম বিশ্বজিৎ সিং"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g03",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g03",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g04",
+      "q": "2026 সালের জানুয়ারিতে প্রধানমন্ত্রী পশ্চিমবঙ্গের কোন স্টেশন থেকে ভারতের প্রথম বন্দে ভারত স্লিপার ট্রেনের সূচনা করেন?",
+      "options": [
+        "হাওড়া",
+        "শিয়ালদহ",
+        "নিউ জলপাইগুড়ি",
+        "মালদা টাউন"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g04",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g04",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g05",
+      "q": "2026 সালের জানুয়ারিতে কে বিজেপির জাতীয় সভাপতি ঘোষিত হন?",
+      "options": [
+        "জে পি নাড্ডা",
+        "নীতিন নবীন",
+        "ভূপেন্দ্র যাদব",
+        "ধর্মেন্দ্র প্রধান"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g05",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g05",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g06",
+      "q": "2026 সালের জানুয়ারিতে ভারত কোনটির সঙ্গে মুক্ত বাণিজ্য চুক্তির আলোচনা সম্পন্ন করে, যাকে ইউরোপীয় কমিশনের সভাপতি 'সব চুক্তির জননী' বলেছেন?",
+      "options": [
+        "আসিয়ান (ASEAN)",
+        "ইউরোপীয় ইউনিয়ন (EU)",
+        "উপসাগরীয় সহযোগিতা পরিষদ (GCC)",
+        "ইউরোপীয় মুক্ত বাণিজ্য সংস্থা (EFTA)"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g06",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g06",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g07",
+      "q": "13 ফেব্রুয়ারি 2026 কেন্দ্রীয় মন্ত্রিসভা মোট কত টাকা কেন্দ্রীয় সহায়তা সহ 'আরবান চ্যালেঞ্জ ফান্ড' অনুমোদন করে?",
+      "options": [
+        "50,000 কোটি টাকা",
+        "1 লক্ষ কোটি টাকা",
+        "2 লক্ষ কোটি টাকা",
+        "4 লক্ষ কোটি টাকা"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m09g07",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "wording could be read as total investment (Rs 4 lakh crore)"
+        },
+        {
+          "id": "m09g07",
+          "answer": "B",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "unsourced - verify cabinet figure"
+        }
+      ],
+      "verdict": "replaced",
+      "note": "replaced by m09g41: wording ambiguous between central assistance and Rs 4 lakh crore investment target; checker confidence 3"
+    },
+    {
+      "id": "m09g08",
+      "q": "2026 সালের আইসিসি অনূর্ধ্ব-19 পুরুষ ক্রিকেট বিশ্বকাপের ফাইনালে ভারত কোন দলকে হারিয়ে রেকর্ড ষষ্ঠবার চ্যাম্পিয়ন হয়?",
+      "options": [
+        "অস্ট্রেলিয়া",
+        "পাকিস্তান",
+        "ইংল্যান্ড",
+        "দক্ষিণ আফ্রিকা"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g08",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g08",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g09",
+      "q": "2026 সালের উইমেন্স প্রিমিয়ার লিগ (WPL) ফাইনালে দিল্লি ক্যাপিটালসকে হারিয়ে কোন দল চ্যাম্পিয়ন হয়?",
+      "options": [
+        "রয়্যাল চ্যালেঞ্জার্স বেঙ্গালুরু",
+        "মুম্বই ইন্ডিয়ান্স",
+        "ইউপি ওয়ারিয়র্জ",
+        "গুজরাত জায়ান্টস"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g09",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g09",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g10",
+      "q": "2026 সালের ইন্ডিয়া ওপেন সুপার 750 ব্যাডমিন্টনে পুরুষ এককের খেতাব কে জেতেন?",
+      "options": [
+        "জোনাথন ক্রিস্টি",
+        "লক্ষ্য সেন",
+        "কুনলাভুত ভিটিদসার্ন",
+        "লিন চুন-ই"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m09g10",
+          "answer": "D",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g10",
+          "answer": "D",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "unsourced - verify"
+        }
+      ],
+      "verdict": "replaced",
+      "note": "replaced by m09g44: both checkers confidence 3, winner unverified"
+    },
+    {
+      "id": "m09g11",
+      "q": "2026 অস্ট্রেলিয়ান ওপেনের মহিলা একক ফাইনালে আরিনা সাবালেঙ্কাকে হারিয়ে কে চ্যাম্পিয়ন হন?",
+      "options": [
+        "ইগা শিয়নটেক",
+        "কোকো গফ",
+        "এলেনা রিবাকিনা",
+        "মার্কেটা ভন্দ্রুশোভা"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g11",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g11",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g12",
+      "q": "68তম গ্র্যামি পুরস্কারে (2026) বর্ষসেরা অ্যালবামের পুরস্কার কে জেতেন?",
+      "options": [
+        "কেন্ড্রিক ল্যামার",
+        "বিলি আইলিশ",
+        "অলিভিয়া ডিন",
+        "ব্যাড বানি"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g12",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g12",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g13",
+      "q": "2026 সালে কোন মহাকাশচারী বায়ুসেনা গ্রুপ ক্যাপ্টেনের জন্য শান্তিকালীন সর্বোচ্চ বীরত্ব পুরস্কার অশোক চক্র অনুমোদিত হয়?",
+      "options": [
+        "শুভাংশু শুক্লা",
+        "প্রশান্ত বালকৃষ্ণন নায়ার",
+        "অজিত কৃষ্ণন",
+        "অঙ্গদ প্রতাপ"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g13",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g13",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g14",
+      "q": "2026 সালের 23 ফেব্রুয়ারি কলকাতায় কোন প্রাক্তন কেন্দ্রীয় রেলমন্ত্রী প্রয়াত হন?",
+      "options": [
+        "অধীর রঞ্জন চৌধুরী",
+        "মুকুল রায়",
+        "অভিষেক বন্দ্যোপাধ্যায়",
+        "ডেরেক ও'ব্রায়েন"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g14",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g14",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g15",
+      "q": "প্রাচীন রোমান স্থাপত্য কলোসিয়াম কোন দেশের রাজধানীতে অবস্থিত?",
+      "options": [
+        "ইতালি",
+        "গ্রিস",
+        "স্পেন",
+        "ফ্রান্স"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g15",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "stem says country's capital, options are countries"
+        },
+        {
+          "id": "m09g15",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "fine"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "kept: wording issue minor, both checkers agree with key at confidence 5"
+    },
+    {
+      "id": "m09g16",
+      "q": "ভারতে চিশতি সুফি সম্প্রদায়ের প্রবর্তক খাজা মইনুদ্দিন চিশতির দরগা কোথায় অবস্থিত?",
+      "options": [
+        "আজমের",
+        "ফতেহপুর সিক্রি",
+        "দিল্লি",
+        "আগ্রা"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g16",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "topic label 'ancient' for medieval"
+        },
+        {
+          "id": "m09g16",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "kept: only topic label issue"
+    },
+    {
+      "id": "m09g17",
+      "q": "রামানুজাচার্য কোন দার্শনিক মতবাদের প্রবক্তা?",
+      "options": [
+        "বিশিষ্টাদ্বৈতবাদ",
+        "অদ্বৈতবাদ",
+        "দ্বৈতবাদ",
+        "শুদ্ধাদ্বৈতবাদ"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g17",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "topic label 'ancient' for medieval"
+        },
+        {
+          "id": "m09g17",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "kept: only topic label issue"
+    },
+    {
+      "id": "m09g18",
+      "q": "নর্মদা নদী কোন জলভাগের দিকে প্রবাহিত হয়ে সমুদ্রে মিশেছে?",
+      "options": [
+        "বঙ্গোপসাগর",
+        "মান্নার উপসাগর",
+        "কচ্ছ উপসাগর",
+        "আরব সাগর"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g18",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "enters Gulf of Khambhat; Arabian Sea fine"
+        },
+        {
+          "id": "m09g18",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "kept: Arabian Sea (via Gulf of Khambhat) is the sole defensible option"
+    },
+    {
+      "id": "m09g19",
+      "q": "ভারতের বৃহত্তম অভ্যন্তরীণ লবণাক্ত হ্রদ সম্ভর কোন রাজ্যে অবস্থিত?",
+      "options": [
+        "গুজরাট",
+        "হরিয়ানা",
+        "রাজস্থান",
+        "উত্তরপ্রদেশ"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g19",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g19",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g20",
+      "q": "ভারতের প্রথম GI (ভৌগোলিক নির্দেশক) স্বীকৃতিপ্রাপ্ত পণ্য কোনটি?",
+      "options": [
+        "বেনারসি শাড়ি",
+        "বাসমতি চাল",
+        "মহীশূর সিল্ক",
+        "দার্জিলিং চা"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g20",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g20",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g21",
+      "q": "'বাংলার রসগোল্লা' GI স্বীকৃতি পায় কোন সালে?",
+      "options": [
+        "2017",
+        "2010",
+        "2014",
+        "2019"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g21",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g21",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g22",
+      "q": "পুরুলিয়ার ছৌ নাচ ইউনেস্কোর অমূর্ত সাংস্কৃতিক ঐতিহ্যের প্রতিনিধিত্বমূলক তালিকায় কোন সালে স্থান পায়?",
+      "options": [
+        "2003",
+        "2008",
+        "2014",
+        "2010"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g22",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g22",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g23",
+      "q": "পশ্চিমবঙ্গের শান্তিনিকেতন কোন সালে ইউনেস্কোর বিশ্ব ঐতিহ্যবাহী স্থানের তালিকায় স্থান পায়?",
+      "options": [
+        "2021",
+        "2022",
+        "2024",
+        "2023"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g23",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g23",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g24",
+      "q": "কোন টেনিস খেলোয়াড় 2026 সালে পদ্মভূষণ সম্মানে ভূষিত হন?",
+      "options": [
+        "লিয়েন্ডার পেজ",
+        "মহেশ ভূপতি",
+        "বিজয় অমৃতরাজ",
+        "সানিয়া মির্জা"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g24",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g24",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g25",
+      "q": "ইনকা সভ্যতার বিখ্যাত নিদর্শন মাচু পিচু কোন দেশে অবস্থিত?",
+      "options": [
+        "পেরু",
+        "বলিভিয়া",
+        "কলম্বিয়া",
+        "চিলি"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g25",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g25",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g26",
+      "q": "বিশ্ব ব্যাংকের সদর দপ্তর কোথায় অবস্থিত?",
+      "options": [
+        "জেনেভা",
+        "লন্ডন",
+        "ওয়াশিংটন ডি সি",
+        "নিউইয়র্ক"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g26",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g26",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g27",
+      "q": "বিশ্বের বৃহত্তম ধর্মীয় স্মারক অ্যাঙ্কোর ওয়াট মন্দির কোন দেশে অবস্থিত?",
+      "options": [
+        "থাইল্যান্ড",
+        "ভিয়েতনাম",
+        "কম্বোডিয়া",
+        "মায়ানমার"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g27",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g27",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g28",
+      "q": "বিশ্বের দীর্ঘতম মহাদেশীয় পর্বতমালা আন্দিজ কোন মহাদেশে অবস্থিত?",
+      "options": [
+        "উত্তর আমেরিকা",
+        "আফ্রিকা",
+        "এশিয়া",
+        "দক্ষিণ আমেরিকা"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g28",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g28",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g29",
+      "q": "ডানিউব নদী কোন জলভাগে মিলিত হয়েছে?",
+      "options": [
+        "বাল্টিক সাগর",
+        "কৃষ্ণ সাগর",
+        "উত্তর সাগর",
+        "ভূমধ্যসাগর"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g29",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g29",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g30",
+      "q": "1911 সালের দিল্লি দরবারে কোন ব্রিটিশ সম্রাট ভারতের রাজধানী কলকাতা থেকে দিল্লিতে স্থানান্তরের ঘোষণা করেন?",
+      "options": [
+        "সপ্তম এডওয়ার্ড",
+        "পঞ্চম জর্জ",
+        "ষষ্ঠ জর্জ",
+        "চতুর্থ উইলিয়াম"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g30",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g30",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g31",
+      "q": "কোন তরুণ বিপ্লবীকে 1908 সালের 11 আগস্ট মুজাফফরপুর জেলে ফাঁসি দেওয়া হয়?",
+      "options": [
+        "সূর্য সেন",
+        "ভগৎ সিং",
+        "ক্ষুদিরাম বসু",
+        "বিনয় বসু"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g31",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g31",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g32",
+      "q": "1930 সালে গান্ধিজি যে লবণ সত্যাগ্রহ শুরু করেন তা কোন আন্দোলনের সূচনা ছিল?",
+      "options": [
+        "অসহযোগ আন্দোলন",
+        "আইন অমান্য আন্দোলন",
+        "ভারত ছাড়ো আন্দোলন",
+        "খিলাফত আন্দোলন"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g32",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g32",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g33",
+      "q": "কোন অনুচ্ছেদ প্রত্যেক ব্যক্তিকে বিবেকের স্বাধীনতা এবং স্বাধীনভাবে ধর্মগ্রহণ, ধর্মাচরণ ও ধর্মপ্রচারের অধিকার দিয়েছে?",
+      "options": [
+        "অনুচ্ছেদ 19",
+        "অনুচ্ছেদ 25",
+        "অনুচ্ছেদ 29",
+        "অনুচ্ছেদ 30"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g33",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g33",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g34",
+      "q": "অবৈধভাবে আটক কোনো ব্যক্তিকে আদালতে হাজির করার নির্দেশ দিতে কোন রিট জারি করা হয়?",
+      "options": [
+        "হেবিয়াস কর্পাস",
+        "সার্শিওরারি",
+        "কো-ওয়ারেন্টো",
+        "ম্যান্ডামাস"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g34",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g34",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g35",
+      "q": "'বেগার' (বলপূর্বক শ্রম) ও মানুষ কেনাবেচা কোন অনুচ্ছেদে নিষিদ্ধ করা হয়েছে?",
+      "options": [
+        "অনুচ্ছেদ 17",
+        "অনুচ্ছেদ 21",
+        "অনুচ্ছেদ 23",
+        "অনুচ্ছেদ 24"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g35",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g35",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g36",
+      "q": "ন্যাবার্ড (NABARD) কোন সালে প্রতিষ্ঠিত হয়?",
+      "options": [
+        "1969",
+        "1975",
+        "1982",
+        "1991"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g36",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g36",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g37",
+      "q": "ব্লিচিং পাউডারের রাসায়নিক সংকেত কোনটি?",
+      "options": [
+        "CaCO3",
+        "CaOCl2",
+        "Ca(OH)2",
+        "CaSO4"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g37",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g37",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g38",
+      "q": "অম্লতা কমাতে ব্যবহৃত অ্যান্টাসিড 'মিল্ক অব ম্যাগনেশিয়া'-র রাসায়নিক নাম কী?",
+      "options": [
+        "ম্যাগনেসিয়াম কার্বনেট",
+        "ম্যাগনেসিয়াম সালফেট",
+        "ম্যাগনেসিয়াম অক্সাইড",
+        "ম্যাগনেসিয়াম হাইড্রক্সাইড"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g38",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "spelling inconsistency"
+        },
+        {
+          "id": "m09g38",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "kept: spelling variant only"
+    },
+    {
+      "id": "m09g39",
+      "q": "ভাসমান দ্বীপ 'ফুমদি'-র জন্য বিখ্যাত লোকতাক হ্রদ কোন রাজ্যে অবস্থিত?",
+      "options": [
+        "নাগাল্যান্ড",
+        "আসাম",
+        "ত্রিপুরা",
+        "মণিপুর"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g39",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g39",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g40",
+      "q": "বিস্তীর্ণ লবণাক্ত জলাভূমি 'রণ অব কচ্ছ' ভারতের কোন রাজ্যে অবস্থিত?",
+      "options": [
+        "গুজরাট",
+        "রাজস্থান",
+        "মহারাষ্ট্র",
+        "ওডিশা"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g40",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g40",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g41",
+      "q": "2026 সালের 1 জানুয়ারি কোন দেশ ইউরো গ্রহণ করে ইউরো এলাকার 21তম সদস্য হয়?",
+      "options": [
+        "রোমানিয়া",
+        "ক্রোয়েশিয়া",
+        "বুলগেরিয়া",
+        "হাঙ্গেরি"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g41",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g41",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g42",
+      "q": "2026 সালের 77তম প্রজাতন্ত্র দিবসে ভারতের প্রধান অতিথি কারা ছিলেন?",
+      "options": [
+        "ইউরোপীয় কাউন্সিল ও ইউরোপীয় কমিশনের সভাপতিরা",
+        "জাপানের প্রধানমন্ত্রী",
+        "ব্রাজিলের রাষ্ট্রপতি",
+        "ফ্রান্সের রাষ্ট্রপতি"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m09g42",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g42",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g43",
+      "q": "ষষ্ঠ খেলো ইন্ডিয়া শীতকালীন গেমস 2026-এর বরফ-খেলাগুলি 20 জানুয়ারি থেকে কোথায় শুরু হয়?",
+      "options": [
+        "লেহ (লাদাখ)",
+        "গুলমার্গ (জম্মু ও কাশ্মীর)",
+        "মানালি (হিমাচল প্রদেশ)",
+        "আউলি (উত্তরাখণ্ড)"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m09g43",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g43",
+          "answer": "A",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "verify venue"
+        }
+      ],
+      "verdict": "agree",
+      "note": "unused spare: checker confidence 3"
+    },
+    {
+      "id": "m09g44",
+      "q": "আন্তর্জাতিক পরমাণু শক্তি সংস্থা (IAEA)-র সদর দপ্তর কোন শহরে অবস্থিত?",
+      "options": [
+        "ভিয়েনা",
+        "জেনেভা",
+        "হেগ",
+        "ব্রাসেলস"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m09g44",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g44",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g45",
+      "q": "2026 সালে মরণোত্তর পদ্মবিভূষণ সম্মানে ভূষিত কেরলের প্রাক্তন মুখ্যমন্ত্রী কে?",
+      "options": [
+        "কে করুণাকরণ",
+        "ই কে নায়নার",
+        "ভি এস অচ্যুতানন্দন",
+        "ওমেন চান্ডি"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m09g45",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g45",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    },
+    {
+      "id": "m09g46",
+      "q": "ভারতের একমাত্র সক্রিয় আগ্নেয়গিরি বেরেন দ্বীপ কোন কেন্দ্রশাসিত অঞ্চলে অবস্থিত?",
+      "options": [
+        "লাক্ষাদ্বীপ",
+        "আন্দামান ও নিকোবর দ্বীপপুঞ্জ",
+        "পুদুচেরি",
+        "দমন ও দিউ"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m09g46",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        },
+        {
+          "id": "m09g46",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": ""
+        }
+      ],
+      "verdict": "agree",
+      "note": "both checkers agree with key"
+    }
+  ]
+}

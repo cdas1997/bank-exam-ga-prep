@@ -1,985 +1,985 @@
 {
- "file": "m05-english.json",
- "checks": [
-  {
-   "id": "m05e01",
-   "q": "Students who score above 90 per cent are exempted ___ paying tuition fees.",
-   "options": [
-    "of",
-    "from",
-    "with",
-    "for"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
+  "file": "m05-english.json",
+  "checks": [
     {
-     "id": "m05e01",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e01",
+      "q": "Students who score above 90 per cent are exempted ___ paying tuition fees.",
+      "options": [
+        "of",
+        "from",
+        "with",
+        "for"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e01",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e01",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e01",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e02",
-   "q": "My grandmother is very fond ___ gardening.",
-   "options": [
-    "of",
-    "with",
-    "for",
-    "at"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e02",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e02",
+      "q": "My grandmother is very fond ___ gardening.",
+      "options": [
+        "of",
+        "with",
+        "for",
+        "at"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e02",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e02",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e02",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e03",
-   "q": "This road is quite familiar ___ me; I have walked along it many times.",
-   "options": [
-    "with",
-    "by",
-    "for",
-    "to"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e03",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e03",
+      "q": "This road is quite familiar ___ me; I have walked along it many times.",
+      "options": [
+        "with",
+        "by",
+        "for",
+        "to"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e03",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e03",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e03",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e04",
-   "q": "I have complete faith ___ his honesty.",
-   "options": [
-    "on",
-    "at",
-    "in",
-    "upon"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e04",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e04",
+      "q": "I have complete faith ___ his honesty.",
+      "options": [
+        "on",
+        "at",
+        "in",
+        "upon"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e04",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e04",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e04",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e05",
-   "q": "The plan to build a new library in our village ___ because the funds were never sanctioned.",
-   "options": [
-    "fell out",
-    "fell back",
-    "fell in",
-    "fell through"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e05",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e05",
+      "q": "The plan to build a new library in our village ___ because the funds were never sanctioned.",
+      "options": [
+        "fell out",
+        "fell back",
+        "fell in",
+        "fell through"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e05",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e05",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e05",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e06",
-   "q": "The old widow ekes out a living by sewing clothes for her neighbours.\nHere 'ekes out' means",
-   "options": [
-    "spends lavishly",
-    "earns with great difficulty",
-    "gives up",
-    "borrows"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e06",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e06",
+      "q": "The old widow ekes out a living by sewing clothes for her neighbours.\nHere 'ekes out' means",
+      "options": [
+        "spends lavishly",
+        "earns with great difficulty",
+        "gives up",
+        "borrows"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e06",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e06",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e06",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e07",
-   "q": "The clerk was warned by the manager for taking French leave last week.\nHere 'French leave' means",
-   "options": [
-    "absence without permission",
-    "leave to visit France",
-    "sick leave",
-    "paid holiday"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e07",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e07",
+      "q": "The clerk was warned by the manager for taking French leave last week.\nHere 'French leave' means",
+      "options": [
+        "absence without permission",
+        "leave to visit France",
+        "sick leave",
+        "paid holiday"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e07",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e07",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e07",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e08",
-   "q": "Winning the national award was a ___ in his cap.",
-   "options": [
-    "flower",
-    "crown",
-    "feather",
-    "jewel"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e08",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e08",
+      "q": "Winning the national award was a ___ in his cap.",
+      "options": [
+        "flower",
+        "crown",
+        "feather",
+        "jewel"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e08",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e08",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e08",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e09",
-   "q": "Some leaders always try to fish in troubled waters.\nHere 'to fish in troubled waters' means",
-   "options": [
-    "to work under very difficult conditions",
-    "to try to bring peace among quarrelling people",
-    "to take great risks for the sake of others",
-    "to gain an advantage from a confused or disturbed situation"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e09",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e09",
+      "q": "Some leaders always try to fish in troubled waters.\nHere 'to fish in troubled waters' means",
+      "options": [
+        "to work under very difficult conditions",
+        "to try to bring peace among quarrelling people",
+        "to take great risks for the sake of others",
+        "to gain an advantage from a confused or disturbed situation"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e09",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e09",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e09",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e10",
-   "q": "A synonym of the word 'Feeble' is",
-   "options": [
-    "Strong",
-    "Fierce",
-    "Weak",
-    "Foolish"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e10",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e10",
+      "q": "A synonym of the word 'Feeble' is",
+      "options": [
+        "Strong",
+        "Fierce",
+        "Weak",
+        "Foolish"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e10",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e10",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e10",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e11",
-   "q": "A synonym of the word 'Frugal' is",
-   "options": [
-    "Thrifty",
-    "Wasteful",
-    "Fruitful",
-    "Generous"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e11",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e11",
+      "q": "A synonym of the word 'Frugal' is",
+      "options": [
+        "Thrifty",
+        "Wasteful",
+        "Fruitful",
+        "Generous"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e11",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e11",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e11",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e12",
-   "q": "A synonym of the word 'Ephemeral' is",
-   "options": [
-    "Eternal",
-    "Transient",
-    "Ethereal",
-    "Essential"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e12",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e12",
+      "q": "A synonym of the word 'Ephemeral' is",
+      "options": [
+        "Eternal",
+        "Transient",
+        "Ethereal",
+        "Essential"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e12",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e12",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e12",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e13",
-   "q": "An antonym of the word 'Flexible' is",
-   "options": [
-    "Elastic",
-    "Pliable",
-    "Supple",
-    "Rigid"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e13",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e13",
+      "q": "An antonym of the word 'Flexible' is",
+      "options": [
+        "Elastic",
+        "Pliable",
+        "Supple",
+        "Rigid"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e13",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e13",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e13",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e14",
-   "q": "An antonym of the word 'Emancipate' is",
-   "options": [
-    "Liberate",
-    "Enslave",
-    "Educate",
-    "Elevate"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e14",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e14",
+      "q": "An antonym of the word 'Emancipate' is",
+      "options": [
+        "Liberate",
+        "Enslave",
+        "Educate",
+        "Elevate"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e14",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e14",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e14",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e15",
-   "q": "An inscription on a tomb in memory of the person buried there is called a/an",
-   "options": [
-    "Epigram",
-    "Epilogue",
-    "Epitaph",
-    "Epithet"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e15",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e15",
+      "q": "An inscription on a tomb in memory of the person buried there is called a/an",
+      "options": [
+        "Epigram",
+        "Epilogue",
+        "Epitaph",
+        "Epithet"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e15",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e15",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e15",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e16",
-   "q": "The killing of one's own brother is called",
-   "options": [
-    "Fratricide",
-    "Patricide",
-    "Matricide",
-    "Regicide"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e16",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e16",
+      "q": "The killing of one's own brother is called",
+      "options": [
+        "Fratricide",
+        "Patricide",
+        "Matricide",
+        "Regicide"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e16",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e16",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e16",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e17",
-   "q": "Choose the correctly spelt word.",
-   "options": [
-    "Embarass",
-    "Embarras",
-    "Emberrass",
-    "Embarrass"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e17",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e17",
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Embarass",
+        "Embarras",
+        "Emberrass",
+        "Embarrass"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e17",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e17",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e17",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e18",
-   "q": "The bus ___ from Kolkata to Siliguri has been raised.",
-   "options": [
-    "fair",
-    "fare",
-    "fear",
-    "far"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e18",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e18",
+      "q": "The bus ___ from Kolkata to Siliguri has been raised.",
+      "options": [
+        "fair",
+        "fare",
+        "fear",
+        "far"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e18",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e18",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e18",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e19",
-   "q": "Change the voice: The firemen have extinguished the fire.",
-   "options": [
-    "The fire was extinguished by the firemen.",
-    "The fire had been extinguished by the firemen.",
-    "The fire has been extinguished by the firemen.",
-    "The fire has extinguished by the firemen."
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e19",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e19",
+      "q": "Change the voice: The firemen have extinguished the fire.",
+      "options": [
+        "The fire was extinguished by the firemen.",
+        "The fire had been extinguished by the firemen.",
+        "The fire has been extinguished by the firemen.",
+        "The fire has extinguished by the firemen."
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e19",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e19",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e19",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e20",
-   "q": "Change the voice: Did he write this letter?",
-   "options": [
-    "Was this letter written by him?",
-    "Is this letter written by him?",
-    "Had this letter been written by him?",
-    "Was this letter wrote by him?"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e20",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e20",
+      "q": "Change the voice: Did he write this letter?",
+      "options": [
+        "Was this letter written by him?",
+        "Is this letter written by him?",
+        "Had this letter been written by him?",
+        "Was this letter wrote by him?"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e20",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e20",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e20",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e21",
-   "q": "Choose the correct indirect form: My friend said to me, 'Let us go to the fair.'",
-   "options": [
-    "My friend proposed to me that they should go to the fair.",
-    "My friend told me that let us go to the fair.",
-    "My friend proposed to me that I should go to the fair.",
-    "My friend proposed to me that we should go to the fair."
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e21",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e21",
+      "q": "Choose the correct indirect form: My friend said to me, 'Let us go to the fair.'",
+      "options": [
+        "My friend proposed to me that they should go to the fair.",
+        "My friend told me that let us go to the fair.",
+        "My friend proposed to me that I should go to the fair.",
+        "My friend proposed to me that we should go to the fair."
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e21",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e21",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e21",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e22",
-   "q": "Work hard or you will fail. — This is a/an",
-   "options": [
-    "Simple sentence",
-    "Complex sentence",
-    "Compound sentence",
-    "Exclamatory sentence"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e22",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e22",
+      "q": "Work hard or you will fail. — This is a/an",
+      "options": [
+        "Simple sentence",
+        "Complex sentence",
+        "Compound sentence",
+        "Exclamatory sentence"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e22",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e22",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e22",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e23",
-   "q": "Choose the correct transformation without changing the meaning: Mount Everest is the highest peak in the world.",
-   "options": [
-    "No other peak in the world is as high as Mount Everest.",
-    "Mount Everest is higher than any peak in the world.",
-    "No other peak in the world is higher as Mount Everest.",
-    "Very few peaks in the world are as high as Mount Everest."
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e23",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e23",
+      "q": "Choose the correct transformation without changing the meaning: Mount Everest is the highest peak in the world.",
+      "options": [
+        "No other peak in the world is as high as Mount Everest.",
+        "Mount Everest is higher than any peak in the world.",
+        "No other peak in the world is higher as Mount Everest.",
+        "Very few peaks in the world are as high as Mount Everest."
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e23",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e23",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e23",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e24",
-   "q": "The monk broke his fast at sunset. — The word 'fast' in this sentence is a/an",
-   "options": [
-    "Adjective",
-    "Noun",
-    "Adverb",
-    "Verb"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e24",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e24",
+      "q": "The monk broke his fast at sunset. — The word 'fast' in this sentence is a/an",
+      "options": [
+        "Adjective",
+        "Noun",
+        "Adverb",
+        "Verb"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e24",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e24",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e24",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e25",
-   "q": "My father ___ to Delhi last week.",
-   "options": [
-    "has gone",
-    "had gone",
-    "went",
-    "goes"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e25",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e25",
+      "q": "My father ___ to Delhi last week.",
+      "options": [
+        "has gone",
+        "had gone",
+        "went",
+        "goes"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e25",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e25",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e25",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e26",
-   "q": "Fifty kilometres ___ too long a distance to walk in a day.",
-   "options": [
-    "are",
-    "were",
-    "have been",
-    "is"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e26",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e26",
+      "q": "Fifty kilometres ___ too long a distance to walk in a day.",
+      "options": [
+        "are",
+        "were",
+        "have been",
+        "is"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e26",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e26",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e26",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e27",
-   "q": "You ___ to respect your elders.",
-   "options": [
-    "should",
-    "ought",
-    "must",
-    "can"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e27",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e27",
+      "q": "You ___ to respect your elders.",
+      "options": [
+        "should",
+        "ought",
+        "must",
+        "can"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e27",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e27",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e27",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e28",
-   "q": "Our new teacher is so ___ that she is never satisfied unless every detail of our work is perfect.",
-   "options": [
-    "facetious",
-    "fictitious",
-    "fabulous",
-    "fastidious"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e28",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e28",
+      "q": "Our new teacher is so ___ that she is never satisfied unless every detail of our work is perfect.",
+      "options": [
+        "facetious",
+        "fictitious",
+        "fabulous",
+        "fastidious"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e28",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e28",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e28",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e29",
-   "q": "The feminine gender of 'fox' is",
-   "options": [
-    "vixen",
-    "foxess",
-    "doe",
-    "mare"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e29",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e29",
+      "q": "The feminine gender of 'fox' is",
+      "options": [
+        "vixen",
+        "foxess",
+        "doe",
+        "mare"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e29",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e29",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e29",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e30",
-   "q": "I have told you a thousand times not to touch my phone. — The figure of speech used here is",
-   "options": [
-    "Simile",
-    "Metaphor",
-    "Hyperbole",
-    "Personification"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
-    {
-     "id": "m05e30",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e30",
+      "q": "I have told you a thousand times not to touch my phone. — The figure of speech used here is",
+      "options": [
+        "Simile",
+        "Metaphor",
+        "Hyperbole",
+        "Personification"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m05e30",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e30",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e30",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e31",
-   "q": "Every citizen is entitled ___ the protection of the law.",
-   "options": [
-    "to",
-    "for",
-    "of",
-    "with"
-   ],
-   "answer": "A",
-   "spare": true,
-   "checkers": [
-    {
-     "id": "m05e31",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e31",
+      "q": "Every citizen is entitled ___ the protection of the law.",
+      "options": [
+        "to",
+        "for",
+        "of",
+        "with"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m05e31",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e31",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e31",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e32",
-   "q": "Darjeeling is famous ___ its tea.",
-   "options": [
-    "of",
-    "for",
-    "with",
-    "by"
-   ],
-   "answer": "B",
-   "spare": true,
-   "checkers": [
-    {
-     "id": "m05e32",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e32",
+      "q": "Darjeeling is famous ___ its tea.",
+      "options": [
+        "of",
+        "for",
+        "with",
+        "by"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m05e32",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e32",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e32",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e33",
-   "q": "Beware of fair-weather friends.\nA 'fair-weather friend' is one who",
-   "options": [
-    "stands by you only in good times",
-    "is honest and fair in all dealings",
-    "remains cheerful in every season",
-    "helps you in every crisis"
-   ],
-   "answer": "A",
-   "spare": true,
-   "checkers": [
-    {
-     "id": "m05e33",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e33",
+      "q": "Beware of fair-weather friends.\nA 'fair-weather friend' is one who",
+      "options": [
+        "stands by you only in good times",
+        "is honest and fair in all dealings",
+        "remains cheerful in every season",
+        "helps you in every crisis"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m05e33",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e33",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e33",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e34",
-   "q": "A synonym of the word 'Futile' is",
-   "options": [
-    "Fruitful",
-    "Useless",
-    "Fatal",
-    "Fragile"
-   ],
-   "answer": "B",
-   "spare": true,
-   "checkers": [
-    {
-     "id": "m05e34",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e34",
+      "q": "A synonym of the word 'Futile' is",
+      "options": [
+        "Fruitful",
+        "Useless",
+        "Fatal",
+        "Fragile"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m05e34",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e34",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     },
     {
-     "id": "m05e34",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m05e35",
+      "q": "A synonym of the word 'Eminent' is",
+      "options": [
+        "Imminent",
+        "Evident",
+        "Distinguished",
+        "Ordinary"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m05e35",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        },
+        {
+          "id": "m05e35",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": "Both checkers matched key, confidence 5, no flags."
     }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  },
-  {
-   "id": "m05e35",
-   "q": "A synonym of the word 'Eminent' is",
-   "options": [
-    "Imminent",
-    "Evident",
-    "Distinguished",
-    "Ordinary"
-   ],
-   "answer": "C",
-   "spare": true,
-   "checkers": [
-    {
-     "id": "m05e35",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    },
-    {
-     "id": "m05e35",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": "Both checkers matched key, confidence 5, no flags."
-  }
- ]
+  ]
 }

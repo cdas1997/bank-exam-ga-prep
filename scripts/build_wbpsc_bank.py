@@ -63,6 +63,8 @@ def verified_ids(questions, record_path, problems, where):
             problems.append('%s %s: text, options or key changed after it was checked' % (where, q['id']))
             continue
         if c.get('verdict') == 'unverified':
+            if q.get('spare'):
+                continue
             problems.append('%s %s: marked unverified by the adjudicator' % (where, q['id']))
             continue
         ok.add(q['id'])

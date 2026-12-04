@@ -107,7 +107,7 @@
         "on"
       ],
       "answer": "D",
-      "spare": false,
+      "spare": true,
       "checkers": [
         {
           "id": "m03e31",
@@ -907,7 +907,7 @@
         "Metaphor"
       ],
       "answer": "D",
-      "spare": false,
+      "spare": true,
       "checkers": [
         {
           "id": "m03e29",
@@ -971,7 +971,7 @@
         "for"
       ],
       "answer": "A",
-      "spare": true,
+      "spare": false,
       "checkers": [
         {
           "id": "m03e32",
@@ -1003,7 +1003,7 @@
         "a true but sad story"
       ],
       "answer": "B",
-      "spare": true,
+      "spare": false,
       "checkers": [
         {
           "id": "m03e33",

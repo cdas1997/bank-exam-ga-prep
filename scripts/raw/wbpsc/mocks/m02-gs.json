@@ -228,21 +228,6 @@
       "fact": "f-2026-09-national-film-awards-best-actor"
     },
     {
-      "id": "m02g16",
-      "topic": "gs-static",
-      "q": "বিশ্বের বৃহত্তম দ্বীপ কোনটি?",
-      "options": [
-        "মাদাগাস্কার",
-        "বোর্নিও",
-        "গ্রিনল্যান্ড",
-        "নিউ গিনি"
-      ],
-      "answer": "C",
-      "explanation": "**গ্রিনল্যান্ড** (প্রায় 21 লক্ষ বর্গ কিমি) বিশ্বের বৃহত্তম দ্বীপ; মহাদেশ অস্ট্রেলিয়াকে দ্বীপ ধরা হয় না। এটি ডেনমার্কের স্বশাসিত অঞ্চল।",
-      "difficulty": 1,
-      "source": "Encyclopaedia Britannica, Greenland: https://www.britannica.com/place/Greenland"
-    },
-    {
       "id": "m02g17",
       "topic": "gs-static",
       "q": "রাষ্ট্রসংঘ (UNO) কোন সালে প্রতিষ্ঠিত হয়?",
@@ -603,6 +588,37 @@
       "source": "NCERT Class X Science, Ch. 2 Acids, Bases and Salts: https://ncert.nic.in/textbook.php?jesc1=2-16"
     },
     {
+      "id": "m02g46",
+      "topic": "gs-static",
+      "q": "ব্রহ্মপুত্র নদী তিব্বতে কী নামে পরিচিত?",
+      "options": [
+        "সাংপো",
+        "দিহাং",
+        "যমুনা",
+        "মেঘনা"
+      ],
+      "answer": "A",
+      "explanation": "ব্রহ্মপুত্র তিব্বতে **সাংপো**, অরুণাচলে দিহাং এবং বাংলাদেশে যমুনা নামে পরিচিত। এর উৎস মানস সরোবরের কাছে চেমায়ুংদুং হিমবাহ।",
+      "difficulty": 2,
+      "source": "NCERT Class XI, India Physical Environment, Ch. 3 Drainage System: https://ncert.nic.in/textbook.php?kegy1=3-6"
+    },
+    {
+      "id": "m02g16",
+      "topic": "gs-static",
+      "q": "বিশ্বের বৃহত্তম দ্বীপ কোনটি?",
+      "options": [
+        "মাদাগাস্কার",
+        "বোর্নিও",
+        "গ্রিনল্যান্ড",
+        "নিউ গিনি"
+      ],
+      "answer": "C",
+      "explanation": "**গ্রিনল্যান্ড** (প্রায় 21 লক্ষ বর্গ কিমি) বিশ্বের বৃহত্তম দ্বীপ; মহাদেশ অস্ট্রেলিয়াকে দ্বীপ ধরা হয় না। এটি ডেনমার্কের স্বশাসিত অঞ্চল।",
+      "difficulty": 1,
+      "source": "Encyclopaedia Britannica, Greenland: https://www.britannica.com/place/Greenland",
+      "spare": true
+    },
+    {
       "id": "m02g41",
       "topic": "gs-current",
       "q": "21 সেপ্টেম্বর 2026 পিথোরাগড়ে শুরু হওয়া 'নোম্যাডিক এলিফ্যান্ট'-এর 18তম সংস্করণ ভারতের সঙ্গে কোন দেশের যৌথ সামরিক মহড়া?",
@@ -681,22 +697,6 @@
       "difficulty": 2,
       "spare": true,
       "source": "NCERT Class XI, India Physical Environment, Ch. 2 Structure and Physiography: https://ncert.nic.in/textbook.php?kegy1=2-6"
-    },
-    {
-      "id": "m02g46",
-      "topic": "gs-static",
-      "q": "ব্রহ্মপুত্র নদী তিব্বতে কী নামে পরিচিত?",
-      "options": [
-        "সাংপো",
-        "দিহাং",
-        "যমুনা",
-        "মেঘনা"
-      ],
-      "answer": "A",
-      "explanation": "ব্রহ্মপুত্র তিব্বতে **সাংপো**, অরুণাচলে দিহাং এবং বাংলাদেশে যমুনা নামে পরিচিত। এর উৎস মানস সরোবরের কাছে চেমায়ুংদুং হিমবাহ।",
-      "difficulty": 2,
-      "spare": true,
-      "source": "NCERT Class XI, India Physical Environment, Ch. 3 Drainage System: https://ncert.nic.in/textbook.php?kegy1=3-6"
     }
   ]
 }

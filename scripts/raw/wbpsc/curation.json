@@ -1,5 +1,24 @@
 {
  "notes": [
-  "2026-12-04: m12g18, m12g39, m13g25 moved to spares as repeats of m04g17, m04g39, m15g25"
+  "2026-12-04: m12g18, m12g39, m13g25 moved to spares as repeats of m04g17, m04g39, m15g25",
+  "2026-12-04 dedup: m02a07 (repeat of m01a07) -> m02a31",
+  "2026-12-04 dedup: m03a07 (repeat of m01a07) -> m03a31",
+  "2026-12-04 dedup: m03a13 (repeat of m01a13) -> m03a32",
+  "2026-12-04 dedup: m02a23 (repeat of m01a22) -> m02a33",
+  "2026-12-04 dedup: m03a25 (repeat of m01a25) -> m03a34",
+  "2026-12-04 dedup: m03a30 (repeat of m01a30) -> m03a33",
+  "2026-12-04 dedup: m03e29 (repeat of m01e30) -> m03e32",
+  "2026-12-04 dedup: m02g16 (repeat of m01g16) -> m02g46",
+  "2026-12-04 dedup: m03a02 (repeat of m02a02) -> m03a35",
+  "2026-12-04 dedup: m03e31 (repeat of m02e04) -> m03e33",
+  "2026-12-04 dedup: m06g24 (repeat of m03g26) -> m06g43",
+  "2026-12-04 dedup: m07g26 (repeat of m03g26) -> m07g42",
+  "2026-12-04 dedup: m06a08 (repeat of m05a09) -> m06a31",
+  "2026-12-04 dedup: m05g24 (repeat of previous-year) -> m05g41",
+  "2026-12-04 dedup: m07a06 (repeat of m06a05) -> m07a31",
+  "2026-12-04 dedup: m07g20 (repeat of m06g16) -> m07g46",
+  "2026-12-04 dedup: m10g02 (repeat of m09g04) -> m10g41",
+  "2026-12-04 dedup: m10g06 (repeat of m09g41) -> m10g42",
+  "2026-12-04 dedup: m15a24 (repeat of m10a24) -> m15a34"
  ]
 }

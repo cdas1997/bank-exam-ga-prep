@@ -1,776 +1,776 @@
 {
- "file": "m14-arithmetic.json",
- "checks": [
-  {
-   "id": "m14a01",
-   "q": "পাঁচ অঙ্কের বৃহত্তম সংখ্যাকে 13 দিয়ে ভাগ করলে ভাগশেষ কত হবে?",
-   "options": [
-    "3",
-    "2",
-    "4",
-    "5"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
+  "file": "m14-arithmetic.json",
+  "checks": [
     {
-     "id": "m14a01",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a02",
-   "q": "দুটি ক্রমিক ধনাত্মক পূর্ণসংখ্যার বর্গের পার্থক্য 47 হলে সংখ্যা দুটির যোগফল কত?",
-   "options": [
-    "23",
-    "47",
-    "24",
-    "94"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
+      "id": "m14a01",
+      "q": "পাঁচ অঙ্কের বৃহত্তম সংখ্যাকে 13 দিয়ে ভাগ করলে ভাগশেষ কত হবে?",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a01",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a02",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a03",
-   "q": "একটি ট্যাঙ্কের {{frac:3/8}} অংশ জলে ভরা আছে। আরও 75 লিটার জল ঢাললে ট্যাঙ্কটি {{frac:7/8}} অংশ ভরে যায়। ট্যাঙ্কটির মোট ধারণক্ষমতা কত লিটার?",
-   "options": [
-    "120",
-    "180",
-    "150",
-    "200"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
+      "id": "m14a02",
+      "q": "দুটি ক্রমিক ধনাত্মক পূর্ণসংখ্যার বর্গের পার্থক্য 47 হলে সংখ্যা দুটির যোগফল কত?",
+      "options": [
+        "23",
+        "47",
+        "24",
+        "94"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a02",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a03",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a04",
-   "q": "0.{{bar:81}}-কে লঘিষ্ঠ আকারে সাধারণ ভগ্নাংশে প্রকাশ করলে লব ও হরের যোগফল কত হবে?",
-   "options": [
-    "18",
-    "90",
-    "180",
-    "20"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
+      "id": "m14a03",
+      "q": "একটি ট্যাঙ্কের {{frac:3/8}} অংশ জলে ভরা আছে। আরও 75 লিটার জল ঢাললে ট্যাঙ্কটি {{frac:7/8}} অংশ ভরে যায়। ট্যাঙ্কটির মোট ধারণক্ষমতা কত লিটার?",
+      "options": [
+        "120",
+        "180",
+        "150",
+        "200"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a03",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a04",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a05",
-   "q": "√(5 + √(7 + √81))-এর মান কত?",
-   "options": [
-    "4",
-    "3",
-    "5",
-    "6"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
+      "id": "m14a04",
+      "q": "0.{{bar:81}}-কে লঘিষ্ঠ আকারে সাধারণ ভগ্নাংশে প্রকাশ করলে লব ও হরের যোগফল কত হবে?",
+      "options": [
+        "18",
+        "90",
+        "180",
+        "20"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a04",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a05",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a06",
-   "q": "(785 × 785 − 215 × 215) ÷ (785 − 215)-এর মান কত?",
-   "options": [
-    "570",
-    "900",
-    "1000",
-    "1200"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
+      "id": "m14a05",
+      "q": "√(5 + √(7 + √81))-এর মান কত?",
+      "options": [
+        "4",
+        "3",
+        "5",
+        "6"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a05",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a06",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a07",
-   "q": "দুটি সংখ্যার গুণফল 2700 এবং তাদের গ.সা.গু. 15 হলে ল.সা.গু. কত?",
-   "options": [
-    "135",
-    "225",
-    "405",
-    "180"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
+      "id": "m14a06",
+      "q": "(785 × 785 − 215 × 215) ÷ (785 − 215)-এর মান কত?",
+      "options": [
+        "570",
+        "900",
+        "1000",
+        "1200"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a06",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a07",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a08",
-   "q": "কোন ক্ষুদ্রতম বর্গসংখ্যা 12, 18 ও 30 প্রতিটি দ্বারা বিভাজ্য?",
-   "options": [
-    "900",
-    "180",
-    "400",
-    "1600"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
+      "id": "m14a07",
+      "q": "দুটি সংখ্যার গুণফল 2700 এবং তাদের গ.সা.গু. 15 হলে ল.সা.গু. কত?",
+      "options": [
+        "135",
+        "225",
+        "405",
+        "180"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a07",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a08",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a09",
-   "q": "{{frac:2/3}}, {{frac:4/9}} ও {{frac:10/27}}-এর ল.সা.গু. কত?",
-   "options": [
-    "{{frac:20/27}}",
-    "{{frac:2/27}}",
-    "{{frac:20/3}}",
-    "{{frac:40/3}}"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
+      "id": "m14a08",
+      "q": "কোন ক্ষুদ্রতম বর্গসংখ্যা 12, 18 ও 30 প্রতিটি দ্বারা বিভাজ্য?",
+      "options": [
+        "900",
+        "180",
+        "400",
+        "1600"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a08",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a09",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a10",
-   "q": "রতন, সুমন ও তপন যথাক্রমে 5000, 8000 ও 12000 টাকা মূলধন নিয়ে একই সময়ের জন্য ব্যবসা শুরু করলেন। বছরের শেষে মোট লাভ 7500 টাকা হলে তপনের অংশ কত টাকা?",
-   "options": [
-    "2400",
-    "1500",
-    "3000",
-    "3600"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
+      "id": "m14a09",
+      "q": "{{frac:2/3}}, {{frac:4/9}} ও {{frac:10/27}}-এর ল.সা.গু. কত?",
+      "options": [
+        "{{frac:20/27}}",
+        "{{frac:2/27}}",
+        "{{frac:20/3}}",
+        "{{frac:40/3}}"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a09",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a10",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a11",
-   "q": "একজন ব্যাটসম্যানের প্রথম 10টি ইনিংসে গড় রান 42। 11তম ইনিংসে কত রান করলে তাঁর গড় 45 হবে?",
-   "options": [
-    "75",
-    "63",
-    "87",
-    "90"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
+      "id": "m14a10",
+      "q": "রতন, সুমন ও তপন যথাক্রমে 5000, 8000 ও 12000 টাকা মূলধন নিয়ে একই সময়ের জন্য ব্যবসা শুরু করলেন। বছরের শেষে মোট লাভ 7500 টাকা হলে তপনের অংশ কত টাকা?",
+      "options": [
+        "2400",
+        "1500",
+        "3000",
+        "3600"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a10",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a11",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a12",
-   "q": "প্রথম 12টি স্বাভাবিক সংখ্যার গড় কত?",
-   "options": [
-    "6",
-    "6.5",
-    "7",
-    "7.5"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
+      "id": "m14a11",
+      "q": "একজন ব্যাটসম্যানের প্রথম 10টি ইনিংসে গড় রান 42। 11তম ইনিংসে কত রান করলে তাঁর গড় 45 হবে?",
+      "options": [
+        "75",
+        "63",
+        "87",
+        "90"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a11",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a12",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a13",
-   "q": "দুটি সংখ্যার অনুপাত 3 : 5 এবং তাদের ল.সা.গু. 135 হলে সংখ্যা দুটির যোগফল কত?",
-   "options": [
-    "64",
-    "80",
-    "96",
-    "72"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
+      "id": "m14a12",
+      "q": "প্রথম 12টি স্বাভাবিক সংখ্যার গড় কত?",
+      "options": [
+        "6",
+        "6.5",
+        "7",
+        "7.5"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a12",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a13",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a14",
-   "q": "রিমা ও টিনার বর্তমান বয়সের অনুপাত 4 : 5। 6 বছর পরে তাদের বয়সের অনুপাত হবে 5 : 6। রিমার বর্তমান বয়স কত বছর?",
-   "options": [
-    "24",
-    "20",
-    "30",
-    "32"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
+      "id": "m14a13",
+      "q": "দুটি সংখ্যার অনুপাত 3 : 5 এবং তাদের ল.সা.গু. 135 হলে সংখ্যা দুটির যোগফল কত?",
+      "options": [
+        "64",
+        "80",
+        "96",
+        "72"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a13",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a14",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a15",
-   "q": "একটি স্কুলের মোট ছাত্রছাত্রীর 45% ছাত্রী। ছাত্র সংখ্যা 330 হলে মোট ছাত্রছাত্রী কতজন?",
-   "options": [
-    "540",
-    "600",
-    "660",
-    "734"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
+      "id": "m14a14",
+      "q": "রিমা ও টিনার বর্তমান বয়সের অনুপাত 4 : 5। 6 বছর পরে তাদের বয়সের অনুপাত হবে 5 : 6। রিমার বর্তমান বয়স কত বছর?",
+      "options": [
+        "24",
+        "20",
+        "30",
+        "32"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a14",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a15",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a16",
-   "q": "একটি সংখ্যাকে প্রথমে 20% বৃদ্ধি করে ফল থেকে 20% হ্রাস করা হলে মূল সংখ্যার তুলনায় ফল শতকরা কত কমবে?",
-   "options": [
-    "0%",
-    "2%",
-    "4%",
-    "5%"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
+      "id": "m14a15",
+      "q": "একটি স্কুলের মোট ছাত্রছাত্রীর 45% ছাত্রী। ছাত্র সংখ্যা 330 হলে মোট ছাত্রছাত্রী কতজন?",
+      "options": [
+        "540",
+        "600",
+        "660",
+        "734"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a15",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a16",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a17",
-   "q": "16 লিটার মিশ্রণে দুধ ও জলের অনুপাত 3 : 1। ওই মিশ্রণে কত লিটার জল মেশালে দুধ ও জলের অনুপাত 1 : 1 হবে?",
-   "options": [
-    "8",
-    "4",
-    "6",
-    "12"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
+      "id": "m14a16",
+      "q": "একটি সংখ্যাকে প্রথমে 20% বৃদ্ধি করে ফল থেকে 20% হ্রাস করা হলে মূল সংখ্যার তুলনায় ফল শতকরা কত কমবে?",
+      "options": [
+        "0%",
+        "2%",
+        "4%",
+        "5%"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a16",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a17",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a18",
-   "q": "বার্ষিক 7.5% সরল সুদের হারে 6000 টাকা কত বছরে সুদে-আসলে 7800 টাকা হবে?",
-   "options": [
-    "3",
-    "4",
-    "5",
-    "6"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
+      "id": "m14a17",
+      "q": "16 লিটার মিশ্রণে দুধ ও জলের অনুপাত 3 : 1। ওই মিশ্রণে কত লিটার জল মেশালে দুধ ও জলের অনুপাত 1 : 1 হবে?",
+      "options": [
+        "8",
+        "4",
+        "6",
+        "12"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a17",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a18",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a19",
-   "q": "সরল সুদের কোনো হারে একটি আসল 8 বছরে দ্বিগুণ হয়। বার্ষিক সুদের হার কত?",
-   "options": [
-    "10%",
-    "15%",
-    "12.5%",
-    "16%"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
+      "id": "m14a18",
+      "q": "বার্ষিক 7.5% সরল সুদের হারে 6000 টাকা কত বছরে সুদে-আসলে 7800 টাকা হবে?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a18",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a19",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a20",
-   "q": "বার্ষিক 5% চক্রবৃদ্ধি সুদের হারে 4000 টাকার 2 বছরের সুদ কত টাকা?",
-   "options": [
-    "400",
-    "420",
-    "441",
-    "410"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
+      "id": "m14a19",
+      "q": "সরল সুদের কোনো হারে একটি আসল 8 বছরে দ্বিগুণ হয়। বার্ষিক সুদের হার কত?",
+      "options": [
+        "10%",
+        "15%",
+        "12.5%",
+        "16%"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a19",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a20",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a21",
-   "q": "একজন ফলবিক্রেতা ডজনপ্রতি 48 টাকা দরে 15 ডজন আম কিনলেন। 3 ডজন আম নষ্ট হয়ে গেল। বাকি আম ডজনপ্রতি কত টাকায় বিক্রি করলে মোটের উপর 25% লাভ হবে?",
-   "options": [
-    "60",
-    "75",
-    "72",
-    "80"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
+      "id": "m14a20",
+      "q": "বার্ষিক 5% চক্রবৃদ্ধি সুদের হারে 4000 টাকার 2 বছরের সুদ কত টাকা?",
+      "options": [
+        "400",
+        "420",
+        "441",
+        "410"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a20",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a21",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a22",
-   "q": "একটি জিনিস 960 টাকায় বিক্রি করলে যত ক্ষতি হয়, 1320 টাকায় বিক্রি করলে তত লাভ হয়। জিনিসটি কত টাকায় বিক্রি করলে 25% লাভ হবে?",
-   "options": [
-    "1350",
-    "1500",
-    "1425",
-    "1425.5"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
+      "id": "m14a21",
+      "q": "একজন ফলবিক্রেতা ডজনপ্রতি 48 টাকা দরে 15 ডজন আম কিনলেন। 3 ডজন আম নষ্ট হয়ে গেল। বাকি আম ডজনপ্রতি কত টাকায় বিক্রি করলে মোটের উপর 25% লাভ হবে?",
+      "options": [
+        "60",
+        "75",
+        "72",
+        "80"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a21",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a22",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false,
-     "issue": "Option D 1425.5 is an odd near-duplicate distractor"
-    }
-   ],
-   "verdict": "agree",
-   "note": "Checker 1425 matches key; near-duplicate distractor does not create a second answer."
-  },
-  {
-   "id": "m14a23",
-   "q": "তালিকামূল্য 2500 টাকার একটি জিনিসে পরপর 20% ও 10% ছাড় দেওয়া হলে মোট ছাড় কত টাকা?",
-   "options": [
-    "750",
-    "800",
-    "450",
-    "700"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
+      "id": "m14a22",
+      "q": "একটি জিনিস 960 টাকায় বিক্রি করলে যত ক্ষতি হয়, 1320 টাকায় বিক্রি করলে তত লাভ হয়। জিনিসটি কত টাকায় বিক্রি করলে 25% লাভ হবে?",
+      "options": [
+        "1350",
+        "1500",
+        "1425",
+        "1425.5"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a22",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "Option D 1425.5 is an odd near-duplicate distractor"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Checker 1425 matches key; near-duplicate distractor does not create a second answer."
+    },
     {
-     "id": "m14a23",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a24",
-   "q": "একটি ট্রেন 180 মিটার দীর্ঘ একটি প্ল্যাটফর্ম 30 সেকেন্ডে অতিক্রম করে। ট্রেনটির দৈর্ঘ্য 120 মিটার হলে তার গতিবেগ ঘণ্টায় কত কিমি.?",
-   "options": [
-    "36",
-    "30",
-    "40",
-    "45"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
+      "id": "m14a23",
+      "q": "তালিকামূল্য 2500 টাকার একটি জিনিসে পরপর 20% ও 10% ছাড় দেওয়া হলে মোট ছাড় কত টাকা?",
+      "options": [
+        "750",
+        "800",
+        "450",
+        "700"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a23",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a24",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a25",
-   "q": "রহিম একটি স্থানে ঘণ্টায় 60 কিমি. বেগে গেলেন এবং একই পথে ঘণ্টায় 40 কিমি. বেগে ফিরলেন। সম্পূর্ণ যাত্রায় তাঁর গড় গতিবেগ ঘণ্টায় কত কিমি.?",
-   "options": [
-    "50",
-    "45",
-    "48",
-    "52"
-   ],
-   "answer": "C",
-   "spare": false,
-   "checkers": [
+      "id": "m14a24",
+      "q": "একটি ট্রেন 180 মিটার দীর্ঘ একটি প্ল্যাটফর্ম 30 সেকেন্ডে অতিক্রম করে। ট্রেনটির দৈর্ঘ্য 120 মিটার হলে তার গতিবেগ ঘণ্টায় কত কিমি.?",
+      "options": [
+        "36",
+        "30",
+        "40",
+        "45"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a24",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a25",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a26",
-   "q": "অনিল ঘণ্টায় 12 কিমি. বেগে হেঁটে একটি পথে রওনা দিলেন। 3 ঘণ্টা পরে বিজন সাইকেলে ঘণ্টায় 20 কিমি. বেগে একই পথে একই দিকে রওনা দিলেন। বিজনের রওনা দেওয়ার কত ঘণ্টা পরে তিনি অনিলকে ধরবেন?",
-   "options": [
-    "4",
-    "5",
-    "6",
-    "4.5"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
+      "id": "m14a25",
+      "q": "রহিম একটি স্থানে ঘণ্টায় 60 কিমি. বেগে গেলেন এবং একই পথে ঘণ্টায় 40 কিমি. বেগে ফিরলেন। সম্পূর্ণ যাত্রায় তাঁর গড় গতিবেগ ঘণ্টায় কত কিমি.?",
+      "options": [
+        "50",
+        "45",
+        "48",
+        "52"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a25",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a26",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a27",
-   "q": "A একা একটি কাজ 20 দিনে এবং B একা ওই কাজ 30 দিনে করতে পারে। দুজনে একসঙ্গে 6 দিন কাজ করার পর B চলে গেল। বাকি কাজ A একা কত দিনে শেষ করবে?",
-   "options": [
-    "10",
-    "8",
-    "12",
-    "15"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
+      "id": "m14a26",
+      "q": "অনিল ঘণ্টায় 12 কিমি. বেগে হেঁটে একটি পথে রওনা দিলেন। 3 ঘণ্টা পরে বিজন সাইকেলে ঘণ্টায় 20 কিমি. বেগে একই পথে একই দিকে রওনা দিলেন। বিজনের রওনা দেওয়ার কত ঘণ্টা পরে তিনি অনিলকে ধরবেন?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "4.5"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a26",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a27",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a28",
-   "q": "একটি চৌবাচ্চা A নল দিয়ে 12 মিনিটে ভরে এবং B নল দিয়ে 18 মিনিটে খালি হয়। চৌবাচ্চাটি খালি অবস্থায় দুটি নল একসঙ্গে খুলে দিলে কত মিনিটে ভরবে?",
-   "options": [
-    "30",
-    "36",
-    "40",
-    "45"
-   ],
-   "answer": "B",
-   "spare": false,
-   "checkers": [
+      "id": "m14a27",
+      "q": "A একা একটি কাজ 20 দিনে এবং B একা ওই কাজ 30 দিনে করতে পারে। দুজনে একসঙ্গে 6 দিন কাজ করার পর B চলে গেল। বাকি কাজ A একা কত দিনে শেষ করবে?",
+      "options": [
+        "10",
+        "8",
+        "12",
+        "15"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a27",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a28",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a29",
-   "q": "একটি আয়তাকার মাঠের দৈর্ঘ্য প্রস্থের দ্বিগুণ এবং পরিসীমা 96 মিটার। মাঠটির ক্ষেত্রফল কত বর্গমিটার?",
-   "options": [
-    "432",
-    "576",
-    "648",
-    "512"
-   ],
-   "answer": "D",
-   "spare": false,
-   "checkers": [
+      "id": "m14a28",
+      "q": "একটি চৌবাচ্চা A নল দিয়ে 12 মিনিটে ভরে এবং B নল দিয়ে 18 মিনিটে খালি হয়। চৌবাচ্চাটি খালি অবস্থায় দুটি নল একসঙ্গে খুলে দিলে কত মিনিটে ভরবে?",
+      "options": [
+        "30",
+        "36",
+        "40",
+        "45"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a28",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a29",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a30",
-   "q": "কোনো মাসের 7 তারিখ বুধবার হলে ওই মাসের 30 তারিখ কী বার হবে?",
-   "options": [
-    "শুক্রবার",
-    "বৃহস্পতিবার",
-    "শনিবার",
-    "রবিবার"
-   ],
-   "answer": "A",
-   "spare": false,
-   "checkers": [
+      "id": "m14a29",
+      "q": "একটি আয়তাকার মাঠের দৈর্ঘ্য প্রস্থের দ্বিগুণ এবং পরিসীমা 96 মিটার। মাঠটির ক্ষেত্রফল কত বর্গমিটার?",
+      "options": [
+        "432",
+        "576",
+        "648",
+        "512"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a29",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a30",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a31",
-   "q": "কোন ক্ষুদ্রতম সংখ্যার সঙ্গে 7 যোগ করলে যোগফল 16, 20 ও 24 প্রতিটি দ্বারা বিভাজ্য হবে?",
-   "options": [
-    "240",
-    "233",
-    "247",
-    "113"
-   ],
-   "answer": "B",
-   "spare": true,
-   "checkers": [
+      "id": "m14a30",
+      "q": "কোনো মাসের 7 তারিখ বুধবার হলে ওই মাসের 30 তারিখ কী বার হবে?",
+      "options": [
+        "শুক্রবার",
+        "বৃহস্পতিবার",
+        "শনিবার",
+        "রবিবার"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14a30",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a31",
-     "answer": "B",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a32",
-   "q": "A-এর বেতন B-এর বেতনের চেয়ে 25% বেশি। B-এর বেতন A-এর বেতনের চেয়ে শতকরা কত কম?",
-   "options": [
-    "25%",
-    "15%",
-    "20%",
-    "12.5%"
-   ],
-   "answer": "C",
-   "spare": true,
-   "checkers": [
+      "id": "m14a31",
+      "q": "কোন ক্ষুদ্রতম সংখ্যার সঙ্গে 7 যোগ করলে যোগফল 16, 20 ও 24 প্রতিটি দ্বারা বিভাজ্য হবে?",
+      "options": [
+        "240",
+        "233",
+        "247",
+        "113"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m14a31",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a32",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a33",
-   "q": "15টি জিনিসের ক্রয়মূল্য 12টি জিনিসের বিক্রয়মূল্যের সমান হলে শতকরা কত লাভ হবে?",
-   "options": [
-    "20%",
-    "15%",
-    "30%",
-    "25%"
-   ],
-   "answer": "D",
-   "spare": true,
-   "checkers": [
+      "id": "m14a32",
+      "q": "A-এর বেতন B-এর বেতনের চেয়ে 25% বেশি। B-এর বেতন A-এর বেতনের চেয়ে শতকরা কত কম?",
+      "options": [
+        "25%",
+        "15%",
+        "20%",
+        "12.5%"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m14a32",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a33",
-     "answer": "D",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a34",
-   "q": "150 মিটার ও 100 মিটার দীর্ঘ দুটি ট্রেন সমান্তরাল লাইনে বিপরীত দিকে যথাক্রমে ঘণ্টায় 60 কিমি. ও 40 কিমি. বেগে চলছে। একে অপরকে সম্পূর্ণ অতিক্রম করতে কত সেকেন্ড লাগবে?",
-   "options": [
-    "9",
-    "6",
-    "10",
-    "12"
-   ],
-   "answer": "A",
-   "spare": true,
-   "checkers": [
+      "id": "m14a33",
+      "q": "15টি জিনিসের ক্রয়মূল্য 12টি জিনিসের বিক্রয়মূল্যের সমান হলে শতকরা কত লাভ হবে?",
+      "options": [
+        "20%",
+        "15%",
+        "30%",
+        "25%"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m14a33",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a34",
-     "answer": "A",
-     "confidence": 5,
-     "second_defensible": false
-    }
-   ],
-   "verdict": "agree",
-   "note": ""
-  },
-  {
-   "id": "m14a35",
-   "q": "একটি অর্থ 5 : 3 : 2 অনুপাতে তিনজনের মধ্যে ভাগ করায় সবচেয়ে বেশি ও সবচেয়ে কম অংশের পার্থক্য 1200 টাকা হল। মোট অর্থ কত টাকা?",
-   "options": [
-    "3600",
-    "4800",
-    "4000",
-    "6000"
-   ],
-   "answer": "C",
-   "spare": true,
-   "checkers": [
+      "id": "m14a34",
+      "q": "150 মিটার ও 100 মিটার দীর্ঘ দুটি ট্রেন সমান্তরাল লাইনে বিপরীত দিকে যথাক্রমে ঘণ্টায় 60 কিমি. ও 40 কিমি. বেগে চলছে। একে অপরকে সম্পূর্ণ অতিক্রম করতে কত সেকেন্ড লাগবে?",
+      "options": [
+        "9",
+        "6",
+        "10",
+        "12"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m14a34",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
+    },
     {
-     "id": "m14a35",
-     "answer": "C",
-     "confidence": 5,
-     "second_defensible": false
+      "id": "m14a35",
+      "q": "একটি অর্থ 5 : 3 : 2 অনুপাতে তিনজনের মধ্যে ভাগ করায় সবচেয়ে বেশি ও সবচেয়ে কম অংশের পার্থক্য 1200 টাকা হল। মোট অর্থ কত টাকা?",
+      "options": [
+        "3600",
+        "4800",
+        "4000",
+        "6000"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m14a35",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false
+        }
+      ],
+      "verdict": "agree",
+      "note": ""
     }
-   ],
-   "verdict": "agree",
-   "note": ""
-  }
- ]
+  ]
 }

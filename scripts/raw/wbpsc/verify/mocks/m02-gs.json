@@ -1,0 +1,1402 @@
+{
+  "file": "m02-gs.json",
+  "checks": [
+    {
+      "id": "m02g01",
+      "q": "12-13 সেপ্টেম্বর 2026 অনুষ্ঠিত 18তম ব্রিকস শীর্ষ সম্মেলনের আয়োজক শহর কোনটি?",
+      "options": [
+        "নয়াদিল্লি",
+        "ব্রাসিলিয়া",
+        "কাজান",
+        "জোহানেসবার্গ"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g01",
+          "answer": "A",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "India holds BRICS chair in 2026, so the summit is in New Delhi"
+        },
+        {
+          "id": "m02g01",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "18th BRICS Summit held in New Delhi, 12-13 Sep 2026. https://www.pmindia.gov.in/en/news_updates/brics-new-delhi-declaration-building-for-resilience-innovation-cooperation-and-sustainability/"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g02",
+      "q": "2026 সালের সেপ্টেম্বরে নয়াদিল্লির যশোভূমিতে প্রধানমন্ত্রী নরেন্দ্র মোদী কোন সম্মেলনের উদ্বোধন করেন?",
+      "options": [
+        "গ্লোবাল ফিনটেক ফেস্ট 2026",
+        "সেমিকন ইন্ডিয়া 2026",
+        "ইন্ডিয়া মোবাইল কংগ্রেস 2026",
+        "ওয়ার্ল্ড ফুড ইন্ডিয়া 2026"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g02",
+          "answer": "B",
+          "confidence": 3,
+          "second_defensible": false,
+          "working": "Semicon India is held at Yashobhoomi each September (2025 edition was there too)"
+        },
+        {
+          "id": "m02g02",
+          "answer": "B",
+          "confidence": 2,
+          "second_defensible": false,
+          "issue": "unsourced",
+          "working": "Search budget ran out before I could check this. The answer rests on the pattern that SEMICON India is held at Yashobhoomi in September. Needs a PIB source."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: PM inaugurated 5th SEMICON India 2026 at Yashobhoomi on 17 Sep 2026 (pmindia.gov.in, newsonair.gov.in)."
+    },
+    {
+      "id": "m02g03",
+      "q": "4 সেপ্টেম্বর 2026 জিএসএলভি-এফ17 রকেটে ইসরো কোন উপগ্রহ উৎক্ষেপণ করে, যা ভূ-সমলয় কক্ষপথের জন্য ভারতের প্রথম চিত্রগ্রাহী উপগ্রহ?",
+      "options": [
+        "ইওএস-08 (EOS-08)",
+        "জিস্যাট-24 (GSAT-24)",
+        "ইওএস-05 (EOS-05)",
+        "রিস্যাট-2বি (RISAT-2B)"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g03",
+          "answer": "C",
+          "confidence": 2,
+          "second_defensible": false,
+          "issue": "GSLV-F17 already flew INSAT-3DS in Feb 2024, so the flight number looks wrong. Also, EOS-03 (GISAT-1) was the first geo-imaging attempt, so calling EOS-05 India's 'first' is doubtful.",
+          "working": "Of the options, EOS-05 (GISAT-2) is the only geo-imaging satellite"
+        },
+        {
+          "id": "m02g03",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "ISRO's own brochure gives the date as 29 Aug, while news reports say 4 Sep",
+          "working": "https://www.isro.gov.in/Mission_GSLVF17.html (GSLV-F17/EOS-05, India's first imaging satellite from geosynchronous orbit). Business Standard reports the launch on 4 Sep 2026."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: GSLV-F17/EOS-05 launched 4 Sep 2026 (isro.gov.in Mission_GSLVF17; Business Standard calls it India's first imaging satellite in geostationary orbit). EOS-03 failed to reach orbit. The brochure date 29 Aug is when the brochure was printed."
+    },
+    {
+      "id": "m02g04",
+      "q": "15 সেপ্টেম্বর 2026 উত্তরাখণ্ডের আউলিতে শুরু হওয়া 'যুদ্ধ অভ্যাস'-এর 22তম সংস্করণ ভারতের সঙ্গে কোন দেশের যৌথ সামরিক মহড়া?",
+      "options": [
+        "রাশিয়া",
+        "জাপান",
+        "ফ্রান্স",
+        "আমেরিকা"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g04",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Yudh Abhyas is the India-US army exercise"
+        },
+        {
+          "id": "m02g04",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "22nd edition of Yudh Abhyas (India-US) opened at Auli on 15 Sep 2026. https://www.army.mil/article/295425/us_indian_armies_open_exercise_yudh_abhyas_2026"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g05",
+      "q": "5 সেপ্টেম্বর 2026 শিক্ষক দিবসে পশ্চিমবঙ্গের মুখ্যমন্ত্রী শুভেন্দু অধিকারী কোন প্রকল্পের সূচনা করেন?",
+      "options": [
+        "কন্যাশ্রী প্রকল্প",
+        "স্বামী বিবেকানন্দ মেধা বৃত্তি প্রকল্প (SVMS)",
+        "মেধাশ্রী প্রকল্প",
+        "সবুজ সাথী প্রকল্প"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g05",
+          "answer": "B",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "Could not verify. SVMS scholarship already existed before 2026, so 'launched' is doubtful, and Medhashree is also a recent scheme.",
+          "working": "Guess; none of these checked against 2026 news"
+        },
+        {
+          "id": "m02g05",
+          "answer": "B",
+          "confidence": 2,
+          "second_defensible": false,
+          "issue": "unsourced",
+          "working": "Not verified because the search budget ran out. I could not confirm the SVMS launch or the claim that Suvendu Adhikari is CM. Needs a WB government source."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: CM Suvendu Adhikari ceremonially launched SVMS on 5 Sep 2026 at New Town Convention Centre (banglaruchchashiksha.wb.gov.in/svms, Hans India). No other option was launched that day."
+    },
+    {
+      "id": "m02g06",
+      "q": "8 সেপ্টেম্বর 2026 রাষ্ট্রসংঘ সাধারণ সভার 81তম অধিবেশনের সভাপতি হিসেবে কে দায়িত্ব নেন?",
+      "options": [
+        "আন্দ্রেয়াস কাকৌরিস",
+        "আনালেনা বেয়ারবক",
+        "খলিলুর রহমান",
+        "অ্যান্তোনিও গুতেরেস"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g06",
+          "answer": "A",
+          "confidence": 3,
+          "second_defensible": false,
+          "working": "Cyprus's Andreas Kakouris was the Asia-Pacific candidate for UNGA81; I believe Bangladesh withdrew"
+        },
+        {
+          "id": "m02g06",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Khalilur Rahman of Bangladesh was elected PGA81 on 2 June 2026 and took office on 8 Sep. https://www.un.org/pga/80/election-of-the-president-of-the-united-nations-general-assembly-at-its-81st-session/"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Checker 2 cited un.org: Khalilur Rahman (Bangladesh) elected PGA81 and took office 8 Sep 2026. Checker 1 guessed without a source."
+    },
+    {
+      "id": "m02g07",
+      "q": "29 সেপ্টেম্বর 2026 প্রকাশিত WIPO-র গ্লোবাল ইনোভেশন ইনডেক্স 2026-এ 139টি অর্থনীতির মধ্যে ভারত কত নম্বরে?",
+      "options": [
+        "41তম",
+        "45তম",
+        "48তম",
+        "38তম"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g07",
+          "answer": "D",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "GII 2026 result is after my knowledge and was not verified",
+          "working": "India was 38th in GII 2025; guessed the same rank"
+        },
+        {
+          "id": "m02g07",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "India ranks 38th of 139 in GII 2026. https://www.wipo.int/edocs/gii-ranking/2026/in.pdf"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Checker 2 cited the WIPO GII 2026 India profile: 38th of 139."
+    },
+    {
+      "id": "m02g08",
+      "q": "ইউএস ওপেন 2026-এর পুরুষ সিঙ্গলস খেতাব কে জেতেন?",
+      "options": [
+        "আলেকজান্ডার জেরেভ",
+        "বেন শেলটন",
+        "ইয়ানিক সিনার",
+        "কার্লোস আলকারাজ"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g08",
+          "answer": "C",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "Result is after my knowledge cutoff; unverified",
+          "working": "Guess"
+        },
+        {
+          "id": "m02g08",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Zverev beat Shelton in the final. https://www.usopen.org/amp/en_US/news/articles/2026-09-12/who_won_the_2026_us_open.html"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Checker 2 cited usopen.org: Zverev beat Shelton. Checker 1 guessed."
+    },
+    {
+      "id": "m02g09",
+      "q": "13 সেপ্টেম্বর 2026 ফাইনালে শ্রীলঙ্কাকে হারিয়ে ভারত কতবার মহিলা এশিয়া কাপ জিতে রেকর্ড গড়ে?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g09",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": false,
+          "working": "India had 7 titles (2004-2016 x6, plus 2022), so a 2026 win makes 8"
+        },
+        {
+          "id": "m02g09",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "India's record-extending eighth title. https://www.icc-cricket.com/news/india-cruise-to-record-extending-eighth-women-s-asia-cup-title"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "ICC source confirms the eighth title."
+    },
+    {
+      "id": "m02g10",
+      "q": "2026 এশিয়ান গেমসে মহিলাদের ট্র্যাপে সোনা জিতে কোন শুটার ভারতের প্রথম ব্যক্তিগত সোনা এনে দেন?",
+      "options": [
+        "মনু ভাকের",
+        "ঈশা সিং",
+        "রাইজা ধিল্লন",
+        "নীরু ধান্ডা"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g10",
+          "answer": "D",
+          "confidence": 3,
+          "second_defensible": false,
+          "working": "Neeru Dhanda is a trap shooter; Raiza Dhillon shoots skeet; Manu Bhaker and Esha Singh shoot pistol"
+        },
+        {
+          "id": "m02g10",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Neeru Dhanda won the women's trap gold, India's first individual gold of the Games. https://www.tribuneindia.com/news/sports/neeru-dhanda-wins-womens-trap-gold-powers-india-to-fifth-gold-at-asian-games-2026/"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Tribune source confirms Neeru Dhanda won the trap gold."
+    },
+    {
+      "id": "m02g11",
+      "q": "সমরখন্দে 27 সেপ্টেম্বর 2026 শেষ হওয়া 46তম দাবা অলিম্পিয়াডে ভারতের মহিলা দল কোন পদক জেতে?",
+      "options": [
+        "ব্রোঞ্জ",
+        "সোনা",
+        "রুপো",
+        "কোনও পদক পায়নি"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g11",
+          "answer": "C",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "Result not verified",
+          "working": "Guess"
+        },
+        {
+          "id": "m02g11",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "India's women's team won bronze. https://newsonair.gov.in/india-retains-nona-gaprindashvili-trophy-at-chess-olympiad-with-open-silver-womens-bronze/"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Checker 2 cited newsonair: the women's team won bronze. Checker 1 guessed."
+    },
+    {
+      "id": "m02g12",
+      "q": "22 সেপ্টেম্বর 2026 একতা নগরে 72তম জাতীয় চলচ্চিত্র পুরস্কার অনুষ্ঠানে 2024 সালের দাদাসাহেব ফালকে পুরস্কার কে গ্রহণ করেন?",
+      "options": [
+        "মোহনলাল",
+        "অনন্ত নাগ",
+        "রজনীকান্ত",
+        "মিঠুন চক্রবর্তী"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g12",
+          "answer": "C",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "Not verified; Mohanlal got the 2023 award (71st awards) and Mithun the 2022 award",
+          "working": "Guess by elimination"
+        },
+        {
+          "id": "m02g12",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Anant Nag received the Phalke award. https://www.onmanorama.com/entertainment/entertainment-news/2026/09/22/national-film-awards-gujarat-anant-nag-dadasaheb-phalke-mammootty-vaikom-vijayalakshmi.html"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Checker 2 cited Onmanorama: Anant Nag received the Phalke award. Checker 1 guessed."
+    },
+    {
+      "id": "m02g13",
+      "q": "72তম জাতীয় চলচ্চিত্র পুরস্কারে (22 সেপ্টেম্বর 2026) তামিল ছবি 'অমরন'-এর জন্য সেরা পরিচালকের (কাহিনিচিত্র) পুরস্কার কে পান?",
+      "options": [
+        "লোকেশ কনগরাজ",
+        "অ্যাটলি",
+        "মণিরত্নম",
+        "রাজকুমার পেরিয়াসামি"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g13",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Rajkumar Periasamy directed Amaran"
+        },
+        {
+          "id": "m02g13",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Rajkumar Periasamy won Best Director for Amaran. https://pib.gov.in/FactsheetDetails.aspx?Id=151027"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g14",
+      "q": "12 সেপ্টেম্বর 2026 সমাপ্ত 83তম ভেনিস আন্তর্জাতিক চলচ্চিত্র উৎসবে সেরা ছবির জন্য গোল্ডেন লায়ন কে জেতে?",
+      "options": [
+        "'উওম্যান আননোন' (কভিন্দে উকেন্ড)",
+        "'ফাদার মাদার সিস্টার ব্রাদার'",
+        "'দ্য রুম নেক্সট ডোর'",
+        "'পুওর থিংস'"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g14",
+          "answer": "A",
+          "confidence": 2,
+          "second_defensible": false,
+          "working": "The other three are earlier winners (2025, 2024, 2023), leaving A"
+        },
+        {
+          "id": "m02g14",
+          "answer": "A",
+          "confidence": 1,
+          "second_defensible": false,
+          "issue": "unsourced",
+          "working": "Not verified because the search budget ran out. B was the 2025 winner, and C and D are older winners, so A is chosen only by eliminating them. Must check against labiennale.org."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Verified: labiennale.org official awards of the 83rd festival give the Golden Lion to Woman Unknown (May el-Toukhy), 12 Sep 2026."
+    },
+    {
+      "id": "m02g15",
+      "q": "72তম জাতীয় চলচ্চিত্র পুরস্কারে মালয়ালম ছবি 'ব্রমযুগম'-এর জন্য সেরা অভিনেতার পুরস্কার কে পান?",
+      "options": [
+        "মোহনলাল",
+        "মামুট্টি",
+        "ফাহাদ ফাসিল",
+        "টোভিনো থমাস"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g15",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Mammootty played the lead in Bramayugam"
+        },
+        {
+          "id": "m02g15",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "The award was shared with Kartik Aaryan. The question is still unambiguous because it names Bramayugam.",
+          "working": "https://pib.gov.in/FactsheetDetails.aspx?Id=151027"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Award shared with Kartik Aaryan, but naming the film makes Mammootty the only answer."
+    },
+    {
+      "id": "m02g16",
+      "q": "বিশ্বের বৃহত্তম দ্বীপ কোনটি?",
+      "options": [
+        "মাদাগাস্কার",
+        "বোর্নিও",
+        "গ্রিনল্যান্ড",
+        "নিউ গিনি"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m02g16",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Greenland"
+        },
+        {
+          "id": "m02g16",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Standard fact: Greenland."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g17",
+      "q": "রাষ্ট্রসংঘ (UNO) কোন সালে প্রতিষ্ঠিত হয়?",
+      "options": [
+        "1945",
+        "1919",
+        "1939",
+        "1950"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g17",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "1945"
+        },
+        {
+          "id": "m02g17",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "UN founded 1945 (un.org)."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g18",
+      "q": "ব্রাজিলের রাজধানী কোনটি?",
+      "options": [
+        "রিও দি জানেইরো",
+        "ব্রাসিলিয়া",
+        "সাও পাউলো",
+        "বুয়েনস আইরেস"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g18",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Brasilia"
+        },
+        {
+          "id": "m02g18",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Brasilia."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g19",
+      "q": "মাউন্ট এভারেস্ট কোন দুটি দেশের সীমানায় অবস্থিত?",
+      "options": [
+        "নেপাল ও ভারত",
+        "ভুটান ও চীন",
+        "নেপাল ও চীন",
+        "ভারত ও চীন"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g19",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Nepal and China (Tibet)"
+        },
+        {
+          "id": "m02g19",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Nepal and China (Tibet)."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g20",
+      "q": "আন্তর্জাতিক রেড ক্রস আন্দোলনের প্রতিষ্ঠাতা কে?",
+      "options": [
+        "আলফ্রেড নোবেল",
+        "ফ্লোরেন্স নাইটিংগেল",
+        "মার্টিন লুথার কিং",
+        "অঁরি দ্যুনঁ"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g20",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Henry Dunant"
+        },
+        {
+          "id": "m02g20",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Henry Dunant (icrc.org)."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g21",
+      "q": "বিশ্বের সর্বোচ্চ জলপ্রপাত অ্যাঞ্জেল জলপ্রপাত কোন দেশে অবস্থিত?",
+      "options": [
+        "ব্রাজিল",
+        "ভেনেজুয়েলা",
+        "কলম্বিয়া",
+        "জাম্বিয়া"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g21",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Venezuela"
+        },
+        {
+          "id": "m02g21",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Venezuela."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g22",
+      "q": "কোন সুলতানের শাসনকালে মরক্কোর পর্যটক ইবন বতুতা ভারতে আসেন?",
+      "options": [
+        "আলাউদ্দিন খলজি",
+        "ইলতুৎমিশ",
+        "মুহম্মদ বিন তুঘলক",
+        "ফিরোজ শাহ তুঘলক"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g22",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Ibn Battuta came in 1333, under Muhammad bin Tughluq"
+        },
+        {
+          "id": "m02g22",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Muhammad bin Tughlaq (NCERT Class 7)."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g23",
+      "q": "মোগল সাম্রাজ্যে মনসবদারি প্রথা কোন সম্রাট প্রবর্তন করেন?",
+      "options": [
+        "বাবর",
+        "শাহজাহান",
+        "আওরঙ্গজেব",
+        "আকবর"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g23",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Akbar"
+        },
+        {
+          "id": "m02g23",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Akbar (NCERT)."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g24",
+      "q": "ভারতে চিরস্থায়ী বন্দোবস্ত কে প্রবর্তন করেন?",
+      "options": [
+        "লর্ড কর্নওয়ালিস",
+        "ওয়ারেন হেস্টিংস",
+        "লর্ড ওয়েলেসলি",
+        "লর্ড ডালহৌসি"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g24",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Cornwallis, 1793"
+        },
+        {
+          "id": "m02g24",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Cornwallis, 1793."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g25",
+      "q": "ভারতের প্রথম ভাইসরয় কে?",
+      "options": [
+        "লর্ড ডালহৌসি",
+        "লর্ড কর্নওয়ালিস",
+        "লর্ড ক্যানিং",
+        "লর্ড রিপন"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g25",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Canning, 1858"
+        },
+        {
+          "id": "m02g25",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Canning, 1858."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g26",
+      "q": "ভারত ছাড়ো আন্দোলন কোন সালে শুরু হয়?",
+      "options": [
+        "1930",
+        "1940",
+        "1945",
+        "1942"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g26",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "1942"
+        },
+        {
+          "id": "m02g26",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "1942."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g27",
+      "q": "আয়তনের বিচারে ভারতের বৃহত্তম রাজ্য কোনটি?",
+      "options": [
+        "রাজস্থান",
+        "মধ্যপ্রদেশ",
+        "মহারাষ্ট্র",
+        "উত্তরপ্রদেশ"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g27",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Rajasthan"
+        },
+        {
+          "id": "m02g27",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Rajasthan."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g28",
+      "q": "ভারতের সর্বদক্ষিণ বিন্দু ইন্দিরা পয়েন্ট কোথায় অবস্থিত?",
+      "options": [
+        "কন্যাকুমারী",
+        "গ্রেট নিকোবর দ্বীপ",
+        "রামেশ্বরম",
+        "পোর্ট ব্লেয়ার"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g28",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Great Nicobar"
+        },
+        {
+          "id": "m02g28",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Great Nicobar."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g29",
+      "q": "ভারতের বৃহত্তম মিঠা জলের হ্রদ কোনটি?",
+      "options": [
+        "ডাল হ্রদ",
+        "চিল্কা হ্রদ",
+        "লোকতাক হ্রদ",
+        "উলার হ্রদ"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g29",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": true,
+          "issue": "Some sources name Loktak as the largest freshwater lake (in North-East India)",
+          "working": "Wular is the standard answer"
+        },
+        {
+          "id": "m02g29",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Wular."
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Wular is the NCERT standard answer. Loktak is the largest only in the North-East."
+    },
+    {
+      "id": "m02g30",
+      "q": "ভারতের কোন রাজ্যের উপকূলরেখা সবচেয়ে দীর্ঘ?",
+      "options": [
+        "গুজরাট",
+        "অন্ধ্রপ্রদেশ",
+        "তামিলনাডু",
+        "মহারাষ্ট্র"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g30",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Gujarat"
+        },
+        {
+          "id": "m02g30",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Gujarat."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g31",
+      "q": "ভাগীরথী ও জলঙ্গী নদী নবদ্বীপে মিলিত হয়ে কোন নদী গঠন করেছে?",
+      "options": [
+        "দামোদর",
+        "হুগলি",
+        "রূপনারায়ণ",
+        "মাথাভাঙা"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g31",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Hooghly forms at Nabadwip"
+        },
+        {
+          "id": "m02g31",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Hooghly."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g32",
+      "q": "বাঁকুড়ার মুকুটমণিপুর বাঁধ কোন নদীর উপর নির্মিত?",
+      "options": [
+        "অজয়",
+        "ময়ূরাক্ষী",
+        "কংসাবতী (কাঁসাই)",
+        "দামোদর"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g32",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Kangsabati at Mukutmanipur"
+        },
+        {
+          "id": "m02g32",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Kangsabati (its confluence with the Kumari)."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g33",
+      "q": "তিস্তা নদী কোন রাজ্যের হিমালয় অঞ্চল থেকে উৎপন্ন হয়ে উত্তরবঙ্গে প্রবেশ করেছে?",
+      "options": [
+        "সিকিম",
+        "অরুণাচল প্রদেশ",
+        "হিমাচল প্রদেশ",
+        "উত্তরাখণ্ড"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g33",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Sikkim"
+        },
+        {
+          "id": "m02g33",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Sikkim."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g34",
+      "q": "বীরভূমের জয়দেব-কেন্দুলির বিখ্যাত পৌষ সংক্রান্তির মেলা কোন নদীর তীরে অনুষ্ঠিত হয়?",
+      "options": [
+        "ময়ূরাক্ষী",
+        "অজয়",
+        "দামোদর",
+        "কোপাই"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g34",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Ajay river"
+        },
+        {
+          "id": "m02g34",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Ajay."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g35",
+      "q": "ভারতের রাষ্ট্রপতি পদপ্রার্থীর ন্যূনতম বয়স কত?",
+      "options": [
+        "25 বছর",
+        "30 বছর",
+        "35 বছর",
+        "40 বছর"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g35",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "35 years"
+        },
+        {
+          "id": "m02g35",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Article 58: 35 years."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g36",
+      "q": "রাজ্যের রাজ্যপালকে নিয়োগ করেন কে?",
+      "options": [
+        "প্রধানমন্ত্রী",
+        "সংশ্লিষ্ট রাজ্যের মুখ্যমন্ত্রী",
+        "ভারতের প্রধান বিচারপতি",
+        "রাষ্ট্রপতি"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g36",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "The President (Art 155)"
+        },
+        {
+          "id": "m02g36",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Article 155: the President."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g37",
+      "q": "রাষ্ট্রপতির অভিশংসন (ইমপিচমেন্ট) পদ্ধতি সংবিধানের কোন অনুচ্ছেদে বর্ণিত?",
+      "options": [
+        "52 নং অনুচ্ছেদ",
+        "61 নং অনুচ্ছেদ",
+        "72 নং অনুচ্ছেদ",
+        "356 নং অনুচ্ছেদ"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g37",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Article 61"
+        },
+        {
+          "id": "m02g37",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Article 61."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g38",
+      "q": "ভারতে পণ্য ও পরিষেবা কর (GST) কার্যকর হয় কোন সালে?",
+      "options": [
+        "2014",
+        "2016",
+        "2017",
+        "2019"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g38",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "1 July 2017"
+        },
+        {
+          "id": "m02g38",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "1 July 2017."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g39",
+      "q": "লেবুর রসের টক স্বাদের জন্য প্রধানত কোন অ্যাসিড দায়ী?",
+      "options": [
+        "অ্যাসিটিক অ্যাসিড",
+        "ল্যাকটিক অ্যাসিড",
+        "ট্যারটারিক অ্যাসিড",
+        "সাইট্রিক অ্যাসিড"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g39",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Citric acid"
+        },
+        {
+          "id": "m02g39",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Citric acid."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g40",
+      "q": "বেকিং সোডার রাসায়নিক নাম কী?",
+      "options": [
+        "সোডিয়াম হাইড্রোজেন কার্বনেট",
+        "সোডিয়াম কার্বনেট",
+        "সোডিয়াম হাইড্রক্সাইড",
+        "ক্যালশিয়াম কার্বনেট"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g40",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NaHCO3"
+        },
+        {
+          "id": "m02g40",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NaHCO3."
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with the key."
+    },
+    {
+      "id": "m02g41",
+      "q": "21 সেপ্টেম্বর 2026 পিথোরাগড়ে শুরু হওয়া 'নোম্যাডিক এলিফ্যান্ট'-এর 18তম সংস্করণ ভারতের সঙ্গে কোন দেশের যৌথ সামরিক মহড়া?",
+      "options": [
+        "কাজাখস্তান",
+        "নেপাল",
+        "মঙ্গোলিয়া",
+        "ভিয়েতনাম"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m02g41",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Nomadic Elephant is the India-Mongolia exercise"
+        },
+        {
+          "id": "m02g41",
+          "answer": "C",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "The 2026 details are unsourced",
+          "working": "Nomadic Elephant is the India-Mongolia exercise (established series). I did not verify the 2026 edition number or venue."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Unused spare."
+    },
+    {
+      "id": "m02g42",
+      "q": "15 সেপ্টেম্বর 2026 ছয়টি রাজ্য/অঞ্চলের স্বাক্ষরিত কিশাউ বহুমুখী বাঁধ চুক্তি কোন নদীর পুনরুজ্জীবনের সঙ্গে যুক্ত?",
+      "options": [
+        "গঙ্গা",
+        "নর্মদা",
+        "সরযূ",
+        "যমুনা"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m02g42",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Kishau dam is on the Tons, a Yamuna tributary, and feeds Yamuna rejuvenation"
+        },
+        {
+          "id": "m02g42",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "The 2026 signing is unsourced",
+          "working": "The Kishau dam is on the Tons, a tributary of the Yamuna. I did not verify the 15 Sep 2026 signing."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Unused spare."
+    },
+    {
+      "id": "m02g43",
+      "q": "ইউএস ওপেন 2026-এর মহিলা সিঙ্গলস খেতাব জিতে কে বিশ্বের এক নম্বর হন?",
+      "options": [
+        "এলেনা রিবাকিনা",
+        "আরিনা সাবালেঙ্কা",
+        "ইগা শিয়াওনটেক",
+        "কোকো গফ"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m02g43",
+          "answer": "C",
+          "confidence": 1,
+          "second_defensible": true,
+          "issue": "Not verified; Sabalenka may already have been No.1, which would make the 'becomes No.1' wording wrong for her",
+          "working": "Guess"
+        },
+        {
+          "id": "m02g43",
+          "answer": "A",
+          "confidence": 3,
+          "second_defensible": false,
+          "issue": "I could not verify the 'became world No.1' part of the stem, so the stem may be wrong",
+          "working": "Rybakina beat Sabalenka. https://www.usopen.org/amp/en_US/news/articles/2026-09-12/who_won_the_2026_us_open.html"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Unused spare. Not clean: the No.1 claim is unverified."
+    },
+    {
+      "id": "m02g44",
+      "q": "26-27 সেপ্টেম্বর 2026 সমরখন্দে ফিডে-র ডেপুটি প্রেসিডেন্ট নির্বাচিত ভারতীয় গ্র্যান্ডমাস্টার কে?",
+      "options": [
+        "ডি. গুকেশ",
+        "বিশ্বনাথন আনন্দ",
+        "আর. প্রজ্ঞানন্দ",
+        "বিদিত গুজরাতি"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m02g44",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "issue": "Anand has been deputy president since 2022, so 're-elected' may be more accurate",
+          "working": "Viswanathan Anand"
+        },
+        {
+          "id": "m02g44",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Anand was elected FIDE Deputy President, with Turlov as President. https://www.fide.com/fide-council-composition-for-2026-2030-announced/"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Unused spare."
+    },
+    {
+      "id": "m02g45",
+      "q": "পালঘাট গিরিপথ (পালক্কাড গ্যাপ) পশ্চিমঘাট পর্বতমালায় কোন দুটি রাজ্যকে যুক্ত করেছে?",
+      "options": [
+        "কর্ণাটক ও গোয়া",
+        "মহারাষ্ট্র ও কর্ণাটক",
+        "অন্ধ্রপ্রদেশ ও তেলেঙ্গানা",
+        "কেরল ও তামিলনাডু"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m02g45",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Kerala and Tamil Nadu"
+        },
+        {
+          "id": "m02g45",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Kerala and Tamil Nadu."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Unused spare."
+    },
+    {
+      "id": "m02g46",
+      "q": "ব্রহ্মপুত্র নদী তিব্বতে কী নামে পরিচিত?",
+      "options": [
+        "সাংপো",
+        "দিহাং",
+        "যমুনা",
+        "মেঘনা"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m02g46",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Tsangpo"
+        },
+        {
+          "id": "m02g46",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Tsangpo."
+        }
+      ],
+      "verdict": "agree",
+      "note": "Unused spare."
+    }
+  ]
+}

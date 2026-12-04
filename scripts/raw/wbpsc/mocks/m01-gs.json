@@ -153,21 +153,6 @@
       "fact": "f-2026-10-ballon-dor-harry-kane"
     },
     {
-      "id": "m01g11",
-      "topic": "gs-sports",
-      "q": "এশিয়ান গেমসে ব্যক্তিগত গল্ফে সোনা জেতা প্রথম ভারতীয় মহিলা কে (2026, আইচি-নাগোয়া)?",
-      "options": [
-        "অদিতি অশোক",
-        "দীক্ষা ডাগার",
-        "প্রণবী সারথ উর্স",
-        "অবনী প্রশান্ত"
-      ],
-      "answer": "C",
-      "explanation": "**প্রণবী সারথ উর্স** 15-আন্ডার 265 স্কোরে সোনা জেতেন। প্রণবী, অদিতি অশোক ও দীক্ষা ডাগার মিলে মহিলা দলগত গল্ফে রুপো পান। (সূত্র: Prime Minister's Office, 3 অক্টোবর 2026)",
-      "difficulty": 3,
-      "fact": "f-2026-10-pranavi-urs-golf-gold"
-    },
-    {
       "id": "m01g12",
       "topic": "gs-awards",
       "q": "2026 সালের নোবেল শান্তি পুরস্কার কে পেয়েছেন?",
@@ -483,21 +468,6 @@
       "source": "Britannica 'Chandernagore' https://www.britannica.com/place/Chandernagore"
     },
     {
-      "id": "m01g33",
-      "topic": "gs-west-bengal",
-      "q": "1757 সালের পলাশীর যুদ্ধ পশ্চিমবঙ্গের কোন জেলায় সংঘটিত হয়?",
-      "options": [
-        "নদিয়া",
-        "মুর্শিদাবাদ",
-        "হুগলি",
-        "বীরভূম"
-      ],
-      "answer": "A",
-      "explanation": "পলাশী **নদিয়া** জেলায়, ভাগীরথী-হুগলি নদীর তীরে। যুদ্ধে ক্লাইভ সিরাজউদ্দৌলাকে পরাজিত করেন (23 জুন 1757)।",
-      "difficulty": 2,
-      "source": "Britannica 'Battle of Plassey' https://www.britannica.com/event/Battle-of-Plassey; WBBSE Class 9 History"
-    },
-    {
       "id": "m01g34",
       "topic": "gs-west-bengal",
       "q": "পশ্চিমবঙ্গের জনপ্রিয় সমুদ্রসৈকত দীঘা কোন জেলায় অবস্থিত?",
@@ -603,6 +573,68 @@
       "source": "NCERT Class 9/10 Science; Britannica 'red blood cell' https://www.britannica.com/science/red-blood-cell"
     },
     {
+      "id": "m01g43",
+      "topic": "gs-sports",
+      "q": "2030 সালে 21তম এশিয়ান গেমস কোন শহরে অনুষ্ঠিত হবে?",
+      "options": [
+        "রিয়াদ",
+        "জাকার্তা",
+        "হ্যাংঝৌ",
+        "দোহা"
+      ],
+      "answer": "D",
+      "explanation": "**দোহা (কাতার)**। 2026 আইচি-নাগোয়া সমাপ্তি অনুষ্ঠানে (4 অক্টোবর) পতাকা কাতারকে হস্তান্তর হয়। দোহা 2006 সালে 15তম গেমস আয়োজন করেছিল। (সূত্র: Qatar News Agency, 4 অক্টোবর 2026)",
+      "difficulty": 1,
+      "fact": "f-2026-10-doha-2030-asian-games"
+    },
+    {
+      "id": "m01g46",
+      "topic": "gs-west-bengal",
+      "q": "বাংলার শেষ স্বাধীন নবাব কে ছিলেন?",
+      "options": [
+        "মীর জাফর",
+        "আলিবর্দি খাঁ",
+        "সিরাজউদ্দৌলা",
+        "মীর কাশিম"
+      ],
+      "answer": "C",
+      "explanation": "**সিরাজউদ্দৌলা** 1757 সালে পলাশীর যুদ্ধে পরাজিত হন। তাঁর রাজধানী ছিল মুর্শিদাবাদ।",
+      "difficulty": 1,
+      "source": "Britannica 'Siraj al-Dawlah' https://www.britannica.com/biography/Siraj-ud-Daula; WBBSE Class 9 History"
+    },
+    {
+      "id": "m01g11",
+      "topic": "gs-sports",
+      "q": "এশিয়ান গেমসে ব্যক্তিগত গল্ফে সোনা জেতা প্রথম ভারতীয় মহিলা কে (2026, আইচি-নাগোয়া)?",
+      "options": [
+        "অদিতি অশোক",
+        "দীক্ষা ডাগার",
+        "প্রণবী সারথ উর্স",
+        "অবনী প্রশান্ত"
+      ],
+      "answer": "C",
+      "explanation": "**প্রণবী সারথ উর্স** 15-আন্ডার 265 স্কোরে সোনা জেতেন। প্রণবী, অদিতি অশোক ও দীক্ষা ডাগার মিলে মহিলা দলগত গল্ফে রুপো পান। (সূত্র: Prime Minister's Office, 3 অক্টোবর 2026)",
+      "difficulty": 3,
+      "fact": "f-2026-10-pranavi-urs-golf-gold",
+      "spare": true
+    },
+    {
+      "id": "m01g33",
+      "topic": "gs-west-bengal",
+      "q": "1757 সালের পলাশীর যুদ্ধ পশ্চিমবঙ্গের কোন জেলায় সংঘটিত হয়?",
+      "options": [
+        "নদিয়া",
+        "মুর্শিদাবাদ",
+        "হুগলি",
+        "বীরভূম"
+      ],
+      "answer": "A",
+      "explanation": "পলাশী **নদিয়া** জেলায়, ভাগীরথী-হুগলি নদীর তীরে। যুদ্ধে ক্লাইভ সিরাজউদ্দৌলাকে পরাজিত করেন (23 জুন 1757)।",
+      "difficulty": 2,
+      "source": "Britannica 'Battle of Plassey' https://www.britannica.com/event/Battle-of-Plassey; WBBSE Class 9 History",
+      "spare": true
+    },
+    {
       "id": "m01g41",
       "topic": "gs-current",
       "q": "অক্টোবর 2026-এ অন্ধ্রপ্রদেশ-ইয়ানাম উপকূলে কাকিনাডার কাছে আছড়ে পড়া অতি তীব্র ঘূর্ণিঝড়ের নাম কী?",
@@ -635,22 +667,6 @@
       "fact": "f-2026-10-imf-wb-annual-meetings-bangkok"
     },
     {
-      "id": "m01g43",
-      "topic": "gs-sports",
-      "q": "2030 সালে 21তম এশিয়ান গেমস কোন শহরে অনুষ্ঠিত হবে?",
-      "options": [
-        "রিয়াদ",
-        "জাকার্তা",
-        "হ্যাংঝৌ",
-        "দোহা"
-      ],
-      "answer": "D",
-      "explanation": "**দোহা (কাতার)**। 2026 আইচি-নাগোয়া সমাপ্তি অনুষ্ঠানে (4 অক্টোবর) পতাকা কাতারকে হস্তান্তর হয়। দোহা 2006 সালে 15তম গেমস আয়োজন করেছিল। (সূত্র: Qatar News Agency, 4 অক্টোবর 2026)",
-      "difficulty": 1,
-      "spare": true,
-      "fact": "f-2026-10-doha-2030-asian-games"
-    },
-    {
       "id": "m01g44",
       "topic": "gs-awards",
       "q": "2026 সালে অর্থনীতিতে নোবেল স্মারক পুরস্কার রবার্ট হলের সঙ্গে যৌথভাবে কে পেয়েছেন?",
@@ -681,22 +697,6 @@
       "difficulty": 1,
       "spare": true,
       "source": "Encyclopaedia Britannica, 'Angel Falls' https://www.britannica.com/place/Angel-Falls"
-    },
-    {
-      "id": "m01g46",
-      "topic": "gs-west-bengal",
-      "q": "বাংলার শেষ স্বাধীন নবাব কে ছিলেন?",
-      "options": [
-        "মীর জাফর",
-        "আলিবর্দি খাঁ",
-        "সিরাজউদ্দৌলা",
-        "মীর কাশিম"
-      ],
-      "answer": "C",
-      "explanation": "**সিরাজউদ্দৌলা** 1757 সালে পলাশীর যুদ্ধে পরাজিত হন। তাঁর রাজধানী ছিল মুর্শিদাবাদ।",
-      "difficulty": 1,
-      "spare": true,
-      "source": "Britannica 'Siraj al-Dawlah' https://www.britannica.com/biography/Siraj-ud-Daula; WBBSE Class 9 History"
     }
   ]
 }

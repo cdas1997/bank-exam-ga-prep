@@ -1,0 +1,1389 @@
+{
+  "file": "m14-gs.json",
+  "checks": [
+    {
+      "id": "m14g01",
+      "q": "ভারতের 15তম উপরাষ্ট্রপতি হিসেবে কে নির্বাচিত হন এবং 12 সেপ্টেম্বর 2025 শপথ নেন?",
+      "options": [
+        "জগদীপ ধনখড়",
+        "সি. পি. রাধাকৃষ্ণন",
+        "এম. ভেঙ্কাইয়া নাইডু",
+        "বি. সুদর্শন রেড্ডি"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g01",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "C.P. Radhakrishnan elected 9 Sep 2025, sworn 12 Sep"
+        },
+        {
+          "id": "m14g01",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://vicepresidentofindia.nic.in (C.P. Radhakrishnan sworn in 12 Sep 2025)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g02",
+      "q": "2025 সালের 3 সেপ্টেম্বর 56তম জিএসটি কাউন্সিলের বৈঠকে চার স্তরের জিএসটি কাঠামো বদলে কোন দুটি প্রধান হারের সুপারিশ করা হয়?",
+      "options": [
+        "12% ও 28%",
+        "5% ও 18%",
+        "5% ও 12%",
+        "18% ও 28%"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g02",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "56th GST Council: 5% and 18% slabs"
+        },
+        {
+          "id": "m14g02",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://pib.gov.in (56th GST Council, 5% and 18% slabs)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g03",
+      "q": "17 সেপ্টেম্বর 2025 প্রধানমন্ত্রী নরেন্দ্র মোদি কোন রাজ্য থেকে 'স্বস্থ নারী, সশক্ত পরিবার অভিযান' চালু করেন?",
+      "options": [
+        "গুজরাট",
+        "উত্তর প্রদেশ",
+        "মধ্যপ্রদেশ",
+        "রাজস্থান"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g03",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Launched from Dhar, Madhya Pradesh"
+        },
+        {
+          "id": "m14g03",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://pib.gov.in (launched at Dhar, Madhya Pradesh, 17 Sep 2025)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g04",
+      "q": "26 সেপ্টেম্বর 2025 চণ্ডীগড়ে এক অনুষ্ঠানে ভারতীয় বায়ুসেনা কোন যুদ্ধবিমান আনুষ্ঠানিকভাবে অবসর দেয়?",
+      "options": [
+        "জাগুয়ার",
+        "মিরাজ-2000",
+        "সুখোই-30এমকেআই",
+        "মিগ-21"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g04",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "MiG-21 retired at Chandigarh 26 Sep 2025"
+        },
+        {
+          "id": "m14g04",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://pib.gov.in (MiG-21 decommissioned, Chandigarh, 26 Sep 2025)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g05",
+      "q": "ভারত-মার্কিন যৌথ সামরিক মহড়া 'যুদ্ধ অভ্যাস'-এর 2025 সালের (21তম) সংস্করণ কোথায় অনুষ্ঠিত হয়?",
+      "options": [
+        "আউলি (উত্তরাখণ্ড)",
+        "আলাস্কা (ফোর্ট ওয়েনরাইট)",
+        "মহাজন (রাজস্থান)",
+        "হাওয়াই"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g05",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "Yudh Abhyas 2025 at Fort Wainwright, Alaska"
+        },
+        {
+          "id": "m14g05",
+          "answer": "B",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "https://pib.gov.in (Yudh Abhyas 2025, Fort Wainwright, Alaska)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g06",
+      "q": "রাষ্ট্রসংঘ সাধারণ পরিষদের 80তম অধিবেশনের সভাপতি হিসেবে 9 সেপ্টেম্বর 2025 কে শপথ নেন?",
+      "options": [
+        "ফিলেমন ইয়াং",
+        "ডেনিস ফ্রান্সিস",
+        "আনালেনা বেয়ারবক",
+        "চাবা কোরোশি"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g06",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Annalena Baerbock, PGA 80th session"
+        },
+        {
+          "id": "m14g06",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://www.un.org/pga/80/"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g07",
+      "q": "2025 সালের বিহার বিধানসভা নির্বাচনের (243টি আসন) ভোটগণনার তারিখ কত ঘোষিত হয়?",
+      "options": [
+        "11 নভেম্বর 2025",
+        "6 নভেম্বর 2025",
+        "14 নভেম্বর 2025",
+        "20 নভেম্বর 2025"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g07",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Counting 14 Nov 2025"
+        },
+        {
+          "id": "m14g07",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://eci.gov.in (Bihar 2025 counting 14 Nov)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g08",
+      "q": "টোকিওতে 2025 বিশ্ব অ্যাথলেটিক্স চ্যাম্পিয়নশিপে 6.30 মিটার অতিক্রম করে পোল ভল্টে নতুন বিশ্ব রেকর্ড কে গড়েন?",
+      "options": [
+        "স্যাম কেন্ড্রিক্স",
+        "ক্রিস নিলসেন",
+        "আর্মান্ড ডুপ্লান্টিস",
+        "থিয়াগো ব্রাজ"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g08",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Duplantis 6.30 m in Tokyo"
+        },
+        {
+          "id": "m14g08",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://worldathletics.org (Duplantis 6.30 m, Tokyo 2025)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g09",
+      "q": "টোকিওতে 2025 বিশ্ব অ্যাথলেটিক্স চ্যাম্পিয়নশিপে পুরুষদের জ্যাভলিন থ্রোয় সোনা জেতেন কে?",
+      "options": [
+        "অ্যান্ডারসন পিটার্স",
+        "কেশর্ন ওয়ালকট",
+        "জুলিয়ান ওয়েবার",
+        "নীরজ চোপড়া"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g09",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Keshorn Walcott won gold, Neeraj 8th"
+        },
+        {
+          "id": "m14g09",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://worldathletics.org (Julian Weber gold, 91.51 m)"
+        }
+      ],
+      "verdict": "kept-writer",
+      "note": "Tokyo 2025 javelin: Walcott gold 88.16 m, Peters silver, Thompson bronze; Weber 5th. Checker 2 erred."
+    },
+    {
+      "id": "m14g10",
+      "q": "বিহারের রাজগীরে অনুষ্ঠিত পুরুষদের হকি এশিয়া কাপ 2025-এর ফাইনালে ভারত কোন দলকে হারিয়ে চ্যাম্পিয়ন হয়?",
+      "options": [
+        "দক্ষিণ কোরিয়া",
+        "জাপান",
+        "মালয়েশিয়া",
+        "পাকিস্তান"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g10",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "India beat South Korea 4-1 in final"
+        },
+        {
+          "id": "m14g10",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://hockeyindia.org (India beat Korea 4-1, Rajgir)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g11",
+      "q": "আইসিসি মহিলা ক্রিকেট বিশ্বকাপ 2025-এর উদ্বোধনী ম্যাচ (ভারত বনাম শ্রীলঙ্কা) কোন শহরে অনুষ্ঠিত হয়?",
+      "options": [
+        "ইন্দোর",
+        "বিশাখাপত্তনম",
+        "গুয়াহাটি",
+        "কলম্বো"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g11",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Opener at Guwahati (Barsapara), 30 Sep 2025"
+        },
+        {
+          "id": "m14g11",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://www.icc-cricket.com (opener at Guwahati, 30 Sep 2025)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g12",
+      "q": "2023 সালের দাদাসাহেব ফালকে পুরস্কার (23 সেপ্টেম্বর 2025-এ প্রদত্ত) কে পান?",
+      "options": [
+        "মোহনলাল",
+        "অমিতাভ বচ্চন",
+        "রজনীকান্ত",
+        "মিঠুন চক্রবর্তী"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g12",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Mohanlal received DSP Award for 2023"
+        },
+        {
+          "id": "m14g12",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://pib.gov.in (Mohanlal, DSPA 2023)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g13",
+      "q": "71তম জাতীয় চলচ্চিত্র পুরস্কারে (সেপ্টেম্বর 2025) সেরা ফিচার ফিল্ম হয় কোনটি?",
+      "options": [
+        "জওয়ান",
+        "12th Fail",
+        "অ্যানিম্যাল",
+        "পাঠান"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g13",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "12th Fail best feature film, 71st NFA"
+        },
+        {
+          "id": "m14g13",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://pib.gov.in (71st NFA best feature: 12th Fail)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g14",
+      "q": "উদ্ভাবনভিত্তিক অর্থনৈতিক প্রবৃদ্ধি ব্যাখ্যার জন্য 2025 সালে অর্থনীতিতে নোবেল স্মারক পুরস্কারের অর্ধেক কে পান?",
+      "options": [
+        "ড্যারন অ্যাসেমোগলু",
+        "জোয়েল মোকির",
+        "বেন বার্নাঙ্কি",
+        "ক্লডিয়া গোল্ডিন"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g14",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Mokyr half; Aghion & Howitt other half"
+        },
+        {
+          "id": "m14g14",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://www.nobelprize.org/prizes/economic-sciences/2025/"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g15",
+      "q": "19 সেপ্টেম্বর 2025 সিঙ্গাপুরে প্রয়াত জনপ্রিয় অসমিয়া গায়ক কে?",
+      "options": [
+        "ভূপেন হাজারিকা",
+        "পাপন",
+        "কুমার শানু",
+        "জুবিন গার্গ"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g15",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Zubeen Garg died in Singapore 19 Sep 2025"
+        },
+        {
+          "id": "m14g15",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Zubeen Garg died Singapore 19 Sep 2025 (widely reported; PIB condolence)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g16",
+      "q": "ভারতের প্রথম কৃত্রিম উপগ্রহের নাম কী?",
+      "options": [
+        "ভাস্কর",
+        "আর্যভট্ট",
+        "রোহিণী",
+        "ইনস্যাট-1এ"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g16",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Aryabhata 1975"
+        },
+        {
+          "id": "m14g16",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://www.isro.gov.in (Aryabhata 1975)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g17",
+      "q": "কোন মহাকাশযানের মাধ্যমে ভারত প্রথম প্রচেষ্টাতেই মঙ্গলের কক্ষপথে পৌঁছানো প্রথম দেশ হয়?",
+      "options": [
+        "চন্দ্রযান-1",
+        "চন্দ্রযান-2",
+        "মঙ্গলযান (মার্স অরবিটার মিশন)",
+        "আদিত্য-এল1"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g17",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Mangalyaan 2014"
+        },
+        {
+          "id": "m14g17",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://www.isro.gov.in (MOM)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g18",
+      "q": "ইসরোর আদিত্য-এল1 মিশন কোন জ্যোতিষ্ক নিয়ে গবেষণার জন্য?",
+      "options": [
+        "চাঁদ",
+        "মঙ্গল",
+        "শুক্র",
+        "সূর্য"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g18",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Solar mission"
+        },
+        {
+          "id": "m14g18",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://www.isro.gov.in (Aditya-L1)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g19",
+      "q": "বিশ্বের শীতলতম মহাদেশ কোনটি?",
+      "options": [
+        "আন্টার্কটিকা",
+        "এশিয়া",
+        "উত্তর আমেরিকা",
+        "ইউরোপ"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g19",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Antarctica"
+        },
+        {
+          "id": "m14g19",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT geography"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g20",
+      "q": "রাষ্ট্রসংঘের (UN) সদর দপ্তর কোন শহরে অবস্থিত?",
+      "options": [
+        "জেনেভা",
+        "প্যারিস",
+        "ভিয়েনা",
+        "নিউইয়র্ক"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g20",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "New York"
+        },
+        {
+          "id": "m14g20",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://www.un.org"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g21",
+      "q": "ক্ষেত্রফলের বিচারে বিশ্বের বৃহত্তম দেশ কোনটি?",
+      "options": [
+        "কানাডা",
+        "চিন",
+        "যুক্তরাষ্ট্র",
+        "রাশিয়া"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g21",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Russia"
+        },
+        {
+          "id": "m14g21",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT geography / CIA World Factbook"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g22",
+      "q": "তাঞ্জাভুরের বৃহদীশ্বর (বৃহদেশ্বর) মন্দির কোন চোল রাজা নির্মাণ করান?",
+      "options": [
+        "প্রথম রাজেন্দ্র চোল",
+        "বিজয়ালয় চোল",
+        "প্রথম রাজরাজ",
+        "প্রথম কুলোত্তুঙ্গ চোল"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g22",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Rajaraja I"
+        },
+        {
+          "id": "m14g22",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://whc.unesco.org/en/list/250"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g23",
+      "q": "চতুর্থ বৌদ্ধ সংগীতি কোন কুষাণ সম্রাটের পৃষ্ঠপোষকতায় কাশ্মীরে অনুষ্ঠিত হয়?",
+      "options": [
+        "অশোক",
+        "হর্ষবর্ধন",
+        "অজাতশত্রু",
+        "কনিষ্ক"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g23",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Kanishka, Kundalvana"
+        },
+        {
+          "id": "m14g23",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT Themes in Indian History"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g24",
+      "q": "সহায়ক মিত্রতা (Subsidiary Alliance) নীতি ভারতে কোন গভর্নর-জেনারেল প্রবর্তন করেন?",
+      "options": [
+        "লর্ড ওয়েলেসলি",
+        "লর্ড কর্নওয়ালিস",
+        "লর্ড ডালহৌসি",
+        "ওয়ারেন হেস্টিংস"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g24",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Wellesley 1798"
+        },
+        {
+          "id": "m14g24",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT modern India"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g25",
+      "q": "1931 সালে ভাইসরয় লর্ড আরউইনের সঙ্গে গান্ধি-আরউইন চুক্তির ফলে কোন আন্দোলন স্থগিত রাখা হয়?",
+      "options": [
+        "ভারত ছাড়ো আন্দোলন",
+        "অসহযোগ আন্দোলন",
+        "খিলাফত আন্দোলন",
+        "আইন অমান্য আন্দোলন"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g25",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Civil Disobedience suspended"
+        },
+        {
+          "id": "m14g25",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT modern India"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g26",
+      "q": "ভারতের শেষ গভর্নর-জেনারেল কে ছিলেন?",
+      "options": [
+        "চক্রবর্তী রাজাগোপালাচারী",
+        "লর্ড মাউন্টব্যাটেন",
+        "রাজেন্দ্র প্রসাদ",
+        "জওহরলাল নেহরু"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g26",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "C. Rajagopalachari 1948-50"
+        },
+        {
+          "id": "m14g26",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT / rajbhavan records (C. Rajagopalachari 1948-50)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g27",
+      "q": "সিয়াচেন হিমবাহ হিমালয়ের উত্তরের কোন পর্বতশ্রেণিতে অবস্থিত?",
+      "options": [
+        "কারাকোরাম",
+        "জাস্কার",
+        "পীরপাঞ্জাল",
+        "ধৌলাধার"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g27",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Karakoram range"
+        },
+        {
+          "id": "m14g27",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT Contemporary India"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g28",
+      "q": "ভাগীরথী নদীর উৎস গঙ্গোত্রী হিমবাহ ভারতের কোন রাজ্যে অবস্থিত?",
+      "options": [
+        "উত্তরাখণ্ড",
+        "হিমাচল প্রদেশ",
+        "সিকিম",
+        "জম্মু ও কাশ্মীর"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g28",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Uttarkashi, Uttarakhand"
+        },
+        {
+          "id": "m14g28",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g29",
+      "q": "কাশ্মীর উপত্যকাকে জম্মু অঞ্চল থেকে আলাদা করেছে হিমালয়ের কোন পর্বতশ্রেণি?",
+      "options": [
+        "শিবালিক",
+        "জাস্কার",
+        "ধৌলাধার",
+        "পীরপাঞ্জাল"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g29",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Pir Panjal"
+        },
+        {
+          "id": "m14g29",
+          "answer": "D",
+          "confidence": 4,
+          "second_defensible": false,
+          "working": "NCERT India Physical Environment"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g30",
+      "q": "ভারতের প্রাচীনতম ভঙ্গিল পর্বতমালা কোনটি?",
+      "options": [
+        "সাতপুরা",
+        "আরাবল্লি",
+        "নীলগিরি",
+        "হিমালয়"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g30",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Aravalli"
+        },
+        {
+          "id": "m14g30",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g31",
+      "q": "একশৃঙ্গ গন্ডারের জন্য বিখ্যাত জলদাপাড়া জাতীয় উদ্যান প্রধানত কোন প্রাণীর আবাসস্থল হিসেবে পরিচিত?",
+      "options": [
+        "লাল পান্ডা",
+        "ঘড়িয়াল",
+        "একশৃঙ্গ গন্ডার",
+        "রয়্যাল বেঙ্গল টাইগার"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m14g31",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "Stem already says 'famous for one-horned rhino', giving away the answer; rephrase stem",
+          "working": "Jaldapara = one-horned rhino"
+        },
+        {
+          "id": "m14g31",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "issue": "ambiguous: stem gives away the answer (mentions one-horned rhino)",
+          "working": "https://www.wbforest.gov.in"
+        }
+      ],
+      "verdict": "replaced",
+      "note": "Stem gives away answer (mentions one-horned rhino); benched as spare, replaced by m14g44."
+    },
+    {
+      "id": "m14g32",
+      "q": "হুগলি নদীর উপর অবস্থিত হাওড়া ব্রিজের সরকারি নাম কী?",
+      "options": [
+        "বিদ্যাসাগর সেতু",
+        "বিবেকানন্দ সেতু",
+        "নিবেদিতা সেতু",
+        "রবীন্দ্র সেতু"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g32",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Rabindra Setu (1965)"
+        },
+        {
+          "id": "m14g32",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Kolkata Port Trust (Rabindra Setu, renamed 1965)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g33",
+      "q": "পশ্চিমবঙ্গের কোন জেলার মুখোশ-নৃত্য 'ছৌ' বিশ্বখ্যাত?",
+      "options": [
+        "পুরুলিয়া",
+        "বাঁকুড়া",
+        "বীরভূম",
+        "মুর্শিদাবাদ"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g33",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Purulia Chhau"
+        },
+        {
+          "id": "m14g33",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "UNESCO ICH Chhau dance; WB tourism"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g34",
+      "q": "দার্জিলিং হিমালয়ান রেলওয়ে প্রথম কোন সালে ইউনেস্কোর বিশ্ব ঐতিহ্যবাহী স্থানের মর্যাদা পায়?",
+      "options": [
+        "1999",
+        "1989",
+        "2004",
+        "2008"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g34",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "DHR inscribed 1999"
+        },
+        {
+          "id": "m14g34",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://whc.unesco.org/en/list/944"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g35",
+      "q": "ভারতের গণপরিষদের খসড়া কমিটির (Drafting Committee) সভাপতি কে ছিলেন?",
+      "options": [
+        "রাজেন্দ্র প্রসাদ",
+        "বি. এন. রাউ",
+        "ডঃ বি. আর. আম্বেদকর",
+        "বল্লভভাই প্যাটেল"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g35",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Ambedkar"
+        },
+        {
+          "id": "m14g35",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT polity"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g36",
+      "q": "ভারতের গণপরিষদের স্থায়ী সভাপতি হিসেবে কে নির্বাচিত হন?",
+      "options": [
+        "রাজেন্দ্র প্রসাদ",
+        "সচ্চিদানন্দ সিনহা",
+        "ডঃ বি. আর. আম্বেদকর",
+        "জওহরলাল নেহরু"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g36",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Rajendra Prasad, 11 Dec 1946"
+        },
+        {
+          "id": "m14g36",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT polity"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g37",
+      "q": "ভারতের গণপরিষদের প্রথম অধিবেশন কোন তারিখে বসে?",
+      "options": [
+        "26 নভেম্বর 1949",
+        "9 ডিসেম্বর 1946",
+        "15 আগস্ট 1947",
+        "26 জানুয়ারি 1950"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g37",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "9 Dec 1946"
+        },
+        {
+          "id": "m14g37",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT polity"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g38",
+      "q": "পরিকল্পনা কমিশনের পরিবর্তে ভারত সরকার 2015 সালের 1 জানুয়ারি কোন সংস্থা গঠন করে?",
+      "options": [
+        "অর্থ কমিশন",
+        "জাতীয় উন্নয়ন পরিষদ",
+        "জাতীয় পরিসংখ্যান কমিশন",
+        "নীতি আয়োগ"
+      ],
+      "answer": "D",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g38",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NITI Aayog"
+        },
+        {
+          "id": "m14g38",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://www.niti.gov.in"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g39",
+      "q": "কোন গ্রন্থি ইনসুলিন হরমোন নিঃসরণ করে?",
+      "options": [
+        "যকৃৎ",
+        "অগ্ন্যাশয়",
+        "থাইরয়েড",
+        "অ্যাড্রিনাল"
+      ],
+      "answer": "B",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g39",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Pancreas"
+        },
+        {
+          "id": "m14g39",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT science"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g40",
+      "q": "সাধারণ বৈদ্যুতিক বাল্বের ফিলামেন্ট তৈরিতে কোন ধাতু ব্যবহৃত হয়?",
+      "options": [
+        "তামা",
+        "অ্যালুমিনিয়াম",
+        "টাংস্টেন",
+        "সিসা"
+      ],
+      "answer": "C",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g40",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Tungsten"
+        },
+        {
+          "id": "m14g40",
+          "answer": "C",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT science"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g41",
+      "q": "নেক্সট-জেন জিএসটি সংস্কারে হ্রাসকৃত জিএসটি হার কোন তারিখ থেকে কার্যকর হয়?",
+      "options": [
+        "3 সেপ্টেম্বর 2025",
+        "22 সেপ্টেম্বর 2025",
+        "17 সেপ্টেম্বর 2025",
+        "1 অক্টোবর 2025"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m14g41",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Effective 22 Sep 2025"
+        },
+        {
+          "id": "m14g41",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://pib.gov.in (rates effective 22 Sep 2025)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g42",
+      "q": "13 অক্টোবর 2025 গাজা শান্তি পরিকল্পনা নিয়ে 'ট্রাম্প ডিক্লারেশন' সইয়ের পর শীর্ষ সম্মেলন কোন মিশরীয় শহরে বসে?",
+      "options": [
+        "শার্ম এল-শেখ",
+        "কায়রো",
+        "আলেকজান্দ্রিয়া",
+        "লুক্সর"
+      ],
+      "answer": "A",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m14g42",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Sharm El-Sheikh summit"
+        },
+        {
+          "id": "m14g42",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Sharm el-Sheikh peace summit 13 Oct 2025 (widely reported)"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g43",
+      "q": "2 অক্টোবর 2025 প্রয়াত পদ্মবিভূষণ পণ্ডিত ছন্নুলাল মিশ্র কোন ঘরানার হিন্দুস্তানি শাস্ত্রীয় কণ্ঠশিল্পী ছিলেন?",
+      "options": [
+        "গোয়ালিয়র",
+        "আগ্রা",
+        "বারাণসী",
+        "কিরানা"
+      ],
+      "answer": "C",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m14g43",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": true,
+          "issue": "Chhannulal Mishra is linked with both Banaras and Kirana gharanas",
+          "working": "Banaras gharana exponent; Kirana training too"
+        },
+        {
+          "id": "m14g43",
+          "answer": "C",
+          "confidence": 3,
+          "second_defensible": true,
+          "issue": "ambiguous: Banaras exponent but trained in Kirana gharana",
+          "working": "PIB condolence / Sangeet Natak Akademi profile"
+        }
+      ],
+      "verdict": "replaced",
+      "note": "Banaras/Kirana gharana ambiguity; left as unused spare."
+    },
+    {
+      "id": "m14g44",
+      "q": "চন্দ্রযান-3 মিশনের রোভারের নাম কী?",
+      "options": [
+        "প্রজ্ঞান",
+        "বিক্রম",
+        "রোহিণী",
+        "ভাস্কর"
+      ],
+      "answer": "A",
+      "spare": false,
+      "checkers": [
+        {
+          "id": "m14g44",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Pragyan rover"
+        },
+        {
+          "id": "m14g44",
+          "answer": "A",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://www.isro.gov.in/Chandrayaan3"
+        }
+      ],
+      "verdict": "agree",
+      "note": "Promoted from spare to replace m14g31."
+    },
+    {
+      "id": "m14g45",
+      "q": "1984 সালে মহাকাশে যাওয়া প্রথম ভারতীয় নভোচারী কে?",
+      "options": [
+        "কল্পনা চাওলা",
+        "রাকেশ শর্মা",
+        "সুনীতা উইলিয়ামস",
+        "রবীশ মালহোত্রা"
+      ],
+      "answer": "B",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m14g45",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Rakesh Sharma 1984"
+        },
+        {
+          "id": "m14g45",
+          "answer": "B",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "https://www.isro.gov.in"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    },
+    {
+      "id": "m14g46",
+      "q": "স্বাধীন ভারতের (ডোমিনিয়ন) প্রথম গভর্নর-জেনারেল কে ছিলেন?",
+      "options": [
+        "লর্ড ক্যানিং",
+        "লর্ড ওয়াভেল",
+        "লর্ড কার্জন",
+        "লর্ড মাউন্টব্যাটেন"
+      ],
+      "answer": "D",
+      "spare": true,
+      "checkers": [
+        {
+          "id": "m14g46",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "Mountbatten 1947-48"
+        },
+        {
+          "id": "m14g46",
+          "answer": "D",
+          "confidence": 5,
+          "second_defensible": false,
+          "working": "NCERT modern India"
+        }
+      ],
+      "verdict": "agree",
+      "note": "All checkers agree with key."
+    }
+  ]
+}
