@@ -1,0 +1,179 @@
+{
+  "month": "2025-12",
+  "verdicts": [
+    {
+      "id": "f-2025-12-squash-world-cup-india",
+      "verdict": "confirmed",
+      "note": "Confirmed by AIR and The Bridge (Express Avenue, Chennai; 3-0 v top seed Hong Kong; 2023 bronze).",
+      "source": "https://www.newsonair.gov.in/india-wins-squash-world-cup-defeats-hong-kong-3-0"
+    },
+    {
+      "id": "f-2025-12-junior-hockey-wc-germany",
+      "verdict": "confirmed",
+      "note": "AIR and Africa Hockey confirm 1-1, 3-2 shoot-out, 8th title, Spain first final, Germany 10th final, India bronze 4-2.",
+      "source": "https://www.newsonair.gov.in/germany-defeat-spain-in-shoot-out-to-win-mens-junior-hockey-world-cup"
+    },
+    {
+      "id": "f-2025-12-fifa-world-cup-2026-draw",
+      "verdict": "confirmed",
+      "note": "FIFA and CBS confirm Kennedy Center, 5 Dec, 12 groups, 48 teams, final 19 July at MetLife.",
+      "source": "https://inside.fifa.com/news/world-cup-2026-draw-gianni-infantino-reaction-donald-trump"
+    },
+    {
+      "id": "f-2025-12-world-blitz-carlsen-arjun",
+      "verdict": "corrected",
+      "note": "Removed unverifiable claim that he is only the second Indian man after Anand to win a Blitz medal.",
+      "source": "https://www.newsonair.gov.in/grandmaster-arjun-erigaisi-wins-bronze-medal-losing-in-semifinal-of-world-blitz-chess-championship-in-doha"
+    },
+    {
+      "id": "f-2025-12-world-blitz-women-assaubayeva",
+      "verdict": "confirmed",
+      "note": "FIDE confirms third title (2021, 2022), 2.5-1.5 v Anna Muzychuk, Qatar University venue.",
+      "source": "https://www.fide.com/magnus-carlsen-and-bibisara-assaubayeva-win-world-blitz-crowns/"
+    },
+    {
+      "id": "f-2025-12-world-rapid-humpy-arjun-bronze",
+      "verdict": "confirmed",
+      "note": "AIR confirms bronzes, Carlsen 10.5 pts sixth title; FIDE 28 Dec headline confirms Carlsen and Goryachkina.",
+      "source": "https://www.newsonair.gov.in/arjun-erigaisi-and-koneru-humpy-win-bronze-at-2025-fide-world-rapid-championships/"
+    },
+    {
+      "id": "f-2025-12-u19-asia-cup-pakistan",
+      "verdict": "corrected",
+      "note": "Removed contested 'second title' (2012 was shared) and unverified 'biggest margin' claims.",
+      "source": "https://www.pcb.com.pk/news-detail/sameer-minhas-leads-pakistan-u19-to-acc-men-s-u19-asia-cup-glory.html"
+    },
+    {
+      "id": "f-2025-12-deepavali-unesco-ich",
+      "verdict": "confirmed",
+      "note": "PIB backgrounder (10 Dec 2025) and AIR confirm 20th session, Red Fort, 16th Indian element.",
+      "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2201375"
+    },
+    {
+      "id": "f-2025-12-unesco-ich-session-red-fort",
+      "verdict": "confirmed",
+      "note": "PIB/AIR/Tribune confirm 8-13 Dec at Red Fort; PM Modi/ThePrint describe it as India's first time hosting.",
+      "source": "https://theprint.in/india/in-a-first-india-to-host-unesco-meet-on-intangible-cultural-heritage-from-dec-8-13-at-red-fort/2794332"
+    },
+    {
+      "id": "f-2025-12-raj-kumar-goyal-cic",
+      "verdict": "corrected",
+      "note": "He was Secretary, Department of Justice (Ministry of Law and Justice), per CIC profile; clarified.",
+      "source": "https://thewire.in/government/new-delhi-to-have-a-full-information-commission-after-nine-years"
+    },
+    {
+      "id": "f-2025-12-vb-g-ram-g-act",
+      "verdict": "corrected",
+      "note": "Rajya Sabha passed it after midnight, i.e. early 19 December; Lok Sabha on 18 December.",
+      "source": "https://scroll.in/latest/1089414/scroll_in"
+    },
+    {
+      "id": "f-2025-12-insurance-fdi-100-bill",
+      "verdict": "confirmed",
+      "note": "AIR: LS passed 16 Dec, RS 17 Dec, FM Sitharaman replied; LiveLaw confirms 74% to 100% and the three Acts.",
+      "source": "https://www.newsonair.gov.in/rajya-sabha-takes-up-sabka-bima-sabki-raksha-bill-2025-for-consideration-and-passing/"
+    },
+    {
+      "id": "f-2025-12-dhruv64-microprocessor",
+      "verdict": "confirmed",
+      "note": "Specs, C-DAC, MDP, 15 Dec and third DIR-V chip after THEJAS32/THEJAS64 confirmed by multiple reports (Drishti, CNX, ThePrint).",
+      "source": "https://theprint.in/india/india-launches-dhruv64-first-indigenously-designed-1-0-ghz-64-bit-microprocessor/2806282"
+    },
+    {
+      "id": "f-2025-12-lvm3-m6-bluebird",
+      "verdict": "corrected",
+      "note": "NSIL not mentioned in ISRO/source pages; removed. ISRO says heaviest payload LVM3 launched from Indian soil.",
+      "source": "https://www.businesstoday.in/india/story/isro-successfully-launches-lvm3-m6-rocket-with-bluebird-block-2-satellite-setting-new-records-507954-2025-12-24"
+    },
+    {
+      "id": "f-2025-12-insv-kaundinya-voyage",
+      "verdict": "confirmed",
+      "note": "PM's post of 29 Dec 2025 on departure from Porbandar; Indian Embassy Muscat: arrived 14 Jan 2026, Ajanta 5th-century vessel; Marine Insight: Kerala artisans.",
+      "source": "https://www.pmindia.gov.in/en/news_updates/pm-lauds-insv-kaundinya-built-using-the-ancient-indian-stitched-ship-technique-embarking-on-her-maiden-voyage-from-porbandar-to-muscat-oman"
+    },
+    {
+      "id": "f-2025-12-operation-sagar-bandhu-sealift",
+      "verdict": "rejected",
+      "note": "997-tonne figure not found; sources give ~950-1,000 t Tamil Nadu govt consignment flagged off by CM Stalin, not a Navy sealift as stated.",
+      "source": "https://www.hcicolombo.gov.in/section/press-releases/2under-operation-sagar-bandhu-1000-tonnes-of-relief-material-fromtamil-nadu-arrives-in-sri-lanka/"
+    },
+    {
+      "id": "f-2025-12-rashtra-prerna-sthal",
+      "verdict": "confirmed",
+      "note": "PMIndia confirms 25 Dec, 101st birth anniversary, 65-ft bronze statues of the three leaders.",
+      "source": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-rashtra-prerna-sthal-in-lucknow-up"
+    },
+    {
+      "id": "f-2025-12-india-nz-fta-concluded",
+      "verdict": "corrected",
+      "note": "95% figure is tariff liberalisation covering 95% of NZ exports per PIB/1News, not a direct Luxon quote; signing 27 Apr 2026 confirmed by MFAT/AIR.",
+      "source": "https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-concluded-but-not-in-force/new-zealand-india-free-trade-agreement"
+    },
+    {
+      "id": "f-2025-12-india-oman-cepa-signed",
+      "verdict": "corrected",
+      "note": "Sultan's presence not confirmed by sources opened; removed.",
+      "source": "https://www.arabnews.com/node/2626713"
+    },
+    {
+      "id": "f-2025-12-putin-india-23rd-summit",
+      "verdict": "confirmed",
+      "note": "PMIndia joint statement: State visit 4-5 Dec 2025, Programme 2030, USD 100 bn by 2030, 24th summit in Russia 2026.",
+      "source": "https://www.pmindia.gov.in/en/news_updates/joint-statement-following-the-23rd-india-russia-annual-summit/"
+    },
+    {
+      "id": "f-2025-12-who-traditional-medicine-summit",
+      "verdict": "confirmed",
+      "note": "WHO releases confirm 17-19 Dec, co-organised with GoI, 1.6 million-resource library, 26 Member States.",
+      "source": "https://www.who.int/news/item/17-12-2025-who-hosts-the-second-global-summit-to-advance-evidence--integration-and-innovation-for-traditional-medicine"
+    },
+    {
+      "id": "f-2025-12-israel-recognises-somaliland",
+      "verdict": "corrected",
+      "note": "AU/1960 details not confirmed in sources opened; replaced with Al Jazeera-confirmed details.",
+      "source": "https://aljazeera.com/news/2025/12/26/israel-becomes-first-country-to-recognise-somaliland"
+    },
+    {
+      "id": "f-2025-12-rbi-repo-cut-5-25",
+      "verdict": "confirmed",
+      "note": "RBI resolution confirms unanimous cut to 5.25%, SDF 5.00%, MSF/Bank Rate 5.50%, neutral stance, GDP 7.3%.",
+      "source": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61749"
+    },
+    {
+      "id": "f-2025-12-gita-path-brigade-kolkata",
+      "verdict": "confirmed",
+      "note": "AIR (7 Dec 2025) and ThePrint confirm organiser, venue, name, five-lakh target and Dec 2023 precedent.",
+      "source": "https://www.newsonair.gov.in/kolkata-hosts-mega-gita-recitation"
+    },
+    {
+      "id": "f-2025-12-kalyan-chatterjee-death",
+      "verdict": "confirmed",
+      "note": "AIR and Tribune confirm death Sunday night 7 Dec 2025, Berhampore birth, Apanjan 1968 debut, Pratidwandi, Kahaani.",
+      "source": "https://www.newsonair.gov.in/veteran-actor-kalyan-chattopadhyay-passes-away-at-82"
+    },
+    {
+      "id": "f-2025-12-ram-sutar-death",
+      "verdict": "corrected",
+      "note": "Padma Bhushan was 2016, not 2018 (AIR, Deccan Chronicle/PTI).",
+      "source": "https://deccanchronicle.com/nation/sculptor-ram-sutar-designer-of-statue-of-unity-passes-away-1924695"
+    },
+    {
+      "id": "f-2025-12-vinod-kumar-shukla-death",
+      "verdict": "confirmed",
+      "note": "AIR and PM's condolence (23 Dec) confirm; 59th Jnanpith, first from Chhattisgarh and 2 Dec admission confirmed by Tribune/Statesman reports.",
+      "source": "https://www.tribuneindia.com/news/india/hindi-writer-vinod-kumar-shukla-selected-for-59th-jnanpith-award"
+    },
+    {
+      "id": "f-2025-12-human-rights-day-2025-theme",
+      "verdict": "confirmed",
+      "note": "WHO EMRO page confirms theme 'Our Everyday Essentials'; UN page confirms UDHR 10 Dec 1948.",
+      "source": "https://www.un.org/en/observances/human-rights-day"
+    },
+    {
+      "id": "f-2025-12-world-meditation-day-second",
+      "verdict": "corrected",
+      "note": "Resolution A/79/L.27 was introduced by Liechtenstein for a core group that included India (Andorra, India, Liechtenstein, Mexico, Nepal, Sri Lanka).",
+      "source": "https://www.un.org/sites/un2.un.org/files/2024-12-20_wmd_event_concept_note.pdf"
+    }
+  ]
+}

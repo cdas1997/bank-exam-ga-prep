@@ -1,0 +1,10 @@
+{
+ "key": "ca-2025-12",
+ "ok": true,
+ "checked": "2026-12-04",
+ "fixes": [
+  "Removed U19 Asia Cup (Dubai) line from the mnemonic 'চেন্নাইয়ে দুই বিশ্বকাপ — 14 ও 10' so the text expands exactly to its two-item Chennai cue",
+  "Renamed heading 'পুরস্কার' to 'সংস্কৃতি ও ঐতিহ্য' (Deepavali UNESCO inscription is not an award)",
+  "Renamed heading 'বই ও ব্যক্তিত্ব' to 'প্রয়াণ' (section holds only deaths)"
+ ]
+}

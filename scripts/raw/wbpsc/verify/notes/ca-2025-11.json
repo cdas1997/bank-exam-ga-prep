@@ -1,0 +1,10 @@
+{
+  "key": "ca-2025-11",
+  "ok": true,
+  "checked": "2026-12-04",
+  "fixes": [
+    "Booker winner spelling unified to 'ডেভিড সালাই' (was 'সালে' in recall/summary table, 'সালাই' elsewhere)",
+    "IFFI mnemonic cue 'ভি-এস-উ-জা' corrected to 'ভি-স-উ-জা' to match its expansion",
+    "Removed redundant parenthetical '(সংবিধান দিবস/সংবিধান দিওয়াস)' in Constitution Day row"
+  ]
+}

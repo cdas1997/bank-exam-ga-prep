@@ -22,7 +22,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2025-12-junior-hockey-wc-germany",
@@ -46,7 +48,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2025-12-fifa-world-cup-2026-draw",
@@ -75,7 +79,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2025-12-world-blitz-carlsen-arjun",
@@ -84,8 +90,8 @@
       "date": "2025-12-30",
       "statement_en": "At the FIDE World Blitz Championship in Doha (25-30 December 2025), Magnus Carlsen won his ninth World Blitz title beating Nodirbek Abdusattorov in the final, while India's Arjun Erigaisi took the bronze.",
       "statement_bn": "দোহায় (25-30 ডিসেম্বর 2025) ফিডে বিশ্ব ব্লিৎজ চ্যাম্পিয়নশিপে ম্যাগনাস কার্লসেন ফাইনালে নদিরবেক আবদুসাত্তোরভকে হারিয়ে নবমবার বিশ্ব ব্লিৎজ শিরোপা জেতেন; ভারতের অর্জুন এরিগাইসি ব্রোঞ্জ পান।",
-      "related": "Arjun Erigaisi lost his semi-final to Abdusattorov and shared third place with Fabiano Caruana; he is only the second Indian man after Viswanathan Anand to win a World Blitz medal.",
-      "related_bn": "অর্জুন এরিগাইসি সেমিফাইনালে আবদুসাত্তোরভের কাছে হেরে ফাবিয়ানো কারুয়ানার সঙ্গে যৌথভাবে তৃতীয় হন; বিশ্বনাথন আনন্দের পর তিনি দ্বিতীয় ভারতীয় পুরুষ যিনি বিশ্ব ব্লিৎজে পদক পেলেন।",
+      "related": "Arjun Erigaisi lost his semi-final to Abdusattorov and shared third place with Fabiano Caruana, who lost to Carlsen in the other semi-final.",
+      "related_bn": "সেমিফাইনালে অর্জুন এরিগাইসি আবদুসাত্তোরভের কাছে হেরে যান এবং ফাবিয়ানো কারুয়ানার সঙ্গে যৌথভাবে তৃতীয় স্থান পান; অন্য সেমিফাইনালে কারুয়ানা কার্লসেনের কাছে হেরেছিলেন।",
       "sources": [
         {
           "url": "https://www.fide.com/magnus-carlsen-and-bibisara-assaubayeva-win-world-blitz-crowns/",
@@ -99,7 +105,10 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed unverifiable claim that he is only the second Indian man after Anand to win a Blitz medal."
     },
     {
       "id": "f-2025-12-world-blitz-women-assaubayeva",
@@ -123,7 +132,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2025-12-world-rapid-humpy-arjun-bronze",
@@ -147,7 +158,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2025-12-u19-asia-cup-pakistan",
@@ -156,8 +169,8 @@
       "date": "2025-12-21",
       "statement_en": "Pakistan beat India by 191 runs in the final of the ACC Men's Under-19 Asia Cup in Dubai on 21 December 2025; opener Sameer Minhas scored 172.",
       "statement_bn": "2025 সালের 21 ডিসেম্বর দুবাইয়ে অনূর্ধ্ব-19 এশিয়া কাপের ফাইনালে পাকিস্তান ভারতকে 191 রানে হারায়; ওপেনার সামির মিনহাস 172 রান করেন।",
-      "related": "Pakistan made 347 for 8 and India were bowled out for 156; it was the biggest winning margin in a U-19 Asia Cup final and Pakistan's second title.",
-      "related_bn": "পাকিস্তান 8 উইকেটে 347 রান করে, ভারত 156 রানে অলআউট হয়; এটি অনূর্ধ্ব-19 এশিয়া কাপ ফাইনালের সর্বাধিক ব্যবধানের জয় এবং পাকিস্তানের দ্বিতীয় শিরোপা।",
+      "related": "Pakistan made 347 for 8 and India were bowled out for 156; Minhas made 172 off 113 balls and was Player of the Match and Player of the Tournament.",
+      "related_bn": "পাকিস্তান 8 উইকেটে 347 রান করে এবং ভারত 156 রানে অল আউট হয়; মিনহাস 113 বলে 172 রান করে ম্যাচের সেরা ও প্রতিযোগিতার সেরা খেলোয়াড় হন।",
       "sources": [
         {
           "url": "https://www.newsonair.gov.in/pakistan-beat-india-to-clinch-u19-asia-cup-title",
@@ -168,10 +181,18 @@
           "url": "https://www.dawn.com/news/1962442",
           "publisher": "Dawn",
           "official": false
+        },
+        {
+          "url": "https://www.pcb.com.pk/news-detail/sameer-minhas-leads-pakistan-u19-to-acc-men-s-u19-asia-cup-glory.html",
+          "publisher": "Pakistan Cricket Board",
+          "official": true
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Removed contested 'second title' (2012 was shared) and unverified 'biggest margin' claims."
     },
     {
       "id": "f-2025-12-deepavali-unesco-ich",
@@ -195,7 +216,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2025-12-unesco-ich-session-red-fort",
@@ -216,18 +239,25 @@
           "url": "https://www.tribuneindia.com/news/world/glowing-recognition-deepavali-inscribed-on-unescos-intangible-cultural-heritage-list-of-humanity",
           "publisher": "The Tribune",
           "official": false
+        },
+        {
+          "url": "https://theprint.in/india/in-a-first-india-to-host-unesco-meet-on-intangible-cultural-heritage-from-dec-8-13-at-red-fort/2794332",
+          "publisher": "ThePrint",
+          "official": false
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2025-12-raj-kumar-goyal-cic",
       "category": "national",
       "month": "2025-12",
       "date": "2025-12-15",
-      "statement_en": "Former Law Secretary Raj Kumar Goyal was sworn in as India's Chief Information Commissioner by President Droupadi Murmu at Rashtrapati Bhavan on 15 December 2025.",
-      "statement_bn": "প্রাক্তন আইন সচিব রাজ কুমার গোয়াল 2025 সালের 15 ডিসেম্বর রাষ্ট্রপতি ভবনে রাষ্ট্রপতি দ্রৌপদী মুর্মুর কাছে মুখ্য তথ্য কমিশনার হিসেবে শপথ নেন।",
+      "statement_en": "Raj Kumar Goyal, former Secretary of the Department of Justice (Ministry of Law and Justice), was sworn in as India's Chief Information Commissioner by President Droupadi Murmu at Rashtrapati Bhavan on 15 December 2025.",
+      "statement_bn": "আইন ও বিচার মন্ত্রকের বিচার বিভাগের প্রাক্তন সচিব রাজ কুমার গোয়েল 2025 সালের 15 ডিসেম্বর রাষ্ট্রপতি ভবনে রাষ্ট্রপতি দ্রৌপদী মুর্মুর কাছে ভারতের মুখ্য তথ্য কমিশনার হিসেবে শপথ নেন।",
       "related": "He succeeded Heeralal Samariya; eight Information Commissioners took oath the same day, bringing the 11-member Central Information Commission to full strength.",
       "related_bn": "তিনি হীরালাল সামারিয়ার স্থলাভিষিক্ত হন; একই দিনে আটজন তথ্য কমিশনারও শপথ নেন, ফলে 11 সদস্যের কেন্দ্রীয় তথ্য কমিশন পূর্ণ শক্তিতে পৌঁছায়।",
       "sources": [
@@ -245,18 +275,26 @@
           "url": "https://www.deccanherald.com/amp/story/india/ex-bureaucrat-raj-kumar-goyal-sworn-in-as-chief-information-commissioner-3831280",
           "publisher": "Deccan Herald",
           "official": false
+        },
+        {
+          "url": "https://thewire.in/government/new-delhi-to-have-a-full-information-commission-after-nine-years",
+          "publisher": "The Wire",
+          "official": false
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "He was Secretary, Department of Justice (Ministry of Law and Justice), per CIC profile; clarified."
     },
     {
       "id": "f-2025-12-vb-g-ram-g-act",
       "category": "national",
       "month": "2025-12",
       "date": "2025-12-18",
-      "statement_en": "Parliament passed the Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin) (VB-G RAM G) Bill, 2025 on 18 December 2025, replacing the MGNREGA 2005 and raising the statutory rural job guarantee to 125 days a year; the President gave assent on 21 December.",
-      "statement_bn": "2025 সালের 18 ডিসেম্বর সংসদ ভিবি-জি রাম জি বিল, 2025 পাস করে, যা 2005 সালের এমজিএনআরইজিএ-র স্থলাভিষিক্ত হয় এবং গ্রামীণ কর্মসংস্থানের আইনি নিশ্চয়তা বছরে 125 দিনে বাড়ায়; রাষ্ট্রপতি 21 ডিসেম্বর সম্মতি দেন।",
+      "statement_en": "Parliament passed the Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin) (VB-G RAM G) Bill, 2025 (Lok Sabha on 18 December, Rajya Sabha early on 19 December 2025), replacing MGNREGA 2005 and raising the statutory rural job guarantee to 125 days a year; the President gave assent on 21 December.",
+      "statement_bn": "সংসদ বিকশিত ভারত - গ্যারান্টি ফর রোজগার অ্যান্ড আজীবিকা মিশন (গ্রামীণ) (ভিবি-জি রাম জি) বিল, 2025 পাস করে (লোকসভায় 18 ডিসেম্বর, রাজ্যসভায় 2025 সালের 19 ডিসেম্বর ভোরে), যা 2005 সালের এমজিএনআরইজিএ-র জায়গা নেয় এবং গ্রামীণ কাজের আইনি নিশ্চয়তা বছরে 125 দিনে বাড়ায়; রাষ্ট্রপতি 21 ডিসেম্বর সম্মতি দেন।",
       "related": "MGNREGA guaranteed 100 days of wage employment per rural household; the new law raises it to 125 days.",
       "related_bn": "এমজিএনআরইজিএ গ্রামীণ পরিবারকে বছরে 100 দিনের কাজের নিশ্চয়তা দিত; নতুন আইনে তা 125 দিন।",
       "sources": [
@@ -272,7 +310,10 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Rajya Sabha passed it after midnight, i.e. early 19 December; Lok Sabha on 18 December."
     },
     {
       "id": "f-2025-12-insurance-fdi-100-bill",
@@ -296,7 +337,9 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2025-12-dhruv64-microprocessor",
@@ -317,20 +360,27 @@
           "url": "https://www.techpowerup.com/344113/india-launches-dhruv64-its-first-1-ghz-64-bit-dual-core-risc-v-cpu",
           "publisher": "TechPowerUp",
           "official": false
+        },
+        {
+          "url": "https://theprint.in/india/india-launches-dhruv64-first-indigenously-designed-1-0-ghz-64-bit-microprocessor/2806282",
+          "publisher": "ThePrint",
+          "official": false
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2025-12-lvm3-m6-bluebird",
       "category": "science-defence",
       "month": "2025-12",
       "date": "2025-12-24",
-      "statement_en": "ISRO launched LVM3-M6 from Sriharikota on 24 December 2025, placing the US firm AST SpaceMobile's BlueBird Block-2 communication satellite in orbit under a commercial deal with NSIL.",
-      "statement_bn": "2025 সালের 24 ডিসেম্বর ইসরো শ্রীহরিকোটা থেকে এলভিএম3-এম6 উৎক্ষেপণ করে মার্কিন সংস্থা এএসটি স্পেসমোবাইলের ব্লুবার্ড ব্লক-2 যোগাযোগ উপগ্রহ কক্ষপথে স্থাপন করে; এটি এনএসআইএল-এর সঙ্গে বাণিজ্যিক চুক্তির অংশ।",
-      "related": "It was the sixth operational flight of LVM3, carrying the heaviest payload (about 6,100 kg) ever launched by an Indian rocket.",
-      "related_bn": "এটি এলভিএম3-এর ষষ্ঠ অপারেশনাল উড়ান এবং ভারতীয় রকেটে উৎক্ষিপ্ত সর্বাধিক ভারী পেলোড (প্রায় 6,100 কেজি) বহন করে।",
+      "statement_en": "ISRO launched LVM3-M6 from Sriharikota on 24 December 2025, placing the US firm AST SpaceMobile's BlueBird Block-2 communication satellite in low Earth orbit in a dedicated commercial mission.",
+      "statement_bn": "ইসরো 2025 সালের 24 ডিসেম্বর শ্রীহরিকোটা থেকে এলভিএম3-এম6 উৎক্ষেপণ করে একটি বাণিজ্যিক মিশনে মার্কিন সংস্থা এএসটি স্পেসমোবাইলের ব্লুবার্ড ব্লক-2 যোগাযোগ উপগ্রহকে নিম্ন পৃথিবী কক্ষপথে স্থাপন করে।",
+      "related": "It was the sixth operational flight of LVM3; the satellite (about 6,100 kg) is the heaviest payload launched by LVM3 from Indian soil.",
+      "related_bn": "এটি এলভিএম3-এর ষষ্ঠ কার্যকরী উড্ডয়ন; প্রায় 6,100 কেজি ওজনের উপগ্রহটি ভারতের মাটি থেকে এলভিএম3-এর উৎক্ষেপিত সবচেয়ে ভারী পেলোড।",
       "sources": [
         {
           "url": "https://www.isro.gov.in/LVM3_M6_BlueBird_Block2_Mission.html",
@@ -344,7 +394,10 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "NSIL not mentioned in ISRO/source pages; removed. ISRO says heaviest payload LVM3 launched from Indian soil."
     },
     {
       "id": "f-2025-12-insv-kaundinya-voyage",
@@ -373,31 +426,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
-    },
-    {
-      "id": "f-2025-12-operation-sagar-bandhu-sealift",
-      "category": "national",
-      "month": "2025-12",
-      "date": "2025-12-06",
-      "statement_en": "On 6 December 2025 India facilitated an Indian Navy sealift of 997 tonnes of dry rations and relief material from Tamil Nadu to Sri Lanka under Operation Sagar Bandhu, India's relief effort after Cyclone Ditwah.",
-      "statement_bn": "2025 সালের 6 ডিসেম্বর ঘূর্ণিঝড় দিতওয়ার পর শ্রীলঙ্কার জন্য ভারতের ত্রাণ অভিযান অপারেশন সাগর বন্ধুর অধীনে ভারতীয় নৌসেনা তামিলনাড়ু থেকে 997 টন শুকনো রসদ ও ত্রাণ সামগ্রী শ্রীলঙ্কায় পাঠায়।",
-      "related": "Operation Sagar Bandhu was launched on 28 November 2025; INS Vikrant and INS Udaygiri were the first ships to deliver aid.",
-      "related_bn": "অপারেশন সাগর বন্ধু শুরু হয় 2025 সালের 28 নভেম্বর; আইএনএস বিক্রান্ত ও আইএনএস উদয়গিরি প্রথম ত্রাণ পৌঁছে দেয়।",
-      "sources": [
-        {
-          "url": "https://www.hcicolombo.gov.in/section/press-releases/1operation-sagar-bandhu-india-extends-immediate-humanitarian-relief-to-sri-lanka-amid-cyclone-ditwah/",
-          "publisher": "High Commission of India, Colombo",
-          "official": true
-        },
-        {
-          "url": "https://www.thestatesman.com/world/operation-sagar-bandhu-india-deploys-navy-army-for-relief-in-cyclone-hit-sri-lanka-1503520583.html/amp",
-          "publisher": "The Statesman",
-          "official": false
-        }
-      ],
-      "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2025-12-rashtra-prerna-sthal",
@@ -421,7 +452,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2025-12-india-nz-fta-concluded",
@@ -430,8 +463,8 @@
       "date": "2025-12-22",
       "statement_en": "India and New Zealand announced the conclusion of negotiations on a free trade agreement on 22 December 2025, after about nine months of talks.",
       "statement_bn": "2025 সালের 22 ডিসেম্বর প্রায় নয় মাসের আলোচনার পর ভারত ও নিউজিল্যান্ড মুক্ত বাণিজ্য চুক্তির আলোচনা সম্পন্ন হওয়ার ঘোষণা দেয়।",
-      "related": "NZ Prime Minister Christopher Luxon said tariffs would fall on 95% of New Zealand's exports; the agreement was formally signed in New Delhi on 27 April 2026.",
-      "related_bn": "নিউজিল্যান্ডের প্রধানমন্ত্রী ক্রিস্টোফার লাক্সন জানান দেশটির 95% রপ্তানিতে শুল্ক কমবে; চুক্তিটি 27 এপ্রিল 2026 নয়াদিল্লিতে আনুষ্ঠানিকভাবে স্বাক্ষরিত হয়।",
+      "related": "Talks were launched on 16 March 2025; India offered tariff liberalisation covering 95% of New Zealand's exports; the agreement was formally signed in New Delhi on 27 April 2026.",
+      "related_bn": "আলোচনা শুরু হয়েছিল 2025 সালের 16 মার্চ; ভারত নিউজিল্যান্ডের 95% রপ্তানির ক্ষেত্রে শুল্ক শিথিলের প্রস্তাব দেয়; চুক্তিটি আনুষ্ঠানিকভাবে 2026 সালের 27 এপ্রিল নয়াদিল্লিতে স্বাক্ষরিত হয়।",
       "sources": [
         {
           "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2207300",
@@ -442,10 +475,18 @@
           "url": "https://www.1news.co.nz/2025/12/22/nz-secures-free-trade-deal-with-india-signing-expected-next-year",
           "publisher": "1News (NZ)",
           "official": false
+        },
+        {
+          "url": "https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-concluded-but-not-in-force/new-zealand-india-free-trade-agreement",
+          "publisher": "NZ MFAT",
+          "official": true
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "95% figure is tariff liberalisation covering 95% of NZ exports per PIB/1News, not a direct Luxon quote; signing 27 Apr 2026 confirmed by MFAT/AIR."
     },
     {
       "id": "f-2025-12-india-oman-cepa-signed",
@@ -454,8 +495,8 @@
       "date": "2025-12-18",
       "statement_en": "India and Oman signed the Comprehensive Economic Partnership Agreement (CEPA) in Muscat on 18 December 2025 during Prime Minister Modi's visit to Oman on 17-18 December.",
       "statement_bn": "2025 সালের 17-18 ডিসেম্বর প্রধানমন্ত্রী মোদীর ওমান সফরকালে 18 ডিসেম্বর মাস্কাটে ভারত ও ওমান ব্যাপক অর্থনৈতিক অংশীদারিত্ব চুক্তি (সিইপিএ) স্বাক্ষর করে।",
-      "related": "Commerce Minister Piyush Goyal signed it with Oman's Qais bin Mohammed Al Yousef in the presence of Sultan Haitham bin Tarik; it is India's second CEPA with a GCC country after the UAE (2022).",
-      "related_bn": "বাণিজ্যমন্ত্রী পীযূষ গোয়েল ওমানের কায়েস বিন মোহাম্মদ আল ইউসেফের সঙ্গে সুলতান হাইথাম বিন তারিকের উপস্থিতিতে চুক্তি স্বাক্ষর করেন; সংযুক্ত আরব আমিরশাহির (2022) পর জিসিসি-র কোনো দেশের সঙ্গে এটি ভারতের দ্বিতীয় সিইপিএ।",
+      "related": "Commerce Minister Piyush Goyal signed it with Oman's Commerce Minister Qais bin Mohammed Al Yousef; it is India's second CEPA with a GCC country after the UAE (2022).",
+      "related_bn": "বাণিজ্যমন্ত্রী পীযূষ গোয়েল ওমানের বাণিজ্যমন্ত্রী কাইস বিন মোহাম্মদ আল ইউসুফের সঙ্গে এতে স্বাক্ষর করেন; এটি সংযুক্ত আরব আমিরশাহির (2022) পর কোনো জিসিসি দেশের সঙ্গে ভারতের দ্বিতীয় সেপা।",
       "sources": [
         {
           "url": "https://www.pmindia.gov.in/en/news_updates/list-of-outcomes-visit-of-pm-to-oman/",
@@ -469,7 +510,10 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Sultan's presence not confirmed by sources opened; removed."
     },
     {
       "id": "f-2025-12-putin-india-23rd-summit",
@@ -493,7 +537,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2025-12-who-traditional-medicine-summit",
@@ -517,7 +563,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2025-12-israel-recognises-somaliland",
@@ -526,8 +574,8 @@
       "date": "2025-12-26",
       "statement_en": "Israel became the first country to formally recognise Somaliland as an independent state on 26 December 2025, agreeing to establish diplomatic relations.",
       "statement_bn": "2025 সালের 26 ডিসেম্বর ইজরায়েল প্রথম দেশ হিসেবে সোমালিল্যান্ডকে স্বাধীন রাষ্ট্র হিসেবে আনুষ্ঠানিক স্বীকৃতি দেয় এবং কূটনৈতিক সম্পর্ক স্থাপনে সম্মত হয়।",
-      "related": "Somalia and the African Union condemned the move; Somaliland had briefly been independent for five days in 1960 before uniting with Somalia.",
-      "related_bn": "সোমালিয়া ও আফ্রিকান ইউনিয়ন এর নিন্দা করে; 1960 সালে সোমালিয়ার সঙ্গে মেলার আগে সোমালিল্যান্ড পাঁচ দিন স্বাধীন ছিল।",
+      "related": "Somalia called the move an attack on its sovereignty; Somaliland had declared independence from Somalia in 1991 but had no recognition from any UN member until then.",
+      "related_bn": "সোমালিয়া এই পদক্ষেপকে তার সার্বভৌমত্বের উপর আঘাত বলে; সোমালিল্যান্ড 1991 সালে সোমালিয়া থেকে স্বাধীনতা ঘোষণা করলেও এর আগে রাষ্ট্রসংঘের কোনো সদস্য দেশ তাকে স্বীকৃতি দেয়নি।",
       "sources": [
         {
           "url": "https://www.newsonair.gov.in/israel-becomes-1st-country-to-formally-recognise-somaliland-as-independent-nation/",
@@ -541,7 +589,10 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "AU/1960 details not confirmed in sources opened; replaced with Al Jazeera-confirmed details."
     },
     {
       "id": "f-2025-12-rbi-repo-cut-5-25",
@@ -565,7 +616,9 @@
         }
       ],
       "volatile": true,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2025-12-gita-path-brigade-kolkata",
@@ -589,7 +642,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2025-12-kalyan-chatterjee-death",
@@ -613,7 +668,9 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2025-12-ram-sutar-death",
@@ -622,8 +679,8 @@
       "date": "2025-12-17",
       "statement_en": "Sculptor Ram Vanji Sutar, designer of the Statue of Unity, died at his home in Noida at the age of 100 on the night of 17 December 2025.",
       "statement_bn": "স্ট্যাচু অফ ইউনিটির নকশাকার ভাস্কর রাম ভানজি সুতার 2025 সালের 17 ডিসেম্বর রাতে নয়ডার বাড়িতে 100 বছর বয়সে প্রয়াত হন।",
-      "related": "He received the Padma Shri (1999) and Padma Bhushan (2018), and also made the Mahatma Gandhi statue at Parliament; the Statue of Unity stands in Gujarat.",
-      "related_bn": "তিনি পদ্মশ্রী (1999) ও পদ্মভূষণ (2018) পান এবং সংসদ ভবনের মহাত্মা গান্ধীর মূর্তিও গড়েন; স্ট্যাচু অফ ইউনিটি গুজরাটে অবস্থিত।",
+      "related": "He received the Padma Shri (1999) and Padma Bhushan (2016), and also made the meditative Mahatma Gandhi statue on the Parliament premises; the Statue of Unity stands in Gujarat.",
+      "related_bn": "তিনি পদ্মশ্রী (1999) ও পদ্মভূষণ (2016) পেয়েছিলেন এবং সংসদ চত্বরে ধ্যানমগ্ন মহাত্মা গান্ধীর মূর্তিও তৈরি করেছিলেন; স্ট্যাচু অফ ইউনিটি গুজরাটে অবস্থিত।",
       "sources": [
         {
           "url": "https://www.newsonair.gov.in/renowned-sculptor-ram-vanji-sutar-designer-of-statue-of-unity-passes-away-at-100",
@@ -637,7 +694,10 @@
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Padma Bhushan was 2016, not 2018 (AIR, Deccan Chronicle/PTI)."
     },
     {
       "id": "f-2025-12-vinod-kumar-shukla-death",
@@ -658,10 +718,17 @@
           "url": "https://www.newsonair.gov.in/renowned-litterateur-vinod-kumar-shukla-passes-away-in-raipur",
           "publisher": "News On AIR (Prasar Bharati)",
           "official": true
+        },
+        {
+          "url": "https://www.tribuneindia.com/news/india/hindi-writer-vinod-kumar-shukla-selected-for-59th-jnanpith-award",
+          "publisher": "The Tribune",
+          "official": false
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2025-12-human-rights-day-2025-theme",
@@ -682,10 +749,17 @@
           "url": "https://www.emro.who.int/media/news/human-rights-day-2025-our-everyday-essentials.html",
           "publisher": "WHO EMRO",
           "official": true
+        },
+        {
+          "url": "https://www.un.org/en/observances/human-rights-day",
+          "publisher": "United Nations",
+          "official": true
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30"
     },
     {
       "id": "f-2025-12-world-meditation-day-second",
@@ -694,8 +768,8 @@
       "date": "2025-12-21",
       "statement_en": "21 December was observed as World Meditation Day for the second time in 2025, after the UN General Assembly unanimously proclaimed it on 6 December 2024.",
       "statement_bn": "রাষ্ট্রসংঘ সাধারণ পরিষদ 2024 সালের 6 ডিসেম্বর সর্বসম্মতিক্রমে ঘোষণা করার পর 2025 সালে 21 ডিসেম্বর দ্বিতীয়বার বিশ্ব ধ্যান দিবস পালিত হয়।",
-      "related": "The resolution was sponsored by Liechtenstein and co-sponsored by India, among others.",
-      "related_bn": "প্রস্তাবটি লিখটেনস্টাইন উত্থাপন করে এবং ভারত-সহ অন্যান্য দেশ সহ-প্রস্তাবক ছিল।",
+      "related": "The resolution was introduced by Liechtenstein on behalf of a core group that included India, Andorra, Mexico, Nepal and Sri Lanka.",
+      "related_bn": "প্রস্তাবটি লিখটেনস্টাইন একটি মূল গোষ্ঠীর পক্ষে উত্থাপন করে, যার মধ্যে ভারত, অ্যান্ডোরা, মেক্সিকো, নেপাল ও শ্রীলঙ্কা ছিল।",
       "sources": [
         {
           "url": "https://digitallibrary.un.org/record/4068243/files/A_79_L.27-EN.pdf",
@@ -706,10 +780,18 @@
           "url": "https://pminewyork.gov.in/pdf/uploadpdf/pminewyork_7dec2024_press.pdf",
           "publisher": "Permanent Mission of India to the UN",
           "official": true
+        },
+        {
+          "url": "https://www.un.org/sites/un2.un.org/files/2024-12-20_wmd_event_concept_note.pdf",
+          "publisher": "United Nations",
+          "official": true
         }
       ],
       "volatile": false,
-      "as_of": "2026-11-30"
+      "as_of": "2026-11-30",
+      "verified": true,
+      "verified_on": "2026-11-30",
+      "correction": "Resolution A/79/L.27 was introduced by Liechtenstein for a core group that included India (Andorra, India, Liechtenstein, Mexico, Nepal, Sri Lanka)."
     }
   ]
 }

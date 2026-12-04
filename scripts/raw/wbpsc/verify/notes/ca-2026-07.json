@@ -1,0 +1,9 @@
+{
+  "key": "ca-2026-07",
+  "ok": true,
+  "checked": "2026-12-04",
+  "fixes": [
+    "Murmu row: 'invited by' (আমন্ত্রণ জানান) corrected to 'hosted by' (আতিথ্য দেন) per verified fact",
+    "Heading 'বই ও ব্যক্তিত্ব' renamed to 'ব্যক্তিত্ব' (no book items in note)"
+  ]
+}

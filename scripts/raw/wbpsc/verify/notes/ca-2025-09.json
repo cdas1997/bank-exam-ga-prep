@@ -1,0 +1,8 @@
+{
+ "key": "ca-2025-09",
+ "ok": true,
+ "checked": "2026-12-04",
+ "fixes": [
+  "Converted Bengali digits (১-৬) to Western digits in the 17 September mnemonic and the trap block."
+ ]
+}
