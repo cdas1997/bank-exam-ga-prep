@@ -42,17 +42,23 @@ export function MockReview({ exam, mock, attempt, canStartNew }: MockReviewProps
     });
 
   function handleNew(): void {
-    if (profileStore.startMock(mock.type, mock.setNo, mock.section)) navigate({ name: 'mock' });
+    if (profileStore.startMock(mock.type, mock.setNo, mock.section, mock.topic)) navigate({ name: 'mock' });
   }
 
   return (
     <>
       <TopBar>
-        <a className="back" href="#mocks">
-          ← Mock tests
-        </a>
+        {mock.type === MockType.Topic ? (
+          <a className="back" href="#topics">
+            ← Topic tests
+          </a>
+        ) : (
+          <a className="back" href="#mocks">
+            ← Mock tests
+          </a>
+        )}
         <Button variant="primary" disabled={!canStartNew} onClick={handleNew}>
-          {mock.type === MockType.Set ? `Reattempt ${label.toLowerCase()}` : `New ${label.toLowerCase()}`}
+          {mock.type === MockType.Set || mock.type === MockType.Topic ? `Reattempt ${label.toLowerCase()}` : `New ${label.toLowerCase()}`}
         </Button>
       </TopBar>
       <main className="wrap stack">

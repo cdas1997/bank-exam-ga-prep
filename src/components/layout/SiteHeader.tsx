@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 
-export type Section = 'analysis' | 'learn' | 'bank' | 'mocks' | 'qa';
+export type Section = 'analysis' | 'learn' | 'bank' | 'mocks' | 'topics' | 'qa';
 
 const ICONS: Record<Section, ReactNode> = {
   analysis: (
@@ -26,6 +26,11 @@ const ICONS: Record<Section, ReactNode> = {
       <path d="M12 9v4l2.5 2.5M9 2h6" />
     </svg>
   ),
+  topics: (
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M4 5h4v4H4zM4 15h4v4H4zM11 7h9M11 17h9" />
+    </svg>
+  ),
   qa: (
     <svg viewBox="0 0 24 24" aria-hidden="true">
       <path d="M6 3h9l4 4v14H6z" />
@@ -39,6 +44,7 @@ const TABS: readonly { key: Section; label: string; short: string; href: string 
   { key: 'learn', label: 'Learn', short: 'Learn', href: '#learn' },
   { key: 'bank', label: 'Question bank', short: 'Practice', href: '#bank' },
   { key: 'mocks', label: 'Mock tests', short: 'Mocks', href: '#mocks' },
+  { key: 'topics', label: 'Topic tests', short: 'Topics', href: '#topics' },
   { key: 'qa', label: 'Q&A', short: 'Q&A', href: '#qa' },
 ];
 
@@ -50,11 +56,14 @@ type SiteHeaderProps = {
   user: string;
   /** the Learn tab, for courses with study notes */
   showLearn: boolean;
+  /** the Topics tab, for courses with topic tests */
+  showTopics: boolean;
   onSwitchExam: () => void;
   onSwitchUser: () => void;
 };
 
-export function SiteHeader({ active, brand, countdown, user, showLearn, onSwitchExam, onSwitchUser }: SiteHeaderProps) {
+export function SiteHeader({ active, brand, countdown, user, showLearn, showTopics, onSwitchExam, onSwitchUser }: SiteHeaderProps) {
+  const tabs = TABS.filter((t) => (t.key === 'learn' ? showLearn : t.key === 'topics' ? showTopics : true));
   return (
     <header className="site-head">
       <div className="wrap site-head-in">
@@ -62,8 +71,8 @@ export function SiteHeader({ active, brand, countdown, user, showLearn, onSwitch
           {brand}
         </a>
         {countdown ? <span className="countchip">{countdown}</span> : null}
-        <nav className={`tabs${showLearn ? ' tabs-6' : ''}`} aria-label="Sections">
-          {TABS.filter((t) => showLearn || t.key !== 'learn').map((t) => (
+        <nav className={`tabs${tabs.length > 4 ? ' tabs-6' : ''}`} aria-label="Sections">
+          {tabs.map((t) => (
             <a key={t.key} className="tab" href={t.href} aria-current={t.key === active ? 'page' : undefined}>
               {ICONS[t.key]}
               <span className="tab-long">{t.label}</span>

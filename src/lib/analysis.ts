@@ -71,7 +71,7 @@ function isFullPaper(m: MockRecord): boolean {
 /** Average of the last three mocks (full papers preferred), scaled to the marks of the real section. */
 export function estimateScore(mocks: readonly MockRecord[], examMax: number): ScoreEstimate | null {
   const full = mocks.filter(isFullPaper).slice(0, 3);
-  const basis = full.length ? full : mocks.filter((m) => m.type !== MockType.Section).slice(0, 3);
+  const basis = full.length ? full : mocks.filter((m) => m.type !== MockType.Section && m.type !== MockType.Topic).slice(0, 3);
   if (!basis.length) return null;
   const score = basis.reduce((sum, m) => sum + scaledToExam(m, examMax), 0) / basis.length;
   return { score, basedOn: basis.length, fullMocksOnly: full.length > 0 };

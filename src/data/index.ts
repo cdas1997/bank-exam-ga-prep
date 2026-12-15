@@ -14,6 +14,7 @@ const ibpsClerk = defineExam(
   {
     key: ExamKey.IbpsClerk,
     name: 'IBPS Clerk Mains 2026',
+    topicTests: true,
     brand: 'IBPS Clerk GA Prep',
     body: 'IBPS',
     section: 'General / Financial Awareness',

@@ -130,16 +130,18 @@ export const profileStore = {
    * Starts a timed mock. `setNo` names the paper for MockType.Set, `section` the subject for MockType.Section.
    * Returns false when there is nothing to start.
    */
-  startMock(type: MockType, setNo: number | null = null, section?: TopicGroup): boolean {
+  startMock(type: MockType, setNo: number | null = null, section?: TopicGroup, topic?: string): boolean {
     const exam = activeExam();
     if (!exam) return false;
     if (type === MockType.Set && !exam.bank.setByN.has(setNo ?? -1)) return false;
+    if (type === MockType.Topic && !(exam.topicTests && exam.bank.topicByKey.has(topic ?? ''))) return false;
     if (type === MockType.Section && !exam.paper.sections.some((s) => s.group === section)) return false;
     const now = Date.now();
     const p = state.profile;
-    // A paper set is drawn whole from the full bank; every other mock only from questions practice may already show.
-    const bank = type === MockType.Set ? exam.bank : unlockedBank(exam.bank, attemptedSets(p.mocks));
-    const live = createLiveMock({ type, setNo, section, bank, answers: p.answers, random: Math.random, now, paper: exam.paper });
+    // A paper set and a topic test are drawn whole from the full bank; every other mock only from questions practice may already show.
+    const whole = type === MockType.Set || type === MockType.Topic;
+    const bank = whole ? exam.bank : unlockedBank(exam.bank, attemptedSets(p.mocks));
+    const live = createLiveMock({ type, setNo, section, topic, bank, answers: p.answers, random: Math.random, now, paper: exam.paper });
     if (!live.questionIds.length) return false;
     update((prev) => ({ ...prev, live }));
     return true;

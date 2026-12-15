@@ -56,6 +56,8 @@ function parseMock(v: unknown): MockRecord | null {
   if (v.type === MockType.Set && setNo === null) return null;
   const section = toSection(v.section);
   if (v.type === MockType.Section && !section) return null;
+  const topic = typeof v.topic === 'string' ? v.topic : undefined;
+  if (v.type === MockType.Topic && !topic) return null;
   const record: MockRecord = {
     id: v.id,
     type: v.type,
@@ -72,6 +74,7 @@ function parseMock(v: unknown): MockRecord | null {
     usedMs,
     limitSecs,
   };
+  if (topic) return { ...record, topic };
   return section ? { ...record, section } : record;
 }
 
@@ -88,6 +91,8 @@ function parseLive(v: unknown): LiveMock | null {
   if (v.type === MockType.Set && setNo === null) return null;
   const section = toSection(v.section);
   if (v.type === MockType.Section && !section) return null;
+  const topic = typeof v.topic === 'string' ? v.topic : undefined;
+  if (v.type === MockType.Topic && !topic) return null;
   const marked: Record<string, true> = {};
   for (const k of Object.keys(v.marked)) marked[k] = true;
   const live: LiveMock = {
@@ -105,6 +110,7 @@ function parseLive(v: unknown): LiveMock | null {
     limitSecs,
     questionShownAt,
   };
+  if (topic) return { ...live, topic };
   return section ? { ...live, section } : live;
 }
 

@@ -7,7 +7,7 @@ import { LoginPage } from '@/features/auth';
 import { BankPage, QuestionSetPage } from '@/features/bank';
 import { ExamPickerPage, ExamWishes } from '@/features/exams';
 import { LearnPage, NotePage, PlanPage } from '@/features/learn';
-import { MockReview, MocksPage, RunningMock } from '@/features/mocks';
+import { MockReview, MocksPage, RunningMock, TopicTestsPage } from '@/features/mocks';
 import { QaPage } from '@/features/qa';
 import { navigate, parseRoute, useHash, type Route } from '@/hooks/useHashRoute';
 import { useNow } from '@/hooks/useNow';
@@ -24,6 +24,7 @@ const MINUTE = 60_000;
 function sectionOf(route: Route): Section {
   if (route.name === 'bank' || route.name === 'set') return 'bank';
   if (route.name === 'mocks' || route.name === 'review' || route.name === 'mock') return 'mocks';
+  if (route.name === 'topics') return 'topics';
   if (route.name === 'qa') return 'qa';
   if (route.name === 'learn' || route.name === 'plan') return 'learn';
   return 'analysis';
@@ -97,6 +98,7 @@ export function App() {
         countdown={phase && phase.kind !== 'after' ? phaseLabel(phase) : null}
         user={user}
         showLearn={exam.course !== null}
+        showTopics={Boolean(exam.topicTests)}
         onSwitchExam={() => profileStore.leaveExam()}
         onSwitchUser={() => profileStore.logout()}
       />
@@ -128,6 +130,9 @@ function Page({ route, exam, user, now, storageOk }: PageProps) {
       if (!mock) return mocksPage;
       return <MockReview key={mock.id} exam={exam} mock={mock} attempt={attemptNumber(mock, profile.mocks)} canStartNew={!isLiveRunning(profile.live, now)} />;
     }
+    case 'topics':
+      if (!exam.topicTests) return mocksPage;
+      return <TopicTestsPage exam={exam} mocks={profile.mocks} live={profile.live} />;
     case 'qa':
       return <QaPage exam={view} categoryKey={route.key} />;
     case 'learn': {

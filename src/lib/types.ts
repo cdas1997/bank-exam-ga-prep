@@ -69,7 +69,7 @@ export type Bank = {
 export type AnswerRecord = readonly [choice: number, answeredAt: number];
 export type Answers = Readonly<Record<string, AnswerRecord>>;
 
-export const MockType = { Full: 'full', Quick: 'quick', Weak: 'weak', Set: 'set', Section: 'section' } as const;
+export const MockType = { Full: 'full', Quick: 'quick', Weak: 'weak', Set: 'set', Section: 'section', Topic: 'topic' } as const;
 export type MockType = (typeof MockType)[keyof typeof MockType];
 
 export type MockRecord = {
@@ -79,6 +79,8 @@ export type MockRecord = {
   setNo: number | null;
   /** the subject of a MockType.Section test */
   section?: TopicGroup;
+  /** the topic key of a MockType.Topic test */
+  topic?: string;
   startedAt: number;
   questionIds: readonly string[];
   responses: Readonly<Record<string, number>>;
@@ -97,6 +99,7 @@ export type LiveMock = {
   type: MockType;
   setNo: number | null;
   section?: TopicGroup;
+  topic?: string;
   questionIds: readonly string[];
   responses: Readonly<Record<string, number>>;
   marked: Readonly<Record<string, true>>;
@@ -194,6 +197,8 @@ export type Exam = {
   maxMarks: number;
   /** replaces the exam card's standard description */
   cardBlurb?: string;
+  /** offers a Topics tab: one timed test per topic with all of its questions */
+  topicTests?: boolean;
   /** replaces the footer's standard note on sources */
   sourceNote?: string;
   pdf: PdfNames;

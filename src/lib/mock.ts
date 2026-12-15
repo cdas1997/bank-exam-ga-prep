@@ -10,6 +10,7 @@ import {
   type PaperSection,
   type PaperSpec,
   type Question,
+  type Topic,
   type TopicGroup,
 } from './types';
 
@@ -60,6 +61,12 @@ export function mockConfig(paper: PaperSpec): Readonly<Record<MockType, MockConf
       seconds: 0,
       blurb: 'One subject at exam pace.',
     },
+    [MockType.Topic]: {
+      label: 'Topic test',
+      questions: 0,
+      seconds: 0,
+      blurb: 'Every question of one topic at exam pace.',
+    },
   };
 }
 
@@ -75,7 +82,11 @@ export function sectionSeconds(section: PaperSection, paper: PaperSpec): number 
 type LabelExam = Pick<Exam, 'bank' | 'paper'>;
 
 /** "Mock 3", "Set 3", "Clerkship 2023 · Session I", "English sectional" or the name of the mock type. */
-export function mockLabel(mock: Pick<MockRecord, 'type' | 'setNo' | 'section'>, exam: LabelExam): string {
+export function mockLabel(mock: Pick<MockRecord, 'type' | 'setNo' | 'section' | 'topic'>, exam: LabelExam): string {
+  if (mock.type === MockType.Topic) {
+    const name = exam.bank.topicByKey.get(mock.topic ?? '')?.name;
+    return name ? `Topic · ${name}` : 'Topic test';
+  }
   if (mock.type === MockType.Set && mock.setNo !== null) return exam.bank.setByN.get(mock.setNo)?.label ?? `Set ${mock.setNo}`;
   if (mock.type === MockType.Section) {
     const name = exam.paper.sections.find((s) => s.group === mock.section)?.name;
@@ -110,6 +121,7 @@ type PickArgs = {
   paper: PaperSpec;
   setNo?: number | null;
   section?: TopicGroup;
+  topic?: string;
 };
 
 function pickWeakAreas({ bank, answers, random }: PickArgs, count: number): Question[] {
@@ -142,7 +154,26 @@ function pickSection({ bank, answers, random, paper, section }: PickArgs): Quest
   return [...fresh, ...seen].slice(0, spec.questions);
 }
 
+/** Every question of one topic, in bank order: the same order and numbering as the printed Q&A. */
+export function topicTestQuestions(bank: Bank, topicKey: string): Question[] {
+  return (bank.topicByKey.get(topicKey)?.questions ?? []).filter((q) => !q.dropped);
+}
+
+export type TopicTestRow = { topic: Topic; count: number; from: number; to: number };
+
+/** Each topic's test with the question numbers it covers in the printed Q&A, which numbers the bank's topics in order from 1. */
+export function topicTestRows(bank: Bank): TopicTestRow[] {
+  let next = 1;
+  return bank.topics.map((topic) => {
+    const count = topicTestQuestions(bank, topic.key).length;
+    const row = { topic, count, from: next, to: next + topic.questions.length - 1 };
+    next += topic.questions.length;
+    return row;
+  });
+}
+
 export function pickMockQuestions(args: PickArgs): Question[] {
+  if (args.type === MockType.Topic) return topicTestQuestions(args.bank, args.topic ?? '');
   if (args.type === MockType.Set) return [...(args.bank.setByN.get(args.setNo ?? -1)?.questions ?? [])];
   if (args.type === MockType.Section) return pickSection(args);
   const count = Math.min(mockConfig(args.paper)[args.type].questions, args.bank.all.length);
@@ -156,7 +187,7 @@ export function pickMockQuestions(args: PickArgs): Question[] {
 }
 
 function limitFor(args: PickArgs, questionCount: number): number {
-  if (args.type === MockType.Set || args.type === MockType.Section) return setSeconds(questionCount, args.paper);
+  if (args.type === MockType.Set || args.type === MockType.Section || args.type === MockType.Topic) return setSeconds(questionCount, args.paper);
   return mockConfig(args.paper)[args.type].seconds;
 }
 
@@ -178,6 +209,7 @@ export function createLiveMock(args: PickArgs & { now: number }): LiveMock {
     limitSecs,
     questionShownAt: args.now,
   };
+  if (args.type === MockType.Topic && args.topic) return { ...live, topic: args.topic };
   return args.type === MockType.Section && args.section ? { ...live, section: args.section } : live;
 }
 
@@ -237,6 +269,7 @@ export function finishLiveMock(live: LiveMock, exam: Pick<Exam, 'bank' | 'markin
     usedMs: Math.min(now, done.endsAt) - done.startedAt,
     limitSecs: done.limitSecs,
   };
+  if (done.topic) return { ...record, topic: done.topic };
   return done.section ? { ...record, section: done.section } : record;
 }
 

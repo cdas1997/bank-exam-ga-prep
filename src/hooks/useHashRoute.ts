@@ -6,6 +6,7 @@ export type Route =
   | { name: 'bank' }
   | { name: 'set'; key: string; filter: SetFilter }
   | { name: 'mocks' }
+  | { name: 'topics' }
   | { name: 'mock' }
   | { name: 'review'; id: string }
   | { name: 'qa'; key: string | null }
@@ -30,6 +31,7 @@ export function parseRoute(hash: string): Route {
   const h = hash.replace(/^#/, '');
   if (h === 'bank') return { name: 'bank' };
   if (h === 'mocks') return { name: 'mocks' };
+  if (h === 'topics') return { name: 'topics' };
   if (h === 'mock') return { name: 'mock' };
   if (h === 'qa') return { name: 'qa', key: null };
   if (h === 'learn') return { name: 'learn', key: null };
@@ -55,6 +57,8 @@ export function routeHref(route: Route): string {
       return '#bank';
     case 'mocks':
       return '#mocks';
+    case 'topics':
+      return '#topics';
     case 'mock':
       return '#mock';
     case 'review':
