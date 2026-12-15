@@ -74,7 +74,7 @@ export function SiteHeader({ active, brand, countdown, user, showLearn, showTopi
         <nav className={`tabs${tabs.length > 4 ? ' tabs-6' : ''}`} aria-label="Sections">
           {tabs.map((t) => (
             <a key={t.key} className="tab" href={t.href} aria-current={t.key === active ? 'page' : undefined}>
-              {ICONS[t.key]}
+              <span className="tab-icon">{ICONS[t.key]}</span>
               <span className="tab-long">{t.label}</span>
               <span className="tab-short">{t.short}</span>
             </a>
@@ -87,6 +87,12 @@ export function SiteHeader({ active, brand, countdown, user, showLearn, showTopi
             <span className="tab-short">Exams</span>
           </button>
         </nav>
+        <button type="button" className="headswitch" onClick={onSwitchExam} aria-label="Switch exam">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7 4 3 8l4 4M3 8h14M17 12l4 4-4 4M21 16H7" />
+          </svg>
+          <span>Exams</span>
+        </button>
         <button type="button" className="userbtn" onClick={onSwitchUser} aria-label={`Signed in as ${user}. Switch user`}>
           <span className="username">{user}</span>
           <span className="avatar" aria-hidden="true">

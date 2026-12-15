@@ -33,7 +33,7 @@ function TopicCard({ row, mocks, exam, disabled }: TopicCardProps) {
     <div className={`setcard${last ? ' is-taken' : ''}`}>
       <h3>{name}</h3>
       <span className="spec">
-        {row.count} Q · {formatClock(setSeconds(row.count, exam.paper))} · PDF Q {row.from}–{row.to}
+        {row.count} Q · {formatClock(setSeconds(row.count, exam.paper))} · <span className="nowrap">PDF Q {row.from}–{row.to}</span>
       </span>
       {last && best !== null ? (
         <p className="setstate">

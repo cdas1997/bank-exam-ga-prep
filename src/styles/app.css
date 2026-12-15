@@ -514,3 +514,30 @@ a.task-text:hover { text-decoration: underline; }
 @keyframes wish-fall { 0% { opacity: 0; transform: translateY(-40px) rotate(0); } 10% { opacity: 1; } 100% { opacity: 0; transform: translateY(100vh) rotate(540deg); } }
 @keyframes wish-beat { 0%, 40%, 100% { transform: scale(1); } 15% { transform: scale(1.16); } 28% { transform: scale(1.06); } }
 @keyframes wish-up { 0% { opacity: 0; transform: translateY(0) scale(.6); } 20% { opacity: .95; } 100% { opacity: 0; transform: translateY(-70px) scale(1.1); } }
+
+/* Phone tab bar: switching exams moves to the header, so the bar holds only the course's own sections. */
+.headswitch { display: none; }
+.tab-icon { display: inline-grid; place-items: center; }
+@media (max-width: 900px) {
+  .tabs .tab-switch { display: none; }
+  .headswitch { display: inline-flex; flex: none; align-items: center; gap: 5px; min-height: 44px; padding: 0 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink-2); font: 600 13px var(--f-body); cursor: pointer; }
+  .headswitch svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+  .tabs { padding: 6px 6px calc(8px + env(safe-area-inset-bottom, 0px)); box-shadow: 0 -4px 16px rgba(10, 18, 34, 0.06); }
+  .tab, .tabs-6 .tab { min-height: 60px; gap: 4px; padding: 4px 2px; font-size: 12px; font-weight: 600; color: var(--ink-2); border-radius: 12px; -webkit-tap-highlight-color: transparent; }
+  .tab .tab-icon { width: 56px; height: 30px; border-radius: 999px; }
+  .tab svg { width: 22px; height: 22px; }
+  .tab[aria-current="page"] { background: none; color: var(--accent); font-weight: 700; }
+  .tab[aria-current="page"] .tab-icon { background: var(--accent-soft); }
+  .tab:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+  .with-tabs .stack { padding-bottom: 120px; }
+}
+@media (max-width: 900px) and (prefers-reduced-motion: no-preference) {
+  .tab .tab-icon { transition: background-color .2s ease; }
+  .tab:active .tab-icon { transform: scale(.92); }
+}
+@media (max-width: 420px) {
+  .tab .tab-icon { width: 48px; }
+  .headswitch span { display: none; }
+  .headswitch { padding: 0 11px; }
+}
+.nowrap { white-space: nowrap; }
