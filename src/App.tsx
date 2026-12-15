@@ -5,7 +5,7 @@ import { EXAMS, examByKey, examInfoByKey } from '@/data';
 import { AnalysisPage } from '@/features/analysis';
 import { LoginPage } from '@/features/auth';
 import { BankPage, QuestionSetPage } from '@/features/bank';
-import { ExamPickerPage } from '@/features/exams';
+import { ExamPickerPage, ExamWishes } from '@/features/exams';
 import { LearnPage, NotePage, PlanPage } from '@/features/learn';
 import { MockReview, MocksPage, RunningMock } from '@/features/mocks';
 import { QaPage } from '@/features/qa';
@@ -35,6 +35,10 @@ function handlePickExam(examKey: ExamKey): void {
   window.scrollTo(0, 0);
 }
 
+function handleCloseWish(): void {
+  profileStore.closeWish();
+}
+
 export function App() {
   const hash = useHash();
   const route = parseRoute(hash);
@@ -50,6 +54,7 @@ export function App() {
   const liveExpired = exam !== null && live !== null && live.endsAt <= now;
   const showRunning = route.name === 'mock' && isLiveRunning(live, now);
   const inCourse = Boolean(user && exam);
+  const wish = useProfileState((s) => s.wish);
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -96,6 +101,7 @@ export function App() {
         onSwitchUser={() => profileStore.logout()}
       />
       <Page route={route} exam={exam} user={user} now={now} storageOk={storageOk} />
+      {wish ? <ExamWishes exam={exam} user={user} now={now} onClose={handleCloseWish} /> : null}
     </div>
   );
 }

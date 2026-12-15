@@ -1,0 +1,349 @@
+{
+ "verdicts": [
+  {
+   "key": "bf-regulators",
+   "q": "As of December 2026, who is the Chairman of the Securities and Exchange Board of India (SEBI)?",
+   "verdict": "ok",
+   "note": "Pandey SEBI chair since Mar 2025; still in office per Oct 2026 reports (Kotak Neo, Business Today). Blind agrees."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "SEBI Chairman Tuhin Kanta Pandey announced on 28 October 2026 that from 1 November 2026 which type of mutual fund plan would be the default on AMC digital platforms?",
+   "verdict": "ok",
+   "note": "Business Today 29 Oct 2026, Moneylife, CafeMutual: Pandey on 28 Oct announced direct plans default on AMC platforms from 1 Nov. Blind agrees."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "The SEBI Board, at its 215th meeting on 24 September 2026, approved new regulations to replace the 2020 regulations for which market intermediaries?",
+   "verdict": "ok",
+   "note": "SEBI PR 59/2026 and Business Today/Outlook Money 24 Sep 2026: PMS Regulations 2026 replace 2020 rules; settlement regs also approved. Blind agrees."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "The SEBI Act, which gave SEBI statutory powers, was passed in which year?",
+   "verdict": "ok",
+   "note": "Static; SEBI Act 1992."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "SEBI's 'SCORES' is a web-based system meant for:",
+   "verdict": "ok",
+   "note": "Static; SCORES = SEBI Complaints Redress System."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "Who is the Chairman of the Insurance Regulatory and Development Authority of India (IRDAI) as of December 2026?",
+   "verdict": "ok",
+   "note": "Seth took charge 1 Sep 2025 (Business Standard); still speaking as IRDAI chairman on 19 Nov 2026. Blind agrees."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "Under the Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025, up to what percentage of foreign investment is allowed in Indian insurers, with the provisions in force from 5 February 2026?",
+   "verdict": "ok",
+   "note": "India Briefing, Skadden, Business Today: 100% FDI in insurers effective 5 Feb 2026. Blind agrees."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "The headquarters of IRDAI is located in:",
+   "verdict": "ok",
+   "note": "Static; Hyderabad."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "Who is the Chairperson of the Pension Fund Regulatory and Development Authority (PFRDA) as of December 2026?",
+   "verdict": "ok",
+   "note": "PFRDA release 20 Jun 2025; no successor reported. Blind agrees."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "The PFRDA was given statutory status by an Act of Parliament passed in which year?",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "From which date was the National Pension System (NPS) opened to all citizens of India on a voluntary basis?",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "Under the Atal Pension Yojana (APY), a person can join in the age group of:",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "The National Bank for Agriculture and Rural Development (NABARD) was established in which year?",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "The SHG-Bank Linkage Programme, a major microfinance initiative, was launched by which institution in 1992?",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "Who is the Chairman and Managing Director of the Small Industries Development Bank of India (SIDBI) as of late 2026?",
+   "verdict": "ok",
+   "note": "SIDBI site and AR 2025-26: Mittal CMD, term to 26 Jul 2027. Blind agrees."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "The head office of SIDBI is located in:",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "Export-Import Bank of India (Exim Bank), the apex financier of foreign trade, began operations in which year?",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "Since August 2019, which body regulates housing finance companies (HFCs), a function earlier held by the National Housing Bank (NHB)?",
+   "verdict": "fix",
+   "note": "Answer correct. Explanation error: since 2019 NHB is wholly owned by the Government of India (RBI's stake transferred), not an RBI subsidiary.",
+   "fix": {
+    "explanation": "Regulation of HFCs moved from NHB to the RBI in August 2019. NHB, set up in 1988 with its head office in New Delhi, is now wholly owned by the Government of India and mainly refinances housing lenders. Source: NHB."
+   }
+  },
+  {
+   "key": "bf-regulators",
+   "q": "Under the DICGC's Risk-Based Premium framework, in force from 1 April 2026, what is the annual premium range per Rs 100 of assessable deposits?",
+   "verdict": "ok",
+   "note": "Key D right, blind C wrong: DICGC Feb 2026 circular and RBI prid=62183 give card rates 8/10/11/12 paise per Rs 100 for categories A-D, from 1 Apr 2026."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "Whom does the DICGC charge the deposit insurance premium?",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "NPCI deferred on 13 October 2026, until after Diwali, which proposed charge that was due from 15 October 2026?",
+   "verdict": "ok",
+   "note": "Deccan Herald, The Week, Moneylife 13 Oct 2026: 0.4% MDR on P2M above Rs 2,000 deferred till after Diwali. Blind agrees. Option A is wrong as worded ('every' transaction)."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "As per NPCI data, how many UPI transactions were recorded in November 2026?",
+   "verdict": "ok",
+   "note": "Business Today, Inc42, Free Press Journal, DD India 1 Dec 2026 all give 24.72 bn (Oct 25.47 bn). Blind agrees."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "Who is the Chairperson of the International Financial Services Centres Authority (IFSCA), whose tenure was extended in August 2026 till October 2028?",
+   "verdict": "ok",
+   "note": "eGov, The Secretariat, Indian Masterminds Aug 2026: extended to 24 Oct 2028. Blind agrees."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "The Competition Commission of India (CCI) was established under which Act?",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "Who is the Chairperson of the Competition Commission of India (CCI)?",
+   "verdict": "ok",
+   "note": "CCI site shows Ravneet Kaur as Chairperson in events through Oct 2026. Blind agrees."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "On 14 October 2026 the Union Cabinet approved sale of a 60.72% stake in IDBI Bank to a subsidiary of which company?",
+   "verdict": "ok",
+   "note": "DD News, Moneylife, Business Today 14 Oct 2026. Blind agrees."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "What is the approximate value of the deal in which a Fairfax subsidiary will buy 60.72% of IDBI Bank, approved by the Cabinet in October 2026?",
+   "verdict": "ok",
+   "note": "DD News, Moneylife, DT Next: Rs 52,878 crore at Rs 81/share; Govt 15% + LIC 19% retained. Blind agrees."
+  },
+  {
+   "key": "bf-regulators",
+   "q": "In September 2026, the RBI allowed LIC to raise its holding in ICICI Bank up to what percentage?",
+   "verdict": "ok",
+   "note": "Outlook Business, Free Press Journal, Tribune: RBI letter 4 Sep 2026, up to 9.99%, one-year window. Blind agrees."
+  },
+  {
+   "key": "bf-terms",
+   "q": "A loan account is classified as a Non-Performing Asset (NPA) when interest or principal stays overdue for more than:",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-terms",
+   "q": "Under RBI's early-recognition framework, an account overdue for 45 days is classified as:",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-terms",
+   "q": "An asset that has remained in the sub-standard category for 12 months is classified as a:",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-terms",
+   "q": "The Cash Reserve Ratio (CRR) is the percentage of a bank's Net Demand and Time Liabilities (NDTL) that it must keep:",
+   "verdict": "ok",
+   "note": "Static; tests concept only (CRR rate itself is 3%)."
+  },
+  {
+   "key": "bf-terms",
+   "q": "The Statutory Liquidity Ratio (SLR) requires banks to hold a share of NDTL in liquid assets. Which of these can NOT be counted towards SLR?",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-terms",
+   "q": "After the RBI MPC decision of 4 December 2026, what is the rate of the Standing Deposit Facility (SDF)?",
+   "verdict": "ok",
+   "note": "Key C right, blind A wrong: RBI MPC resolution prid=64116 gives repo 6.00%, SDF 5.75%, MSF/Bank Rate 6.25%."
+  },
+  {
+   "key": "bf-terms",
+   "q": "In the RBI's policy corridor, the Marginal Standing Facility (MSF) rate is set how far above the repo rate?",
+   "verdict": "ok",
+   "note": "Static; MSF = repo + 25 bps, matches prid=64116."
+  },
+  {
+   "key": "bf-terms",
+   "q": "As per RBI's Basel III norms for Indian banks, what is the minimum Total Capital (CRAR) to be held as a percentage of risk-weighted assets?",
+   "verdict": "fix",
+   "note": "Answer correct. Removed unverified Oct 2026 leverage-ratio claim from explanation.",
+   "fix": {
+    "explanation": "Indian banks must hold at least 9% total capital, of which CET1 is at least 5.5%, plus a 2.5% capital conservation buffer; the Basel Committee minimum is 8%. Source: RBI Master Direction on capital adequacy."
+   }
+  },
+  {
+   "key": "bf-terms",
+   "q": "The Capital Conservation Buffer (CCB) that Indian banks must hold under Basel III, over and above minimum capital, is:",
+   "verdict": "fix",
+   "note": "Answer correct. Removed unverified '23 Nov 2026 list' date from explanation.",
+   "fix": {
+    "explanation": "CCB is 2.5% of RWAs in CET1, taking the total requirement to 11.5%. D-SIBs such as SBI, HDFC Bank and ICICI Bank hold an extra CET1 surcharge. Source: RBI Master Direction on capital adequacy."
+   }
+  },
+  {
+   "key": "bf-terms",
+   "q": "In banking, the 'CASA ratio' measures the share of a bank's total deposits held in:",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-terms",
+   "q": "As per RBI, what is the minimum amount that can be remitted through RTGS?",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-terms",
+   "q": "The Unique Transaction Reference (UTR) number of an RTGS transaction has how many characters?",
+   "verdict": "ok",
+   "note": "Static; RBI FAQ: UTR is 22 characters."
+  },
+  {
+   "key": "bf-terms",
+   "q": "RTGS became available on a 24x7x365 basis from which date?",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-terms",
+   "q": "NEFT settlement happens in:",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-terms",
+   "q": "'UPI Tap & Pay', unveiled by NPCI at Global Fintech Fest 2026, allows payments up to what amount without entering a PIN?",
+   "verdict": "ok",
+   "note": "Key B right, blind A wrong: Business Today 11 Sep 2026, Outlook Money, GKToday: UPI Tap & Pay PIN-less up to Rs 5,000, launched at GFF 2026."
+  },
+  {
+   "key": "bf-terms",
+   "q": "From 7 August 2026, NPCI allows UPI payments up to what amount per transaction to be approved by on-device biometrics instead of a PIN?",
+   "verdict": "ok",
+   "note": "Key A right, blind B wrong: NPCI notice 3 Jul 2026 (TeamLease RegTech) raised on-device biometric limit Rs 5,000 -> Rs 10,000 effective 7 Aug 2026; corroborated by app explainers."
+  },
+  {
+   "key": "bf-terms",
+   "q": "A cheque is valid for how long from the date of issue, after which it is called a stale cheque?",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-terms",
+   "q": "As per RBI KYC norms, how often must KYC be periodically updated for high-risk customers?",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-terms",
+   "q": "Under the Liberalised Remittance Scheme (LRS), a resident individual can remit up to how much per financial year?",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-terms",
+   "q": "Deposit insurance by the DICGC covers each depositor in a bank up to what amount, a limit unchanged by the Risk-Based Premium system of April 2026?",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-terms",
+   "q": "A Certificate of Deposit (CD) is a negotiable, unsecured money market instrument issued by:",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-terms",
+   "q": "Commercial Paper (CP) is best described as:",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-terms",
+   "q": "Treasury bills are issued by the Government of India for how many days at the longest?",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-terms",
+   "q": "In the call money market, funds are borrowed and lent for:",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-terms",
+   "q": "Bima Sugam, on which IRDAI told insurers in November 2026 to list the new four-layer motor insurance products from 15 December 2026, is a:",
+   "verdict": "ok",
+   "note": "Morung Express 4 Nov 2026 confirms products on Bima Sugam from 15 Dec 2026; Bima Sugam is the IRDAI electronic insurance marketplace."
+  },
+  {
+   "key": "bf-terms",
+   "q": "The standard settlement cycle for equity trades on Indian stock exchanges, regulated by SEBI, is:",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-terms",
+   "q": "The IFSC code used for NEFT/RTGS transfers consists of how many characters, with the fifth being zero?",
+   "verdict": "ok",
+   "note": "Static."
+  },
+  {
+   "key": "bf-terms",
+   "q": "The repo rate is the rate at which the RBI:",
+   "verdict": "ok",
+   "note": "Static; repo 6.00% per prid=64116."
+  }
+ ]
+}

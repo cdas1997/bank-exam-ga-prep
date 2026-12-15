@@ -3,11 +3,13 @@ import { examByKey, examInfoByKey, loadExam } from '@/data';
 import { accrueTime, createLiveMock, finishLiveMock, goToQuestion, trimMocks } from '@/lib/mock';
 import { attemptedSets, unlockedBank } from '@/lib/bank';
 import { emptyProfile, rescore } from '@/lib/profile';
-import { MockType, type Exam, type ExamKey, type LiveMock, type MockRecord, type Profile, type StudyMode, type TopicGroup } from '@/lib/types';
-import { getCurrentExam, getCurrentUser, loadProfile, saveProfile, setCurrentExam, setCurrentUser } from '@/services/storage';
+import { ExamKey, MockType, type Exam, type LiveMock, type MockRecord, type Profile, type StudyMode, type TopicGroup } from '@/lib/types';
+import { getCurrentExam, getCurrentUser, hasSeenWish, loadProfile, markWishSeen, saveProfile, setCurrentExam, setCurrentUser } from '@/services/storage';
 
 /** Enough for every paper set to be taken several times without the oldest attempts dropping out. */
 const MAX_MOCKS_KEPT = 80;
+/** Courses that greet each user with best wishes the first time they open them. */
+const WISH_EXAMS: ReadonlySet<ExamKey> = new Set([ExamKey.IbpsClerk]);
 
 export type ProfileState = {
   user: string | null;
@@ -17,6 +19,8 @@ export type ProfileState = {
   /** the chosen course's questions are still downloading: nothing is saved until they arrive */
   loading: boolean;
   loadError: string | null;
+  /** the first-visit best wishes are showing */
+  wish: boolean;
 };
 
 function readProfile(user: string | null, exam: Exam | null): Profile {
@@ -24,7 +28,7 @@ function readProfile(user: string | null, exam: Exam | null): Profile {
   return rescore(loadProfile({ name: user, examKey: exam.key }, exam.knownIds), exam);
 }
 
-let state: ProfileState = { user: null, examKey: null, profile: emptyProfile(), storageOk: true, loading: false, loadError: null };
+let state: ProfileState = { user: null, examKey: null, profile: emptyProfile(), storageOk: true, loading: false, loadError: null, wish: false };
 const listeners = new Set<() => void>();
 
 function activeExam(): Exam | null {
@@ -48,12 +52,13 @@ function update(fn: (p: Profile) => Profile): void {
 
 /** Opens a course: at once when its questions are in memory, otherwise after they download. */
 function enterExam(user: string, examKey: ExamKey): void {
+  const wish = WISH_EXAMS.has(examKey) && !hasSeenWish({ name: user, examKey });
   const ready = examByKey(examKey);
   if (ready) {
-    emit({ ...state, user, examKey, profile: readProfile(user, ready), storageOk: true, loading: false, loadError: null });
+    emit({ ...state, user, examKey, profile: readProfile(user, ready), storageOk: true, loading: false, loadError: null, wish });
     return;
   }
-  emit({ ...state, user, examKey, profile: emptyProfile(), storageOk: true, loading: true, loadError: null });
+  emit({ ...state, user, examKey, profile: emptyProfile(), storageOk: true, loading: true, loadError: null, wish });
   loadExam(examKey).then(
     (exam) => {
       if (state.user !== user || state.examKey !== examKey) return;
@@ -87,12 +92,12 @@ export const profileStore = {
   login(name: string): void {
     setCurrentUser(name);
     setCurrentExam(null);
-    emit({ user: name, examKey: null, profile: emptyProfile(), storageOk: true, loading: false, loadError: null });
+    emit({ user: name, examKey: null, profile: emptyProfile(), storageOk: true, loading: false, loadError: null, wish: false });
   },
   logout(): void {
     setCurrentUser(null);
     setCurrentExam(null);
-    emit({ user: null, examKey: null, profile: emptyProfile(), storageOk: true, loading: false, loadError: null });
+    emit({ user: null, examKey: null, profile: emptyProfile(), storageOk: true, loading: false, loadError: null, wish: false });
   },
   selectExam(examKey: ExamKey): void {
     const info = examInfoByKey(examKey);
@@ -103,7 +108,12 @@ export const profileStore = {
   /** Back to the exam choice; the course's progress stays saved. */
   leaveExam(): void {
     setCurrentExam(null);
-    emit({ ...state, examKey: null, profile: emptyProfile(), storageOk: true, loading: false, loadError: null });
+    emit({ ...state, examKey: null, profile: emptyProfile(), storageOk: true, loading: false, loadError: null, wish: false });
+  },
+  /** Closes the best wishes for good: they show once per user and course. */
+  closeWish(): void {
+    if (state.user && state.examKey) markWishSeen({ name: state.user, examKey: state.examKey });
+    emit({ ...state, wish: false });
   },
   answer(questionId: string, choice: number): void {
     const now = Date.now();

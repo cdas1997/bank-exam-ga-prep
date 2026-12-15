@@ -1,0 +1,1006 @@
+{
+ "batches": [
+  {
+   "key": "ca-international",
+   "name": "International affairs & summits",
+   "questions": [
+    {
+     "q": "The 21st G20 Leaders' Summit of 14-15 December 2026, held under the US presidency, is hosted at which venue?",
+     "options": [
+      "Trump National Doral, Miami",
+      "Mar-a-Lago, Palm Beach",
+      "Camp David, Maryland",
+      "Waldorf Astoria, New York"
+     ],
+     "answer": "A",
+     "explanation": "The US holds the 2026 G20 presidency and hosts the summit at Trump National Doral, Miami, on 14-15 December 2026. PM Modi attended at President Trump's invitation. The 2025 summit was in Johannesburg. Source: All India Radio (newsonair), 12 Dec 2026.",
+     "likely": 5,
+     "fact": "The 2026 G20 Leaders' Summit is hosted at Trump National Doral, Miami.",
+     "event_date": "2026-12-14",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/miami-pm-modi-to-participate-in-g20-leaders-summit-on-invitation-of-president-trump/",
+     "second_source_url": "https://www.greaterkashmir.com/national/pm-to-attend-g20-summit-at-trumps-invite-12903333",
+     "confidence": "high"
+    },
+    {
+     "q": "The United Kingdom takes over the G20 presidency in 2027. In which city will the 2027 G20 Leaders' Summit be held?",
+     "options": [
+      "London",
+      "Edinburgh",
+      "Manchester",
+      "Birmingham"
+     ],
+     "answer": "C",
+     "explanation": "The UK government announced that world leaders will meet at Manchester Central in November 2027, after the US presidency of 2026. The 2025 summit was in Johannesburg. Source: UK Government (gov.uk), 22 Sep 2026.",
+     "likely": 4,
+     "fact": "The 2027 G20 summit under the UK presidency will be in Manchester.",
+     "event_date": "2026-09-22",
+     "kind": "news",
+     "source_url": "https://www.gov.uk/government/news/manchester-to-host-world-leaders-at-the-2027-g20-summit",
+     "second_source_url": "https://www.itv.com/news/granada/2026-09-22/manchester-to-host-world-leaders-at-g20-international-summit-in-2027",
+     "confidence": "high"
+    },
+    {
+     "q": "The first G20 Leaders' Summit ever held on the African continent (November 2025) took place in which city?",
+     "options": [
+      "Cape Town",
+      "Johannesburg",
+      "Nairobi",
+      "Durban"
+     ],
+     "answer": "B",
+     "explanation": "South Africa hosted the 2025 summit in Johannesburg, the first G20 summit in Africa; the US boycotted it. The UK announced there that it would hold the 2027 presidency. Source: PBS NewsHour, Nov 2025.",
+     "likely": 3,
+     "fact": "The first G20 summit in Africa (Nov 2025) was held in Johannesburg.",
+     "event_date": "2025-11-23",
+     "kind": "static-news",
+     "source_url": "https://www.pbs.org/newshour/world/g20-summit-in-south-africa-ends-with-glaring-u-s-absence-after-trumps-boycott",
+     "second_source_url": "https://www.narendramodi.in/prime-minister-narendra-modi-participates-in-g20-summit-in-johannesburg-twenty-twenty-five-599825",
+     "confidence": "high"
+    },
+    {
+     "q": "What was the theme of the 18th BRICS Summit hosted by India in New Delhi on 12-13 September 2026?",
+     "options": [
+      "Strengthening Multilateralism for Just Global Development and Security",
+      "Strengthening Global South Cooperation for Inclusive Governance",
+      "Partnership for Mutually Accelerated Growth and Inclusive Multilateralism",
+      "Building for Resilience, Innovation, Cooperation and Sustainability"
+     ],
+     "answer": "D",
+     "explanation": "India's chairship theme was 'Building for Resilience, Innovation, Cooperation and Sustainability', and the leaders adopted the New Delhi Declaration. The 2025 chair was Brazil (Rio de Janeiro). Source: PM India, 12 Sep 2026.",
+     "likely": 5,
+     "fact": "The 18th BRICS Summit theme was 'Building for Resilience, Innovation, Cooperation and Sustainability'.",
+     "event_date": "2026-09-12",
+     "kind": "news",
+     "source_url": "https://www.pmindia.gov.in/en/news_updates/brics-new-delhi-declaration-building-for-resilience-innovation-cooperation-and-sustainability/",
+     "second_source_url": "https://www.business-standard.com/india-news/brics-summit-2026-india-chairship-new-delhi-global-south-priorities-themes-126090901024_1.html",
+     "confidence": "high"
+    },
+    {
+     "q": "Which country takes over the BRICS chairship from India and will host the 19th BRICS Summit in 2027?",
+     "options": [
+      "China",
+      "Russia",
+      "Brazil",
+      "South Africa"
+     ],
+     "answer": "A",
+     "explanation": "At New Delhi in September 2026 the leaders backed China's BRICS presidency and the 19th summit in China in 2027. India chaired in 2026 after Brazil in 2025. Source: CGTN, 13 Sep 2026.",
+     "likely": 5,
+     "fact": "China chairs BRICS in 2027 and hosts the 19th summit.",
+     "event_date": "2026-09-13",
+     "kind": "news",
+     "source_url": "https://news.cgtn.com/news/2026-09-13/BRICS-leaders-adopt-joint-declaration-at-summit-in-New-Delhi-1QoAlV0NwJ2/share_amp.html",
+     "second_source_url": "https://www.aljazeera.com/news/2026/9/13/brics-summit-2026-what-are-the-key-takeaways",
+     "confidence": "high"
+    },
+    {
+     "q": "What was the document adopted at the 18th BRICS Summit in New Delhi on 12 September 2026 called?",
+     "options": [
+      "Delhi Accord on Global South",
+      "Bharat Mandapam Charter",
+      "New Delhi Declaration",
+      "Rio-Delhi Compact"
+     ],
+     "answer": "C",
+     "explanation": "The BRICS leaders unanimously adopted the New Delhi Declaration on the first day of the summit. The 2025 summit was in Rio de Janeiro. Source: All India Radio (newsonair), 12 Sep 2026.",
+     "likely": 4,
+     "fact": "The 18th BRICS Summit adopted the 'New Delhi Declaration'.",
+     "event_date": "2026-09-12",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/brics-nations-unanimously-adopted-new-delhi-declaration-on-1st-day-of-brics-summit-2026/",
+     "second_source_url": "https://www.pmindia.gov.in/en/news_updates/brics-new-delhi-declaration-building-for-resilience-innovation-cooperation-and-sustainability/",
+     "confidence": "high"
+    },
+    {
+     "q": "The 18th BRICS Summit of September 2026 was held at which venue in New Delhi?",
+     "options": [
+      "Vigyan Bhawan",
+      "Bharat Mandapam",
+      "Yashobhoomi",
+      "Hyderabad House"
+     ],
+     "answer": "B",
+     "explanation": "India hosted the summit at Bharat Mandapam, Pragati Maidan, New Delhi, on 12-13 September 2026. India's own AI Impact Summit in February 2026 was held at the same venue. Source: Business Standard, 9 Sep 2026.",
+     "likely": 3,
+     "fact": "The 18th BRICS Summit was held at Bharat Mandapam.",
+     "event_date": "2026-09-12",
+     "kind": "news",
+     "source_url": "https://www.business-standard.com/india-news/brics-summit-2026-india-chairship-new-delhi-global-south-priorities-themes-126090901024_1.html",
+     "second_source_url": "https://www.pmindia.gov.in/en/news_updates/brics-new-delhi-declaration-building-for-resilience-innovation-cooperation-and-sustainability/",
+     "confidence": "medium"
+    },
+    {
+     "q": "The 26th Meeting of the SCO Council of Heads of State (31 August-1 September 2026), marking 25 years of the organisation, was held in which country?",
+     "options": [
+      "Kazakhstan",
+      "Uzbekistan",
+      "Tajikistan",
+      "Kyrgyzstan"
+     ],
+     "answer": "D",
+     "explanation": "The summit was held in Bishkek, Kyrgyzstan, and adopted the Bishkek Declaration on the 25th anniversary of the SCO. The 2025 summit was in Tianjin, China. Source: SCO Secretariat, 1 Sep 2026.",
+     "likely": 4,
+     "fact": "The 2026 SCO summit was held in Bishkek, Kyrgyzstan.",
+     "event_date": "2026-09-01",
+     "kind": "news",
+     "source_url": "https://eng.sectsco.org/20260901/2493609.html",
+     "second_source_url": "https://tribune.com.pk/story/2626913/1",
+     "confidence": "high"
+    },
+    {
+     "q": "Which country took over the SCO chairmanship from Kyrgyzstan after the Bishkek summit of September 2026?",
+     "options": [
+      "Russia",
+      "Pakistan",
+      "India",
+      "Iran"
+     ],
+     "answer": "B",
+     "explanation": "Pakistan holds the chair for 2026-27 and is expected to host the next Council of Heads of State. Kyrgyzstan chaired after the Tianjin summit of 2025. Source: Caliber.Az, Sep 2026.",
+     "likely": 4,
+     "fact": "Pakistan took over the SCO chairmanship in 2026.",
+     "event_date": "2026-09-01",
+     "kind": "news",
+     "source_url": "https://caliber.az/en/post/pakistan-takes-over-sco-chairmanship-from-kyrgyzstan",
+     "second_source_url": "https://tribune.com.pk/story/2626913/1",
+     "confidence": "medium"
+    },
+    {
+     "q": "The 23rd ASEAN-India Summit, attended by PM Modi on 17 November 2026, was held in which city?",
+     "options": [
+      "Kuala Lumpur",
+      "Jakarta",
+      "Manila",
+      "Bangkok"
+     ],
+     "answer": "C",
+     "explanation": "The Philippines, as ASEAN chair for 2026, hosted the summit in Manila at the invitation of President Ferdinand Marcos Jr. Modi also joined the 21st East Asia Summit the same day. Source: PM India, 17 Nov 2026.",
+     "likely": 5,
+     "fact": "The 23rd ASEAN-India Summit was held in Manila on 17 Nov 2026.",
+     "event_date": "2026-11-17",
+     "kind": "news",
+     "source_url": "https://www.pmindia.gov.in/?p=16980264",
+     "second_source_url": "https://www.outlookindia.com/international/pm-modi-asean-summit-india-growth-prosperity-act-east-policy-manila-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "Which country chairs ASEAN in 2026?",
+     "options": [
+      "Philippines",
+      "Malaysia",
+      "Singapore",
+      "Vietnam"
+     ],
+     "answer": "A",
+     "explanation": "The Philippines holds the 2026 ASEAN chair and hosted the ASEAN-India and East Asia Summits in Manila in November 2026. Malaysia chaired in 2025. Source: PM India, 17 Nov 2026.",
+     "likely": 4,
+     "fact": "The Philippines is ASEAN chair for 2026.",
+     "event_date": "2026-11-17",
+     "kind": "news",
+     "source_url": "https://www.pmindia.gov.in/?p=16980264",
+     "second_source_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/23rd-asean-india-summit-and-21st-east-asia-summit/print_manually",
+     "confidence": "high"
+    },
+    {
+     "q": "The 23rd ASEAN-India Summit reviewed progress on the ASEAN-India Plan of Action for which period?",
+     "options": [
+      "2021-2025",
+      "2026-2030",
+      "2024-2028",
+      "2026-2035"
+     ],
+     "answer": "B",
+     "explanation": "The summit reviewed the Comprehensive Strategic Partnership and the ASEAN-India Plan of Action 2026-2030. Modi said India's growth and ASEAN's prosperity are linked under Act East Policy. Source: PM India, 17 Nov 2026.",
+     "likely": 3,
+     "fact": "The ASEAN-India Plan of Action covers 2026-2030.",
+     "event_date": "2026-11-17",
+     "kind": "news",
+     "source_url": "https://www.pmindia.gov.in/?p=16980264",
+     "second_source_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/23rd-asean-india-summit-and-21st-east-asia-summit/print_manually",
+     "confidence": "high"
+    },
+    {
+     "q": "Along with the 23rd ASEAN-India Summit, PM Modi on 17 November 2026 also took part in which summit in Manila?",
+     "options": [
+      "19th G20 Summit",
+      "7th BIMSTEC Summit",
+      "14th Quad Summit",
+      "21st East Asia Summit"
+     ],
+     "answer": "D",
+     "explanation": "The East Asia Summit, the leaders-led forum of ASEAN and eight partners including India, held its 21st edition on the same day. India is a member since its first edition in 2005. Source: Drishti IAS, 18 Nov 2026.",
+     "likely": 3,
+     "fact": "The 21st East Asia Summit was held in Manila on 17 Nov 2026.",
+     "event_date": "2026-11-17",
+     "kind": "news",
+     "source_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/23rd-asean-india-summit-and-21st-east-asia-summit/print_manually",
+     "second_source_url": "https://www.pmindia.gov.in/?p=16980264",
+     "confidence": "high"
+    },
+    {
+     "q": "COP31, the UN climate conference of November 2026, was held in which city?",
+     "options": [
+      "Belem",
+      "Antalya",
+      "Baku",
+      "Adelaide"
+     ],
+     "answer": "B",
+     "explanation": "COP31 was held in Antalya, Turkiye, from 9 November and closed on 22 November 2026 after an extension. COP30 was at Belem, Brazil. Source: UNFCCC, Nov 2026.",
+     "likely": 4,
+     "fact": "COP31 was held in Antalya, Turkiye.",
+     "event_date": "2026-11-22",
+     "kind": "news",
+     "source_url": "https://unfccc.int/node/665908",
+     "second_source_url": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya-",
+     "confidence": "high"
+    },
+    {
+     "q": "Which country will host COP32, the 2027 UN climate conference?",
+     "options": [
+      "Nigeria",
+      "India",
+      "Ethiopia",
+      "Brazil"
+     ],
+     "answer": "C",
+     "explanation": "COP32 will be held in Addis Ababa, Ethiopia, in November 2027, carrying over issues left unresolved at COP31. Source: Earth Negotiations Bulletin (IISD), Nov 2026.",
+     "likely": 4,
+     "fact": "Ethiopia (Addis Ababa) hosts COP32 in 2027.",
+     "event_date": "2026-11-22",
+     "kind": "news",
+     "source_url": "https://enb.iisd.org/antalya-un-climate-change-conference-cop31-summary",
+     "second_source_url": "https://www.iisd.org/articles/statement/cop31-ends-without-antalya-pact-time-rebuild-trust",
+     "confidence": "high"
+    },
+    {
+     "q": "COP31 ended in November 2026 without adopting its proposed cover decision. What was this decision called?",
+     "options": [
+      "Antalya Pact",
+      "Belem Compact",
+      "Paris Charter",
+      "Antalya Roadmap"
+     ],
+     "answer": "A",
+     "explanation": "The 'Antalya Pact', named by Turkiye and Australia, was not adopted after the EU and five others objected over fossil-fuel phase-out and climate finance. Source: Carbon Brief, Nov 2026.",
+     "likely": 3,
+     "fact": "The Antalya Pact cover decision failed at COP31.",
+     "event_date": "2026-11-22",
+     "kind": "news",
+     "source_url": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya-",
+     "second_source_url": "https://www.iisd.org/articles/statement/cop31-ends-without-antalya-pact-time-rebuild-trust",
+     "confidence": "high"
+    },
+    {
+     "q": "At COP31 in Antalya, Turkiye held the COP presidency. Which country's minister led the negotiations as 'President of Negotiations'?",
+     "options": [
+      "Germany",
+      "Ethiopia",
+      "Brazil",
+      "Australia"
+     ],
+     "answer": "D",
+     "explanation": "Under a hosting compromise, Turkiye's Murat Kurum was COP31 President while Australia's Chris Bowen led negotiations. Source: Carbon Brief, Nov 2026.",
+     "likely": 3,
+     "fact": "Australia led the COP31 negotiations.",
+     "event_date": "2026-11-22",
+     "kind": "news",
+     "source_url": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya-",
+     "second_source_url": "https://enb.iisd.org/antalya-un-climate-change-conference-cop31-summary",
+     "confidence": "medium"
+    },
+    {
+     "q": "India and the European Union concluded negotiations on their Free Trade Agreement in which month of 2026?",
+     "options": [
+      "January",
+      "March",
+      "June",
+      "October"
+     ],
+     "answer": "A",
+     "explanation": "Negotiations were concluded at the political level on 27 January 2026; the EU Council cleared signing on 9 December 2026. Talks were launched in 2007. Source: European Commission, 29 Jan 2026.",
+     "likely": 4,
+     "fact": "India-EU FTA negotiations were concluded on 27 January 2026.",
+     "event_date": "2026-01-27",
+     "kind": "news",
+     "source_url": "https://intellectual-property-helpdesk.ec.europa.eu/news-events/news/eu-india-free-trade-agreement-concluded-major-global-trade-milestone-2026-01-29_en",
+     "second_source_url": "https://www.npr.org/2026/01/27/nx-s1-5689875/india-eu-trade-agreement",
+     "confidence": "high"
+    },
+    {
+     "q": "India and the EU first launched FTA negotiations in which year?",
+     "options": [
+      "2003",
+      "2010",
+      "2007",
+      "2013"
+     ],
+     "answer": "C",
+     "explanation": "Talks began in 2007, were suspended in 2013 and relaunched in 2022, before concluding on 27 January 2026. Source: Business Today, 10 Dec 2026.",
+     "likely": 3,
+     "fact": "India-EU FTA talks were first launched in 2007.",
+     "event_date": "2007-06-28",
+     "kind": "static-news",
+     "source_url": "https://www.businesstoday.in/world/story/brussels-greenlights-historic-eu-india-trade-pact-sets-december-16-signing-ceremony-572249-2026-12-10",
+     "second_source_url": "https://www.lovguiden.dk/en/det-offentlige/raadet-for-den-europaeiske-union/2026-12-09-eu-member-states-approve-signing-of-free-trade-agreement-with-india",
+     "confidence": "high"
+    },
+    {
+     "q": "Leaders described the India-EU FTA concluded in January 2026 as which of the following?",
+     "options": [
+      "The deal of the decade",
+      "The mother of all deals",
+      "The century pact",
+      "The Silk Route accord"
+     ],
+     "answer": "B",
+     "explanation": "The phrase 'mother of all deals' was used when the pact was clinched on 27 January 2026; the EU and India together are about a third of global trade. Source: NPR, 27 Jan 2026.",
+     "likely": 3,
+     "fact": "The India-EU FTA was called the 'mother of all deals'.",
+     "event_date": "2026-01-27",
+     "kind": "news",
+     "source_url": "https://www.npr.org/2026/01/27/nx-s1-5689875/india-eu-trade-agreement",
+     "second_source_url": "https://swarajyamag.com/news-brief/india-and-eu-set-to-sign-mother-of-all-deals-free-trade-pact-in-brussels-on-16-december",
+     "confidence": "high"
+    },
+    {
+     "q": "Under the India-New Zealand FTA, New Zealand has committed to facilitate how much investment into India over 15 years?",
+     "options": [
+      "USD 5 billion",
+      "USD 10 billion",
+      "USD 20 billion",
+      "USD 50 billion"
+     ],
+     "answer": "C",
+     "explanation": "Piyush Goyal said NZ will facilitate USD 20 billion in investment over 15 years, and NZ gives duty-free access to 100% of Indian exports. Source: All India Radio (newsonair), 19 Oct 2026.",
+     "likely": 4,
+     "fact": "NZ committed to USD 20 billion investment into India over 15 years.",
+     "event_date": "2026-10-19",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/india-new-zealand-fta-targets-doubling-bilateral-trade-to-%e2%82%b935000-crore-by-2030/",
+     "second_source_url": "https://chambers.com/articles/india-new-zealand-fta-2026-tariff-benefits-investment-opportunities-and-mobility-provisions",
+     "confidence": "high"
+    },
+    {
+     "q": "On which date was the India-New Zealand Free Trade Agreement signed in New Delhi in 2026?",
+     "options": [
+      "27 April",
+      "20 October",
+      "15 July",
+      "26 January"
+     ],
+     "answer": "A",
+     "explanation": "Goyal and NZ Trade Minister Todd McClay signed it on 27 April 2026; it came into force on 20 October 2026. Source: PIB, Apr 2026.",
+     "likely": 3,
+     "fact": "India-NZ FTA was signed on 27 April 2026.",
+     "event_date": "2026-04-27",
+     "kind": "news",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2325235",
+     "second_source_url": "https://dailypioneer.com/news/india-new-zealand-fta-comes-into-force-october-20",
+     "confidence": "high"
+    },
+    {
+     "q": "The India-New Zealand FTA came into force on 20 October 2026, which was the day of which festival?",
+     "options": [
+      "Diwali",
+      "Dhanteras",
+      "Karwa Chauth",
+      "Vijay Dashami"
+     ],
+     "answer": "D",
+     "explanation": "The pact took effect on Vijay Dashami, 20 October 2026, after both countries completed internal processes. Source: All India Radio (newsonair), 20 Oct 2026.",
+     "likely": 3,
+     "fact": "India-NZ FTA entered into force on 20 Oct 2026 (Vijay Dashami).",
+     "event_date": "2026-10-20",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/india-new-zealand-free-trade-agreement-comes-into-force-on-occasion-of-vijay-dashami/",
+     "second_source_url": "https://newsonair.gov.in/india-new-zealand-free-trade-agreement-finalised-comes-into-force-on-oct-20-piyush-goyal/",
+     "confidence": "high"
+    },
+    {
+     "q": "Andy Burnham, whom PM Modi congratulated in July 2026, took office as Prime Minister of which country?",
+     "options": [
+      "Canada",
+      "United Kingdom",
+      "Australia",
+      "Ireland"
+     ],
+     "answer": "B",
+     "explanation": "Burnham became the 59th UK Prime Minister after Keir Starmer resigned; Modi spoke to him on 31 July 2026 about the India-UK CETA. Source: PM India, 21 Jul 2026.",
+     "likely": 3,
+     "fact": "Andy Burnham became UK Prime Minister in July 2026.",
+     "event_date": "2026-07-20",
+     "kind": "news",
+     "source_url": "https://www.pmindia.gov.in/en/news_updates/pm-congratulates-mr-andy-burnham-on-assuming-office-as-prime-minister-of-the-united-kingdom/?comment=disable",
+     "second_source_url": "https://newsonair.gov.in/pm-modi-congratulates-andy-burnham-on-assuming-office-as-uk-pm/",
+     "confidence": "high"
+    },
+    {
+     "q": "During PM Modi's State Visit to Tashkent on 29-30 August 2026, India and Uzbekistan raised their ties to which level?",
+     "options": [
+      "Comprehensive Strategic Partnership",
+      "Strategic Partnership",
+      "Special Strategic Partnership",
+      "Global Partnership"
+     ],
+     "answer": "A",
+     "explanation": "The two sides upgraded to a Comprehensive Strategic Partnership. Modi then travelled to Bishkek for the SCO summit. Source: PM India (joint statement), 30 Aug 2026.",
+     "likely": 4,
+     "fact": "India-Uzbekistan ties were upgraded to a Comprehensive Strategic Partnership.",
+     "event_date": "2026-08-30",
+     "kind": "news",
+     "source_url": "https://www.pmindia.gov.in/en/news_updates/joint-statement-during-the-state-visit-of-prime-minister-narendra-modi-to-uzbekistan/",
+     "second_source_url": "https://euronews.com/2026/08/30/india-and-uzbekistan-deepen-ties-eye-5bn-trade-and-long-term-uranium-supplies",
+     "confidence": "high"
+    },
+    {
+     "q": "India and Uzbekistan set a bilateral trade target of how much by 2030, during Modi's August 2026 visit?",
+     "options": [
+      "USD 1 billion",
+      "USD 5 billion",
+      "USD 15 billion",
+      "USD 25 billion"
+     ],
+     "answer": "B",
+     "explanation": "Euronews reported a USD 5 billion trade target for 2030 plus long-term uranium supply. Source: Euronews, 30 Aug 2026.",
+     "likely": 3,
+     "fact": "India-Uzbekistan trade target is USD 5 billion by 2030.",
+     "event_date": "2026-08-30",
+     "kind": "news",
+     "source_url": "https://euronews.com/2026/08/30/india-and-uzbekistan-deepen-ties-eye-5bn-trade-and-long-term-uranium-supplies",
+     "second_source_url": "https://www.business-standard.com/politics/india-uzbekistan-trade-defence-ties-hit-high-spots-with-16-key-outcomes-126083000829_1.html",
+     "confidence": "high"
+    },
+    {
+     "q": "The Order 'Oliy Darajali Do'stlik' was conferred on PM Modi in August 2026 by which country?",
+     "options": [
+      "Kyrgyzstan",
+      "Kazakhstan",
+      "Uzbekistan",
+      "Tajikistan"
+     ],
+     "answer": "C",
+     "explanation": "Uzbekistan's highest honour for foreign leaders was presented in Tashkent on 30 August 2026. Source: PM India, 30 Aug 2026.",
+     "likely": 3,
+     "fact": "Uzbekistan conferred the Oliy Darajali Do'stlik Order on Modi.",
+     "event_date": "2026-08-30",
+     "kind": "news",
+     "source_url": "https://www.pmindia.gov.in/en/news_updates/joint-statement-during-the-state-visit-of-prime-minister-narendra-modi-to-uzbekistan/",
+     "second_source_url": "https://www.business-standard.com/politics/india-uzbekistan-trade-defence-ties-hit-high-spots-with-16-key-outcomes-126083000829_1.html",
+     "confidence": "medium"
+    },
+    {
+     "q": "The 11th Quad Foreign Ministers' Meeting of 26 May 2026 was hosted by India in which city?",
+     "options": [
+      "New Delhi",
+      "Tokyo",
+      "Canberra",
+      "Washington, D.C."
+     ],
+     "answer": "A",
+     "explanation": "Foreign ministers of Australia, India, Japan and the US met in New Delhi and issued a joint statement and the Quad Critical Minerals Initiative Framework. No date was set for a leaders' summit. Source: Australian Foreign Minister's Office, 26 May 2026.",
+     "likely": 3,
+     "fact": "The 11th Quad Foreign Ministers' Meeting was in New Delhi on 26 May 2026.",
+     "event_date": "2026-05-26",
+     "kind": "news",
+     "source_url": "https://www.foreignminister.gov.au/minister/penny-wong/media-release/factsheet-quad-foreign-ministers-meeting-new-delhi-may-2026",
+     "second_source_url": "https://www.mea.gov.in/Portal/ForeignRelation/Quad_2026.pdf",
+     "confidence": "high"
+    },
+    {
+     "q": "Which framework was among the outputs of the Quad Foreign Ministers' Meeting in New Delhi in May 2026?",
+     "options": [
+      "Quad Vaccine Framework",
+      "Quad Space Treaty",
+      "Quad Critical Minerals Initiative Framework",
+      "Quad Free Trade Framework"
+     ],
+     "answer": "C",
+     "explanation": "Along with a joint statement and an energy security statement, the ministers adopted the Quad Critical Minerals Initiative Framework. Source: Australian Foreign Minister's Office, May 2026.",
+     "likely": 2,
+     "fact": "Quad adopted a Critical Minerals Initiative Framework in May 2026.",
+     "event_date": "2026-05-26",
+     "kind": "news",
+     "source_url": "https://www.foreignminister.gov.au/minister/penny-wong/media-release/factsheet-quad-foreign-ministers-meeting-new-delhi-may-2026",
+     "second_source_url": "https://www.dawn.com/news/2003217",
+     "confidence": "high"
+    },
+    {
+     "q": "The 14th WTO Ministerial Conference (MC14), 26-30 March 2026, was held in which city?",
+     "options": [
+      "Abu Dhabi",
+      "Yaounde",
+      "Geneva",
+      "Nairobi"
+     ],
+     "answer": "B",
+     "explanation": "MC14 was in Yaounde, Cameroon, and ended without an overall ministerial declaration. MC13 was in Abu Dhabi in 2024. Source: WTO, 30 Mar 2026.",
+     "likely": 3,
+     "fact": "WTO MC14 was held in Yaounde, Cameroon.",
+     "event_date": "2026-03-30",
+     "kind": "news",
+     "source_url": "https://www.wto.org/english/news_e/news26_e/mc14_30mar26_354_e.htm",
+     "second_source_url": "https://www.weforum.org/stories/2026/04/mc14-yaounde-wto-trade/",
+     "confidence": "high"
+    },
+    {
+     "q": "What lapsed on 30 March 2026 for the first time since 1998 after MC14 failed to renew it?",
+     "options": [
+      "Agreement on Fisheries Subsidies",
+      "Trade Facilitation Agreement",
+      "Appellate Body ruling",
+      "Moratorium on customs duties on electronic transmissions"
+     ],
+     "answer": "D",
+     "explanation": "The WTO moratorium on duties on e-transmissions expired; 66 members then agreed to move on a plurilateral E-Commerce Agreement. Source: World Economic Forum, Apr 2026.",
+     "likely": 3,
+     "fact": "The WTO e-commerce duty moratorium expired on 30 Mar 2026.",
+     "event_date": "2026-03-30",
+     "kind": "news",
+     "source_url": "https://www.weforum.org/stories/2026/04/mc14-yaounde-wto-trade/",
+     "second_source_url": "https://www.wto.org/english/news_e/news26_e/mc14_30mar26_354_e.htm",
+     "confidence": "high"
+    },
+    {
+     "q": "Which body of the United Nations conducts the straw polls to choose the next UN Secretary-General in 2026?",
+     "options": [
+      "Security Council",
+      "General Assembly",
+      "Economic and Social Council",
+      "Trusteeship Council"
+     ],
+     "answer": "A",
+     "explanation": "The Security Council began straw polls on 30 July 2026 and recommends a nominee, whom the General Assembly appoints. Secretary-General Antonio Guterres's term ends on 31 December 2026. Source: Security Council Report, Jul 2026.",
+     "likely": 3,
+     "fact": "The UN Security Council holds straw polls for the next UN Secretary-General.",
+     "event_date": "2026-07-30",
+     "kind": "news",
+     "source_url": "https://www.securitycouncilreport.org/whatsinblue/2026/07/first-security-council-straw-poll-on-un-secretary-general-candidates.php",
+     "second_source_url": "https://www.aljazeera.com/news/2026/11/15/secret-votes-and-vetoes-how-will-the-next-un-chief-be-picked",
+     "confidence": "high"
+    },
+    {
+     "q": "Whose term as UN Secretary-General ends on 31 December 2026?",
+     "options": [
+      "Ban Ki-moon",
+      "Kofi Annan",
+      "Antonio Guterres",
+      "Michelle Bachelet"
+     ],
+     "answer": "C",
+     "explanation": "Guterres of Portugal has served since 1 January 2017 and must step down at the end of 2026; the Council aims to recommend a successor before then. Source: Al Jazeera, 15 Nov 2026.",
+     "likely": 3,
+     "fact": "Guterres's term ends 31 Dec 2026.",
+     "event_date": "2026-11-15",
+     "kind": "static-news",
+     "source_url": "https://www.aljazeera.com/news/2026/11/15/secret-votes-and-vetoes-how-will-the-next-un-chief-be-picked",
+     "second_source_url": "https://www.ctvnews.ca/world/article/selection-process-for-next-un-chief-under-way/",
+     "confidence": "high"
+    },
+    {
+     "q": "PM Modi attended the 52nd G7 Summit in June 2026 as an outreach guest. It was held at which place?",
+     "options": [
+      "Kananaskis, Canada",
+      "Hiroshima, Japan",
+      "Apulia, Italy",
+      "Evian-les-Bains, France"
+     ],
+     "answer": "D",
+     "explanation": "France hosted the summit at Evian in mid-June 2026. The 2025 summit was at Kananaskis, Canada. Source: All India Radio (newsonair), 16 Jun 2026.",
+     "likely": 3,
+     "fact": "The 2026 G7 summit was at Evian, France.",
+     "event_date": "2026-06-16",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/pm-modi-reaches-evian-to-participate-in-g7-summit/",
+     "second_source_url": "https://www.narendramodi.in/prime-minister-narendra-modi-addresses-the-session-on-reviving-a-balanced-shared-and-sustainable-economic-growth-for-all-at-g7-summit-in-evian-france",
+     "confidence": "high"
+    },
+    {
+     "q": "At the G7 summit in Evian in June 2026, PM Modi proposed an initiative combining G7 capital, India's talent and Global South ownership. It is called:",
+     "options": [
+      "MANAV",
+      "IMPACT",
+      "SAGAR",
+      "SAHI"
+     ],
+     "answer": "B",
+     "explanation": "Modi proposed 'IMPACT' at the outreach session on balanced, sustainable growth. Source: All India Radio (newsonair), 17 Jun 2026.",
+     "likely": 2,
+     "fact": "Modi proposed the IMPACT initiative at the G7 Evian summit.",
+     "event_date": "2026-06-17",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/pm-modi-addresses-g7-outreach-session-on-forging-new-partnerships-and-rebuilding-international-solidarity-in-evian/",
+     "second_source_url": "https://www.narendramodi.in/prime-minister-narendra-modi-addresses-the-session-on-reviving-a-balanced-shared-and-sustainable-economic-growth-for-all-at-g7-summit-in-evian-france",
+     "confidence": "medium"
+    },
+    {
+     "q": "India signed a Comprehensive Economic Partnership Agreement with which Gulf country during PM Modi's December 2025 visit?",
+     "options": [
+      "Qatar",
+      "Bahrain",
+      "Oman",
+      "Kuwait"
+     ],
+     "answer": "C",
+     "explanation": "The India-Oman CEPA was signed in Muscat on 18 December 2025 and, per reports, came into force on 1 June 2026. Source: PM India, Dec 2025.",
+     "likely": 3,
+     "fact": "India-Oman CEPA was signed in Dec 2025.",
+     "event_date": "2025-12-18",
+     "kind": "static-news",
+     "source_url": "https://www.narendramodi.in/amp/category/news/oman-india-joint-investment-fund",
+     "second_source_url": "https://www.investindia.gov.in/blogs/indias-fta-guide-cepa-tepa-ceta-eu-deals-explained",
+     "confidence": "high"
+    },
+    {
+     "q": "The India-UK Comprehensive Economic and Trade Agreement (CETA) came into force in which month of 2026?",
+     "options": [
+      "July",
+      "January",
+      "April",
+      "October"
+     ],
+     "answer": "A",
+     "explanation": "Reports and PM Modi's message to UK PM Andy Burnham place entry into force in July 2026 (15 July), giving duty-free access for about 99% of Indian exports. Source: PM India, 21 Jul 2026.",
+     "likely": 3,
+     "fact": "India-UK CETA entered into force in July 2026.",
+     "event_date": "2026-07-15",
+     "kind": "news",
+     "source_url": "https://www.pmindia.gov.in/en/news_updates/pm-congratulates-mr-andy-burnham-on-assuming-office-as-prime-minister-of-the-united-kingdom/?comment=disable",
+     "second_source_url": "https://www.investindia.gov.in/blogs/indias-fta-guide-cepa-tepa-ceta-eu-deals-explained",
+     "confidence": "medium"
+    },
+    {
+     "q": "The 17th BRICS Summit, from which India took over the chair in 2026, was held in which city in 2025?",
+     "options": [
+      "Kazan",
+      "Rio de Janeiro",
+      "Johannesburg",
+      "Tianjin"
+     ],
+     "answer": "B",
+     "explanation": "Brazil hosted the 17th summit at Rio de Janeiro in July 2025; India's chair followed. Source: Business Standard, 9 Sep 2026.",
+     "likely": 3,
+     "fact": "The 17th BRICS Summit was in Rio de Janeiro.",
+     "event_date": "2025-07-06",
+     "kind": "static-news",
+     "source_url": "https://www.business-standard.com/india-news/brics-summit-2026-india-chairship-new-delhi-global-south-priorities-themes-126090901024_1.html",
+     "second_source_url": "https://www.pmindia.gov.in/en/news_updates/brics-new-delhi-declaration-building-for-resilience-innovation-cooperation-and-sustainability/",
+     "confidence": "medium"
+    },
+    {
+     "q": "The Bishkek Declaration adopted at the SCO summit of 1 September 2026 marked which anniversary of the organisation?",
+     "options": [
+      "10th",
+      "25th",
+      "20th",
+      "30th"
+     ],
+     "answer": "B",
+     "explanation": "The SCO, founded in 2001, marked 25 years with the Bishkek Declaration on the 25th Anniversary. Its secretariat is in Beijing. Source: SCO Secretariat, 1 Sep 2026.",
+     "likely": 3,
+     "fact": "The Bishkek Declaration marked the SCO's 25th anniversary.",
+     "event_date": "2026-09-01",
+     "kind": "news",
+     "source_url": "https://eng.sectsco.org/20260901/2493609.html",
+     "second_source_url": "https://tribune.com.pk/story/2626913/1",
+     "confidence": "high"
+    },
+    {
+     "q": "At the 23rd ASEAN-India Summit in Manila (17 November 2026), PM Modi proposed free e-visas for which group of travellers?",
+     "options": [
+      "ASEAN students",
+      "ASEAN investors",
+      "ASEAN tourists",
+      "ASEAN pilgrims"
+     ],
+     "answer": "C",
+     "explanation": "Among Modi's proposals were free e-visas for ASEAN tourists and a long-term maritime plan, as listed by the MEA. Source: Swarajya, 17 Nov 2026.",
+     "likely": 2,
+     "fact": "Modi proposed free e-visas for ASEAN tourists.",
+     "event_date": "2026-11-17",
+     "kind": "news",
+     "source_url": "https://swarajyamag.com/news-brief/free-e-visas-for-asean-tourists-long-term-maritime-plan-among-pm-modis-proposals-at-manila-summit",
+     "second_source_url": "https://www.pmindia.gov.in/?p=16980264",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "key": "bf-intl-orgs",
+   "name": "International organisations",
+   "questions": [
+    {
+     "q": "As of December 2026, who is the Managing Director of the International Monetary Fund (IMF)?",
+     "options": [
+      "Ajay Banga",
+      "Kristalina Georgieva",
+      "Gita Gopinath",
+      "Pierre-Olivier Gourinchas"
+     ],
+     "answer": "B",
+     "explanation": "Georgieva of Bulgaria has led the IMF since 1 October 2019; her second five-year term began on 1 October 2024. The IMF is headquartered in Washington, D.C. Source: IMF / Wikipedia, 2026.",
+     "likely": 4,
+     "fact": "Kristalina Georgieva is IMF Managing Director.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/International_Monetary_Fund",
+     "second_source_url": "https://www.imf.org/en/About",
+     "confidence": "high"
+    },
+    {
+     "q": "How many member countries does the IMF have?",
+     "options": [
+      "191",
+      "189",
+      "190",
+      "193"
+     ],
+     "answer": "A",
+     "explanation": "The IMF has 191 members; India ranks 8th by quota. The IBRD has 189. Source: IMF / Wikipedia, 2026.",
+     "likely": 3,
+     "fact": "The IMF has 191 members.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/International_Monetary_Fund",
+     "second_source_url": "https://www.imf.org/en/About",
+     "confidence": "high"
+    },
+    {
+     "q": "As of December 2026, who is the President of the World Bank Group?",
+     "options": [
+      "David Malpass",
+      "Jim Yong Kim",
+      "Ajay Banga",
+      "Indermit Gill"
+     ],
+     "answer": "C",
+     "explanation": "Ajay Banga is the 14th World Bank Group President (since June 2023). The Group's five institutions are IBRD, IDA, IFC, MIGA and ICSID. Source: World Bank, 2026.",
+     "likely": 4,
+     "fact": "Ajay Banga is World Bank Group President.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/World_Bank_Group",
+     "second_source_url": "https://www.worldbank.org/en/about/leadership",
+     "confidence": "high"
+    },
+    {
+     "q": "How many members does the World Trade Organization (WTO) have?",
+     "options": [
+      "166",
+      "164",
+      "170",
+      "193"
+     ],
+     "answer": "A",
+     "explanation": "The WTO has 166 members covering about 98% of world trade and is headquartered in Geneva. It was established on 1 January 1995. Source: WTO, 2026.",
+     "likely": 3,
+     "fact": "The WTO has 166 members.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.wto.org/english/thewto_e/whatis_e/who_we_are_e.htm",
+     "second_source_url": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/org6_e.htm",
+     "confidence": "high"
+    },
+    {
+     "q": "As of December 2026, who is the Director-General of the WTO?",
+     "options": [
+      "Roberto Azevedo",
+      "Pascal Lamy",
+      "Kristalina Georgieva",
+      "Ngozi Okonjo-Iweala"
+     ],
+     "answer": "D",
+     "explanation": "Okonjo-Iweala of Nigeria, the first woman and first African in the post, took office on 1 March 2021. Source: WTO, 2026.",
+     "likely": 4,
+     "fact": "Ngozi Okonjo-Iweala is WTO Director-General.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.wto.org/english/thewto_e/whatis_e/who_we_are_e.htm",
+     "second_source_url": "https://www.wto.org/english/news_e/news26_e/mc14_30mar26_354_e.htm",
+     "confidence": "high"
+    },
+    {
+     "q": "Who is the President of the Asian Development Bank (ADB), as of December 2026?",
+     "options": [
+      "Takehiko Nakao",
+      "Masato Kanda",
+      "Haruhiko Kuroda",
+      "Jin Liqun"
+     ],
+     "answer": "B",
+     "explanation": "Masato Kanda of Japan has led the Manila-based ADB since 24 February 2025. ADB was founded in 1966; Japan and the US are the largest shareholders. Source: ADB / Wikipedia, 2026.",
+     "likely": 3,
+     "fact": "Masato Kanda is ADB President.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Asian_Development_Bank",
+     "second_source_url": "https://www.adb.org/who-we-are/about",
+     "confidence": "high"
+    },
+    {
+     "q": "Who has been President of the Asian Infrastructure Investment Bank (AIIB) since 16 January 2026?",
+     "options": [
+      "Jin Liqun",
+      "Wang Yi",
+      "Zou Jiayi",
+      "Dilma Rousseff"
+     ],
+     "answer": "C",
+     "explanation": "Zou Jiayi succeeded founding President Jin Liqun at the Beijing-headquartered AIIB. The bank began operating in January 2016. Source: AIIB / Wikipedia, 2026.",
+     "likely": 3,
+     "fact": "Zou Jiayi is AIIB President since Jan 2026.",
+     "event_date": "2026-01-16",
+     "kind": "static-news",
+     "source_url": "https://en.wikipedia.org/wiki/Asian_Infrastructure_Investment_Bank",
+     "second_source_url": "https://www.aiib.org/en/about-aiib/who-we-are/leadership/index.html",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who is the President of the New Development Bank (NDB), set up by the BRICS countries?",
+     "options": [
+      "Dilma Rousseff",
+      "K. V. Kamath",
+      "Luiz Inacio Lula da Silva",
+      "Zou Jiayi"
+     ],
+     "answer": "A",
+     "explanation": "Former Brazilian President Dilma Rousseff has led the Shanghai-headquartered NDB since March 2023. India's K. V. Kamath was its first president (2015-20). Source: NDB / Wikipedia, 2026.",
+     "likely": 3,
+     "fact": "Dilma Rousseff is NDB President.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/New_Development_Bank",
+     "second_source_url": "https://www.ndb.int/about-us/",
+     "confidence": "high"
+    },
+    {
+     "q": "Who is the General Manager of the Bank for International Settlements (BIS), headquartered in Basel?",
+     "options": [
+      "Agustin Carstens",
+      "Pablo Hernandez de Cos",
+      "Mario Draghi",
+      "Klaas Knot"
+     ],
+     "answer": "B",
+     "explanation": "Pablo Hernandez de Cos, formerly Governor of the Bank of Spain, heads the BIS, which is owned by 63 central banks including the RBI. Source: BIS / Wikipedia, 2026.",
+     "likely": 2,
+     "fact": "Pablo Hernandez de Cos is BIS General Manager.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Bank_for_International_Settlements",
+     "second_source_url": "https://www.bis.org/about/index.htm",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who has been the President of the Financial Action Task Force (FATF) since 1 July 2026?",
+     "options": [
+      "Elisa de Anda Madrazo",
+      "Vivek Aggarwal",
+      "Giles Thomson",
+      "T. Raja Kumar"
+     ],
+     "answer": "C",
+     "explanation": "Giles Thomson of the UK took over from Mexico's Elisa de Anda Madrazo for a term to June 2028. FATF is headquartered in Paris. Source: FATF, Jul 2026.",
+     "likely": 3,
+     "fact": "Giles Thomson is FATF President from 1 July 2026.",
+     "event_date": "2026-07-01",
+     "kind": "news",
+     "source_url": "https://www.fatf-gafi.org/en/the-fatf/fatf-presidency/FATF-Presidency-Giles-Thomson.html",
+     "second_source_url": "https://www.fatf-gafi.org/en/publications/Fatfgeneral/outcomes-fatf-plenary-june-2026.html",
+     "confidence": "high"
+    },
+    {
+     "q": "In July 2026, India held the Vice-Presidency of the FATF for the first time. Who represents India in this post?",
+     "options": [
+      "Tuhin Kanta Pandey",
+      "Sanjay Malhotra",
+      "Ajay Seth",
+      "Vivek Aggarwal"
+     ],
+     "answer": "D",
+     "explanation": "Vivek Aggarwal, a 1994-batch IAS officer, serves as FATF Vice-President for July 2026-June 2027. Source: FATF, June 2026.",
+     "likely": 4,
+     "fact": "Vivek Aggarwal is FATF Vice-President (India's first).",
+     "event_date": "2026-07-01",
+     "kind": "news",
+     "source_url": "https://www.fatf-gafi.org/en/the-fatf/fatf-presidency/Vivek-Aggarwal.html",
+     "second_source_url": "https://newsonair.gov.in/senior-indian-bureaucrat-vivek-aggarwal-appointed-as-vice-president-of-financial-action-task-force/",
+     "confidence": "high"
+    },
+    {
+     "q": "In its World Economic Outlook of 13 October 2026, the IMF projected global growth for 2026 at:",
+     "options": [
+      "3.1%",
+      "2.8%",
+      "3.4%",
+      "3.6%"
+     ],
+     "answer": "A",
+     "explanation": "The IMF put world growth at 3.1% for 2026, helped by the AI boom despite higher oil and gas prices. The July 2026 update had 3.0%. Source: AP via KSAT, 13 Oct 2026.",
+     "likely": 4,
+     "fact": "IMF Oct 2026 WEO: world growth 3.1% for 2026.",
+     "event_date": "2026-10-13",
+     "kind": "news",
+     "source_url": "https://www.ksat.com/business/2026/10/13/imf-raises-its-forecast-for-world-growth-this-year-but-warns-of-risks-from-ai-boom-and-debt/",
+     "second_source_url": "https://greekcitytimes.com/2026/10/14/imf-raises-india-growth/",
+     "confidence": "high"
+    },
+    {
+     "q": "In its October 2026 World Economic Outlook, the IMF projected India's growth for FY2026-27 (fiscal-year basis) at:",
+     "options": [
+      "6.4%",
+      "7.0%",
+      "6.7%",
+      "7.4%"
+     ],
+     "answer": "B",
+     "explanation": "The IMF raised India's FY27 forecast to 7.0% from 6.4% in July, keeping it the fastest-growing major economy. Source: DD News, 14 Oct 2026.",
+     "likely": 4,
+     "fact": "IMF Oct 2026 WEO: India 7.0% in FY27.",
+     "event_date": "2026-10-13",
+     "kind": "news",
+     "source_url": "https://ddnews.gov.in/en/imf-raises-indias-growth-forecast-to-7-for-2026-keeps-it-among-fastest-growing-major-economies/",
+     "second_source_url": "https://greekcitytimes.com/2026/10/14/imf-raises-india-growth/",
+     "confidence": "medium"
+    },
+    {
+     "q": "In its India Development Update of 6 October 2026, the World Bank raised India's FY27 growth forecast to 7.1% from:",
+     "options": [
+      "6.3%",
+      "6.9%",
+      "6.6%",
+      "7.0%"
+     ],
+     "answer": "C",
+     "explanation": "The World Bank had projected 6.6% in April 2026; the October update lifted it to 7.1% citing exports and domestic demand. Source: World Bank, 6 Oct 2026.",
+     "likely": 3,
+     "fact": "World Bank Oct 2026 India Development Update: 7.1% for FY27 (from 6.6%).",
+     "event_date": "2026-10-06",
+     "kind": "news",
+     "source_url": "https://www.worldbank.org/en/news/press-release/2026/10/06/india-development-update-oct-2026",
+     "second_source_url": "https://timesofoman.com/article/177691-world-bank-hikes-india-fy27-growth-forecast-to-71-from-66-on-stronger-than-expected-activity",
+     "confidence": "high"
+    },
+    {
+     "q": "On 9 December 2026, the Asian Development Bank raised India's FY2026-27 growth forecast to what figure, from 7.0% in September?",
+     "options": [
+      "7.1%",
+      "6.8%",
+      "7.3%",
+      "7.5%"
+     ],
+     "answer": "A",
+     "explanation": "ADB's December update put India's FY27 growth at 7.1% and left FY28 at 7.1%. Source: All India Radio (newsonair), 9 Dec 2026.",
+     "likely": 3,
+     "fact": "ADB Dec 2026 update: India FY27 growth 7.1%.",
+     "event_date": "2026-12-09",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/adb-raises-indias-fy26-growth-forecast-to-7-1-citing-strong-consumption-and-infrastructure-investment/",
+     "second_source_url": "https://upstox.com/news/business-news/economy/adb-raises-india-s-fy-27-growth-forecast-to-7-1-flags-ai-investment-slowdown-risks/article-204731/",
+     "confidence": "medium"
+    }
+   ]
+  }
+ ]
+}

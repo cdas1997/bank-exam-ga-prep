@@ -1,0 +1,399 @@
+{
+ "verdicts": [
+  {
+   "key": "ca-international",
+   "q": "The 21st G20 Leaders' Summit of 14-15 December 2026, held under the US presidency, is hosted at which venue?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "The United Kingdom takes over the G20 presidency in 2027. In which city will the 2027 G20 Leaders' Summit be held?",
+   "verdict": "ok",
+   "note": "ok: gov.uk confirms Manchester Central, 27-28 Nov 2027; ITV, SCMP agree.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "The first G20 Leaders' Summit ever held on the African continent (November 2025) took place in which city?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "What was the theme of the 18th BRICS Summit hosted by India in New Delhi on 12-13 September 2026?",
+   "verdict": "ok",
+   "note": "ok: theme confirmed by pmindia.gov.in (New Delhi Declaration page) + Tribune/IBEF. Blind agrees.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "Which country takes over the BRICS chairship from India and will host the 19th BRICS Summit in 2027?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "What was the document adopted at the 18th BRICS Summit in New Delhi on 12 September 2026 called?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "The 18th BRICS Summit of September 2026 was held at which venue in New Delhi?",
+   "verdict": "ok",
+   "note": "ok: Bharat Mandapam confirmed by newsonair, Hans India, Organiser.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "The 26th Meeting of the SCO Council of Heads of State (31 August-1 September 2026), marking 25 years of the organisation, was held in which country?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "Which country took over the SCO chairmanship from Kyrgyzstan after the Bishkek summit of September 2026?",
+   "verdict": "ok",
+   "note": "ok: Pakistan assumed SCO chair 1 Sep 2026 (Radio Pakistan, 24.kg, Daily Pakistan).",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "The 23rd ASEAN-India Summit, attended by PM Modi on 17 November 2026, was held in which city?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "Which country chairs ASEAN in 2026?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "The 23rd ASEAN-India Summit reviewed progress on the ASEAN-India Plan of Action for which period?",
+   "verdict": "ok",
+   "note": "ok: POA 2026-2030 confirmed by asean.org PDF and newsonair (17 Nov 2026). Blind flag resolved.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "Along with the 23rd ASEAN-India Summit, PM Modi on 17 November 2026 also took part in which summit in Manila?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "COP31, the UN climate conference of November 2026, was held in which city?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "Which country will host COP32, the 2027 UN climate conference?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "COP31 ended in November 2026 without adopting its proposed cover decision. What was this decision called?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "At COP31 in Antalya, Turkiye held the COP presidency. Which country's minister led the negotiations as 'President of Negotiations'?",
+   "verdict": "ok",
+   "note": "ok: Bowen 'President of Negotiations', Kurum COP31 President (ENB/IISD, UNFCCC, Australian FM).",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "India and the European Union concluded negotiations on their Free Trade Agreement in which month of 2026?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "India and the EU first launched FTA negotiations in which year?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "Leaders described the India-EU FTA concluded in January 2026 as which of the following?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "Under the India-New Zealand FTA, New Zealand has committed to facilitate how much investment into India over 15 years?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "On which date was the India-New Zealand Free Trade Agreement signed in New Delhi in 2026?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "The India-New Zealand FTA came into force on 20 October 2026, which was the day of which festival?",
+   "verdict": "ok",
+   "note": "ok: Vijayadashami 2026 = Tue 20 Oct (Drik Panchang, FPJ); newsonair headline ties FTA entry to Vijay Dashami; entry into force 20 Oct confirmed (Deccan Herald, ThePrint). Blind flag resolved.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "Andy Burnham, whom PM Modi congratulated in July 2026, took office as Prime Minister of which country?",
+   "verdict": "ok",
+   "note": "ok: pmindia.gov.in + newsonair confirm Burnham 59th UK PM, July 2026; G20 2027 coverage (Nov 2026) still calls him PM.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "During PM Modi's State Visit to Tashkent on 29-30 August 2026, India and Uzbekistan raised their ties to which level?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "India and Uzbekistan set a bilateral trade target of how much by 2030, during Modi's August 2026 visit?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "The Order 'Oliy Darajali Do'stlik' was conferred on PM Modi in August 2026 by which country?",
+   "verdict": "ok",
+   "note": "ok: pmindia.gov.in, newsonair, president.uz: conferred 30 Aug 2026 by Uzbekistan.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "The 11th Quad Foreign Ministers' Meeting of 26 May 2026 was hosted by India in which city?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "Which framework was among the outputs of the Quad Foreign Ministers' Meeting in New Delhi in May 2026?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "The 14th WTO Ministerial Conference (MC14), 26-30 March 2026, was held in which city?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "What lapsed on 30 March 2026 for the first time since 1998 after MC14 failed to renew it?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "Which body of the United Nations conducts the straw polls to choose the next UN Secretary-General in 2026?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "Whose term as UN Secretary-General ends on 31 December 2026?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "PM Modi attended the 52nd G7 Summit in June 2026 as an outreach guest. It was held at which place?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "At the G7 summit in Evian in June 2026, PM Modi proposed an initiative combining G7 capital, India's talent and Global South ownership. It is called:",
+   "verdict": "ok",
+   "note": "ok: IMPACT = International Mobilization Partnership for Accelerating Connectivity and Trade (narendramodi.in, Deccan Chronicle, IANS).",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "India signed a Comprehensive Economic Partnership Agreement with which Gulf country during PM Modi's December 2025 visit?",
+   "verdict": "fix",
+   "note": "Key correct (static, Oman CEPA signed 18 Dec 2025). Removed unverified 'in force 1 June 2026' claim from explanation.",
+   "fix": {
+    "explanation": "The India-Oman Comprehensive Economic Partnership Agreement (CEPA) was signed in Muscat on 18 December 2025 during PM Modi's visit to Oman. Source: PM India, Dec 2025."
+   }
+  },
+  {
+   "key": "ca-international",
+   "q": "The India-UK Comprehensive Economic and Trade Agreement (CETA) came into force in which month of 2026?",
+   "verdict": "ok",
+   "note": "ok: CETA in force 15 July 2026 (newsonair, ODI, Deccan Herald).",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "The 17th BRICS Summit, from which India took over the chair in 2026, was held in which city in 2025?",
+   "verdict": "ok",
+   "note": "ok: 17th BRICS summit Rio de Janeiro, July 2025 (static).",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "The Bishkek Declaration adopted at the SCO summit of 1 September 2026 marked which anniversary of the organisation?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "ca-international",
+   "q": "At the 23rd ASEAN-India Summit in Manila (17 November 2026), PM Modi proposed free e-visas for which group of travellers?",
+   "verdict": "ok",
+   "note": "ok: free e-visas for ASEAN tourists (Outlook, Business Today, ThePrint, Gulf News).",
+   "fix": {}
+  },
+  {
+   "key": "bf-intl-orgs",
+   "q": "As of December 2026, who is the Managing Director of the International Monetary Fund (IMF)?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "bf-intl-orgs",
+   "q": "How many member countries does the IMF have?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "bf-intl-orgs",
+   "q": "As of December 2026, who is the President of the World Bank Group?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "bf-intl-orgs",
+   "q": "How many members does the World Trade Organization (WTO) have?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "bf-intl-orgs",
+   "q": "As of December 2026, who is the Director-General of the WTO?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "bf-intl-orgs",
+   "q": "Who is the President of the Asian Development Bank (ADB), as of December 2026?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "bf-intl-orgs",
+   "q": "Who has been President of the Asian Infrastructure Investment Bank (AIIB) since 16 January 2026?",
+   "verdict": "ok",
+   "note": "ok: aiib.org release 16 Jan 2026: Zou Jiayi assumed presidency.",
+   "fix": {}
+  },
+  {
+   "key": "bf-intl-orgs",
+   "q": "Who is the President of the New Development Bank (NDB), set up by the BRICS countries?",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "bf-intl-orgs",
+   "q": "Who is the General Manager of the Bank for International Settlements (BIS), headquartered in Basel?",
+   "verdict": "ok",
+   "note": "ok: bis.org bio page + Oct 2026 speeches: Hernandez de Cos GM since 1 Jul 2025.",
+   "fix": {}
+  },
+  {
+   "key": "bf-intl-orgs",
+   "q": "Who has been the President of the Financial Action Task Force (FATF) since 1 July 2026?",
+   "verdict": "ok",
+   "note": "ok: fatf-gafi.org pages: Thomson President from 1 Jul 2026 (to Jun 2028), succeeding de Anda Madrazo.",
+   "fix": {}
+  },
+  {
+   "key": "bf-intl-orgs",
+   "q": "In July 2026, India held the Vice-Presidency of the FATF for the first time. Who represents India in this post?",
+   "verdict": "ok",
+   "note": "ok: fatf-gafi.org + newsonair: Aggarwal VP from 1 Jul 2026, India's first.",
+   "fix": {}
+  },
+  {
+   "key": "bf-intl-orgs",
+   "q": "In its World Economic Outlook of 13 October 2026, the IMF projected global growth for 2026 at:",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "bf-intl-orgs",
+   "q": "In its October 2026 World Economic Outlook, the IMF projected India's growth for FY2026-27 (fiscal-year basis) at:",
+   "verdict": "fix",
+   "note": "IMF Oct 2026: 7.0% fiscal-year FY27 (newsonair, DD News, Moneylife) but 7.4% calendar-2026 also reported; replaced distractor 7.4% with 7.6% so only one defensible answer. Blind agrees on B.",
+   "fix": {
+    "options": [
+     "6.4%",
+     "7.0%",
+     "6.7%",
+     "7.6%"
+    ],
+    "answer": "B"
+   }
+  },
+  {
+   "key": "bf-intl-orgs",
+   "q": "In its India Development Update of 6 October 2026, the World Bank raised India's FY27 growth forecast to 7.1% from:",
+   "verdict": "ok",
+   "note": "ok: blind solver agrees; cited sources consistent; spot-check no issues.",
+   "fix": {}
+  },
+  {
+   "key": "bf-intl-orgs",
+   "q": "On 9 December 2026, the Asian Development Bank raised India's FY2026-27 growth forecast to what figure, from 7.0% in September?",
+   "verdict": "ok",
+   "note": "ok: ADB release: FY2026 (ADB label = Apr 2026-Mar 2027) upgraded to 7.1% from 7.0%; newsonair, Open, Upstox agree. Question's 'FY2026-27' wording is unambiguous.",
+   "fix": {}
+  }
+ ]
+}

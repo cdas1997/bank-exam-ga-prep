@@ -1,0 +1,118 @@
+{
+ "verdicts": [
+  {
+   "key": "ca-national",
+   "q": "The Viksit Bharat G RAM G Act, which came into force on 1 July 2026, guarantees every eligible rural household how many days of wage employment a year?",
+   "verdict": "ok",
+   "note": "Newsonair 1 Jul 2026: statutory right to 125 days, in force that day; Business Standard agrees. Blind agrees (B)."
+  },
+  {
+   "key": "ca-national",
+   "q": "The VB-G RAM G Act, in force from 1 July 2026, repealed which earlier law?",
+   "verdict": "ok",
+   "note": "VB-G RAM G Act 2025 repeals MGNREGA 2005 on commencement (Business Standard: replacing MGNREGA from 1 Jul). Blind agrees (C)."
+  },
+  {
+   "key": "ca-national",
+   "q": "On 1 November 2026, Railway Minister Ashwini Vaishnaw flagged off a Vande Bharat Sleeper train between Bengaluru and which city?",
+   "verdict": "ok",
+   "note": "Newsonair + Siasat. Blind agrees."
+  },
+  {
+   "key": "ca-national",
+   "q": "The Bengaluru-Mumbai Vande Bharat Sleeper, flagged off on 1 November 2026, covers the journey in about:",
+   "verdict": "ok",
+   "note": "16 h confirmed: dep SMVT 19:45, arr CSMT 11:55 next day (Railways timetable; Oneindia 'Rs 2,810 fare, 16-hour journey, 8 stops'). The '6 hours' outlier (Onmanorama) refers to time saved vs Udyan Express. Blind agrees."
+  },
+  {
+   "key": "ca-national",
+   "q": "India's first Vande Bharat Sleeper train, flagged off by PM Modi at Malda Town on 17 January 2026, runs between Howrah and:",
+   "verdict": "ok",
+   "note": "PM India 17 Jan 2026 release (Malda) + Statesman: Howrah-Kamakhya. Blind agrees."
+  },
+  {
+   "key": "ca-national",
+   "q": "The six-lane Nitish Setu, dedicated by PM Modi on 21 November 2026, is built over which river?",
+   "verdict": "ok",
+   "note": "Newsonair + Deccan Chronicle. Blind agrees."
+  },
+  {
+   "key": "ca-national",
+   "q": "The Nitish Setu inaugurated in Bihar on 21 November 2026 links Kachchi Dargah in Patna district with Bidupur in which district?",
+   "verdict": "ok",
+   "note": "Bidupur is in Vaishali. Blind agrees."
+  },
+  {
+   "key": "ca-national",
+   "q": "Ambaji Mohanthal Prasad, which received a Geographical Indication (GI) tag in October 2026, belongs to which state?",
+   "verdict": "fix",
+   "note": "IP India GI registry, application 1228, checked directly: status Registered, certificate no. 835 dated 01-10-2026, Class 30, applicant Shree Arasuri Ambaji Mata Devsthan Trust. The 'Pre Examination' status was out of date. Certificate handed over 11 Oct. Blind agrees (C). Explanation updated to cite the official record.",
+   "fix": {
+    "explanation": "Mohanthal, a gram-flour sweet offered at the Ambaji temple (Banaskantha district), is registered as GI application no. 1228 in Class 30 (certificate no. 835), on an application of the Shree Arasuri Ambaji Mata Devsthan Trust. The certificate was handed over on 11 October 2026. Source: IP India GI Registry; Adda247, Oct 2026."
+   }
+  },
+  {
+   "key": "ca-national",
+   "q": "Who was sworn in as Bihar's first Chief Minister from the BJP on 15 April 2026?",
+   "verdict": "ok",
+   "note": "Business Standard + Onmanorama. Blind agrees."
+  },
+  {
+   "key": "ca-national",
+   "q": "Who administered the oath of office to Samrat Choudhary as Bihar Chief Minister on 15 April 2026?",
+   "verdict": "ok",
+   "note": "Statesman + Onmanorama. Blind agrees."
+  },
+  {
+   "key": "ca-national",
+   "q": "Commercial flight operations at Noida International Airport, Jewar (Uttar Pradesh) began on 15 June 2026 with an IndiGo flight from:",
+   "verdict": "ok",
+   "note": "Newsonair + Business Today. Blind agrees."
+  },
+  {
+   "key": "ca-national",
+   "q": "What is the theme of the 45th India International Trade Fair (IITF 2026) held at Bharat Mandapam, New Delhi in November 2026?",
+   "verdict": "ok",
+   "note": "Drishti + Oneindia. Blind agrees."
+  },
+  {
+   "key": "ca-national",
+   "q": "The India International Trade Fair is organised every November by which body?",
+   "verdict": "ok",
+   "note": "Static fact (ITPO). Blind agrees."
+  },
+  {
+   "key": "ca-national",
+   "q": "The India Biennale 2026, a 108-day art festival opened in Delhi in December 2026 with Purana Qila as its anchor venue, has which theme?",
+   "verdict": "fix",
+   "note": "Official sources: PIB backgrounder (PRID 2345026) and Incredible India (Ministry of Culture) give the theme as 'Tat Tvam Asi - You Are That', 4 Dec 2026 to 21 Mar 2027; PMO says PM inaugurated it on 7 Dec. Removed the unverified '22 venues' claim and corrected the venue list. Blind agrees (A).",
+   "fix": {
+    "explanation": "The theme 'Tat Tvam Asi - You Are That' comes from the Upanishads. The Ministry of Culture presents the festival, which runs from 4 Dec 2026 to 21 Mar 2027 at Delhi heritage sites including Purana Qila, Humayun's Tomb and Lodhi Garden; the Ministry's own exhibition is at the Red Fort. Source: PIB backgrounder, Dec 2026."
+   }
+  },
+  {
+   "key": "ca-national",
+   "q": "The India Biennale 2026 is organised by which Union Ministry?",
+   "verdict": "ok",
+   "note": "PIB backgrounder and Incredible India: presented by the Ministry of Culture; PMO release confirms PM inauguration (7 Dec). Blind agrees (D)."
+  },
+  {
+   "key": "ca-national",
+   "q": "The year-long nationwide commemoration of 150 years of Vande Mataram, which had its closing phase on 1-7 November 2026, began on:",
+   "verdict": "ok",
+   "note": "PIB backgrounder (PRID 2186984): inaugurated 7 Nov 2025, year-long to 7 Nov 2026. Blind agrees."
+  },
+  {
+   "key": "ca-national",
+   "q": "On 2 November 2026 the Supreme Court allowed certified green crackers in Delhi-NCR only on which dates, with the full ban restored from 9 November?",
+   "verdict": "ok",
+   "note": "SCC Online + LiveLaw. Blind agrees."
+  },
+  {
+   "key": "ca-national",
+   "q": "In the suo motu digital arrest scam case, the Supreme Court bench led by CJI Surya Kant said in October 2026 that RBI rules should require banks to:",
+   "verdict": "ok",
+   "note": "Verdictum quotes the order text (bench CJI Surya Kant, Bagchi J, V. Mohana J): RBI measures must 'indemnify ... victims with suitable compensation not less than equivalent to the amount lost' where the bank's due diligence failed. The stem says the bench 'said RBI rules should require', which matches; it does not claim a final binding direction. Deccan Chronicle agrees. The other remarks (strict liability, zero debit) were oral and are not used. Blind agrees (B)."
+  }
+ ]
+}

@@ -1,0 +1,1024 @@
+{
+ "batches": [
+  {
+   "key": "bf-regulators",
+   "name": "SEBI & other regulators",
+   "questions": [
+    {
+     "q": "As of December 2026, who is the Chairman of the Securities and Exchange Board of India (SEBI)?",
+     "options": [
+      "Madhabi Puri Buch",
+      "Tuhin Kanta Pandey",
+      "Ajay Tyagi",
+      "Ajay Seth"
+     ],
+     "answer": "B",
+     "explanation": "Tuhin Kanta Pandey has headed SEBI since March 2025 (three-year term) and made the October 2026 announcement on direct plans. His predecessor was Madhabi Puri Buch; Ajay Seth heads IRDAI. Source: SEBI / Kotak Neo, 28 Oct 2026.",
+     "likely": 4,
+     "fact": "Tuhin Kanta Pandey is SEBI Chairman as of Dec 2026.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://www.sebi.gov.in/orgchart-grid.html",
+     "second_source_url": "https://www.kotakneo.com/news/personal-finance/sebi-makes-direct-mutual-funds-default/",
+     "confidence": "high"
+    },
+    {
+     "q": "SEBI Chairman Tuhin Kanta Pandey announced on 28 October 2026 that from 1 November 2026 which type of mutual fund plan would be the default on AMC digital platforms?",
+     "options": [
+      "Direct plans",
+      "Regular plans",
+      "Growth-option regular plans",
+      "Dividend plans"
+     ],
+     "answer": "A",
+     "explanation": "Direct plans became the default on AMC websites and apps from 1 November 2026; investors choosing regular plans must be told about their higher expense ratio. Direct plans have no distributor commission. Source: Business Today, 29 Oct 2026.",
+     "likely": 4,
+     "fact": "SEBI made direct plans the default on AMC digital platforms from 1 Nov 2026.",
+     "event_date": "2026-10-28",
+     "kind": "news",
+     "source_url": "https://www.businesstoday.in/mutual-funds/story/bt-explainer-mutual-fund-direct-plans-to-become-default-on-amc-apps-from-november-1-what-investors-need-to-know-564461-2026-10-29",
+     "second_source_url": "https://www.moneylife.in/article/sebi-to-make-direct-plans-the-default-on-amc-digital-platforms-from-november-1/82076.html",
+     "confidence": "high"
+    },
+    {
+     "q": "The SEBI Board, at its 215th meeting on 24 September 2026, approved new regulations to replace the 2020 regulations for which market intermediaries?",
+     "options": [
+      "Stock brokers",
+      "Investment advisers",
+      "Credit rating agencies",
+      "Portfolio managers"
+     ],
+     "answer": "D",
+     "explanation": "The Board approved the SEBI (Portfolio Managers) Regulations, 2026, replacing the 2020 rules, and the SEBI (Settlement of Administrative and Civil Proceedings) Regulations, 2026. Source: SEBI press release PR 59/2026, 24 Sep 2026.",
+     "likely": 3,
+     "fact": "SEBI Board on 24 Sep 2026 approved Portfolio Managers Regulations 2026 replacing 2020 rules.",
+     "event_date": "2026-09-24",
+     "kind": "news",
+     "source_url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2026/1790259036651.pdf",
+     "second_source_url": "https://www.corplawupdates.in/updates/sebi-board-meeting-september-2026-key-decisions",
+     "confidence": "medium"
+    },
+    {
+     "q": "The SEBI Act, which gave SEBI statutory powers, was passed in which year?",
+     "options": [
+      "1988",
+      "1996",
+      "1992",
+      "2000"
+     ],
+     "answer": "C",
+     "explanation": "SEBI was set up as a non-statutory body in 1988 and got statutory status through the SEBI Act, 1992 (effective 30 January 1992). Its headquarters is in Mumbai. Source: SEBI.",
+     "likely": 4,
+     "fact": "SEBI got statutory status via the SEBI Act, 1992.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Securities_and_Exchange_Board_of_India",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "SEBI's 'SCORES' is a web-based system meant for:",
+     "options": [
+      "Online IPO applications",
+      "Redressal of investor complaints",
+      "Tracking stock-broker margins",
+      "Mutual fund NAV publication"
+     ],
+     "answer": "B",
+     "explanation": "SCORES stands for SEBI Complaints Redress System; investors lodge complaints against listed companies and intermediaries online. SEBI also runs the SMART ODR platform for online dispute resolution. Source: SEBI; asked in IBPS Clerk Mains 29 Nov 2025 (recalls).",
+     "likely": 4,
+     "fact": "SEBI SCORES is the investor complaint redressal system.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.oliveboard.in/blog/ga-questions-asked-in-ibps-clerk-mains-exam-2025/",
+     "second_source_url": "https://en.wikipedia.org/wiki/Securities_and_Exchange_Board_of_India",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who is the Chairman of the Insurance Regulatory and Development Authority of India (IRDAI) as of December 2026?",
+     "options": [
+      "Ajay Seth",
+      "Debasish Panda",
+      "Tuhin Kanta Pandey",
+      "Sivasubramanian Ramann"
+     ],
+     "answer": "A",
+     "explanation": "Ajay Seth, former Finance Secretary, was appointed IRDAI Chairman for three years from 2025, succeeding Debasish Panda. Ramann heads PFRDA. Source: Business Standard, 24 Jul 2025.",
+     "likely": 4,
+     "fact": "Ajay Seth is IRDAI Chairman.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://www.business-standard.com/industry/news/ajay-seth-appointed-irdai-chairman-for-three-year-term-125072400850_1.html",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "Under the Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025, up to what percentage of foreign investment is allowed in Indian insurers, with the provisions in force from 5 February 2026?",
+     "options": [
+      "49%",
+      "74%",
+      "51%",
+      "100%"
+     ],
+     "answer": "D",
+     "explanation": "The Act raised the FDI limit in insurance from 74% to 100%; its foreign-investment provisions took effect on 5 February 2026. IRDAI regulates insurers. Source: Vajiram & Ravi, 2026.",
+     "likely": 4,
+     "fact": "FDI in insurance allowed up to 100% from 5 Feb 2026.",
+     "event_date": "2026-02-05",
+     "kind": "news",
+     "source_url": "https://vajiramandravi.com/current-affairs/irdai-insurance-sector-reforms-2026/",
+     "second_source_url": "https://www.nivabupa.com/health-insurance-articles/new-irdai-rules-what-has-changed-for-policyholders.html",
+     "confidence": "high"
+    },
+    {
+     "q": "The headquarters of IRDAI is located in:",
+     "options": [
+      "Mumbai",
+      "New Delhi",
+      "Hyderabad",
+      "Bengaluru"
+     ],
+     "answer": "C",
+     "explanation": "IRDAI moved its head office from Delhi to Hyderabad in 2001. It was set up under the IRDA Act, 1999. Source: IRDAI.",
+     "likely": 3,
+     "fact": "IRDAI HQ is Hyderabad.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Insurance_Regulatory_and_Development_Authority_of_India",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who is the Chairperson of the Pension Fund Regulatory and Development Authority (PFRDA) as of December 2026?",
+     "options": [
+      "Deepak Mohanty",
+      "Sivasubramanian Ramann",
+      "Ajay Seth",
+      "Manoj Mittal"
+     ],
+     "answer": "B",
+     "explanation": "S. Ramann took charge on 20 June 2025 for five years (or age 65), succeeding Deepak Mohanty. He earlier served as CMD of SIDBI. Source: PFRDA, 20 Jun 2025.",
+     "likely": 4,
+     "fact": "S. Ramann is PFRDA Chairperson.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://www.pfrda.org.in/documents/33652/86710/20-06-25-+Shri+Sivasubramanian+Ramann+assumes+charge+as+the+Chairperson%2C+PFRDA.pdf",
+     "second_source_url": "https://www.business-standard.com/finance/news/sivasubramanian-ramann-takes-charge-as-pfrda-chairperson-125062001022_1.html",
+     "confidence": "high"
+    },
+    {
+     "q": "The PFRDA was given statutory status by an Act of Parliament passed in which year?",
+     "options": [
+      "2013",
+      "2003",
+      "2008",
+      "2015"
+     ],
+     "answer": "A",
+     "explanation": "PFRDA was set up in 2003 by government order and became statutory with the PFRDA Act, 2013. It regulates NPS and Atal Pension Yojana; its headquarters is New Delhi. Source: PFRDA.",
+     "likely": 3,
+     "fact": "PFRDA Act was passed in 2013.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Pension_Fund_Regulatory_and_Development_Authority",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "From which date was the National Pension System (NPS) opened to all citizens of India on a voluntary basis?",
+     "options": [
+      "1 January 2004",
+      "1 April 2010",
+      "1 May 2015",
+      "1 May 2009"
+     ],
+     "answer": "D",
+     "explanation": "NPS was launched on 1 January 2004 for central government employees (except armed forces) and opened to all citizens on 1 May 2009. Source: Oliveboard, IBPS Clerk Mains 2025 recall, 29 Nov 2025.",
+     "likely": 4,
+     "fact": "NPS opened to all citizens on 1 May 2009.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.oliveboard.in/blog/ga-questions-asked-in-ibps-clerk-mains-exam-2025/",
+     "second_source_url": "https://en.wikipedia.org/wiki/National_Pension_System",
+     "confidence": "medium"
+    },
+    {
+     "q": "Under the Atal Pension Yojana (APY), a person can join in the age group of:",
+     "options": [
+      "18 to 50 years",
+      "21 to 60 years",
+      "18 to 40 years",
+      "25 to 45 years"
+     ],
+     "answer": "C",
+     "explanation": "APY, run by PFRDA and launched in 2015, accepts subscribers aged 18-40 and gives a guaranteed monthly pension of Rs 1,000 to Rs 5,000 from age 60. PMJJBY entry age is 18-50. Source: PFRDA.",
+     "likely": 4,
+     "fact": "APY entry age is 18-40.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Atal_Pension_Yojana",
+     "second_source_url": "https://www.pfrda.org.in",
+     "confidence": "medium"
+    },
+    {
+     "q": "The National Bank for Agriculture and Rural Development (NABARD) was established in which year?",
+     "options": [
+      "1975",
+      "1982",
+      "1990",
+      "1969"
+     ],
+     "answer": "B",
+     "explanation": "NABARD was set up on 12 July 1982 on the recommendation of the Shivaraman Committee; its head office is in Mumbai. SIDBI followed in 1990. Source: NABARD.",
+     "likely": 4,
+     "fact": "NABARD was established in 1982.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/National_Bank_for_Agriculture_and_Rural_Development",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "The SHG-Bank Linkage Programme, a major microfinance initiative, was launched by which institution in 1992?",
+     "options": [
+      "NABARD",
+      "SIDBI",
+      "RBI",
+      "NHB"
+     ],
+     "answer": "A",
+     "explanation": "NABARD launched the SHG-Bank Linkage Programme in 1992, linking self-help groups to banks for credit. It was asked in IBPS Clerk Mains 2025. Source: Oliveboard, 29 Nov 2025.",
+     "likely": 4,
+     "fact": "NABARD launched the SHG-Bank Linkage Programme in 1992.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.oliveboard.in/blog/ga-questions-asked-in-ibps-clerk-mains-exam-2025/",
+     "second_source_url": "https://en.wikipedia.org/wiki/National_Bank_for_Agriculture_and_Rural_Development",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who is the Chairman and Managing Director of the Small Industries Development Bank of India (SIDBI) as of late 2026?",
+     "options": [
+      "Sivasubramanian Ramann",
+      "Shaji K V",
+      "Harsha Bangari",
+      "Manoj Mittal"
+     ],
+     "answer": "D",
+     "explanation": "Manoj Mittal has been SIDBI CMD since July 2024; he earlier led IFCI. In September 2026 the Finance Ministry secured USD 1 billion from the IFC for SIDBI's MSME lending. Source: SIDBI, Oct 2026.",
+     "likely": 3,
+     "fact": "Manoj Mittal is SIDBI CMD.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://www.sidbi.in/en/cmd",
+     "second_source_url": "https://www.sidbi.in/uploads/financialreport/SIDBI_AR_2025-26_Part-I_English.pdf",
+     "confidence": "high"
+    },
+    {
+     "q": "The head office of SIDBI is located in:",
+     "options": [
+      "Mumbai",
+      "Kolkata",
+      "Lucknow",
+      "Hyderabad"
+     ],
+     "answer": "C",
+     "explanation": "SIDBI was set up in 1990 as the principal financier of MSMEs, with its head office in Lucknow. NABARD and Exim Bank are in Mumbai. Source: SIDBI.",
+     "likely": 3,
+     "fact": "SIDBI HQ is Lucknow.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.sidbi.in/en/cmd",
+     "second_source_url": "https://en.wikipedia.org/wiki/Small_Industries_Development_Bank_of_India",
+     "confidence": "medium"
+    },
+    {
+     "q": "Export-Import Bank of India (Exim Bank), the apex financier of foreign trade, began operations in which year?",
+     "options": [
+      "1990",
+      "1982",
+      "1988",
+      "1969"
+     ],
+     "answer": "B",
+     "explanation": "Exim Bank was set up by an Act of Parliament in 1981 and began operating on 1 January 1982; its head office is in Mumbai. Source: Exim Bank of India.",
+     "likely": 3,
+     "fact": "Exim Bank began operations in 1982.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Export%E2%80%93Import_Bank_of_India",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "Since August 2019, which body regulates housing finance companies (HFCs), a function earlier held by the National Housing Bank (NHB)?",
+     "options": [
+      "Reserve Bank of India",
+      "SEBI",
+      "IRDAI",
+      "Ministry of Housing and Urban Affairs"
+     ],
+     "answer": "A",
+     "explanation": "Regulation of HFCs moved from NHB to the RBI in August 2019. NHB, set up in 1988 with its head office in New Delhi, is now a wholly owned subsidiary of the RBI and mainly refinances housing lenders. Source: NHB.",
+     "likely": 3,
+     "fact": "RBI regulates HFCs since Aug 2019.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/National_Housing_Bank",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "Under the DICGC's Risk-Based Premium framework, in force from 1 April 2026, what is the annual premium range per Rs 100 of assessable deposits?",
+     "options": [
+      "5 to 10 paise",
+      "10 to 15 paise",
+      "12 to 18 paise",
+      "8 to 12 paise"
+     ],
+     "answer": "D",
+     "explanation": "Banks are placed in categories A to D with premiums of 8, 10, 11 and 12 paise, replacing the earlier flat 12 paise. Deposit insurance cover remains Rs 5 lakh per depositor per bank. Source: DICGC, Feb 2026.",
+     "likely": 4,
+     "fact": "DICGC risk-based premium is 8-12 paise per Rs 100 from 1 Apr 2026.",
+     "event_date": "2026-04-01",
+     "kind": "news",
+     "source_url": "https://www.dicgc.org.in/sites/default/files/2026-02/implementation-of-rbp-framework.pdf",
+     "second_source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62183",
+     "confidence": "high"
+    },
+    {
+     "q": "Whom does the DICGC charge the deposit insurance premium?",
+     "options": [
+      "Depositors",
+      "The Government of India",
+      "Insured banks",
+      "The RBI"
+     ],
+     "answer": "C",
+     "explanation": "The premium is paid by insured banks and cannot be passed on to depositors. DICGC is a wholly owned subsidiary of the RBI with its head office in Mumbai. Source: DICGC.",
+     "likely": 3,
+     "fact": "Insured banks pay the DICGC premium.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.dicgc.org.in",
+     "second_source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62183",
+     "confidence": "medium"
+    },
+    {
+     "q": "NPCI deferred on 13 October 2026, until after Diwali, which proposed charge that was due from 15 October 2026?",
+     "options": [
+      "A Rs 5 fee on every UPI transaction",
+      "A 0.4% MDR on UPI payments to merchants above Rs 2,000",
+      "A 1% fee on UPI Lite payments",
+      "A 0.4% fee on person-to-person UPI transfers"
+     ],
+     "answer": "B",
+     "explanation": "The 0.4% MDR on select P2M UPI payments above Rs 2,000 is capped at Rs 300; P2P payments and payments up to Rs 2,000 are exempt. NPCI is headquartered in Mumbai. Source: Deccan Herald, 13 Oct 2026.",
+     "likely": 4,
+     "fact": "NPCI deferred the 0.4% UPI MDR on P2M payments above Rs 2,000.",
+     "event_date": "2026-10-13",
+     "kind": "news",
+     "source_url": "https://www.deccanherald.com/india/mdr-on-upi-deferred-until-after-diwali-npci-4181482",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "As per NPCI data, how many UPI transactions were recorded in November 2026?",
+     "options": [
+      "24.72 billion",
+      "25.47 billion",
+      "24.51 billion",
+      "26.10 billion"
+     ],
+     "answer": "A",
+     "explanation": "UPI processed 24.72 billion transactions worth Rs 31.13 lakh crore in November 2026, about 21% more than a year earlier. October 2026 (25.47 billion) was the record month. Source: Business Today, 1 Dec 2026.",
+     "likely": 4,
+     "fact": "UPI Nov 2026 volume was 24.72 billion.",
+     "event_date": "2026-12-01",
+     "kind": "news",
+     "source_url": "https://www.businesstoday.in/latest/trends/photo/upi-in-november-about-9500-payments-every-second-and-a-record-824-million-a-day-570538-2026-12-01",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who is the Chairperson of the International Financial Services Centres Authority (IFSCA), whose tenure was extended in August 2026 till October 2028?",
+     "options": [
+      "Injeti Srinivas",
+      "Ravneet Kaur",
+      "Tuhin Kanta Pandey",
+      "K. Rajaraman"
+     ],
+     "answer": "D",
+     "explanation": "K. Rajaraman took charge on 1 August 2023, succeeding Injeti Srinivas, the first chairperson. IFSCA is headquartered at GIFT City, Gandhinagar. Source: eGov Elets, 26 Aug 2026.",
+     "likely": 3,
+     "fact": "K. Rajaraman is IFSCA Chairperson, extended to Oct 2028.",
+     "event_date": "2026-08-26",
+     "kind": "news",
+     "source_url": "https://egov.eletsonline.com/2026/08/government-extends-k-rajaramans-tenure-as-ifsca-chairperson-till-october-2028/",
+     "second_source_url": "https://ifsca.gov.in/Pages/Contents/Chairperson",
+     "confidence": "medium"
+    },
+    {
+     "q": "The Competition Commission of India (CCI) was established under which Act?",
+     "options": [
+      "MRTP Act, 1969",
+      "Consumer Protection Act, 2019",
+      "Competition Act, 2002",
+      "Companies Act, 2013"
+     ],
+     "answer": "C",
+     "explanation": "CCI was set up under the Competition Act, 2002, which replaced the MRTP Act, 1969; it began functioning in 2009. Its headquarters is in New Delhi. Source: CCI.",
+     "likely": 3,
+     "fact": "CCI was established under the Competition Act 2002.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.cci.gov.in/commission",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who is the Chairperson of the Competition Commission of India (CCI)?",
+     "options": [
+      "Ashok Kumar Gupta",
+      "Ravneet Kaur",
+      "Injeti Srinivas",
+      "Tuhin Kanta Pandey"
+     ],
+     "answer": "B",
+     "explanation": "Ravneet Kaur, a 1988-batch IAS officer, joined as CCI Chairperson on 23 May 2023 for five years or till age 65, the first woman to head CCI. Source: CCI.",
+     "likely": 3,
+     "fact": "Ravneet Kaur is CCI Chairperson.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://www.cci.gov.in/commission",
+     "second_source_url": "https://www.barandbench.com/news/ravneet-kaur-appointed-chairperson-competition-commission-of-india",
+     "confidence": "medium"
+    },
+    {
+     "q": "On 14 October 2026 the Union Cabinet approved sale of a 60.72% stake in IDBI Bank to a subsidiary of which company?",
+     "options": [
+      "Fairfax Financial Holdings",
+      "Emirates NBD",
+      "Warburg Pincus",
+      "Kotak Mahindra Bank"
+     ],
+     "answer": "A",
+     "explanation": "The Government (30.48%) and LIC (30.24%) are selling the stake to a Fairfax Financial Holdings subsidiary, a Canadian firm, at Rs 81 per share. Source: Business Today, 14 Oct 2026.",
+     "likely": 5,
+     "fact": "Fairfax gets 60.72% of IDBI Bank.",
+     "event_date": "2026-10-14",
+     "kind": "news",
+     "source_url": "https://www.businesstoday.in/latest/corporate/story/centre-approves-fairfax-financials-rs52878-crore-bid-for-60-72-stake-in-idbi-bank-561590-2026-10-14",
+     "second_source_url": "https://www.moneylife.in/article/idbi-bank-strategic-sale-govt-lic-to-sell-6072-percentage-stake-for-52878-crore-to-fairfax-subsidiary/81942.html",
+     "confidence": "high"
+    },
+    {
+     "q": "What is the approximate value of the deal in which a Fairfax subsidiary will buy 60.72% of IDBI Bank, approved by the Cabinet in October 2026?",
+     "options": [
+      "Rs 28,500 crore",
+      "Rs 41,200 crore",
+      "Rs 65,000 crore",
+      "Rs 52,878 crore"
+     ],
+     "answer": "D",
+     "explanation": "The deal values the stake at about Rs 52,878 crore (Rs 81 per share); the Government and LIC keep about 34% together after the sale. Source: Business Today, 14 Oct 2026.",
+     "likely": 4,
+     "fact": "IDBI Bank stake sale value is about Rs 52,878 crore.",
+     "event_date": "2026-10-14",
+     "kind": "news",
+     "source_url": "https://www.businesstoday.in/latest/corporate/story/centre-approves-fairfax-financials-rs52878-crore-bid-for-60-72-stake-in-idbi-bank-561590-2026-10-14",
+     "second_source_url": "https://www.outlookmoney.com/news/cabinet-clears-rs-52877-crore-idbi-bank-stake-sale-to-fairfax",
+     "confidence": "high"
+    },
+    {
+     "q": "In September 2026, the RBI allowed LIC to raise its holding in ICICI Bank up to what percentage?",
+     "options": [
+      "5%",
+      "15%",
+      "9.99%",
+      "19.9%"
+     ],
+     "answer": "C",
+     "explanation": "RBI's approval (4 Sep 2026) lets LIC hold up to 9.99% of ICICI Bank, valid for one year; LIC held about 4.35%. A similar approval was reported for HDFC Bank. Source: BusinessWorld, Sep 2026.",
+     "likely": 3,
+     "fact": "RBI allowed LIC up to 9.99% of ICICI Bank.",
+     "event_date": "2026-09-04",
+     "kind": "news",
+     "source_url": "https://www.businessworld.in/article/lic-gets-rbi-nod-to-raise-icici-bank-stake-to-9-99-623797",
+     "second_source_url": "",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "key": "bf-terms",
+   "name": "Banking & financial terms",
+   "questions": [
+    {
+     "q": "A loan account is classified as a Non-Performing Asset (NPA) when interest or principal stays overdue for more than:",
+     "options": [
+      "30 days",
+      "60 days",
+      "180 days",
+      "90 days"
+     ],
+     "answer": "D",
+     "explanation": "Under RBI norms an account not regularised within 90 days is an NPA; before that it is tracked as SMA-0, SMA-1 or SMA-2. RBI's April 2026 directions bring an Expected Credit Loss model from 1 April 2027. Source: RBI norms via bank customer-education notes.",
+     "likely": 5,
+     "fact": "NPA is overdue beyond 90 days.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.citigroup.com/rcs/citigpa/storage/public/India/key-policies-commitments/sma-npa-classification.pdf",
+     "second_source_url": "https://www.idbi.bank.in/pdf/Consumer-Education-on-SMA-NPA.pdf",
+     "confidence": "high"
+    },
+    {
+     "q": "Under RBI's early-recognition framework, an account overdue for 45 days is classified as:",
+     "options": [
+      "SMA-0",
+      "SMA-2",
+      "SMA-1",
+      "Sub-standard asset"
+     ],
+     "answer": "C",
+     "explanation": "SMA-0 is 1-30 days, SMA-1 is 31-60 days and SMA-2 is 61-90 days overdue; beyond 90 days the account is an NPA. Source: RBI norms via bank customer-education notes.",
+     "likely": 4,
+     "fact": "SMA-1 covers 31-60 days overdue.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.citigroup.com/rcs/citigpa/storage/public/India/key-policies-commitments/sma-npa-classification.pdf",
+     "second_source_url": "https://www.idbi.bank.in/pdf/Consumer-Education-on-SMA-NPA.pdf",
+     "confidence": "high"
+    },
+    {
+     "q": "An asset that has remained in the sub-standard category for 12 months is classified as a:",
+     "options": [
+      "Loss asset",
+      "Doubtful asset",
+      "Standard asset",
+      "Special Mention Account"
+     ],
+     "answer": "B",
+     "explanation": "Sub-standard assets are NPAs for up to 12 months; after 12 months they become doubtful. A loss asset is one where loss has been identified by the bank, auditors or RBI. Source: RBI master circular on IRAC norms.",
+     "likely": 4,
+     "fact": "Sub-standard for 12 months becomes doubtful.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://rbi.org.in/Scripts/BS_ViewMasCirculardetails.aspx?id=12821",
+     "second_source_url": "https://www.idbi.bank.in/pdf/Consumer-Education-on-SMA-NPA.pdf",
+     "confidence": "high"
+    },
+    {
+     "q": "The Cash Reserve Ratio (CRR) is the percentage of a bank's Net Demand and Time Liabilities (NDTL) that it must keep:",
+     "options": [
+      "As cash balance with the RBI",
+      "As approved securities with itself",
+      "As gold with the RBI",
+      "As government bonds with the RBI"
+     ],
+     "answer": "A",
+     "explanation": "CRR is held as cash with the RBI and earns no interest; it is changed to manage liquidity. SLR, by contrast, is held in cash, gold or approved securities with the bank itself. Source: RBI.",
+     "likely": 4,
+     "fact": "CRR is held as cash with the RBI.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13160",
+     "second_source_url": "https://website.rbi.org.in/web/rbi/financial-markets",
+     "confidence": "medium"
+    },
+    {
+     "q": "The Statutory Liquidity Ratio (SLR) requires banks to hold a share of NDTL in liquid assets. Which of these can NOT be counted towards SLR?",
+     "options": [
+      "Gold",
+      "Cash in hand",
+      "Government securities",
+      "Cash balance with the RBI under CRR"
+     ],
+     "answer": "D",
+     "explanation": "SLR is met with cash, gold and unencumbered approved securities held by the bank itself; the CRR balance with RBI is separate and cannot be double-counted. SLR is 18% of NDTL in RBI weekly tables. Source: RBI.",
+     "likely": 3,
+     "fact": "CRR balance is not counted for SLR.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13160",
+     "second_source_url": "https://rbi.org.in/scripts/WSSView.aspx?Id=27682",
+     "confidence": "medium"
+    },
+    {
+     "q": "After the RBI MPC decision of 4 December 2026, what is the rate of the Standing Deposit Facility (SDF)?",
+     "options": [
+      "5.50%",
+      "6.00%",
+      "5.75%",
+      "6.25%"
+     ],
+     "answer": "C",
+     "explanation": "The repo rate was raised by 50 bps to 6.00%; SDF is 5.75% and MSF and Bank Rate are 6.25%. SDF, introduced in 2022, lets banks park surplus liquidity overnight without collateral. Source: RBI, 4 Dec 2026.",
+     "likely": 5,
+     "fact": "SDF is 5.75% after the 4 Dec 2026 MPC.",
+     "event_date": "2026-12-04",
+     "kind": "static-news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2752&prid=64118",
+     "confidence": "medium"
+    },
+    {
+     "q": "In the RBI's policy corridor, the Marginal Standing Facility (MSF) rate is set how far above the repo rate?",
+     "options": [
+      "50 basis points",
+      "25 basis points",
+      "100 basis points",
+      "At the same level"
+     ],
+     "answer": "B",
+     "explanation": "MSF and Bank Rate are 25 bps above repo (6.25% vs 6.00% after 4 Dec 2026), and SDF is 25 bps below (5.75%). Under MSF, banks borrow overnight against government securities. Source: RBI, 4 Dec 2026.",
+     "likely": 4,
+     "fact": "MSF rate is repo plus 25 bps.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2752&prid=64118",
+     "confidence": "medium"
+    },
+    {
+     "q": "As per RBI's Basel III norms for Indian banks, what is the minimum Total Capital (CRAR) to be held as a percentage of risk-weighted assets?",
+     "options": [
+      "9%",
+      "8%",
+      "10.5%",
+      "12%"
+     ],
+     "answer": "A",
+     "explanation": "Indian banks must hold at least 9% total capital, of which CET1 is at least 5.5%, plus a 2.5% capital conservation buffer; the Basel minimum is 8%. RBI notified a Leverage Ratio standard from 1 April 2027 in Oct 2026. Source: RBI Master Direction on capital adequacy.",
+     "likely": 4,
+     "fact": "India's minimum CRAR under Basel III is 9%.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13159",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "The Capital Conservation Buffer (CCB) that Indian banks must hold under Basel III, over and above minimum capital, is:",
+     "options": [
+      "1% of risk-weighted assets",
+      "5% of risk-weighted assets",
+      "2.5% of NDTL",
+      "2.5% of risk-weighted assets"
+     ],
+     "answer": "D",
+     "explanation": "CCB is 2.5% of RWAs in CET1, taking the total requirement to 11.5%. D-SIBs (SBI, HDFC Bank, ICICI Bank in the 23 Nov 2026 list) hold an extra CET1 surcharge. Source: RBI Master Direction on capital adequacy.",
+     "likely": 3,
+     "fact": "CCB is 2.5% of RWAs.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13159",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "In banking, the 'CASA ratio' measures the share of a bank's total deposits held in:",
+     "options": [
+      "Cash and securities",
+      "Corporate and secured accounts",
+      "Current and savings accounts",
+      "Certificates and term accounts"
+     ],
+     "answer": "C",
+     "explanation": "CASA means Current Account Savings Account; a higher ratio means cheaper funds and better margins because these deposits pay little or no interest. Source: banking reference.",
+     "likely": 4,
+     "fact": "CASA stands for Current Account Savings Account.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/CASA_(banking)",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "As per RBI, what is the minimum amount that can be remitted through RTGS?",
+     "options": [
+      "Rs 1,00,000",
+      "Rs 2,00,000",
+      "Rs 50,000",
+      "Rs 5,00,000"
+     ],
+     "answer": "B",
+     "explanation": "RTGS has a minimum of Rs 2 lakh and no maximum ceiling; NEFT has no minimum. RTGS settles individually and finally in real time. Source: RBI FAQ on RTGS (updated Oct 2026).",
+     "likely": 5,
+     "fact": "RTGS minimum is Rs 2 lakh.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=65",
+     "second_source_url": "https://sbi.co.in/web/faq-s/faq-rtgs-neft",
+     "confidence": "high"
+    },
+    {
+     "q": "The Unique Transaction Reference (UTR) number of an RTGS transaction has how many characters?",
+     "options": [
+      "22",
+      "16",
+      "12",
+      "35"
+     ],
+     "answer": "A",
+     "explanation": "RBI says the UTR is a 22-character code identifying an RTGS transaction. UPI reference numbers are 12 digits. Source: RBI FAQ on RTGS.",
+     "likely": 4,
+     "fact": "RTGS UTR has 22 characters.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=65",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "RTGS became available on a 24x7x365 basis from which date?",
+     "options": [
+      "1 April 2016",
+      "16 December 2019",
+      "1 January 2023",
+      "14 December 2020"
+     ],
+     "answer": "D",
+     "explanation": "RBI made RTGS round-the-clock from 14 December 2020; NEFT had become 24x7 a year earlier, on 16 December 2019. Source: RBI FAQ on RTGS.",
+     "likely": 3,
+     "fact": "RTGS runs 24x7 since 14 Dec 2020.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=65",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "NEFT settlement happens in:",
+     "options": [
+      "Hourly batches, on working days only",
+      "Real time, gross basis",
+      "Half-hourly batches, 24x7 on all days",
+      "Two daily batches"
+     ],
+     "answer": "C",
+     "explanation": "NEFT works in half-hourly batches round the clock all year with a minimum of Re 1 and no maximum; RTGS settles in real time. Source: SBI FAQ on RTGS/NEFT.",
+     "likely": 3,
+     "fact": "NEFT runs in half-hourly batches 24x7.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://sbi.co.in/web/faq-s/faq-rtgs-neft",
+     "second_source_url": "https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=65",
+     "confidence": "medium"
+    },
+    {
+     "q": "'UPI Tap & Pay', unveiled by NPCI at Global Fintech Fest 2026, allows payments up to what amount without entering a PIN?",
+     "options": [
+      "Rs 1,000",
+      "Rs 5,000",
+      "Rs 10,000",
+      "Rs 25,000"
+     ],
+     "answer": "B",
+     "explanation": "UPI Tap & Pay lets users pay by tapping the phone up to Rs 5,000 without a PIN. GFF 2026 was held in Mumbai on 8-11 September. Source: Inc42, Sep 2026.",
+     "likely": 3,
+     "fact": "UPI Tap & Pay up to Rs 5,000 without PIN.",
+     "event_date": "2026-09-09",
+     "kind": "news",
+     "source_url": "https://inc42.com/buzz/gff-2026-npci-unveils-unified-ticketing-takes-rupay-credit-card-on-upi-to-us-uae/",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "From 7 August 2026, NPCI allows UPI payments up to what amount per transaction to be approved by on-device biometrics instead of a PIN?",
+     "options": [
+      "Rs 10,000",
+      "Rs 5,000",
+      "Rs 25,000",
+      "Rs 1,00,000"
+     ],
+     "answer": "A",
+     "explanation": "NPCI circular OC-226A (3 Jul 2026) raised the biometric limit from Rs 5,000 to Rs 10,000. Banks and apps may still apply lower limits. Source: TeamLease RegTech on NPCI circular, Jul 2026.",
+     "likely": 4,
+     "fact": "UPI biometric limit raised to Rs 10,000 from 7 Aug 2026.",
+     "event_date": "2026-07-03",
+     "kind": "news",
+     "source_url": "https://teamleaseregtech.com/updates/article/57522/npci-notified-regarding-the-enhancement-of-transaction-limit-for-on-de/",
+     "second_source_url": "https://npci.org.in/what-we-do/upi/circular",
+     "confidence": "medium"
+    },
+    {
+     "q": "A cheque is valid for how long from the date of issue, after which it is called a stale cheque?",
+     "options": [
+      "1 month",
+      "6 months",
+      "12 months",
+      "3 months"
+     ],
+     "answer": "D",
+     "explanation": "RBI fixed cheque validity at three months from the date of the instrument (since 1 April 2012). A post-dated cheque carries a future date and cannot be paid before it. Source: RBI.",
+     "likely": 4,
+     "fact": "Cheque validity is 3 months.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Cheque",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "As per RBI KYC norms, how often must KYC be periodically updated for high-risk customers?",
+     "options": [
+      "At least every 5 years",
+      "At least every 8 years",
+      "At least every 2 years",
+      "At least every 10 years"
+     ],
+     "answer": "C",
+     "explanation": "Periodic KYC updation is at least every 2 years for high-risk, 8 years for medium-risk and 10 years for low-risk customers. Source: RBI Master Direction on KYC; Upstox.",
+     "likely": 4,
+     "fact": "High-risk KYC updation every 2 years.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12865",
+     "second_source_url": "https://upstox.com/news/personal-finance/latest-updates/how-many-times-do-banks-need-to-update-know-your-customer-kyc-details-rbi-rules-explained/article-173239",
+     "confidence": "high"
+    },
+    {
+     "q": "Under the Liberalised Remittance Scheme (LRS), a resident individual can remit up to how much per financial year?",
+     "options": [
+      "USD 1,00,000",
+      "USD 2,50,000",
+      "USD 5,00,000",
+      "USD 10,00,000"
+     ],
+     "answer": "B",
+     "explanation": "The LRS limit is USD 2,50,000 per resident individual per financial year for permitted current or capital account transactions. Source: RBI.",
+     "likely": 5,
+     "fact": "LRS limit is USD 2,50,000 per FY.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Liberalised_Remittance_Scheme",
+     "second_source_url": "https://www.cenfa.org/risk-based-premium-for-deposit-insurance-what-it-means-for-banks/",
+     "confidence": "medium"
+    },
+    {
+     "q": "Deposit insurance by the DICGC covers each depositor in a bank up to what amount, a limit unchanged by the Risk-Based Premium system of April 2026?",
+     "options": [
+      "Rs 5 lakh",
+      "Rs 1 lakh",
+      "Rs 3 lakh",
+      "Rs 10 lakh"
+     ],
+     "answer": "A",
+     "explanation": "Cover is Rs 5 lakh per depositor per bank, raised from Rs 1 lakh in February 2020, and includes principal and interest. Source: DICGC.",
+     "likely": 5,
+     "fact": "DICGC cover is Rs 5 lakh per depositor per bank.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.dicgc.org.in",
+     "second_source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62183",
+     "confidence": "medium"
+    },
+    {
+     "q": "A Certificate of Deposit (CD) is a negotiable, unsecured money market instrument issued by:",
+     "options": [
+      "Companies and corporates",
+      "The Government of India",
+      "Mutual funds",
+      "Scheduled commercial banks"
+     ],
+     "answer": "D",
+     "explanation": "CDs are issued by banks against funds deposited with them, with maturity of 7 days to 1 year. Companies issue commercial paper instead. Source: RBI financial markets page.",
+     "likely": 4,
+     "fact": "CDs are issued by banks.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://website.rbi.org.in/web/rbi/financial-markets",
+     "second_source_url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10495",
+     "confidence": "medium"
+    },
+    {
+     "q": "Commercial Paper (CP) is best described as:",
+     "options": [
+      "A government borrowing instrument",
+      "A negotiable deposit issued by banks",
+      "An unsecured promissory note issued by companies",
+      "A secured long-term bond"
+     ],
+     "answer": "C",
+     "explanation": "CP is an unsecured money market promissory note issued by corporates, primary dealers and financial institutions under RBI directions. Government short-term borrowing is through T-bills. Source: RBI Master Directions.",
+     "likely": 3,
+     "fact": "CP is an unsecured promissory note issued by companies.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10495",
+     "second_source_url": "https://www.taxmann.com/post/blog/money-market-instruments-in-india",
+     "confidence": "medium"
+    },
+    {
+     "q": "Treasury bills are issued by the Government of India for how many days at the longest?",
+     "options": [
+      "91 days",
+      "364 days",
+      "182 days",
+      "1,095 days"
+     ],
+     "answer": "B",
+     "explanation": "T-bills come in 91, 182 and 364-day maturities and are issued at a discount and redeemed at face value; they carry no coupon. Source: BankBazaar / Taxmann.",
+     "likely": 4,
+     "fact": "Longest T-bill is 364 days.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://bankbazaar.com/mutual-fund/money-market-instruments.html",
+     "second_source_url": "https://www.taxmann.com/post/blog/money-market-instruments-in-india",
+     "confidence": "medium"
+    },
+    {
+     "q": "In the call money market, funds are borrowed and lent for:",
+     "options": [
+      "One day",
+      "Up to 14 days",
+      "One month",
+      "One year"
+     ],
+     "answer": "A",
+     "explanation": "Call money is overnight (one day); notice money is 2-14 days; term money exceeds 14 days. Source: Taxmann on money market instruments.",
+     "likely": 3,
+     "fact": "Call money is for 1 day.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.taxmann.com/post/blog/money-market-instruments-in-india",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "Bima Sugam, on which IRDAI told insurers in November 2026 to list the new four-layer motor insurance products from 15 December 2026, is a:",
+     "options": [
+      "Crop insurance scheme",
+      "Health insurance scheme for senior citizens",
+      "Stock exchange for insurance shares",
+      "Unified online insurance marketplace"
+     ],
+     "answer": "D",
+     "explanation": "Bima Sugam is IRDAI-backed digital platform to buy, service and settle insurance in one place. IRDAI is headquartered in Hyderabad. Source: Morung Express, Nov 2026.",
+     "likely": 3,
+     "fact": "Bima Sugam is a unified insurance marketplace.",
+     "event_date": "2026-11-04",
+     "kind": "static-news",
+     "source_url": "https://www.morungexpress.com/irdai-mandates-four-layer-motor-insurance-structure-for-cars-two-wheelers",
+     "second_source_url": "https://www.loansjagat.com/news/100-percent-fdi-insurance-irdai-commission-capital-rules",
+     "confidence": "medium"
+    },
+    {
+     "q": "The standard settlement cycle for equity trades on Indian stock exchanges, regulated by SEBI, is:",
+     "options": [
+      "T+0 only",
+      "T+2",
+      "T+1",
+      "T+3"
+     ],
+     "answer": "C",
+     "explanation": "India moved to T+1 settlement in phases, completed on 27 January 2023; the cycle is the trade day plus one working day. Source: SEBI.",
+     "likely": 3,
+     "fact": "Equity settlement in India is T+1.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.sebi.gov.in",
+     "second_source_url": "https://en.wikipedia.org/wiki/Securities_and_Exchange_Board_of_India",
+     "confidence": "medium"
+    },
+    {
+     "q": "The IFSC code used for NEFT/RTGS transfers consists of how many characters, with the fifth being zero?",
+     "options": [
+      "9",
+      "11",
+      "12",
+      "16"
+     ],
+     "answer": "B",
+     "explanation": "The Indian Financial System Code has 11 characters: four letters for the bank, a zero, and six characters for the branch. Source: RBI.",
+     "likely": 4,
+     "fact": "IFSC code is 11 characters.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Indian_Financial_System_Code",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "The repo rate is the rate at which the RBI:",
+     "options": [
+      "Lends short-term funds to banks against government securities",
+      "Borrows surplus funds from banks without collateral",
+      "Lends to banks without any collateral",
+      "Pays interest on banks' CRR balances"
+     ],
+     "answer": "A",
+     "explanation": "Repo is a collateralised overnight-to-short-term loan from the RBI; the MPC raised the repo rate by 50 bps to 6.00% on 4 December 2026. Reverse repo is the rate at which RBI absorbs funds. Source: RBI, 4 Dec 2026.",
+     "likely": 5,
+     "fact": "Repo rate is the RBI's lending rate against government securities (6.00% from 4 Dec 2026).",
+     "event_date": "2026-12-04",
+     "kind": "static-news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2752&prid=64118",
+     "confidence": "medium"
+    }
+   ]
+  }
+ ]
+}

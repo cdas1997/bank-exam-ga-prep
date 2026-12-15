@@ -31,6 +31,7 @@ CHECKED = '19 November 2026'
 EXAM_DATE = '2026-11-26'
 SETS = 8
 HOT = 4
+NOT_QUESTIONS = {'curation.json'}
 
 # key: (name, group, questions per set)
 TOPICS = {
@@ -115,7 +116,7 @@ def load_questions():
     stats = Counter()
     seen = set()
     for path in sorted(RAW.glob('*.json')):
-        if path.name == 'curation.json':
+        if path.name in NOT_QUESTIONS:
             continue
         for batch in json.loads(path.read_text())['batches']:
             key = batch['key']

@@ -1,0 +1,628 @@
+{
+ "batches": [
+  {
+   "key": "ca-appointments",
+   "name": "Appointments",
+   "questions": [
+    {
+     "q": "As of December 2026, who is the Chief Election Commissioner of India?",
+     "options": [
+      "Rajiv Kumar",
+      "Gyanesh Kumar",
+      "Sukhbir Singh Sandhu",
+      "Vivek Joshi"
+     ],
+     "answer": "B",
+     "explanation": "Gyanesh Kumar took over as the 26th CEC on 19 February 2025, succeeding Rajiv Kumar, and was the first CEC chosen under the 2023 law on Election Commission appointments. His term runs to January 2029. Source: ThePrint / Onmanorama, Feb 2025; Wikipedia.",
+     "likely": 4,
+     "fact": "Gyanesh Kumar is the Chief Election Commissioner of India (26th CEC, since 19 Feb 2025).",
+     "event_date": "2025-02-19",
+     "kind": "static-news",
+     "source_url": "https://theprint.in/india/gyanesh-kumar-is-the-new-chief-election-commissioner-vivek-joshi-appointed-election-commissioner/2499603",
+     "second_source_url": "https://en.wikipedia.org/wiki/Gyanesh_Kumar",
+     "confidence": "high"
+    },
+    {
+     "q": "In the governors' reshuffle of 12 October 2026, who was appointed Governor of Keralam, moving from Sikkim?",
+     "options": [
+      "Om Prakash Mathur",
+      "Rajendra Vishwanath Arlekar",
+      "Dushyant Gautam",
+      "Braj Mohan Ram"
+     ],
+     "answer": "A",
+     "explanation": "President Droupadi Murmu appointed Om Prakash Mathur, till then Governor of Sikkim, as Governor of Keralam. Rajendra Vishwanath Arlekar moved from Keralam to Tamil Nadu in the same order. Source: All India Radio (newsonair), 12 Oct 2026.",
+     "likely": 4,
+     "fact": "Om Prakash Mathur became Governor of Keralam in the 12 Oct 2026 reshuffle.",
+     "event_date": "2026-10-12",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/president-murmu-appoints-governors-in-six-states/",
+     "second_source_url": "https://www.oneindia.com/india/president-murmu-appoints-new-governors-for-kerala-tamil-nadu-karnataka-3-other-states-8233473.html",
+     "confidence": "high"
+    },
+    {
+     "q": "In October 2026 Rajendra Vishwanath Arlekar was moved from Keralam to which state as Governor?",
+     "options": [
+      "Tamil Nadu",
+      "Karnataka",
+      "Odisha",
+      "Uttarakhand"
+     ],
+     "answer": "B",
+     "explanation": "The 12 October 2026 order made Arlekar Governor of Tamil Nadu, with Om Prakash Mathur taking over in Keralam. Source: All India Radio (newsonair), 12 Oct 2026.",
+     "likely": 3,
+     "fact": "Arlekar was appointed Governor of Tamil Nadu on 12 Oct 2026.",
+     "event_date": "2026-10-12",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/prez-murmu-appoints-six-governors-rajendra-vishwanath-arlekar-moved-to-tamil-nadu-op-mathur-to-keralam/",
+     "second_source_url": "https://news24online.com/india/president-murmu-appoints-new-governors-in-6-states-om-prakash-mathur-gets-kerala-rajendra-arlekar-takes-charge-in-tamil-nadu-check-full-list/941996/",
+     "confidence": "high"
+    },
+    {
+     "q": "Dushyant Gautam was appointed Governor of which state in the October 2026 reshuffle of six Governors?",
+     "options": [
+      "Odisha",
+      "Keralam",
+      "Sikkim",
+      "Uttarakhand"
+     ],
+     "answer": "C",
+     "explanation": "Dushyant Gautam replaced Om Prakash Mathur as Governor of Sikkim. The same order named Sudha Yadav (Karnataka), Dhal Singh Bisen (Uttarakhand) and Braj Mohan Ram (Odisha). Source: All India Radio (newsonair), 12 Oct 2026.",
+     "likely": 3,
+     "fact": "Dushyant Gautam became Governor of Sikkim in Oct 2026.",
+     "event_date": "2026-10-12",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/president-murmu-appoints-governors-in-six-states/",
+     "second_source_url": "https://www.oneindia.com/india/president-murmu-appoints-new-governors-for-kerala-tamil-nadu-karnataka-3-other-states-8233473.html",
+     "confidence": "high"
+    },
+    {
+     "q": "Dr. Sudha Yadav was appointed Governor of which state on 12 October 2026?",
+     "options": [
+      "Karnataka",
+      "Odisha",
+      "Tamil Nadu",
+      "Uttarakhand"
+     ],
+     "answer": "A",
+     "explanation": "Dr. Sudha Yadav was named Governor of Karnataka in the six-state reshuffle. Braj Mohan Ram became Governor of Odisha and Dhal Singh Bisen of Uttarakhand. Source: All India Radio (newsonair), 12 Oct 2026.",
+     "likely": 2,
+     "fact": "Sudha Yadav was appointed Governor of Karnataka in Oct 2026.",
+     "event_date": "2026-10-12",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/president-murmu-appoints-governors-in-six-states/",
+     "second_source_url": "https://www.oneindia.com/india/president-murmu-appoints-new-governors-for-kerala-tamil-nadu-karnataka-3-other-states-8233473.html",
+     "confidence": "high"
+    },
+    {
+     "q": "Braj Mohan Ram was appointed Governor of which state in October 2026?",
+     "options": [
+      "Sikkim",
+      "Karnataka",
+      "Odisha",
+      "Uttarakhand"
+     ],
+     "answer": "D",
+     "explanation": "Braj Mohan Ram was named Governor of Odisha on 12 October 2026. Source: All India Radio (newsonair), 12 Oct 2026.",
+     "likely": 2,
+     "fact": "Braj Mohan Ram became Governor of Odisha in Oct 2026.",
+     "event_date": "2026-10-12",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/president-murmu-appoints-governors-in-six-states/",
+     "second_source_url": "https://www.oneindia.com/india/president-murmu-appoints-new-governors-for-kerala-tamil-nadu-karnataka-3-other-states-8233473.html",
+     "confidence": "high"
+    },
+    {
+     "q": "In March 2026, who was appointed Lieutenant Governor of Delhi, a former Indian Ambassador to the United States?",
+     "options": [
+      "Taranjit Singh Sandhu",
+      "Kavinder Gupta",
+      "Shiv Pratap Shukla",
+      "C. V. Ananda Bose"
+     ],
+     "answer": "A",
+     "explanation": "Taranjit Singh Sandhu, a former Ambassador to the US, was named Delhi LG in the 6 March 2026 reshuffle of nine Governors and LGs. Kavinder Gupta moved from Ladakh LG to Governor of Himachal Pradesh and Shiv Pratap Shukla became Telangana Governor. Source: Drishti IAS, 6 Mar 2026.",
+     "likely": 3,
+     "fact": "Taranjit Singh Sandhu was appointed Delhi Lieutenant Governor in March 2026.",
+     "event_date": "2026-03-06",
+     "kind": "news",
+     "source_url": "https://www.drishtiias.com/state-pcs-current-affairs/president-approves-governor-reshuffle-across-9-states-and-uts",
+     "second_source_url": "https://deshgujarat.com/2026/03/06/president-appoints-nine-new-governors-and-lieutenant-governors/",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who was appointed Governor of Telangana in the March 2026 reshuffle?",
+     "options": [
+      "Dushyant Gautam",
+      "Shiv Pratap Shukla",
+      "Kavinder Gupta",
+      "Taranjit Singh Sandhu"
+     ],
+     "answer": "C",
+     "explanation": "Shiv Pratap Shukla was named Governor of Telangana on 6 March 2026, while Kavinder Gupta, earlier Ladakh LG, became Governor of Himachal Pradesh. Source: Newsmeter / Drishti IAS, March 2026.",
+     "likely": 2,
+     "fact": "Shiv Pratap Shukla became Governor of Telangana in March 2026.",
+     "event_date": "2026-03-06",
+     "kind": "news",
+     "source_url": "https://newsmeter.in/top-stories/president-murmu-appoints-new-governors-lgs-shiv-pratap-shukla-to-head-telangana-764107",
+     "second_source_url": "https://www.drishtiias.com/state-pcs-current-affairs/president-approves-governor-reshuffle-across-9-states-and-uts",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who was appointed the 29th Chief of the Air Staff of the Indian Air Force, taking charge on 31 October 2026?",
+     "options": [
+      "Nagesh Kapoor",
+      "Amar Preet Singh",
+      "Ashutosh Dixit",
+      "Inderpal Singh Walia"
+     ],
+     "answer": "D",
+     "explanation": "Air Marshal Ashutosh Dixit, the Vice Chief of Air Staff since July 2026, took over as Air Chief Marshal from Amar Preet Singh, who retired on 31 Oct 2026. Air Marshal Inderpal Singh Walia became Vice Chief from 1 Nov 2026. Source: Outlook India, Oct 2026.",
+     "likely": 4,
+     "fact": "Ashutosh Dixit is the 29th Chief of the Air Staff from 31 Oct 2026.",
+     "event_date": "2026-10-31",
+     "kind": "news",
+     "source_url": "https://www.outlookindia.com/national/govt-appoints-air-marshal-ashutosh-dixit-as-29th-chief-of-air-staff",
+     "second_source_url": "https://thelogicalindian.com/air-marshal-inderpal-singh-walia-iaf-132474/",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who took charge as Vice Chief of the Army Staff on 1 July 2026, as Lt Gen Dhiraj Seth became Army chief?",
+     "options": [
+      "Mohit Malhotra",
+      "Sandeep Jain",
+      "Rajesh Pushkar",
+      "Tejinder Singh"
+     ],
+     "answer": "C",
+     "explanation": "Lt Gen Sandeep Jain, earlier GOC-in-C Southern Command, became Vice Chief of the Army Staff on 1 July 2026. Lt Gen Rajesh Pushkar succeeded him at Southern Command. Source: The Week / ThePrint, 2 Jul 2026.",
+     "likely": 3,
+     "fact": "Lt Gen Sandeep Jain became Vice Chief of the Army Staff on 1 Jul 2026.",
+     "event_date": "2026-07-01",
+     "kind": "news",
+     "source_url": "https://www.theweek.in/news/defence/2026/07/02/indias-top-military-leadership-gets-a-major-overhaul-here-are-all-the-new-faces.amp.html",
+     "second_source_url": "https://theprint.in/india/air-marshal-dixit-takes-charge-as-vcas-lt-gen-jain-as-vice-chief-of-army/2975269/",
+     "confidence": "high"
+    },
+    {
+     "q": "Who assumed charge as the 48th Vice Chief of the Naval Staff on 29 May 2026?",
+     "options": [
+      "Sanjay Vatsayan",
+      "Krishna Swaminathan",
+      "Ajay Kochhar",
+      "A. N. Pramod"
+     ],
+     "answer": "D",
+     "explanation": "Vice Admiral Ajay Kochhar, described as an Operation Sindoor strategist, became the 48th Vice Chief of Naval Staff, succeeding Vice Admiral Sanjay Vatsayan, who moved to Western Naval Command. Source: The Tribune / DT Next, May 2026.",
+     "likely": 3,
+     "fact": "Vice Admiral Ajay Kochhar became 48th Vice Chief of Naval Staff on 29 May 2026.",
+     "event_date": "2026-05-29",
+     "kind": "news",
+     "source_url": "https://www.tribuneindia.com/news/india/operation-sindoor-strategist-vice-admiral-ajay-kochhar-takes-charge-as-48th-vice-chief-of-navy/",
+     "second_source_url": "https://www.dtnext.in/news/national/operation-sindoor-strategist-vice-admiral-ajay-kochhar-takes-charge-as-48th-vice-chief-of-navy",
+     "confidence": "high"
+    },
+    {
+     "q": "Who took charge as Chairman of ONGC on 7 December 2026, succeeding Arun Kumar Singh?",
+     "options": [
+      "Sunil Kumar",
+      "Arun Kumar Singh",
+      "Pankaj Kumar",
+      "Ashok Kumar Panda"
+     ],
+     "answer": "A",
+     "explanation": "Sunil Kumar, an ONGC Executive Director and former Asset Manager of the Mehsana Asset, became Chairman on 7 Dec 2026 after the Appointments Committee of the Cabinet cleared his name in October. ONGC is a Navratna oil PSU. Source: PSU Watch, 7 Dec 2026.",
+     "likely": 4,
+     "fact": "Sunil Kumar took charge as ONGC Chairman on 7 Dec 2026.",
+     "event_date": "2026-12-07",
+     "kind": "news",
+     "source_url": "https://psuwatch.com/psu-appointments/sunil-kumar-takes-charge-as-ongc-chairman-succeeding-arun-kumar-singh",
+     "second_source_url": "https://indianmasterminds.com/news/ongc-appoints-sunil-kumar-as-chairman-oil-gas-industry-256182/",
+     "confidence": "high"
+    },
+    {
+     "q": "Who took charge as Chairman and Managing Director of the Steel Authority of India Limited (SAIL) in May 2026?",
+     "options": [
+      "Ashok Kumar Panda",
+      "Amarendu Prakash",
+      "Krishna Kumar Singh",
+      "Sunil Kumar"
+     ],
+     "answer": "B",
+     "explanation": "Dr. Ashok Kumar Panda assumed charge as SAIL CMD on 9 May 2026, after Amarendu Prakash's tenure ended on 1 April 2026. Director (Personnel) Krishna Kumar Singh held additional charge in between. Source: Angel One / Devdiscourse, May 2026.",
+     "likely": 3,
+     "fact": "Dr. Ashok Kumar Panda became SAIL Chairman and Managing Director on 9 May 2026.",
+     "event_date": "2026-05-09",
+     "kind": "news",
+     "source_url": "https://www.angelone.in/news/stocks/sail-appoints-dr-ashok-kumar-panda-as-chairman-managing-director",
+     "second_source_url": "https://www.devdiscourse.com/article/headlines/3902524-a-k-panda-takes-charge-as-sail-chairman-managing-director",
+     "confidence": "high"
+    },
+    {
+     "q": "On 1 December 2026 the Appointments Committee of the Cabinet approved Dr. Jagannath Nayak as head of which organisation?",
+     "options": [
+      "DRDO",
+      "ISRO",
+      "CSIR",
+      "BARC"
+     ],
+     "answer": "B",
+     "explanation": "Dr. Jagannath Nayak was approved as DRDO Chairman with the rank of Secretary to the Government of India. The post had been vacant since Dr. Samir V. Kamat's extended tenure ended in May 2026. Source: DD News / Indian Masterminds, 1-2 Dec 2026.",
+     "likely": 4,
+     "fact": "Dr. Jagannath Nayak was appointed DRDO Chairman on 1 Dec 2026.",
+     "event_date": "2026-12-01",
+     "kind": "news",
+     "source_url": "https://ddnews.gov.in/en/scientist-jagannath-nayak-appointed-as-new-drdo-chairman/",
+     "second_source_url": "https://indianmasterminds.com/news/jagannath-nayak-appointed-drdo-chairman-rajesh-kumar-singh-254855/",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "key": "ca-awards",
+   "name": "Awards, honours & books",
+   "questions": [
+    {
+     "q": "The Nobel Foundation set the 2026 Nobel Prize money at how much per full prize?",
+     "options": [
+      "SEK 12 million",
+      "SEK 10 million",
+      "SEK 11 million",
+      "SEK 13 million"
+     ],
+     "answer": "A",
+     "explanation": "The Foundation raised the prize by SEK 1 million to SEK 12 million, marking the 125th anniversary of the prizes (first awarded in 1901). Source: Nobel Foundation press release, 18 Sep 2026.",
+     "likely": 3,
+     "fact": "The 2026 Nobel Prize money is SEK 12 million per full prize.",
+     "event_date": "2026-09-18",
+     "kind": "news",
+     "source_url": "https://www.nobelprize.org/press-release/the-nobel-prize-is-increased-by-sek-1-million/",
+     "second_source_url": "https://www.nobelprize.org/prizes/facts/the-nobel-prize-money/",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who chaired the judging panel of the Booker Prize 2026?",
+     "options": [
+      "Mary Beard",
+      "Roddy Doyle",
+      "Kiran Desai",
+      "Hisham Matar"
+     ],
+     "answer": "A",
+     "explanation": "The 2026 panel was chaired by classicist, writer and broadcaster Mary Beard. The winner, M. John Harrison, got GBP 50,000. Source: The Booker Prizes, 22 Sep 2026.",
+     "likely": 2,
+     "fact": "Mary Beard chaired the 2026 Booker Prize judges.",
+     "event_date": "2026-09-22",
+     "kind": "news",
+     "source_url": "https://thebookerprizes.com/media-centre/press-releases/shocking-understated-discomfiting-hilarious-shortlist-for-booker-prize",
+     "second_source_url": "https://lithub.com/heres-the-shortlist-for-the-2026-booker-prize/",
+     "confidence": "medium"
+    },
+    {
+     "q": "Which author's novel 'John of John' was shortlisted for the Booker Prize 2026?",
+     "options": [
+      "Luke Kennard",
+      "Elizabeth Strout",
+      "Douglas Stuart",
+      "Marlon James"
+     ],
+     "answer": "D",
+     "explanation": "Douglas Stuart (Booker winner 2020 for Shuggie Bain) was shortlisted for 'John of John'. Marlon James was shortlisted for 'The Disappearers'. Source: The Booker Prizes / KQED, Sep 2026.",
+     "likely": 2,
+     "fact": "'John of John' by Douglas Stuart was on the 2026 Booker shortlist.",
+     "event_date": "2026-09-22",
+     "kind": "news",
+     "source_url": "https://thebookerprizes.com/the-final-six-novels",
+     "second_source_url": "https://www.kqed.org/arts/13994113/booker-prize-2026-shortlist-novels",
+     "confidence": "medium"
+    },
+    {
+     "q": "Which author's novel 'The Disappearers' was on the Booker Prize 2026 shortlist?",
+     "options": [
+      "Luke Kennard",
+      "Marlon James",
+      "Douglas Stuart",
+      "Rebecca Perry"
+     ],
+     "answer": "C",
+     "explanation": "Marlon James, who won the Booker in 2015 for 'A Brief History of Seven Killings', was shortlisted for 'The Disappearers'. Source: Lithub / The Booker Prizes, Sep 2026.",
+     "likely": 2,
+     "fact": "'The Disappearers' by Marlon James was on the 2026 Booker shortlist.",
+     "event_date": "2026-09-22",
+     "kind": "news",
+     "source_url": "https://lithub.com/heres-the-shortlist-for-the-2026-booker-prize/",
+     "second_source_url": "https://thebookerprizes.com/the-final-six-novels",
+     "confidence": "medium"
+    },
+    {
+     "q": "Which novel won the International Booker Prize 2026, announced on 19 May 2026?",
+     "options": [
+      "Taiwan Travelogue",
+      "The End of Everything",
+      "John of John",
+      "The Disappearers"
+     ],
+     "answer": "B",
+     "explanation": "'Taiwan Travelogue' by Yang Shuang-zi, translated by Lin King, won the 2026 International Booker. It is set in 1930s Taiwan under Japanese colonial rule. Source: NPR / The Booker Prizes, 19 May 2026.",
+     "likely": 3,
+     "fact": "Taiwan Travelogue won the International Booker Prize 2026.",
+     "event_date": "2026-05-19",
+     "kind": "news",
+     "source_url": "https://www.npr.org/2026/05/19/nx-s1-5823677/2026-booker-prize-winner-taiwan-travelogue",
+     "second_source_url": "https://www.irishtimes.com/culture/books/2026/05/19/taiwan-travelogue-wins-international-booker-prize/",
+     "confidence": "high"
+    },
+    {
+     "q": "'Taiwan Travelogue', winner of the International Booker Prize 2026, is the first winning work translated from which language?",
+     "options": [
+      "Korean",
+      "Hindi",
+      "Mandarin Chinese",
+      "Japanese"
+     ],
+     "answer": "D",
+     "explanation": "It is the first Mandarin Chinese work to win the International Booker. Author Yang Shuang-zi is Taiwanese and translator Lin King is Taiwanese-American. Source: NPR / Euronews, 19-20 May 2026.",
+     "likely": 3,
+     "fact": "Taiwan Travelogue is the first Mandarin-language winner of the International Booker.",
+     "event_date": "2026-05-19",
+     "kind": "news",
+     "source_url": "https://www.npr.org/2026/05/19/nx-s1-5823677/2026-booker-prize-winner-taiwan-travelogue",
+     "second_source_url": "https://www.euronews.com/culture/2026/05/20/taiwan-travelogue-yang-shuang-z-and-translator-lin-king-win-the-international-booker-prize",
+     "confidence": "high"
+    },
+    {
+     "q": "The International Booker Prize 2026 carries GBP 50,000, shared equally between the author and translator. How much does each receive?",
+     "options": [
+      "GBP 30,000",
+      "GBP 25,000",
+      "GBP 20,000",
+      "GBP 50,000"
+     ],
+     "answer": "C",
+     "explanation": "The prize money is split equally, so Yang Shuang-zi and Lin King each get GBP 25,000. Source: The Booker Prizes / NPR, May 2026.",
+     "likely": 3,
+     "fact": "The International Booker prize is split equally between author and translator (GBP 25,000 each).",
+     "event_date": "2026-05-19",
+     "kind": "static-news",
+     "source_url": "https://thebookerprizes.com/ibp2026",
+     "second_source_url": "https://www.npr.org/2026/05/19/nx-s1-5823677/2026-booker-prize-winner-taiwan-travelogue",
+     "confidence": "high"
+    },
+    {
+     "q": "In 2026 the Booker Prize was won by M. John Harrison, aged 81. What distinction does this give him?",
+     "options": [
+      "Oldest-ever winner",
+      "First winner from Wales",
+      "First translated author",
+      "First winner of a debut novel"
+     ],
+     "answer": "A",
+     "explanation": "Harrison, 81, is the oldest Booker Prize winner. He won for 'The End of Everything' at Old Billingsgate, London, on 9 Nov 2026, receiving GBP 50,000. Source: Deccan Chronicle / Business Standard, Nov 2026.",
+     "likely": 2,
+     "fact": "M. John Harrison, 81, is the oldest-ever Booker winner.",
+     "event_date": "2026-11-09",
+     "kind": "news",
+     "source_url": "https://www.deccanchronicle.com/amp/lifestyle/booksart/british-author-m-john-harrison-wins-booker-prize-for-the-end-of-everything-2003094",
+     "second_source_url": "https://www.business-standard.com/world-news/m-john-harrison-wins-2026-booker-prize-for-the-end-of-everything-126111000050_1.html",
+     "confidence": "medium"
+    },
+    {
+     "q": "Tommy Koh, a 2026 Ramon Magsaysay Awardee, is from which country?",
+     "options": [
+      "Singapore",
+      "Malaysia",
+      "Indonesia",
+      "Thailand"
+     ],
+     "answer": "B",
+     "explanation": "Tommy Koh, diplomat, lawyer and professor emeritus at NUS, is from Singapore. The other 2026 awardees are Runa Khan (Bangladesh) and Bo Kyi (Myanmar). Source: GMA News / Manila Bulletin, 31 Aug 2026.",
+     "likely": 3,
+     "fact": "Tommy Koh (Singapore) is a 2026 Magsaysay awardee.",
+     "event_date": "2026-08-31",
+     "kind": "news",
+     "source_url": "https://www.gmanetwork.com/news/lifestyle/content/1000519/the-2026-ramon-magsaysay-award-reveals-recipients-from-singapore-bangladesh-myanmar/story/",
+     "second_source_url": "https://mb.com.ph/2026/08/31/3-transformative-leaders-named-2026-ramon-magsaysay-awardees",
+     "confidence": "high"
+    },
+    {
+     "q": "Runa Khan, a 2026 Ramon Magsaysay Awardee from Bangladesh, founded which NGO?",
+     "options": [
+      "Grameen Bank",
+      "Friendship",
+      "BRAC",
+      "Ain o Salish Kendra"
+     ],
+     "answer": "C",
+     "explanation": "Runa Khan is a social entrepreneur who founded the NGO Friendship, which serves remote riverine and coastal communities. The 68th Magsaysay ceremony was held on 15 Nov 2026 in Manila. Source: GMA News / Prothom Alo, Aug 2026.",
+     "likely": 2,
+     "fact": "Runa Khan of Bangladesh founded the NGO Friendship.",
+     "event_date": "2026-08-31",
+     "kind": "news",
+     "source_url": "https://www.gmanetwork.com/news/lifestyle/content/1000519/the-2026-ramon-magsaysay-award-reveals-recipients-from-singapore-bangladesh-myanmar/story/",
+     "second_source_url": "https://en.prothomalo.com/bangladesh/28q7udezij",
+     "confidence": "high"
+    },
+    {
+     "q": "Which AI researcher was among the 2026 Right Livelihood Award laureates announced in Stockholm on 30 September 2026?",
+     "options": [
+      "Timnit Gebru",
+      "Fei-Fei Li",
+      "Joy Buolamwini",
+      "Yoshua Bengio"
+     ],
+     "answer": "B",
+     "explanation": "Timnit Gebru was honoured for challenging concentrated power in AI. Other laureates are Jalila Haider, the Rural Women's Assembly and the Georgian Young Lawyers' Association. Source: Euronews / Democracy Now, 30 Sep 2026.",
+     "likely": 3,
+     "fact": "Timnit Gebru is a 2026 Right Livelihood laureate.",
+     "event_date": "2026-09-30",
+     "kind": "news",
+     "source_url": "https://www.euronews.com/2026/09/30/alternative-nobel-honours-women-taking-on-authoritarian-rule-patriarchy-and-big-tech",
+     "second_source_url": "https://www.democracynow.org/2026/9/30/headlines/2026_right_livelihood_awards_announced_in_stockholm",
+     "confidence": "high"
+    },
+    {
+     "q": "Jalila Haider, a 2026 Right Livelihood laureate known for defending minorities such as the Hazara community, is a lawyer from which country?",
+     "options": [
+      "Iran",
+      "Bangladesh",
+      "Pakistan",
+      "Afghanistan"
+     ],
+     "answer": "D",
+     "explanation": "Jalila Haider is a Pakistani rights lawyer, the first female lawyer from the Hazara community. Source: Arab News, 30 Sep 2026.",
+     "likely": 2,
+     "fact": "Jalila Haider (Pakistan) won the 2026 Right Livelihood Award.",
+     "event_date": "2026-09-30",
+     "kind": "news",
+     "source_url": "https://www.arabnews.pk/pakistan/pakistan-rights-lawyer-jalila-haider-wins-2026-right-livelihood-award-3002758",
+     "second_source_url": "https://www.euronews.com/2026/09/30/alternative-nobel-honours-women-taking-on-authoritarian-rule-patriarchy-and-big-tech",
+     "confidence": "high"
+    },
+    {
+     "q": "The Georgian Young Lawyers' Association won the 2026 Right Livelihood Award. What is notable about it?",
+     "options": [
+      "First winner from Georgia since 1980",
+      "First Nobel winner from Georgia",
+      "First NGO to win",
+      "First winner from Europe"
+     ],
+     "answer": "A",
+     "explanation": "It is the first Right Livelihood laureate from Georgia since the award began in 1980. Often called the Alternative Nobel, the award is announced in Stockholm. Source: Euronews / Democracy Now, 30 Sep 2026.",
+     "likely": 2,
+     "fact": "GYLA is the first Right Livelihood winner from Georgia since 1980.",
+     "event_date": "2026-09-30",
+     "kind": "news",
+     "source_url": "https://www.euronews.com/2026/09/30/alternative-nobel-honours-women-taking-on-authoritarian-rule-patriarchy-and-big-tech",
+     "second_source_url": "https://www.democracynow.org/2026/9/30/headlines/2026_right_livelihood_awards_announced_in_stockholm",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who won the European Parliament's Sakharov Prize for Freedom of Thought 2026, announced on 22 October 2026?",
+     "options": [
+      "Amnesty International",
+      "Tundu Lissu",
+      "International Criminal Court",
+      "Reporters Without Borders"
+     ],
+     "answer": "D",
+     "explanation": "The International Criminal Court and its officials won the 2026 Sakharov Prize. Finalists included Tundu Lissu and the Rahimi sisters of Iran. The ceremony is on 16 Dec in Strasbourg. Source: UNRIC / Brussels Times, 22 Oct 2026.",
+     "likely": 3,
+     "fact": "The ICC and its officials won the 2026 Sakharov Prize.",
+     "event_date": "2026-10-22",
+     "kind": "news",
+     "source_url": "https://unric.org/en/icc-sakharov-prize-2026-european-parliament/",
+     "second_source_url": "https://www.brusselstimes.com/2373556/international-criminal-court-wins-eu-parliaments-2026-sakharov-prize",
+     "confidence": "high"
+    },
+    {
+     "q": "What is the prize money of the European Parliament's Sakharov Prize for Freedom of Thought?",
+     "options": [
+      "EUR 50,000",
+      "EUR 25,000",
+      "EUR 100,000",
+      "EUR 10,000"
+     ],
+     "answer": "B",
+     "explanation": "The Sakharov Prize carries EUR 50,000. The 2026 prize went to the International Criminal Court and its officials. Source: UNRIC, 22 Oct 2026.",
+     "likely": 2,
+     "fact": "The Sakharov Prize money is EUR 50,000.",
+     "event_date": "2026-10-22",
+     "kind": "static-news",
+     "source_url": "https://unric.org/en/icc-sakharov-prize-2026-european-parliament/",
+     "second_source_url": "https://www.brusselstimes.com/2373556/international-criminal-court-wins-eu-parliaments-2026-sakharov-prize",
+     "confidence": "medium"
+    },
+    {
+     "q": "Veteran Kannada actor Anant Nag was announced in September 2026 as recipient of which honour for 2024?",
+     "options": [
+      "Dadasaheb Phalke Award",
+      "Padma Vibhushan",
+      "Jnanpith Award",
+      "Kalidas Samman"
+     ],
+     "answer": "A",
+     "explanation": "Anant Nag was named the Dadasaheb Phalke Award (India's highest cinema honour) winner for 2024 on 16 Sep 2026, on the recommendation of the selection committee. Source: PIB via OneIndia, 16 Sep 2026.",
+     "likely": 4,
+     "fact": "Anant Nag is the Dadasaheb Phalke Award 2024 recipient (announced 16 Sep 2026).",
+     "event_date": "2026-09-16",
+     "kind": "news",
+     "source_url": "https://www.oneindia.com/entertainment/dadasaheb-phalke-award-2024-goes-to-anant-nag-all-about-the-kannada-cinema-legend-8206901.html",
+     "second_source_url": "https://www.brut.media/in/articles/anant-nag-to-receive-dadasaheb-phalke-award-from-ankur-and-malgudi-days-to-kgf-his-50-year-journey",
+     "confidence": "high"
+    },
+    {
+     "q": "Which Indian lunar mission was honoured with the 2026 Goddard Astronautics Award?",
+     "options": [
+      "Chandrayaan-3",
+      "Mangalyaan",
+      "Aditya-L1",
+      "Chandrayaan-2"
+     ],
+     "answer": "B",
+     "explanation": "Chandrayaan-3, which made India the first country to land near the Moon's south pole in 2023, won the 2026 Goddard Astronautics Award. Source: All India Radio (newsonair), 22 May 2026.",
+     "likely": 3,
+     "fact": "Chandrayaan-3 won the 2026 Goddard Astronautics Award.",
+     "event_date": "2026-05-22",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/indias-chandrayaan-3-lunar-mission-honoured-with-2026-goddard-astronautics-award/",
+     "second_source_url": "https://www.gktoday.in/indian-recipients-of-major-global-awards/",
+     "confidence": "medium"
+    },
+    {
+     "q": "How many athletes received the Arjuna Award in the National Sports Awards 2025 cycle, announced in August 2026?",
+     "options": [
+      "20",
+      "12",
+      "17",
+      "15"
+     ],
+     "answer": "D",
+     "explanation": "Seventeen athletes, including Tejaswin Shankar, Divya Deshmukh and Gayatri Gopichand, got the Arjuna Award. No Major Dhyan Chand Khel Ratna was given. Source: The Print / The Logical Indian, Aug 2026.",
+     "likely": 3,
+     "fact": "17 athletes received Arjuna Awards in the 2025 cycle.",
+     "event_date": "2026-08-18",
+     "kind": "news",
+     "source_url": "https://theprint.in/sport/no-khel-ratna-for-2025-tejaswin-divya-and-gayatri-gopichand-among-arjuna-awardees/3018100/",
+     "second_source_url": "https://thelogicalindian.com/17-named-arjuna-awards-no-khel-ratna-123027/",
+     "confidence": "medium"
+    },
+    {
+     "q": "India's highest sporting honour, the Khel Ratna, is named after which sportsperson since its 2021 renaming?",
+     "options": [
+      "Rajiv Gandhi",
+      "Major Dhyan Chand",
+      "Milkha Singh",
+      "Sachin Tendulkar"
+     ],
+     "answer": "C",
+     "explanation": "Instituted in 1991, the award was renamed the Major Dhyan Chand Khel Ratna in 2021. No one was selected for it in the 2025 cycle. Source: The Print / The Bridge, 2026.",
+     "likely": 3,
+     "fact": "The Khel Ratna has been the Major Dhyan Chand Khel Ratna since 2021.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://theprint.in/sport/no-khel-ratna-for-2025-tejaswin-divya-and-gayatri-gopichand-among-arjuna-awardees/3018100/",
+     "second_source_url": "https://thebridge.in/others/national-sports-awards-2025-khel-ratna-57289",
+     "confidence": "high"
+    },
+    {
+     "q": "In how many languages were the Sahitya Akademi Awards for 2025, announced on 16 March 2026, given?",
+     "options": [
+      "24",
+      "22",
+      "20",
+      "26"
+     ],
+     "answer": "B",
+     "explanation": "The Akademi announced awards in 24 languages; Navtej Sarna won for English and Mamta Kalia for Hindi. Source: All India Radio (newsonair) / Outlook, 16 Mar 2026.",
+     "likely": 3,
+     "fact": "Sahitya Akademi Awards 2025 were announced in 24 languages.",
+     "event_date": "2026-03-16",
+     "kind": "news",
+     "source_url": "https://www.newsonair.gov.in/sahitya-akademi-announces-winners-of-sahitya-akademi-awards-2025-in-24-indian-languages",
+     "second_source_url": "https://www.outlookindia.com/national/navtej-sarna-mamta-kalia-among-24-winners-of-sahitya-akademi-awards-2025",
+     "confidence": "high"
+    }
+   ]
+  }
+ ]
+}

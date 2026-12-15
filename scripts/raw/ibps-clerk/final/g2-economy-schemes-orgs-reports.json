@@ -1,0 +1,487 @@
+{
+ "verdicts": [
+  {
+   "id": "abcb134849",
+   "verdict": "ok",
+   "note": "GHI 2026 100th/122, 24.1"
+  },
+  {
+   "id": "5e28cc55c4",
+   "verdict": "ok",
+   "note": "WIPO: 38th of 139"
+  },
+  {
+   "id": "9bb6392862",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "c3f8171837",
+   "verdict": "ok",
+   "note": "131st of 145 confirmed"
+  },
+  {
+   "id": "ffda9255c8",
+   "verdict": "ok",
+   "note": "HDR 2026 127th, 0.700"
+  },
+  {
+   "id": "14f333dd12",
+   "verdict": "ok",
+   "note": "confirmed high HD first time"
+  },
+  {
+   "id": "eaed18a8a8",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "bfecca0b29",
+   "verdict": "ok",
+   "note": "CCPI 2027 28th, 60.85"
+  },
+  {
+   "id": "b8b77919e1",
+   "verdict": "ok",
+   "note": "Hurun confirmed"
+  },
+  {
+   "id": "829c8ea59e",
+   "verdict": "ok",
+   "note": "standard"
+  },
+  {
+   "id": "7618132d42",
+   "verdict": "ok",
+   "note": "serious, confirmed"
+  },
+  {
+   "id": "94e30af34f",
+   "verdict": "ok",
+   "note": "WIPO: Switzerland 16th year"
+  },
+  {
+   "id": "a657314c94",
+   "verdict": "fix",
+   "note": "Iceland/Finland/Norway confirmed; trimmed % and streak claim",
+   "fix": {
+    "explanation": "Iceland retained the top spot in the WEF Global Gender Gap Index 2026, with Finland and Norway second and third. India is 131st of 145. Source: World Economic Forum, 16 Sep 2026."
+   }
+  },
+  {
+   "id": "b9549e1ce6",
+   "verdict": "ok",
+   "note": "top 3 vacant, Denmark 4th"
+  },
+  {
+   "id": "5e5ccc5bd3",
+   "verdict": "ok",
+   "note": "confirmed"
+  },
+  {
+   "id": "f758f413ea",
+   "verdict": "fix",
+   "note": "Confirmed; unverified 2nd/3rd removed",
+   "fix": {
+    "explanation": "Iceland remains the most peaceful country in the GPI 2026 (score 1.161), a position it has held since 2008. India is 127th of 163; Russia is last. Source: Institute for Economics and Peace, June 2026."
+   }
+  },
+  {
+   "id": "d0921efb22",
+   "verdict": "ok",
+   "note": "127th, 2.409 confirmed"
+  },
+  {
+   "id": "ae96b1cee7",
+   "verdict": "ok",
+   "note": "SDR 2026: India 94/167, Finland 1st"
+  },
+  {
+   "id": "87fd69a5c4",
+   "verdict": "ok",
+   "note": "confirmed"
+  },
+  {
+   "id": "e437777863",
+   "verdict": "ok",
+   "note": "391 confirmed"
+  },
+  {
+   "id": "85d9260a99",
+   "verdict": "ok",
+   "note": "BT 30 Sep 2026 confirmed"
+  },
+  {
+   "id": "3fba83eb85",
+   "verdict": "ok",
+   "note": "confirmed"
+  },
+  {
+   "id": "864627f044",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "2e92fb81bb",
+   "verdict": "fix",
+   "note": "59.31 crore figure unverifiable; re-anchored to confirmed 59.09 crore (19 Aug 2026)",
+   "fix": {
+    "q": "As on 19 August 2026, the eve of PMJDY's 12th anniversary, the total number of Jan Dhan accounts stood at about:",
+    "options": [
+     "59.1 crore",
+     "62.4 crore",
+     "57.1 crore",
+     "55.8 crore"
+    ],
+    "answer": "A",
+    "explanation": "PMJDY had 59.09 crore accounts as on 19 Aug 2026 with deposits of about Rs 3.17 lakh crore; PIB had given 58.63 crore on 1 Jul 2026. Source: Ministry of Finance / PIB, Aug 2026."
+   }
+  },
+  {
+   "id": "b1cb6427b2",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "1f22b43195",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "8d80a2fa81",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "ed006b4605",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "bab0cd2660",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "c1c0d08b7f",
+   "verdict": "ok",
+   "note": "PMIndia: to 31.03.2031"
+  },
+  {
+   "id": "fccf27e78b",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "a47c86cdb1",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "463af6b920",
+   "verdict": "ok",
+   "note": "confirmed"
+  },
+  {
+   "id": "f5ca24ee24",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "b368a58e0f",
+   "verdict": "ok",
+   "note": "confirmed"
+  },
+  {
+   "id": "dbada3858c",
+   "verdict": "ok",
+   "note": "PIB: Rs 3,15,614 cr"
+  },
+  {
+   "id": "8ae36742e5",
+   "verdict": "ok",
+   "note": "PMIndia: floating solar + storage, 5,070 cr"
+  },
+  {
+   "id": "ab7b85d811",
+   "verdict": "fix",
+   "note": "14,500 cr confirmed by several outlets (Swarajya says 17,500, not an option); explanation expanded",
+   "fix": {
+    "explanation": "The Cabinet approved a Rs 14,500 crore VGF scheme (FY27 to FY31) for 92 GWh of grid-scale storage: 60 GWh pumped hydro, 30 GWh battery and 2 GWh other technologies. Source: pv-magazine India / Mercom, 5 Nov 2026."
+   }
+  },
+  {
+   "id": "1bfbb38897",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "dd9d31594c",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "657724f43d",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "5ec6357cc5",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "a9e107aa56",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "37492173d6",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "deecbb9356",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "61000b988a",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "a496dab6db",
+   "verdict": "ok",
+   "note": "Rs 4,111 cr confirmed (5,000 cr is CGFMU, different scheme)"
+  },
+  {
+   "id": "c49c9f9616",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "82652d7279",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "c7b46c8af7",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "ee2437b689",
+   "verdict": "ok",
+   "note": "RBI release: 50 bps hike to 6.00% on 4 Dec 2026"
+  },
+  {
+   "id": "e6b2974aa5",
+   "verdict": "fix",
+   "note": "7.9% confirmed; year-ago 8.1% unverified, removed",
+   "fix": {
+    "explanation": "Real GDP grew 7.9% in Q2 FY27, up from 7.8% in Q1, while nominal GDP grew 12.5%. Source: MoSPI, 30 Nov 2026."
+   }
+  },
+  {
+   "id": "77232a8379",
+   "verdict": "ok",
+   "note": "Tribune/Outlook Money: 6.17%, 9.04% food"
+  },
+  {
+   "id": "059f7f8c9d",
+   "verdict": "fix",
+   "note": "5.3% confirmed (Business Today); quarterly projections unverified, removed",
+   "fix": {
+    "explanation": "In its 4 Dec 2026 policy the RBI raised its FY27 CPI inflation projection to 5.3% and its FY27 GDP growth forecast to 7.5%. Source: RBI / Business Today, Dec 2026."
+   }
+  },
+  {
+   "id": "3a88923566",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "45474b57dd",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "e2c14a0ec5",
+   "verdict": "ok",
+   "note": "confirmed 9.04%, rural 6.74, urban 5.46"
+  },
+  {
+   "id": "4cb1f4445b",
+   "verdict": "ok",
+   "note": "ANI/Business Today: 11.92%, fuel 31.22%"
+  },
+  {
+   "id": "1f91394f11",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "1e8700eb44",
+   "verdict": "ok",
+   "note": "FPJ/AIR: 698.59 bn, -802 mn"
+  },
+  {
+   "id": "84207e3b9b",
+   "verdict": "ok",
+   "note": "World Bank 7.1% from 6.6%"
+  },
+  {
+   "id": "65c2e09e5e",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "f24b1cd94f",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "94064590b9",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "2723ace3dd",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "8acc1e08cb",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "b6c84ed9f7",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "da0cfe8ce4",
+   "verdict": "ok",
+   "note": "AIR: Rs 2,16,548 cr, +27.2%"
+  },
+  {
+   "id": "3f5ec5a82d",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "34e1d47ab3",
+   "verdict": "ok",
+   "note": "Republic/BT: nominal 12.5%; H1 11.4% consistent with Q1 ~10.3%"
+  },
+  {
+   "id": "dcee9e45ee",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "2fd415cdda",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "62a0118dfd",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "d43d3220b7",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "dab6c568e3",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "5818b35ba7",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "0ac634ba81",
+   "verdict": "ok",
+   "note": "7.8% Q1 confirmed"
+  },
+  {
+   "id": "c3112ecbbb",
+   "verdict": "ok",
+   "note": "9.3% confirmed"
+  },
+  {
+   "id": "ba39079ca3",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "64c7d5f69c",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "ee0450b228",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "93db96f9d0",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "8de5766a4c",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "9ad1bf7e36",
+   "verdict": "ok",
+   "note": "FATF site confirms"
+  },
+  {
+   "id": "80d6893496",
+   "verdict": "fix",
+   "note": "July 3.0% claim unverified; removed",
+   "fix": {
+    "explanation": "The IMF's October 2026 WEO put world growth at 3.1% for 2026 and 3.4% for 2027. Source: IMF WEO, 13 Oct 2026, as reported by DD News."
+   }
+  },
+  {
+   "id": "37be4aac18",
+   "verdict": "ok",
+   "note": "DD News: 7.0% from 6.4%"
+  },
+  {
+   "id": "45b55becd7",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "304b36bd21",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "450ef387c1",
+   "verdict": "ok",
+   "note": "static/established fact, checked by knowledge"
+  },
+  {
+   "id": "8105bd4ad7",
+   "verdict": "fix",
+   "note": "Date-stamped office-holder question",
+   "fix": {
+    "q": "As of December 2026, who is the President of the New Development Bank (NDB), set up by the BRICS countries?",
+    "explanation": "Former Brazilian President Dilma Rousseff has led the Shanghai-headquartered NDB since March 2023 and was reappointed in 2025. India's K. V. Kamath was its first president (2015-20). Source: NDB, 2026."
+   }
+  }
+ ]
+}

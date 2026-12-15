@@ -1,0 +1,15 @@
+{
+ "note": "Same fact asked twice across topics: one copy kept, chosen so every topic stays above its quota. Also dropped: 6c2557f6f1 (Lothal: only one source), cdd95069cb (stem names the Booker winner asked in 6a783ca70a).",
+ "drop": [
+  "1625be9b7c", "137333c210",
+  "781ec63aed", "f6cb2676fb",
+  "cd75754278", "5d164f5417",
+  "da7969c562", "5e7b032f9d", "a72c9e4edf", "2bf466b4cc", "4f3c81569f", "bc1ca37884",
+  "c51662f259", "6399080e91", "11dcbbdc90",
+  "8e7942b76c", "f765203670", "c6a4fa0ff7", "e590a47e1f", "53aaf1c438",
+  "a6e6805355", "2a915725ba", "4399e40b12", "022e0dc7ec", "4def9b5e67", "5be13141dc",
+  "ecc861d668", "c1ee3142b8", "ac6a9f532e", "6b26171e8a", "9b5bfbfdb4", "381e6d26b0",
+  "bf98c39393", "6c47c0d0b8",
+  "6c2557f6f1", "cdd95069cb"
+ ]
+}

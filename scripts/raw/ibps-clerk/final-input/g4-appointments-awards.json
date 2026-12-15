@@ -1,0 +1,854 @@
+{
+ "questions": [
+  {
+   "id": "c4331120a0",
+   "q": "Who took charge as MD and CEO of HDFC Bank from 27 October 2026, succeeding Sashidhar Jagdishan?",
+   "options": [
+    "Sandeep Bakhshi",
+    "Anup Saha",
+    "Srinivasa Rangan",
+    "Anup Bagchi"
+   ],
+   "answer": "D",
+   "explanation": "Anup Bagchi, formerly of ICICI Bank, was named HDFC Bank MD and CEO for three years from 27 Oct 2026 after RBI approval. Sashidhar Jagdishan retired on 26 Oct 2026. Source: Business Today, 1 Oct 2026.",
+   "likely": 5,
+   "topic": "ca-appointments",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-10-27"
+  },
+  {
+   "id": "f90c304785",
+   "q": "As of December 2026, who is the Governor of the Reserve Bank of India?",
+   "options": [
+    "Urjit Patel",
+    "Sanjay Malhotra",
+    "Poonam Gupta",
+    "Shaktikanta Das"
+   ],
+   "answer": "B",
+   "explanation": "Sanjay Malhotra is the 26th RBI Governor and chaired the MPC of 2-4 December 2026, which raised the repo rate to 6.00%. He succeeded Shaktikanta Das in December 2024. Source: RBI MPC statement, 4 Dec 2026.",
+   "likely": 5,
+   "topic": "ca-appointments",
+   "medium": true,
+   "kind": "static-news",
+   "event_date": "2026-12-04"
+  },
+  {
+   "id": "5a115dfd31",
+   "q": "As of December 2026, who is the Chief Election Commissioner of India?",
+   "options": [
+    "Vivek Joshi",
+    "Gyanesh Kumar",
+    "Sukhbir Singh Sandhu",
+    "Rajiv Kumar"
+   ],
+   "answer": "B",
+   "explanation": "Gyanesh Kumar took over as the 26th CEC on 19 February 2025, succeeding Rajiv Kumar, and was the first CEC chosen under the 2023 law on Election Commission appointments. His term runs to January 2029. Source: ThePrint / Onmanorama, Feb 2025; Wikipedia.",
+   "likely": 4,
+   "topic": "ca-appointments",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "2025-02-19"
+  },
+  {
+   "id": "bbb398cb3c",
+   "q": "In the governors' reshuffle of 12 October 2026, who was appointed Governor of Keralam, moving from Sikkim?",
+   "options": [
+    "Braj Mohan Ram",
+    "Rajendra Vishwanath Arlekar",
+    "Dushyant Gautam",
+    "Om Prakash Mathur"
+   ],
+   "answer": "D",
+   "explanation": "President Droupadi Murmu appointed Om Prakash Mathur, till then Governor of Sikkim, as Governor of Keralam. Rajendra Vishwanath Arlekar moved from Keralam to Tamil Nadu in the same order. Source: All India Radio (newsonair), 12 Oct 2026.",
+   "likely": 4,
+   "topic": "ca-appointments",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-10-12"
+  },
+  {
+   "id": "a4ca17dd77",
+   "q": "Who took charge as Chairman of ONGC on 7 December 2026, succeeding Arun Kumar Singh?",
+   "options": [
+    "Pankaj Kumar",
+    "Ashok Kumar Panda",
+    "Sunil Kumar",
+    "Subhash Kumar"
+   ],
+   "answer": "C",
+   "explanation": "Sunil Kumar, an ONGC Executive Director and former Asset Manager of the Mehsana Asset, became Chairman on 7 Dec 2026 after the Appointments Committee of the Cabinet cleared his name in October. ONGC is a Navratna oil PSU. Source: PSU Watch, 7 Dec 2026.",
+   "likely": 4,
+   "topic": "ca-appointments",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-07"
+  },
+  {
+   "id": "659194c2ec",
+   "q": "In December 2026 the Appointments Committee of the Cabinet approved Dr. Jagannath Nayak as head of which organisation?",
+   "options": [
+    "ISRO",
+    "BARC",
+    "DRDO",
+    "CSIR"
+   ],
+   "answer": "C",
+   "explanation": "Dr. Jagannath Nayak, Director General (Missiles and Strategic Systems), Hyderabad, was appointed DRDO Chairman. The post had been vacant since Dr. Samir V. Kamat's extended tenure ended in May 2026; Defence Secretary Rajesh Kumar Singh had held additional charge. Source: DD News / Indian Masterminds, Dec 2026.",
+   "likely": 4,
+   "topic": "ca-appointments",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-01"
+  },
+  {
+   "id": "344fcb27de",
+   "q": "As of December 2026, who is the Chairman of the State Bank of India?",
+   "options": [
+    "Dinesh Kumar Khara",
+    "S. Setty",
+    "Sanjay Malhotra",
+    "Challa Sreenivasulu"
+   ],
+   "answer": "B",
+   "explanation": "Challa Sreenivasulu Setty took over as SBI Chairman on 28 Aug 2024 for three years, replacing Dinesh Khara. SBI is headquartered in Mumbai. Source: Free Press Journal, 2024.",
+   "likely": 4,
+   "topic": "ca-appointments",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "2024-08-28"
+  },
+  {
+   "id": "c57887117c",
+   "q": "Who was appointed the third Chief of Defence Staff (CDS) of India in May 2026, succeeding General Anil Chauhan?",
+   "options": [
+    "Lt Gen N. S. Raja Subramani",
+    "General Upendra Dwivedi",
+    "Admiral Krishna Swaminathan",
+    "Lt Gen Dhiraj Seth"
+   ],
+   "answer": "A",
+   "explanation": "Lt Gen N. S. Raja Subramani (retd) was named the third CDS, succeeding Gen Anil Chauhan on 31 May 2026. The first CDS was Gen Bipin Rawat. Source: Business Today, 9 May 2026.",
+   "likely": 4,
+   "topic": "ca-appointments",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-05-09"
+  },
+  {
+   "id": "3defa0f5a0",
+   "q": "Who succeeded Admiral Dinesh Kumar Tripathi as the Chief of the Naval Staff from 31 May 2026?",
+   "options": [
+    "Air Chief Marshal A. P. Singh",
+    "Admiral Krishna Swaminathan",
+    "Admiral R. Hari Kumar",
+    "Admiral Karambir Singh"
+   ],
+   "answer": "B",
+   "explanation": "Vice Admiral Krishna Swaminathan was appointed Navy chief, succeeding Adm Dinesh Kumar Tripathi on 31 May 2026. The Navy chief heads the Indian Navy; HQ is New Delhi. Source: Business Today, 9 May 2026.",
+   "likely": 4,
+   "topic": "ca-appointments",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-05-31"
+  },
+  {
+   "id": "b55515bef9",
+   "q": "As of December 2026, who is the Chief Justice of India?",
+   "options": [
+    "Justice B. R. Gavai",
+    "Justice P. S. Narasimha",
+    "Justice Sanjiv Khanna",
+    "Justice Surya Kant"
+   ],
+   "answer": "D",
+   "explanation": "Justice Surya Kant took oath as the 53rd CJI on 24 Nov 2025, succeeding B. R. Gavai, and retires on 9 Feb 2027. Source: SCC Online, 24 Nov 2025.",
+   "likely": 4,
+   "topic": "ca-appointments",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "2025-11-24"
+  },
+  {
+   "id": "dbde39f3b0",
+   "q": "Who was appointed the 29th Chief of the Air Staff of the Indian Air Force, taking charge on 31 October 2026?",
+   "options": [
+    "Amar Preet Singh",
+    "Ashutosh Dixit",
+    "Nagesh Kapoor",
+    "Inderpal Singh Walia"
+   ],
+   "answer": "B",
+   "explanation": "Air Chief Marshal Ashutosh Dixit, Vice Chief of Air Staff since 1 July 2026, took charge as the 29th Chief of the Air Staff on 31 October 2026, succeeding Air Chief Marshal A. P. Singh on his retirement. Source: Republic World / The Pioneer, 31 Oct 2026.",
+   "likely": 4,
+   "topic": "ca-appointments",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-10-31"
+  },
+  {
+   "id": "e993b90462",
+   "q": "Who has been named the next MD and CEO of Kotak Mahindra Bank, to take over from 1 January 2027?",
+   "options": [
+    "Uday Kotak",
+    "Ashok Vaswani",
+    "Anup Bagchi",
+    "Anup Saha"
+   ],
+   "answer": "D",
+   "explanation": "Anup Kumar Saha, an insider and former Bajaj Finance chief, succeeds Ashok Vaswani as Kotak Mahindra Bank MD and CEO from 1 Jan 2027 after RBI approval. Source: Deccan Chronicle, 2026.",
+   "likely": 4,
+   "topic": "ca-appointments",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-11-01"
+  },
+  {
+   "id": "edf9892427",
+   "q": "Who is the Secretary-General of the United Nations as of 15 December 2026, before his term ends on 31 December 2026?",
+   "options": [
+    "Antonio Guterres",
+    "Kofi Annan",
+    "Ban Ki-moon",
+    "Rafael Grossi"
+   ],
+   "answer": "A",
+   "explanation": "Antonio Guterres's second term ends on 31 Dec 2026; the Security Council has been holding straw polls on candidates including Michelle Bachelet, Rafael Grossi and Rebeca Grynspan. UN HQ is in New York. Source: UN News / Al Jazeera, 30 Jul 2026.",
+   "likely": 4,
+   "topic": "ca-appointments",
+   "medium": true,
+   "kind": "static-news",
+   "event_date": "2026-12-15"
+  },
+  {
+   "id": "8928aabfd0",
+   "q": "In October 2026 Rajendra Vishwanath Arlekar was moved from Keralam to which state as Governor?",
+   "options": [
+    "Odisha",
+    "Uttarakhand",
+    "Tamil Nadu",
+    "Karnataka"
+   ],
+   "answer": "C",
+   "explanation": "The 12 October 2026 order made Arlekar Governor of Tamil Nadu, with Om Prakash Mathur taking over in Keralam. Source: All India Radio (newsonair), 12 Oct 2026.",
+   "likely": 3,
+   "topic": "ca-appointments",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-10-12"
+  },
+  {
+   "id": "b4f7aa0829",
+   "q": "Who took charge as Vice Chief of the Army Staff on 1 July 2026, as Lt Gen Dhiraj Seth became Army chief?",
+   "options": [
+    "Tejinder Singh",
+    "Rajesh Pushkar",
+    "Sandeep Jain",
+    "Mohit Malhotra"
+   ],
+   "answer": "C",
+   "explanation": "Lt Gen Sandeep Jain, earlier GOC-in-C Southern Command, assumed charge as Vice Chief of the Army Staff on 1 July 2026, as Gen Dhiraj Seth took over as Chief of the Army Staff. Source: PIB (Ministry of Defence) / All India Radio, 1 Jul 2026.",
+   "likely": 3,
+   "topic": "ca-appointments",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-07-01"
+  },
+  {
+   "id": "c4aa3aa936",
+   "q": "Who assumed charge as the 48th Vice Chief of the Naval Staff on 29 May 2026?",
+   "options": [
+    "Krishna Swaminathan",
+    "N. Pramod",
+    "Sanjay Vatsayan",
+    "Ajay Kochhar"
+   ],
+   "answer": "D",
+   "explanation": "Vice Admiral Ajay Kochhar, described as an Operation Sindoor strategist, became the 48th Vice Chief of Naval Staff, succeeding Vice Admiral Sanjay Vatsayan, who moved to Western Naval Command. Source: The Tribune / DT Next, May 2026.",
+   "likely": 3,
+   "topic": "ca-appointments",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-05-29"
+  },
+  {
+   "id": "2cd526ad4b",
+   "q": "Who took charge as Chairman and Managing Director of the Steel Authority of India Limited (SAIL) in May 2026?",
+   "options": [
+    "Sunil Kumar",
+    "Krishna Kumar Singh",
+    "Ashok Kumar Panda",
+    "Amarendu Prakash"
+   ],
+   "answer": "C",
+   "explanation": "Dr. Ashok Kumar Panda assumed charge as SAIL CMD on 9 May 2026, after Amarendu Prakash's tenure ended on 1 April 2026. Director (Personnel) Krishna Kumar Singh held additional charge in between. Source: Angel One / Devdiscourse, May 2026.",
+   "likely": 3,
+   "topic": "ca-appointments",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-05-09"
+  },
+  {
+   "id": "280df7025b",
+   "q": "Who is the Comptroller and Auditor General (CAG) of India, sworn in on 21 November 2024?",
+   "options": [
+    "K. Sanjay Murthy",
+    "Gyanesh Kumar",
+    "Rajiv Mehrishi",
+    "Girish Chandra Murmu"
+   ],
+   "answer": "A",
+   "explanation": "K. Sanjay Murthy, a former Higher Education Secretary, was sworn in as CAG on 21 Nov 2024, succeeding G. C. Murmu. Audit Diwas is observed on 16 November. Source: CAG of India website.",
+   "likely": 3,
+   "topic": "ca-appointments",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "2024-11-21"
+  },
+  {
+   "id": "4d0714e765",
+   "q": "In March 2026, who was appointed Lieutenant Governor of Delhi, a former Indian Ambassador to the United States?",
+   "options": [
+    "Shiv Pratap Shukla",
+    "V. Ananda Bose",
+    "Kavinder Gupta",
+    "Taranjit Singh Sandhu"
+   ],
+   "answer": "D",
+   "explanation": "Taranjit Singh Sandhu, India's Ambassador to the US from 2020 to January 2024, was named Delhi LG in the reshuffle announced on 5 March 2026, replacing V. K. Saxena, who moved to Ladakh. Kavinder Gupta moved from Ladakh LG to Governor of Himachal Pradesh and Shiv Pratap Shukla became Telangana Governor. Source: President's Secretariat press communique / ThePrint, March 2026.",
+   "likely": 3,
+   "topic": "ca-appointments",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-03-06"
+  },
+  {
+   "id": "c68fdaa9d6",
+   "q": "Who is the Managing Director and CEO of Canara Bank as of December 2026?",
+   "options": [
+    "Binod Kumar",
+    "Asheesh Pandey",
+    "Brajesh Kumar Singh",
+    "K. Satyanarayana Raju"
+   ],
+   "answer": "C",
+   "explanation": "Brajesh Kumar Singh, earlier an Executive Director at Indian Bank, was appointed Canara Bank MD and CEO with a term till April 2029. He succeeded K. Satyanarayana Raju. Source: Free Press Journal, 2026.",
+   "likely": 3,
+   "topic": "ca-appointments",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-06-01"
+  },
+  {
+   "id": "6a783ca70a",
+   "q": "The 2026 Booker Prize for Fiction was won by which author, at 81 the oldest winner?",
+   "options": [
+    "Ian McEwan",
+    "David Szalay",
+    "M. John Harrison",
+    "Kiran Desai"
+   ],
+   "answer": "C",
+   "explanation": "M. John Harrison won for 'The End of Everything' (announced 9 Nov 2026 in London). He is the first science fiction writer to win. Source: The Star, 10 Nov 2026.",
+   "likely": 5,
+   "topic": "ca-awards",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-11-09"
+  },
+  {
+   "id": "a7135af017",
+   "q": "In the National Sports Awards announced on 18 August 2026 (2025 cycle), which highest sports honour was not awarded to anyone?",
+   "options": [
+    "Maulana Abul Kalam Azad Trophy",
+    "Arjuna Award",
+    "Dronacharya Award",
+    "Major Dhyan Chand Khel Ratna"
+   ],
+   "answer": "D",
+   "explanation": "No Major Dhyan Chand Khel Ratna was given for 2025; it was last left vacant in 2014. Hockey's Hardik Singh had been the sole recommendation, and 17 Arjuna Awards were given. Source: The Print / Tribune, Aug 2026.",
+   "likely": 5,
+   "topic": "ca-awards",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-08-18"
+  },
+  {
+   "id": "39275e3896",
+   "q": "Veteran Kannada actor Anant Nag was announced in September 2026 as recipient of which honour for 2024?",
+   "options": [
+    "Dadasaheb Phalke Award",
+    "Padma Vibhushan",
+    "Jnanpith Award",
+    "Kalidas Samman"
+   ],
+   "answer": "A",
+   "explanation": "Anant Nag was named the Dadasaheb Phalke Award (India's highest cinema honour) winner for 2024 on 16 Sep 2026, on the recommendation of the selection committee. Source: PIB via OneIndia, 16 Sep 2026.",
+   "likely": 4,
+   "topic": "ca-awards",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-09-16"
+  },
+  {
+   "id": "ea8d34b0f9",
+   "q": "The 60th Jnanpith Award (for 2025), announced in March 2026, was given to which Tamil poet and lyricist?",
+   "options": [
+    "Perumal Murugan",
+    "Gulzar",
+    "R. Vairamuthu",
+    "Vinod Kumar Shukla"
+   ],
+   "answer": "C",
+   "explanation": "R. Vairamuthu got the 60th Jnanpith, the first Tamil poet to do so and only the third Tamil writer. The Jnanpith is India's highest literary award. Source: Drishti IAS, Mar 2026.",
+   "likely": 4,
+   "topic": "ca-awards",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-03-14"
+  },
+  {
+   "id": "f02c70e0b8",
+   "q": "Miss Universe 2026 (75th edition, November 2026) was won by Jennifer Barreto of which country?",
+   "options": [
+    "Mexico",
+    "Puerto Rico",
+    "Venezuela",
+    "Philippines"
+   ],
+   "answer": "B",
+   "explanation": "Jennifer Barreto of Puerto Rico was crowned in San Juan, reportedly the first mother to win. She succeeded Fatima Bosch of Mexico. India missed the top 12. Source: Khaleej Times, Nov 2026.",
+   "likely": 4,
+   "topic": "ca-awards",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-11-25"
+  },
+  {
+   "id": "680e123a16",
+   "q": "Which former President of India's autobiography 'Triumph of the Indian Republic: My Life, My Struggles' was released by PM Modi on 12 August 2026?",
+   "options": [
+    "Pranab Mukherjee",
+    "Ram Nath Kovind",
+    "P. J. Abdul Kalam",
+    "Pratibha Patil"
+   ],
+   "answer": "B",
+   "explanation": "PM Modi released Ram Nath Kovind's autobiography at Vigyan Bhavan, New Delhi. Kovind was the 14th President of India. Source: GKToday, Aug 2026.",
+   "likely": 4,
+   "topic": "ca-awards",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-08-12"
+  },
+  {
+   "id": "ba11ae344e",
+   "q": "The Nobel Prize in Physics 2026 was awarded to Francis Halzen for his work on which observatory?",
+   "options": [
+    "Event Horizon Telescope",
+    "Large Hadron Collider",
+    "IceCube Neutrino Observatory",
+    "LIGO"
+   ],
+   "answer": "C",
+   "explanation": "Francis Halzen won the 2026 Physics Nobel (announced 6 Oct) for the IceCube Neutrino Observatory at the South Pole. Prize announcements are made in Stockholm. Source: Vajiram & Ravi, Oct 2026.",
+   "likely": 4,
+   "topic": "ca-awards",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-10-06"
+  },
+  {
+   "id": "231d696228",
+   "q": "Who won the Nobel Prize in Literature 2026?",
+   "options": [
+    "Anne Carson",
+    "Jon Fosse",
+    "Han Kang",
+    "Margaret Atwood"
+   ],
+   "answer": "A",
+   "explanation": "Canadian poet Anne Carson won the 2026 Literature Nobel, announced on 8 Oct 2026. Han Kang won in 2024 and Laszlo Krasznahorkai in 2025. Source: NobelPrize.org, Oct 2026.",
+   "likely": 4,
+   "topic": "ca-awards",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-10-08"
+  },
+  {
+   "id": "3113185b90",
+   "q": "The 2026 Nobel Peace Prize was awarded to which person?",
+   "options": [
+    "Maria Ressa",
+    "Narges Mohammadi",
+    "Denis Mukwege",
+    "Navanethem Pillay"
+   ],
+   "answer": "D",
+   "explanation": "South African jurist and former UN High Commissioner for Human Rights Navi Pillay won the 2026 Peace Nobel (announced 9 Oct). The Peace Prize is presented in Oslo. Source: Vajiram & Ravi, Oct 2026.",
+   "likely": 4,
+   "topic": "ca-awards",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-10-09"
+  },
+  {
+   "id": "4b09118660",
+   "q": "Which novel won the International Booker Prize 2026, announced on 19 May 2026?",
+   "options": [
+    "The End of Everything",
+    "Taiwan Travelogue",
+    "The Disappearers",
+    "John of John"
+   ],
+   "answer": "B",
+   "explanation": "'Taiwan Travelogue' by Yang Shuang-zi, translated by Lin King, won the 2026 International Booker. It is set in 1930s Taiwan under Japanese colonial rule. Source: NPR / The Booker Prizes, 19 May 2026.",
+   "likely": 3,
+   "topic": "ca-awards",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-05-19"
+  },
+  {
+   "id": "b9caa722d8",
+   "q": "The International Booker Prize 2026 went to the first winning work translated from which language?",
+   "options": [
+    "Korean",
+    "Japanese",
+    "Hindi",
+    "Mandarin Chinese"
+   ],
+   "answer": "D",
+   "explanation": "It is the first Mandarin Chinese work to win the International Booker. Author Yang Shuang-zi is Taiwanese and translator Lin King is Taiwanese-American. Source: NPR / Euronews, 19-20 May 2026.",
+   "likely": 3,
+   "topic": "ca-awards",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-05-19"
+  },
+  {
+   "id": "4e9dc54f05",
+   "q": "Tommy Koh, a 2026 Ramon Magsaysay Awardee, is from which country?",
+   "options": [
+    "Indonesia",
+    "Thailand",
+    "Malaysia",
+    "Singapore"
+   ],
+   "answer": "D",
+   "explanation": "Tommy Koh, diplomat, lawyer and professor emeritus at NUS, is from Singapore. The other 2026 awardees are Runa Khan (Bangladesh) and Bo Kyi (Myanmar). Source: GMA News / Manila Bulletin, 31 Aug 2026.",
+   "likely": 3,
+   "topic": "ca-awards",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-08-31"
+  },
+  {
+   "id": "4f37ab856b",
+   "q": "Which AI researcher was among the 2026 Right Livelihood Award laureates announced in Stockholm on 30 September 2026?",
+   "options": [
+    "Fei-Fei Li",
+    "Timnit Gebru",
+    "Yoshua Bengio",
+    "Joy Buolamwini"
+   ],
+   "answer": "B",
+   "explanation": "Timnit Gebru was honoured for challenging concentrated power in AI. Other laureates are Jalila Haider, the Rural Women's Assembly and the Georgian Young Lawyers' Association. Source: Euronews / Democracy Now, 30 Sep 2026.",
+   "likely": 3,
+   "topic": "ca-awards",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-09-30"
+  },
+  {
+   "id": "3a687ea301",
+   "q": "Who won the European Parliament's Sakharov Prize for Freedom of Thought 2026, announced on 22 October 2026?",
+   "options": [
+    "Tundu Lissu",
+    "International Criminal Court",
+    "Reporters Without Borders",
+    "Amnesty International"
+   ],
+   "answer": "B",
+   "explanation": "The International Criminal Court and its officials won the 2026 Sakharov Prize. Finalists included Tundu Lissu and the Rahimi sisters of Iran. The ceremony is on 16 Dec in Strasbourg. Source: UNRIC / Brussels Times, 22 Oct 2026.",
+   "likely": 3,
+   "topic": "ca-awards",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-10-22"
+  },
+  {
+   "id": "e4f29cfd54",
+   "q": "India's highest sporting honour, the Khel Ratna, is named after which sportsperson since its 2021 renaming?",
+   "options": [
+    "Milkha Singh",
+    "Sachin Tendulkar",
+    "Major Dhyan Chand",
+    "Rajiv Gandhi"
+   ],
+   "answer": "C",
+   "explanation": "Instituted in 1991, the award was renamed the Major Dhyan Chand Khel Ratna in 2021. No one was selected for it in the 2025 cycle. Source: The Print / The Bridge, 2026.",
+   "likely": 3,
+   "topic": "ca-awards",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "static"
+  },
+  {
+   "id": "37132ea82f",
+   "q": "In how many languages were the Sahitya Akademi Awards for 2025, announced on 16 March 2026, given?",
+   "options": [
+    "24",
+    "22",
+    "26",
+    "20"
+   ],
+   "answer": "A",
+   "explanation": "The Akademi announced awards in 24 languages; Navtej Sarna won for English and Mamta Kalia for Hindi. Source: All India Radio (newsonair) / Outlook, 16 Mar 2026.",
+   "likely": 3,
+   "topic": "ca-awards",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-03-16"
+  },
+  {
+   "id": "954b67a553",
+   "q": "Bo Kyi, a 2026 Ramon Magsaysay Award winner announced on 31 August 2026, is from which country?",
+   "options": [
+    "Singapore",
+    "Myanmar",
+    "Thailand",
+    "Bangladesh"
+   ],
+   "answer": "B",
+   "explanation": "The 2026 awardees are Tommy Koh (Singapore), Runa Khan (Bangladesh) and Bo Kyi (Myanmar). The awards were presented in Manila on 15 Nov 2026. Source: AP, 31 Aug 2026.",
+   "likely": 3,
+   "topic": "ca-awards",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-08-31"
+  },
+  {
+   "id": "a1736850b9",
+   "q": "In which city is the Nobel Peace Prize presented every year?",
+   "options": [
+    "Geneva",
+    "Copenhagen",
+    "Stockholm",
+    "Oslo"
+   ],
+   "answer": "D",
+   "explanation": "The Peace Prize is presented in Oslo; the other Nobel Prizes in Stockholm. The 2026 Peace Prize went to Navi Pillay. Source: NobelPrize.org.",
+   "likely": 3,
+   "topic": "ca-awards",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "2bd01ae94f",
+   "q": "The Nobel Foundation set the 2026 Nobel Prize money at how much per full prize?",
+   "options": [
+    "SEK 10 million",
+    "SEK 11 million",
+    "SEK 12 million",
+    "SEK 13 million"
+   ],
+   "answer": "C",
+   "explanation": "The Foundation raised the prize by SEK 1 million to SEK 12 million, marking the 125th anniversary of the prizes (first awarded in 1901). Source: Nobel Foundation press release, 18 Sep 2026.",
+   "likely": 3,
+   "topic": "ca-awards",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-09-18"
+  },
+  {
+   "id": "9b6202e3cb",
+   "q": "Which Indian lunar mission was honoured with the 2026 Goddard Astronautics Award?",
+   "options": [
+    "Chandrayaan-3",
+    "Mangalyaan",
+    "Aditya-L1",
+    "Chandrayaan-2"
+   ],
+   "answer": "A",
+   "explanation": "Chandrayaan-3, which made India the first country to land near the Moon's south pole in 2023, won the 2026 Goddard Astronautics Award. Source: All India Radio (newsonair), 22 May 2026.",
+   "likely": 3,
+   "topic": "ca-awards",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-05-22"
+  },
+  {
+   "id": "6260530927",
+   "q": "How many athletes received the Arjuna Award in the National Sports Awards 2025 cycle, announced in August 2026?",
+   "options": [
+    "15",
+    "12",
+    "17",
+    "20"
+   ],
+   "answer": "C",
+   "explanation": "Seventeen athletes, including Tejaswin Shankar, Divya Deshmukh and Gayatri Gopichand, got the Arjuna Award. No Major Dhyan Chand Khel Ratna was given. Source: The Print / The Logical Indian, Aug 2026.",
+   "likely": 3,
+   "topic": "ca-awards",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-08-18"
+  },
+  {
+   "id": "99a6fcc8c0",
+   "q": "The 2026 Nobel Prize in Physiology or Medicine was awarded for discoveries concerning which technique?",
+   "options": [
+    "Optogenetics",
+    "CRISPR gene editing",
+    "mRNA vaccines",
+    "Immune checkpoint therapy"
+   ],
+   "answer": "A",
+   "explanation": "Karl Deisseroth, Peter Hegemann and Georg Nagel won for light-gated ion channels, i.e. optogenetics (announced 5 Oct 2026). Source: Vajiram & Ravi, Oct 2026.",
+   "likely": 3,
+   "topic": "ca-awards",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-10-05"
+  },
+  {
+   "id": "405c973e1d",
+   "q": "The 2026 Nobel Prize in Chemistry was shared by Kenso Soai and which other scientist?",
+   "options": [
+    "Benjamin List",
+    "Carolyn Bertozzi",
+    "Henri B. Kagan",
+    "Frances Arnold"
+   ],
+   "answer": "C",
+   "explanation": "Henri B. Kagan and Kenso Soai won for non-linear effects and autocatalysis in asymmetric synthesis (announced 7 Oct 2026). Source: Vajiram & Ravi, Oct 2026.",
+   "likely": 3,
+   "topic": "ca-awards",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-10-07"
+  },
+  {
+   "id": "163cd074d0",
+   "q": "The 2026 Nobel Memorial Prize in Economic Sciences was shared by Robert E. Hall and which other economist?",
+   "options": [
+    "Ben Bernanke",
+    "Michael Woodford",
+    "Joel Mokyr",
+    "Daron Acemoglu"
+   ],
+   "answer": "B",
+   "explanation": "Robert E. Hall and Michael Woodford won (announced 12 Oct 2026) for models that help governments and central banks manage economic fluctuations. Source: NobelPrize.org / Vajiram & Ravi, Oct 2026.",
+   "likely": 3,
+   "topic": "ca-awards",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-10-12"
+  },
+  {
+   "id": "d9c287cba3",
+   "q": "Mamta Kalia won the Sahitya Akademi Award 2025 (announced March 2026) in which language?",
+   "options": [
+    "Urdu",
+    "Bengali",
+    "Maithili",
+    "Hindi"
+   ],
+   "answer": "D",
+   "explanation": "Mamta Kalia won in Hindi for her memoir 'Jeete Jee Allahabad'; 24 writers were honoured. The award carries Rs 1 lakh. Source: Outlook India, Mar 2026.",
+   "likely": 3,
+   "topic": "ca-awards",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-03-16"
+  },
+  {
+   "id": "c5c95dc47d",
+   "q": "Divya Deshmukh, who received the Arjuna Award in the National Sports Awards 2025, is a player of which sport?",
+   "options": [
+    "Chess",
+    "Shooting",
+    "Badminton",
+    "Boxing"
+   ],
+   "answer": "A",
+   "explanation": "Chess player Divya Deshmukh was among the Arjuna awardees, along with decathlete Tejaswin Shankar and badminton's Gayatri Gopichand. The President presented the awards in Nov 2026. Source: Adda247, 2026.",
+   "likely": 3,
+   "topic": "ca-awards",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-08-18"
+  },
+  {
+   "id": "5bdd85bf14",
+   "q": "Joheirry Mola, who won Miss World 2026 (73rd edition) on 5 September 2026, represented which country?",
+   "options": [
+    "Dominican Republic",
+    "India",
+    "Malaysia",
+    "Spain"
+   ],
+   "answer": "A",
+   "explanation": "Joheirry Mola of the Dominican Republic won in Vietnam; Spain's Elisabeth Reynes was first runner-up. Source: Khaleej Times, Sep 2026.",
+   "likely": 3,
+   "topic": "ca-awards",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-09-05"
+  },
+  {
+   "id": "a12744e24e",
+   "q": "The Golden Peacock at the 57th IFFI, Goa (closed 28 November 2026), was won by which film?",
+   "options": [
+    "Kantara: Chapter 1",
+    "Visitation",
+    "Article 370",
+    "Aqui"
+   ],
+   "answer": "D",
+   "explanation": "'Aqui' directed by Tiago Guedes won the Golden Peacock; Rishab Shetty won Best Actor for 'Kantara: Chapter 1'. Source: GKToday, 28 Nov 2026.",
+   "likely": 3,
+   "topic": "ca-awards",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-11-28"
+  },
+  {
+   "id": "76160f1577",
+   "q": "Which actor was honoured with the Padma Vibhushan posthumously in the Padma Awards 2026?",
+   "options": [
+    "Vijay Amritraj",
+    "Rohit Sharma",
+    "Mammootty",
+    "Dharmendra"
+   ],
+   "answer": "D",
+   "explanation": "Dharmendra received the Padma Vibhushan posthumously; Mammootty and Alka Yagnik got Padma Bhushan. 131 Padma awards were announced on 25 Jan 2026. Source: Outlook India, Jan 2026.",
+   "likely": 3,
+   "topic": "ca-awards",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-01-25"
+  },
+  {
+   "id": "e7fa6c6f64",
+   "q": "Who is the author of the book 'Apnapan', launched on 26 May 2026 with personal insights into PM Modi's leadership?",
+   "options": [
+    "Amit Shah",
+    "Shivraj Singh Chouhan",
+    "Rajnath Singh",
+    "Nitin Gadkari"
+   ],
+   "answer": "B",
+   "explanation": "Union Agriculture Minister Shivraj Singh Chouhan wrote 'Apnapan', launched at the NASC Complex, Pusa, New Delhi. Source: Devdiscourse, May 2026.",
+   "likely": 3,
+   "topic": "ca-awards",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-05-26"
+  }
+ ]
+}

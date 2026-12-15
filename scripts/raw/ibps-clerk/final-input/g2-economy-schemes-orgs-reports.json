@@ -1,0 +1,1534 @@
+{
+ "questions": [
+  {
+   "id": "abcb134849",
+   "q": "India ranked at which position among 122 countries in the Global Hunger Index 2026?",
+   "options": [
+    "100th",
+    "102nd",
+    "94th",
+    "107th"
+   ],
+   "answer": "A",
+   "explanation": "India ranked 100th of 122 countries with a score of 24.1, which is the 'serious' category. India was 102nd of 123 in 2025. Source: Outlook India, 22 Oct 2026.",
+   "likely": 4,
+   "topic": "ca-reports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-10-14"
+  },
+  {
+   "id": "5e28cc55c4",
+   "q": "In the Global Innovation Index 2026, released on 30 September 2026, what was India's rank among 139 economies?",
+   "options": [
+    "33rd",
+    "38th",
+    "40th",
+    "48th"
+   ],
+   "answer": "B",
+   "explanation": "India ranked 38th, the same as in 2025, and is first among lower-middle-income economies and in Central and Southern Asia. Switzerland is first. Source: WIPO, 30 Sep 2026.",
+   "likely": 4,
+   "topic": "ca-reports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-09-30"
+  },
+  {
+   "id": "9bb6392862",
+   "q": "The Global Innovation Index is published by which organisation, headquartered in Geneva?",
+   "options": [
+    "World Economic Forum",
+    "World Trade Organization",
+    "International Labour Organization",
+    "World Intellectual Property Organization"
+   ],
+   "answer": "D",
+   "explanation": "The GII is published by WIPO, a UN agency headquartered in Geneva. India is 38th of 139 economies in the 2026 edition. Source: WIPO, 30 Sep 2026.",
+   "likely": 4,
+   "topic": "ca-reports",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "static"
+  },
+  {
+   "id": "c3f8171837",
+   "q": "What is India's rank in the World Economic Forum's Global Gender Gap Index 2026?",
+   "options": [
+    "129th",
+    "131st",
+    "127th",
+    "135th"
+   ],
+   "answer": "B",
+   "explanation": "India retained its 131st position out of 145 economies. Iceland is first. Source: World Economic Forum, 16 Sep 2026.",
+   "likely": 4,
+   "topic": "ca-reports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-09-16"
+  },
+  {
+   "id": "ffda9255c8",
+   "q": "UNDP's Human Development Report 2026, released on 1 December 2026, ranks India at which position among 193 countries?",
+   "options": [
+    "127th",
+    "124th",
+    "133rd",
+    "130th"
+   ],
+   "answer": "A",
+   "explanation": "India is 127th with an HDI of 0.700, up from 130th in the 2025 report. HDR is published by UNDP. Source: Insights on India, 2 Dec 2026.",
+   "likely": 4,
+   "topic": "ca-reports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-01"
+  },
+  {
+   "id": "14f333dd12",
+   "q": "In the Human Development Report 2026, India moved into which HDI category for the first time?",
+   "options": [
+    "Medium human development",
+    "Low human development",
+    "Very high human development",
+    "High human development"
+   ],
+   "answer": "D",
+   "explanation": "With an HDI of 0.700, India entered the 'high human development' group for the first time, after nearly two decades in the medium group. Source: UNDP HDR 2026, as reported on 2 Dec 2026.",
+   "likely": 4,
+   "topic": "ca-reports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-01"
+  },
+  {
+   "id": "eaed18a8a8",
+   "q": "The Human Development Report is published by which UN body?",
+   "options": [
+    "World Bank",
+    "United Nations Children's Fund",
+    "United Nations Environment Programme",
+    "United Nations Development Programme"
+   ],
+   "answer": "D",
+   "explanation": "The Human Development Report and its HDI are published by UNDP. The 2026 edition was released on 1 Dec 2026 and ranks India 127th. Source: Insights on India, 2 Dec 2026.",
+   "likely": 4,
+   "topic": "ca-reports",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "static"
+  },
+  {
+   "id": "bfecca0b29",
+   "q": "Climate Change Performance Index 2027, released in November 2026, ranks India at which position?",
+   "options": [
+    "28th",
+    "23rd",
+    "19th",
+    "34th"
+   ],
+   "answer": "A",
+   "explanation": "India slipped five places from 23rd to 28th with a score of 60.85, rated 'Medium'. The index was released on 11 Nov 2026 at COP31 in Antalya. Source: ThePrint, 12 Nov 2026.",
+   "likely": 4,
+   "topic": "ca-reports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-11-11"
+  },
+  {
+   "id": "b8b77919e1",
+   "q": "Who topped the M3M Hurun India Rich List 2026, released on 23 September 2026, with a wealth of Rs 9.23 lakh crore?",
+   "options": [
+    "Shiv Nadar and family",
+    "Mukesh Ambani and family",
+    "Gautam Adani and family",
+    "Cyrus Poonawalla and family"
+   ],
+   "answer": "C",
+   "explanation": "Adani reclaimed the top spot, replacing Ambani, who is second with Rs 8.63 lakh crore. The list has 1,810 individuals. Source: Hurun India, 23 Sep 2026.",
+   "likely": 4,
+   "topic": "ca-reports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-09-23"
+  },
+  {
+   "id": "829c8ea59e",
+   "q": "Global Hunger Index 2026 is published by Concern Worldwide and which German organisation?",
+   "options": [
+    "Misereor",
+    "Brot fur die Welt",
+    "Oxfam Deutschland",
+    "Welthungerhilfe"
+   ],
+   "answer": "D",
+   "explanation": "The GHI is published by Ireland's Concern Worldwide and Germany's Welthungerhilfe, with partners such as Helvetas. Source: Outlook India, 22 Oct 2026.",
+   "likely": 3,
+   "topic": "ca-reports",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "2026-10-14"
+  },
+  {
+   "id": "7618132d42",
+   "q": "India's Global Hunger Index 2026 score of 24.1 places it in which severity category?",
+   "options": [
+    "Serious",
+    "Alarming",
+    "Moderate",
+    "Extremely alarming"
+   ],
+   "answer": "A",
+   "explanation": "A score of 24.1 falls in the 'serious' band (20 to 34.9). Child wasting in India is the highest in South Asia in the report. Source: Outlook India, 22 Oct 2026.",
+   "likely": 3,
+   "topic": "ca-reports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-10-14"
+  },
+  {
+   "id": "94e30af34f",
+   "q": "Which country topped the Global Innovation Index 2026?",
+   "options": [
+    "Sweden",
+    "Singapore",
+    "Switzerland",
+    "United States"
+   ],
+   "answer": "C",
+   "explanation": "Switzerland is first, followed by Sweden and the United States, the order reported for GII 2026. India is 38th. Source: WIPO, 30 Sep 2026.",
+   "likely": 3,
+   "topic": "ca-reports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-09-30"
+  },
+  {
+   "id": "a657314c94",
+   "q": "Which country is ranked first in the Global Gender Gap Index 2026?",
+   "options": [
+    "Sweden",
+    "Norway",
+    "Finland",
+    "Iceland"
+   ],
+   "answer": "D",
+   "explanation": "Iceland has closed about 93% of its gender gap and has been first since the 2009 edition. Finland and Norway follow. Source: World Economic Forum, 2026.",
+   "likely": 3,
+   "topic": "ca-reports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-09-16"
+  },
+  {
+   "id": "b9549e1ce6",
+   "q": "In the Climate Change Performance Index 2027, how many of the top positions were left empty because no country performed well enough?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Five"
+   ],
+   "answer": "C",
+   "explanation": "Ranks 1 to 3 were empty; Denmark in 4th place was the top-placed country. India is 28th. Source: ThePrint, 12 Nov 2026.",
+   "likely": 3,
+   "topic": "ca-reports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-11-11"
+  },
+  {
+   "id": "5e5ccc5bd3",
+   "q": "India ranked 127th among 163 countries in the Global Peace Index 2026. Which organisation publishes this index?",
+   "options": [
+    "Stockholm International Peace Research Institute",
+    "Freedom House",
+    "Institute for Economics and Peace",
+    "International Crisis Group"
+   ],
+   "answer": "C",
+   "explanation": "The GPI is published by the Institute for Economics and Peace (IEP), Sydney. India fell from 115th in 2025 to 127th. Source: IEP via Drishti IAS, June 2026.",
+   "likely": 3,
+   "topic": "ca-reports",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "2026-06-09"
+  },
+  {
+   "id": "f758f413ea",
+   "q": "Which country is ranked the most peaceful in the Global Peace Index 2026?",
+   "options": [
+    "Switzerland",
+    "Iceland",
+    "New Zealand",
+    "Denmark"
+   ],
+   "answer": "B",
+   "explanation": "Iceland stays on top; New Zealand and Switzerland follow. India is 127th of 163. Source: Institute for Economics and Peace, June 2026.",
+   "likely": 3,
+   "topic": "ca-reports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-06-09"
+  },
+  {
+   "id": "d0921efb22",
+   "q": "What is India's rank in the Global Peace Index 2026 among 163 countries?",
+   "options": [
+    "127th",
+    "115th",
+    "108th",
+    "136th"
+   ],
+   "answer": "A",
+   "explanation": "India ranked 127th with a score of 2.409, down from 115th in 2025. Source: Institute for Economics and Peace, June 2026.",
+   "likely": 3,
+   "topic": "ca-reports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-06-09"
+  },
+  {
+   "id": "ae96b1cee7",
+   "q": "UN SDSN's Sustainable Development Report 2026 ranks India 94th. Which country is first?",
+   "options": [
+    "Denmark",
+    "Norway",
+    "Finland",
+    "Sweden"
+   ],
+   "answer": "C",
+   "explanation": "India's 94th place is its best so far (99th earlier). Finland tops the Sustainable Development Report. Source: ForumIAS, June 2026.",
+   "likely": 3,
+   "topic": "ca-reports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-06-23"
+  },
+  {
+   "id": "87fd69a5c4",
+   "q": "Who is the richest woman in the M3M Hurun India Rich List 2026, ranked fifth overall with Rs 2.79 lakh crore?",
+   "options": [
+    "Savitri Jindal",
+    "Roshni Nadar Malhotra",
+    "Falguni Nayar",
+    "Kiran Mazumdar-Shaw"
+   ],
+   "answer": "B",
+   "explanation": "Roshni Nadar Malhotra and family remain India's richest woman. Cyrus Poonawalla is fourth with Rs 3.03 lakh crore. Source: Hurun India, 23 Sep 2026.",
+   "likely": 3,
+   "topic": "ca-reports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-09-23"
+  },
+  {
+   "id": "e437777863",
+   "q": "How many Indian billionaires were counted in the Hurun India Rich List 2026, a record?",
+   "options": [
+    "450",
+    "284",
+    "391",
+    "334"
+   ],
+   "answer": "C",
+   "explanation": "The number touched a record 391, with 27 new billionaires entering the list. Source: Hurun India, 23 Sep 2026.",
+   "likely": 3,
+   "topic": "ca-reports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-09-23"
+  },
+  {
+   "id": "85d9260a99",
+   "q": "For the October-December 2026 quarter, the interest rate on Sukanya Samriddhi Yojana was kept at:",
+   "options": [
+    "8.2%",
+    "7.7%",
+    "7.1%",
+    "8.5%"
+   ],
+   "answer": "A",
+   "explanation": "The Finance Ministry kept all small savings rates unchanged for Q3 FY27: SSY 8.2%, SCSS 8.2%, PPF 7.1%, NSC 7.7%. Source: Business Today, 30 Sep 2026.",
+   "likely": 5,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-09-30"
+  },
+  {
+   "id": "3fba83eb85",
+   "q": "The Public Provident Fund (PPF) interest rate for the October-December 2026 quarter was:",
+   "options": [
+    "6.7%",
+    "7.5%",
+    "7.1%",
+    "8.2%"
+   ],
+   "answer": "C",
+   "explanation": "PPF stays at 7.1% (annual compounding) for Q3 FY27. Source: Business Today, 30 Sep 2026.",
+   "likely": 5,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-09-30"
+  },
+  {
+   "id": "864627f044",
+   "q": "Pradhan Mantri Jan Dhan Yojana (PMJDY), the national mission for financial inclusion, was launched on which date?",
+   "options": [
+    "15 August 2014",
+    "2 October 2014",
+    "28 August 2014",
+    "26 January 2015"
+   ],
+   "answer": "C",
+   "explanation": "PMJDY was launched on 28 August 2014 and has completed 12 years. It is run by the Department of Financial Services; accounts come with a RuPay debit card. Source: PMJDY portal / PIB, Aug 2026.",
+   "likely": 4,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "2014-08-28"
+  },
+  {
+   "id": "2e92fb81bb",
+   "q": "As per PMJDY data reported in late 2026, the total number of Jan Dhan beneficiaries stood at about:",
+   "options": [
+    "59.3 crore",
+    "62.4 crore",
+    "57.1 crore",
+    "55.8 crore"
+   ],
+   "answer": "A",
+   "explanation": "PMJDY crossed 59 crore accounts in 2026: 59.09 crore on 19 Aug 2026 (12th anniversary, deposits about Rs 3.17 lakh crore), and the DFS portal later showed 59.31 crore. PIB gave 58.63 crore on 1 Jul 2026. Source: PIB; News On AIR, Oct 2026.",
+   "likely": 4,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-09-16"
+  },
+  {
+   "id": "b1cb6427b2",
+   "q": "In January 2026 the Union Cabinet approved continuing Atal Pension Yojana (APY) up to which financial year?",
+   "options": [
+    "FY 2035-36",
+    "FY 2030-31",
+    "FY 2027-28",
+    "FY 2028-29"
+   ],
+   "answer": "B",
+   "explanation": "Cabinet (21 Jan 2026) approved APY up to FY 2030-31 with funding for promotion and gap funding; over 8.66 crore subscribers had enrolled by 19 Jan 2026. PFRDA runs APY. Source: PMIndia, 21 Jan 2026.",
+   "likely": 4,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-01-21"
+  },
+  {
+   "id": "1f22b43195",
+   "q": "The entry age for joining Atal Pension Yojana (APY) is:",
+   "options": [
+    "18 to 40 years",
+    "21 to 45 years",
+    "18 to 60 years",
+    "18 to 50 years"
+   ],
+   "answer": "A",
+   "explanation": "APY is open to Indian citizens aged 18 to 40; income-tax payers cannot join since 1 Oct 2022. Guaranteed pension is Rs 1,000 to Rs 5,000 a month from 60. Source: PIB / PFRDA.",
+   "likely": 4,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "8d80a2fa81",
+   "q": "What is the annual premium for the Rs 2 lakh life cover under Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)?",
+   "options": [
+    "Rs 20",
+    "Rs 12",
+    "Rs 436",
+    "Rs 330"
+   ],
+   "answer": "C",
+   "explanation": "PMJJBY costs Rs 436 a year (raised from Rs 330 in June 2022) for ages 18 to 50, with cover continuing to 55 if renewed. Source: Department of Financial Services, Annual Report 2025-26.",
+   "likely": 4,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "ed006b4605",
+   "q": "What is the annual premium of Pradhan Mantri Suraksha Bima Yojana (PMSBY), which gives Rs 2 lakh accident death cover?",
+   "options": [
+    "Rs 20",
+    "Rs 100",
+    "Rs 436",
+    "Rs 12"
+   ],
+   "answer": "A",
+   "explanation": "PMSBY costs Rs 20 a year for ages 18 to 70; partial permanent disability is covered up to Rs 1 lakh. Source: Department of Financial Services, Annual Report 2025-26.",
+   "likely": 4,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "bab0cd2660",
+   "q": "Under PM Mudra Yojana, loans up to Rs 50,000 fall in which category?",
+   "options": [
+    "Tarun Plus",
+    "Shishu",
+    "Tarun",
+    "Kishor"
+   ],
+   "answer": "B",
+   "explanation": "Shishu up to Rs 50,000; Kishor Rs 50,000 to 5 lakh; Tarun Rs 5 to 10 lakh; Tarun Plus Rs 10 to 20 lakh (added in 2024). Source: Department of Financial Services, Annual Report 2025-26.",
+   "likely": 4,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "c1c0d08b7f",
+   "q": "In November 2026 the Union Cabinet extended Stand-Up India for five years, up to:",
+   "options": [
+    "31 March 2031",
+    "31 December 2030",
+    "31 March 2028",
+    "31 March 2029"
+   ],
+   "answer": "A",
+   "explanation": "The Cabinet decision of 11 Nov 2026 extends the scheme to 31 March 2031 and aims to support about 2.5 lakh more entrepreneurs. Source: Morung Express / Swarajya, 11-12 Nov 2026.",
+   "likely": 4,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-11-11"
+  },
+  {
+   "id": "fccf27e78b",
+   "q": "PM SVANidhi, launched in June 2020, provides working-capital loans to whom?",
+   "options": [
+    "Women self-help groups",
+    "Street vendors",
+    "Traditional artisans",
+    "Small farmers"
+   ],
+   "answer": "B",
+   "explanation": "PM SVANidhi (PM Street Vendor's AtmaNirbhar Nidhi) was launched on 1 Jun 2020 by the Ministry of Housing and Urban Affairs. Source: PM SVANidhi portal, MoHUA.",
+   "likely": 4,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "static",
+   "event_date": "2020-06-01"
+  },
+  {
+   "id": "a47c86cdb1",
+   "q": "What is the maximum amount that can be deposited in a Sukanya Samriddhi account in a financial year?",
+   "options": [
+    "Rs 1 lakh",
+    "Rs 1.5 lakh",
+    "Rs 2 lakh",
+    "Rs 3 lakh"
+   ],
+   "answer": "B",
+   "explanation": "Minimum is Rs 250 and maximum Rs 1.5 lakh a year; the account can be opened for a girl below 10 years. Source: Business Today, 30 Sep 2026.",
+   "likely": 4,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "463af6b920",
+   "q": "The Senior Citizens' Savings Scheme (SCSS) interest rate for October-December 2026 quarter is:",
+   "options": [
+    "7.1%",
+    "8.2%",
+    "7.5%",
+    "7.7%"
+   ],
+   "answer": "B",
+   "explanation": "SCSS is unchanged at 8.2%, paid quarterly. Source: Business Today, 30 Sep 2026.",
+   "likely": 4,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-09-30"
+  },
+  {
+   "id": "f5ca24ee24",
+   "q": "What is the maximum amount an individual can deposit in the Senior Citizens' Savings Scheme (SCSS)?",
+   "options": [
+    "Rs 9 lakh",
+    "Rs 30 lakh",
+    "Rs 50 lakh",
+    "Rs 15 lakh"
+   ],
+   "answer": "B",
+   "explanation": "The limit was raised from Rs 15 lakh to Rs 30 lakh from 1 April 2023. Minimum age is 60 and tenure is 5 years. Source: National Savings Institute.",
+   "likely": 4,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "b368a58e0f",
+   "q": "The National Savings Certificate (NSC) earns what interest rate in the October-December 2026 quarter?",
+   "options": [
+    "7.7%",
+    "7.5%",
+    "7.1%",
+    "8.2%"
+   ],
+   "answer": "A",
+   "explanation": "NSC (5-year) remains at 7.7%; Kisan Vikas Patra stays at 7.5%. Source: Business Today / Free Press Journal, 30 Sep 2026.",
+   "likely": 4,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-09-30"
+  },
+  {
+   "id": "dbada3858c",
+   "q": "In July 2026 the Cabinet approved continuing PM-KISAN to 2030-31 with an outlay of:",
+   "options": [
+    "Rs 4.50 lakh crore",
+    "Rs 1.85 lakh crore",
+    "Rs 2.40 lakh crore",
+    "Rs 3.15 lakh crore"
+   ],
+   "answer": "D",
+   "explanation": "On 31 Jul 2026 the Cabinet extended PM-KISAN for FY 2026-27 to 2030-31 with an outlay of Rs 3,15,614 crore (about Rs 3.15 lakh crore). It gives Rs 6,000 a year in three DBT instalments of Rs 2,000. Source: PIB/PMIndia, 31 Jul 2026.",
+   "likely": 4,
+   "topic": "bf-schemes",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-07-31"
+  },
+  {
+   "id": "8ae36742e5",
+   "q": "PM Surya Sarovar Yojana, approved by the Cabinet in July 2026 with Rs 5,070 crore, supports which type of project?",
+   "options": [
+    "Floating solar with energy storage",
+    "Rooftop solar for households",
+    "Offshore wind farms",
+    "Green hydrogen hubs"
+   ],
+   "answer": "A",
+   "explanation": "The MNRE scheme, approved on 31 Jul 2026, targets 5,000 MW of floating solar PV projects with energy storage, selected through tariff-based competitive bidding. Source: PMIndia / PIB, 31 Jul 2026.",
+   "likely": 4,
+   "topic": "bf-schemes",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-07-31"
+  },
+  {
+   "id": "ab7b85d811",
+   "q": "On 4 November 2026 the Cabinet approved a viability gap funding scheme for grid-scale energy storage with an outlay of:",
+   "options": [
+    "Rs 11,000 crore",
+    "Rs 5,070 crore",
+    "Rs 27,000 crore",
+    "Rs 14,500 crore"
+   ],
+   "answer": "D",
+   "explanation": "The scheme runs FY27 to FY31 and supports 92 GWh of storage capacity. Source: Business Today, 4 Nov 2026.",
+   "likely": 4,
+   "topic": "bf-schemes",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-11-04"
+  },
+  {
+   "id": "1bfbb38897",
+   "q": "The RuPay debit card given to a PMJDY account holder carries free accident insurance cover of how much for accounts opened after 28 August 2018?",
+   "options": [
+    "Rs 5 lakh",
+    "Rs 1 lakh",
+    "Rs 2 lakh",
+    "Rs 30,000"
+   ],
+   "answer": "C",
+   "explanation": "Cover is Rs 2 lakh for accounts opened after 28 Aug 2018 and Rs 1 lakh for earlier ones. Source: Department of Financial Services, Annual Report 2025-26.",
+   "likely": 3,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "static"
+  },
+  {
+   "id": "dd9d31594c",
+   "q": "The overdraft facility available on a PMJDY account is up to:",
+   "options": [
+    "Rs 25,000",
+    "Rs 5,000",
+    "Rs 50,000",
+    "Rs 10,000"
+   ],
+   "answer": "D",
+   "explanation": "The OD limit was raised from Rs 5,000 to Rs 10,000 in 2018 and the age limit to 65 years. Source: PMJDY portal (pmjdy.gov.in).",
+   "likely": 3,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "657724f43d",
+   "q": "As on 19 January 2026, over how many crore subscribers had enrolled in Atal Pension Yojana?",
+   "options": [
+    "10.4 crore",
+    "5.20 crore",
+    "6.75 crore",
+    "8.66 crore"
+   ],
+   "answer": "D",
+   "explanation": "The Cabinet note of 21 Jan 2026 gave over 8.66 crore APY subscribers as on 19 Jan 2026. APY gives Rs 1,000 to Rs 5,000 a month from age 60. Source: PMIndia, 21 Jan 2026.",
+   "likely": 3,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-01-21"
+  },
+  {
+   "id": "5ec6357cc5",
+   "q": "Which of the following is NOT correct about Atal Pension Yojana (APY)?",
+   "options": [
+    "It is administered by PFRDA",
+    "It guarantees a monthly pension of Rs 1,000 to Rs 5,000 from age 60",
+    "It is open to citizens aged 18 to 40 years",
+    "Income-tax payers can newly enrol in it"
+   ],
+   "answer": "D",
+   "explanation": "Since 1 Oct 2022, people who are or have been income-tax payers cannot join APY. Source: PFRDA / PIB.",
+   "likely": 3,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "a9e107aa56",
+   "q": "PMJJBY, PMSBY and Atal Pension Yojana were all launched on which date?",
+   "options": [
+    "28 August 2014",
+    "1 July 2015",
+    "9 May 2015",
+    "8 April 2015"
+   ],
+   "answer": "C",
+   "explanation": "The three social-security schemes were launched together in Kolkata on 9 May 2015. Source: PIB / Jan Suraksha portal.",
+   "likely": 3,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "static",
+   "event_date": "2015-05-09"
+  },
+  {
+   "id": "37492173d6",
+   "q": "Mudra (Micro Units Development and Refinance Agency) is a subsidiary of which institution?",
+   "options": [
+    "State Bank of India",
+    "EXIM Bank",
+    "SIDBI",
+    "NABARD"
+   ],
+   "answer": "C",
+   "explanation": "MUDRA is a wholly owned subsidiary of SIDBI; PM Mudra Yojana was launched on 8 April 2015. Source: SIDBI / Mudra portal.",
+   "likely": 3,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "deecbb9356",
+   "q": "Under PM Mudra Yojana, the 'Tarun Plus' category covers loans of what size?",
+   "options": [
+    "Above Rs 5 lakh up to Rs 10 lakh",
+    "Above Rs 20 lakh up to Rs 50 lakh",
+    "Above Rs 10 lakh up to Rs 25 lakh",
+    "Above Rs 10 lakh up to Rs 20 lakh"
+   ],
+   "answer": "D",
+   "explanation": "Tarun Plus was notified on 24 Oct 2024 for borrowers who repaid earlier Tarun loans; the limit was raised in Budget 2024-25. Source: Department of Financial Services, Annual Report 2025-26.",
+   "likely": 3,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "61000b988a",
+   "q": "Stand-Up India, launched in April 2016, supports loans to which group of entrepreneurs?",
+   "options": [
+    "Ex-servicemen",
+    "Farmers and fishermen",
+    "Street vendors",
+    "Women and SC/ST entrepreneurs"
+   ],
+   "answer": "D",
+   "explanation": "It gives composite loans of Rs 10 lakh to Rs 1 crore for greenfield enterprises, at least one SC/ST and one woman borrower per bank branch. Source: Stand-Up India portal; Wikipedia.",
+   "likely": 3,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "static",
+   "event_date": "2016-04-05"
+  },
+  {
+   "id": "a496dab6db",
+   "q": "The Cabinet decision of 11 November 2026 extending Stand-Up India came with a credit guarantee corpus of:",
+   "options": [
+    "Rs 4,111 crore",
+    "Rs 5,000 crore",
+    "Rs 10,000 crore",
+    "Rs 2,500 crore"
+   ],
+   "answer": "A",
+   "explanation": "The corpus is Rs 4,111 crore for FY27 to FY31. Loans stay between Rs 10 lakh and Rs 1 crore. Source: Swarajya, 11 Nov 2026.",
+   "likely": 3,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-11-11"
+  },
+  {
+   "id": "c49c9f9616",
+   "q": "What is the maturity period of a Public Provident Fund (PPF) account?",
+   "options": [
+    "10 years",
+    "15 years",
+    "5 years",
+    "20 years"
+   ],
+   "answer": "B",
+   "explanation": "PPF has a 15-year tenure, extendable in blocks of 5 years; maximum deposit is Rs 1.5 lakh a year. Source: National Savings Institute / India Post.",
+   "likely": 3,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "82652d7279",
+   "q": "Pradhan Mantri Awas Yojana-Urban 2.0 aims to support how many urban families with housing?",
+   "options": [
+    "2 crore",
+    "3 crore",
+    "50 lakh",
+    "1 crore"
+   ],
+   "answer": "D",
+   "explanation": "PMAY-U 2.0 (from September 2024) targets one crore urban families over five years; it is run by the Ministry of Housing and Urban Affairs. Source: PIB / PMAY-U portal.",
+   "likely": 3,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "c7b46c8af7",
+   "q": "Pradhan Mantri Awas Yojana-Gramin (PMAY-G) is implemented by which ministry?",
+   "options": [
+    "Ministry of Finance",
+    "Ministry of Panchayati Raj",
+    "Ministry of Rural Development",
+    "Ministry of Housing and Urban Affairs"
+   ],
+   "answer": "C",
+   "explanation": "PMAY-G (from 2016, replacing Indira Awaas Yojana) is run by the Ministry of Rural Development; the 2024 approval covers 2 crore more houses up to 2028-29. Source: PMAY-G portal.",
+   "likely": 3,
+   "topic": "bf-schemes",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "ee2437b689",
+   "q": "In the MPC meeting of 2-4 December 2026, the RBI raised the policy repo rate to",
+   "options": [
+    "6.00%",
+    "5.50%",
+    "6.25%",
+    "5.75%"
+   ],
+   "answer": "A",
+   "explanation": "The RBI raised the repo rate by 50 bps from 5.50% to 6.00%. SDF is 5.75% and MSF and Bank Rate are 6.25%. Source: RBI, 4 Dec 2026.",
+   "likely": 5,
+   "topic": "bf-economy",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-04"
+  },
+  {
+   "id": "e6b2974aa5",
+   "q": "India's real GDP growth for Q2 FY27 (July-September 2026), released on 30 November 2026, was",
+   "options": [
+    "7.8%",
+    "7.9%",
+    "7.2%",
+    "8.1%"
+   ],
+   "answer": "B",
+   "explanation": "Real GDP grew 7.9% against 8.1% a year earlier, while nominal GDP grew 12.5%. Q1 FY27 growth was 7.8%. Source: MoSPI, 30 Nov 2026.",
+   "likely": 5,
+   "topic": "bf-economy",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-11-30"
+  },
+  {
+   "id": "77232a8379",
+   "q": "India's retail inflation based on CPI for November 2026, released on 14 December 2026, was",
+   "options": [
+    "6.17%",
+    "5.46%",
+    "6.09%",
+    "4.82%"
+   ],
+   "answer": "A",
+   "explanation": "CPI inflation rose to 6.17% from 6.09% in October, above the RBI's 6% limit for the second month. Food inflation was 9.04%. Source: MoSPI, 14 Dec 2026.",
+   "likely": 5,
+   "topic": "bf-economy",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-14"
+  },
+  {
+   "id": "059f7f8c9d",
+   "q": "In its December 2026 policy, the RBI projected CPI inflation for FY27 at",
+   "options": [
+    "5.3%",
+    "4.0%",
+    "6.1%",
+    "5.2%"
+   ],
+   "answer": "A",
+   "explanation": "The projection was raised from 5.2% to 5.3%; Q3 is projected at 6.3% and Q4 at 6.1%. Source: RBI, 4 Dec 2026.",
+   "likely": 4,
+   "topic": "bf-economy",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-04"
+  },
+  {
+   "id": "3a88923566",
+   "q": "GDP estimates in India are released by the National Statistics Office, which functions under which ministry?",
+   "options": [
+    "Ministry of Statistics and Programme Implementation",
+    "Ministry of Finance",
+    "NITI Aayog",
+    "Ministry of Commerce and Industry"
+   ],
+   "answer": "A",
+   "explanation": "The NSO under MoSPI released the Q2 FY27 GDP estimates on 30 Nov 2026. MoSPI also releases CPI. Source: Outlook India, 30 Nov 2026.",
+   "likely": 4,
+   "topic": "bf-economy",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "static"
+  },
+  {
+   "id": "45474b57dd",
+   "q": "India's CPI inflation for October 2026 was 6.09%. This was the first time in about two years that it crossed which level?",
+   "options": [
+    "The RBI's 6% upper tolerance limit",
+    "The 8% mark",
+    "The 5% mark",
+    "The RBI's 4% target"
+   ],
+   "answer": "A",
+   "explanation": "October's 6.09% breached the 6% ceiling, and November's 6.17% did so again. Source: MoSPI, 12 Nov 2026.",
+   "likely": 4,
+   "topic": "bf-economy",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-11-12"
+  },
+  {
+   "id": "e2c14a0ec5",
+   "q": "Food inflation in India in November 2026 (CPI) was",
+   "options": [
+    "9.04%",
+    "8.94%",
+    "10.3%",
+    "7.21%"
+   ],
+   "answer": "A",
+   "explanation": "Food inflation rose to 9.04% from 8.94% in October. Rural inflation was 6.74% and urban 5.46%. Source: MoSPI, 14 Dec 2026.",
+   "likely": 4,
+   "topic": "bf-economy",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-14"
+  },
+  {
+   "id": "4cb1f4445b",
+   "q": "India's WPI-based wholesale inflation for November 2026, released on 14 December 2026, was",
+   "options": [
+    "11.92%",
+    "12.29%",
+    "6.17%",
+    "9.35%"
+   ],
+   "answer": "A",
+   "explanation": "WPI inflation eased to 11.92% from 12.29% in October; fuel and power inflation was 31.22%. Source: Ministry of Commerce and Industry, 14 Dec 2026.",
+   "likely": 4,
+   "topic": "bf-economy",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-14"
+  },
+  {
+   "id": "1f91394f11",
+   "q": "Under the GST rate changes effective 22 September 2025, which two rates were merged into the 5% and 18% slabs?",
+   "options": [
+    "3% and 12%",
+    "5% and 12%",
+    "12% and 28%",
+    "18% and 28%"
+   ],
+   "answer": "C",
+   "explanation": "The 12% and 28% slabs were removed, and a special 40% rate applies to luxury and sin goods. Source: Wikipedia, as of Dec 2026.",
+   "likely": 4,
+   "topic": "bf-economy",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "2025-09-22"
+  },
+  {
+   "id": "1e8700eb44",
+   "q": "As of the week ended 4 December 2026, India's foreign exchange reserves stood at about",
+   "options": [
+    "USD 734 billion",
+    "USD 650 billion",
+    "USD 785.70 billion",
+    "USD 698.59 billion"
+   ],
+   "answer": "D",
+   "explanation": "Reserves fell by USD 802 million; gold reserves rose USD 4.74 billion to USD 95.93 billion. Source: RBI weekly data, 11 Dec 2026.",
+   "likely": 4,
+   "topic": "bf-economy",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-11"
+  },
+  {
+   "id": "84207e3b9b",
+   "q": "In its India Development Update of October 2026, the World Bank raised India's FY27 growth forecast to",
+   "options": [
+    "7.5%",
+    "7.1%",
+    "7.0%",
+    "6.6%"
+   ],
+   "answer": "B",
+   "explanation": "The World Bank had forecast 6.6% in April 2026. The October update cited strong domestic demand and exports. Source: World Bank, 6 Oct 2026.",
+   "likely": 4,
+   "topic": "bf-economy",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-10-06"
+  },
+  {
+   "id": "65c2e09e5e",
+   "q": "The Union Budget 2026-27 estimated the fiscal deficit for 2026-27 at what percentage of GDP?",
+   "options": [
+    "3.9%",
+    "4.4%",
+    "4.8%",
+    "4.3%"
+   ],
+   "answer": "D",
+   "explanation": "The fiscal deficit for BE 2026-27 is 4.3% of GDP, against the 4.4% revised estimate for 2025-26. Source: PIB, 1 Feb 2026.",
+   "likely": 4,
+   "topic": "bf-economy",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-02-01"
+  },
+  {
+   "id": "f24b1cd94f",
+   "q": "Union Budget 2026-27 set public capital expenditure at",
+   "options": [
+    "Rs 10.0 lakh crore",
+    "Rs 12.2 lakh crore",
+    "Rs 13.5 lakh crore",
+    "Rs 11.2 lakh crore"
+   ],
+   "answer": "B",
+   "explanation": "Capex rose from Rs 11.2 lakh crore the year before. Source: Union Budget 2026-27, 1 Feb 2026.",
+   "likely": 4,
+   "topic": "bf-economy",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-02-01"
+  },
+  {
+   "id": "94064590b9",
+   "q": "How many high-speed rail corridors were announced in the Union Budget 2026-27?",
+   "options": [
+    "Seven",
+    "Four",
+    "Ten",
+    "Five"
+   ],
+   "answer": "A",
+   "explanation": "The Budget announced seven new high-speed rail corridors as growth connectors. Source: Union Budget 2026-27, 1 Feb 2026.",
+   "likely": 4,
+   "topic": "bf-economy",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-02-01"
+  },
+  {
+   "id": "2723ace3dd",
+   "q": "The Economic Survey 2025-26, tabled on 29 January 2026, projected India's real GDP growth for FY27 in the range of",
+   "options": [
+    "7.2% to 7.6%",
+    "6.3% to 6.8%",
+    "6.8% to 7.2%",
+    "7.0% to 7.5%"
+   ],
+   "answer": "C",
+   "explanation": "It put potential growth at about 7% and the FY26 estimate at 7.4%. Source: All India Radio, 29 Jan 2026.",
+   "likely": 4,
+   "topic": "bf-economy",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-01-29"
+  },
+  {
+   "id": "8acc1e08cb",
+   "q": "Who chaired the 16th Finance Commission, whose recommendations cover 2026-31?",
+   "options": [
+    "Arvind Panagariya",
+    "Vijay Kelkar",
+    "N. K. Singh",
+    "Y. V. Reddy"
+   ],
+   "answer": "A",
+   "explanation": "It was constituted on 31 December 2023; the 15th FC was chaired by N. K. Singh. Source: PRS India, 2026.",
+   "likely": 4,
+   "topic": "bf-economy",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "2026-02-01"
+  },
+  {
+   "id": "b6c84ed9f7",
+   "q": "The 16th Finance Commission recommended states' share in the divisible pool of central taxes for 2026-31 at",
+   "options": [
+    "50%",
+    "42%",
+    "41%",
+    "40%"
+   ],
+   "answer": "C",
+   "explanation": "The share was retained at 41%, the same as the 15th FC, and the Government accepted it. Source: PRS India, 2026.",
+   "likely": 4,
+   "topic": "bf-economy",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-02-01"
+  },
+  {
+   "id": "da0cfe8ce4",
+   "q": "Gross GST collection in November 2026 was about",
+   "options": [
+    "Rs 2.45 lakh crore",
+    "Rs 2.16 lakh crore",
+    "Rs 1.70 lakh crore",
+    "Rs 1.96 lakh crore"
+   ],
+   "answer": "B",
+   "explanation": "Gross GST was Rs 2,16,548 crore, up 27.2% from Rs 1,70,276 crore a year earlier. Source: All India Radio, 1 Dec 2026.",
+   "likely": 4,
+   "topic": "bf-economy",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-12-01"
+  },
+  {
+   "id": "3f5ec5a82d",
+   "q": "How many members does the Monetary Policy Committee (MPC) of the RBI have?",
+   "options": [
+    "Six",
+    "Seven",
+    "Five",
+    "Nine"
+   ],
+   "answer": "A",
+   "explanation": "The MPC has six members: three from the RBI, including the Governor as chair, and three nominated by the Government. The Governor has a casting vote. Source: Wikipedia, as of Dec 2026.",
+   "likely": 3,
+   "topic": "bf-economy",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "34e1d47ab3",
+   "q": "What was India's nominal GDP growth in Q2 FY27 (July-September 2026)?",
+   "options": [
+    "12.5%",
+    "10.3%",
+    "7.9%",
+    "14.2%"
+   ],
+   "answer": "A",
+   "explanation": "Nominal GDP grew 12.5% in Q2, up from 10.3% in Q1, while real GDP grew 7.9%. Source: MoSPI, 30 Nov 2026.",
+   "likely": 3,
+   "topic": "bf-economy",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-11-30"
+  },
+  {
+   "id": "dcee9e45ee",
+   "q": "The Wholesale Price Index data in India is released by which ministry?",
+   "options": [
+    "Ministry of Finance",
+    "Ministry of Commerce and Industry",
+    "Ministry of Agriculture",
+    "Ministry of Statistics and Programme Implementation"
+   ],
+   "answer": "B",
+   "explanation": "The Office of the Economic Adviser under the Commerce and Industry ministry releases WPI on the 14th of each month. Source: ANI, 14 Dec 2026.",
+   "likely": 3,
+   "topic": "bf-economy",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "static"
+  },
+  {
+   "id": "2fd415cdda",
+   "q": "On which date did GST come into effect in India?",
+   "options": [
+    "1 April 2017",
+    "1 July 2017",
+    "15 August 2017",
+    "1 January 2018"
+   ],
+   "answer": "B",
+   "explanation": "GST was launched on 1 July 2017 through the 101st Constitutional Amendment. The 56th GST Council meeting in September 2025 simplified rates. Source: Wikipedia, as of Dec 2026.",
+   "likely": 3,
+   "topic": "bf-economy",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "62a0118dfd",
+   "q": "GST was introduced by which Constitution Amendment Act?",
+   "options": [
+    "101st Amendment",
+    "73rd Amendment",
+    "42nd Amendment",
+    "91st Amendment"
+   ],
+   "answer": "A",
+   "explanation": "The One Hundred and First Amendment enabled GST in 2016-17. Source: Wikipedia, as of Dec 2026.",
+   "likely": 3,
+   "topic": "bf-economy",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "d43d3220b7",
+   "q": "India's all-time high forex reserves, touched in the week ended 4 September 2026, were about",
+   "options": [
+    "USD 698.6 billion",
+    "USD 820 billion",
+    "USD 745.9 billion",
+    "USD 785.7 billion"
+   ],
+   "answer": "D",
+   "explanation": "The record was USD 785.7 billion; by 4 Dec 2026 reserves were about USD 87 billion lower. Source: RBI, 11 Dec 2026.",
+   "likely": 3,
+   "topic": "bf-economy",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-09-04"
+  },
+  {
+   "id": "dab6c568e3",
+   "q": "In Budget 2026-27, central government debt is estimated at what percentage of GDP?",
+   "options": [
+    "60.4%",
+    "55.6%",
+    "50.0%",
+    "56.1%"
+   ],
+   "answer": "B",
+   "explanation": "Debt is 55.6% of GDP in BE 2026-27, against 56.1% in RE 2025-26. Source: PIB, 1 Feb 2026.",
+   "likely": 3,
+   "topic": "bf-economy",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-02-01"
+  },
+  {
+   "id": "5818b35ba7",
+   "q": "The Economic Survey 2025-26 was presented by which Chief Economic Adviser?",
+   "options": [
+    "V. Anantha Nageswaran",
+    "Sanjeev Sanyal",
+    "T. V. Somanathan",
+    "Arvind Panagariya"
+   ],
+   "answer": "A",
+   "explanation": "The Survey is prepared by the Economic Division of the Department of Economic Affairs under the CEA. Source: All India Radio, 29 Jan 2026.",
+   "likely": 3,
+   "topic": "bf-economy",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "2026-01-29"
+  },
+  {
+   "id": "0ac634ba81",
+   "q": "India's real GDP growth for Q1 FY27 (April-June 2026), released on 31 August 2026, was",
+   "options": [
+    "8.2%",
+    "7.8%",
+    "7.4%",
+    "6.7%"
+   ],
+   "answer": "B",
+   "explanation": "The NSO estimated 7.8% for Q1 FY27, which rose to 7.9% in Q2. Source: MoSPI, 31 Aug 2026.",
+   "likely": 3,
+   "topic": "bf-economy",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-08-31"
+  },
+  {
+   "id": "c3112ecbbb",
+   "q": "Real GVA growth of the manufacturing sector in Q2 FY27 (July-September 2026) was",
+   "options": [
+    "11.8%",
+    "9.3%",
+    "7.8%",
+    "6.9%"
+   ],
+   "answer": "B",
+   "explanation": "Manufacturing grew 9.3% in real terms in Q2 FY27, against 9.2% in Q1. Source: MoSPI, 30 Nov 2026.",
+   "likely": 3,
+   "topic": "bf-economy",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-11-30"
+  },
+  {
+   "id": "ba39079ca3",
+   "q": "The new CPI series, which begins with data for January 2026, uses which base year?",
+   "options": [
+    "2012",
+    "2024",
+    "2019",
+    "2022-23"
+   ],
+   "answer": "B",
+   "explanation": "MoSPI shifted the CPI base year from 2012 to 2024; the first release, on 12 Feb 2026, put January 2026 inflation at 2.75%. Source: PIB, 12 Feb 2026.",
+   "likely": 3,
+   "topic": "bf-economy",
+   "medium": true,
+   "kind": "static-news",
+   "event_date": "2026-02-12"
+  },
+  {
+   "id": "64c7d5f69c",
+   "q": "Union Budget 2026-27, presented on 1 February 2026, was which consecutive Union Budget of Finance Minister Nirmala Sitharaman?",
+   "options": [
+    "Seventh",
+    "Eighth",
+    "Tenth",
+    "Ninth"
+   ],
+   "answer": "D",
+   "explanation": "Budget 2026-27 was her ninth in a row, including the 2024 interim Budget. Source: Vantage News, Feb 2026.",
+   "likely": 3,
+   "topic": "bf-economy",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-02-01"
+  },
+  {
+   "id": "ee0450b228",
+   "q": "As of December 2026, who is the Managing Director of the International Monetary Fund (IMF)?",
+   "options": [
+    "Gita Gopinath",
+    "Kristalina Georgieva",
+    "Ajay Banga",
+    "Pierre-Olivier Gourinchas"
+   ],
+   "answer": "B",
+   "explanation": "Georgieva of Bulgaria has led the IMF since 1 October 2019; her second five-year term began on 1 October 2024. The IMF is headquartered in Washington, D.C. Source: IMF / Wikipedia, 2026.",
+   "likely": 4,
+   "topic": "bf-intl-orgs",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "93db96f9d0",
+   "q": "As of December 2026, who is the President of the World Bank Group?",
+   "options": [
+    "Jim Yong Kim",
+    "Indermit Gill",
+    "David Malpass",
+    "Ajay Banga"
+   ],
+   "answer": "D",
+   "explanation": "Ajay Banga is the 14th World Bank Group President (since June 2023). The Group's five institutions are IBRD, IDA, IFC, MIGA and ICSID. Source: World Bank, 2026.",
+   "likely": 4,
+   "topic": "bf-intl-orgs",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "8de5766a4c",
+   "q": "As of December 2026, who is the Director-General of the WTO?",
+   "options": [
+    "Pascal Lamy",
+    "Ngozi Okonjo-Iweala",
+    "Roberto Azevedo",
+    "Kristalina Georgieva"
+   ],
+   "answer": "B",
+   "explanation": "Okonjo-Iweala of Nigeria, the first woman and first African in the post, took office on 1 March 2021. Source: WTO, 2026.",
+   "likely": 4,
+   "topic": "bf-intl-orgs",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "9ad1bf7e36",
+   "q": "In July 2026, India held the Vice-Presidency of the FATF for the first time. Who represents India in this post?",
+   "options": [
+    "Ajay Seth",
+    "Vivek Aggarwal",
+    "Sanjay Malhotra",
+    "Tuhin Kanta Pandey"
+   ],
+   "answer": "B",
+   "explanation": "Vivek Aggarwal, a 1994-batch IAS officer, serves as FATF Vice-President for July 2026-June 2027. Source: FATF, June 2026.",
+   "likely": 4,
+   "topic": "bf-intl-orgs",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-07-01"
+  },
+  {
+   "id": "80d6893496",
+   "q": "In its World Economic Outlook of 13 October 2026, the IMF projected global growth for 2026 at:",
+   "options": [
+    "3.4%",
+    "3.1%",
+    "3.6%",
+    "2.8%"
+   ],
+   "answer": "B",
+   "explanation": "The IMF put world growth at 3.1% for 2026, helped by the AI boom despite higher oil and gas prices. The July 2026 update had 3.0%. Source: AP via KSAT, 13 Oct 2026.",
+   "likely": 4,
+   "topic": "bf-intl-orgs",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-10-13"
+  },
+  {
+   "id": "37be4aac18",
+   "q": "In its October 2026 World Economic Outlook, the IMF projected India's growth for FY2026-27 (fiscal-year basis) at:",
+   "options": [
+    "7.0%",
+    "6.4%",
+    "6.7%",
+    "7.6%"
+   ],
+   "answer": "A",
+   "explanation": "The IMF raised India's FY27 forecast to 7.0% from 6.4% in July, keeping it the fastest-growing major economy. Source: DD News, 14 Oct 2026.",
+   "likely": 4,
+   "topic": "bf-intl-orgs",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-10-13"
+  },
+  {
+   "id": "45b55becd7",
+   "q": "How many member countries does the IMF have?",
+   "options": [
+    "189",
+    "190",
+    "191",
+    "193"
+   ],
+   "answer": "C",
+   "explanation": "The IMF has 191 members; India ranks 8th by quota. The IBRD has 189. Source: IMF / Wikipedia, 2026.",
+   "likely": 3,
+   "topic": "bf-intl-orgs",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "304b36bd21",
+   "q": "How many members does the World Trade Organization (WTO) have?",
+   "options": [
+    "170",
+    "193",
+    "164",
+    "166"
+   ],
+   "answer": "D",
+   "explanation": "The WTO has 166 members covering about 98% of world trade and is headquartered in Geneva. It was established on 1 January 1995. Source: WTO, 2026.",
+   "likely": 3,
+   "topic": "bf-intl-orgs",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "450ef387c1",
+   "q": "Who is the President of the Asian Development Bank (ADB), as of December 2026?",
+   "options": [
+    "Takehiko Nakao",
+    "Jin Liqun",
+    "Masato Kanda",
+    "Haruhiko Kuroda"
+   ],
+   "answer": "C",
+   "explanation": "Masato Kanda of Japan has led the Manila-based ADB since 24 February 2025. ADB was founded in 1966; Japan and the US are the largest shareholders. Source: ADB / Wikipedia, 2026.",
+   "likely": 3,
+   "topic": "bf-intl-orgs",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "8105bd4ad7",
+   "q": "Who is the President of the New Development Bank (NDB), set up by the BRICS countries?",
+   "options": [
+    "K. V. Kamath",
+    "Luiz Inacio Lula da Silva",
+    "Zou Jiayi",
+    "Dilma Rousseff"
+   ],
+   "answer": "D",
+   "explanation": "Former Brazilian President Dilma Rousseff has led the Shanghai-headquartered NDB since March 2023. India's K. V. Kamath was its first president (2015-20). Source: NDB / Wikipedia, 2026.",
+   "likely": 3,
+   "topic": "bf-intl-orgs",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  }
+ ]
+}

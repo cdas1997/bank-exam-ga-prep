@@ -1,0 +1,377 @@
+{
+ "verdicts": [
+  {
+   "key": "ca-national",
+   "q": "As of December 2026, the Constitution (132nd Amendment) Bill, 2026, passed by Parliament, raises the maximum strength of the Lok Sabha from 550 to:",
+   "verdict": "ok",
+   "note": "PRS bill page: LS ceiling 550->850, passed LS 1 Dec, RS 3 Dec 2026. Blind agrees."
+  },
+  {
+   "key": "ca-national",
+   "q": "The Constitution (132nd Amendment) Bill, 2026 raises the maximum strength of a State Legislative Assembly from 500 to:",
+   "verdict": "ok",
+   "note": "PRS: Assembly ceiling 500->650. Blind agrees."
+  },
+  {
+   "key": "ca-national",
+   "q": "Under the Constitution (132nd Amendment) Bill, 2026, each state's share of Lok Sabha seats stays frozen until which year?",
+   "verdict": "ok",
+   "note": "Blind C (2071) wrong; PRS billtrack page states state shares frozen until 2051. Key D correct."
+  },
+  {
+   "key": "ca-national",
+   "q": "On which date did the Rajya Sabha pass the Constitution (132nd Amendment) Bill, 2026 and the Delimitation (Second) Bill, 2026?",
+   "verdict": "ok",
+   "note": "PRS (both bill pages): introduced 30 Nov, LS 1 Dec, RS 3 Dec 2026."
+  },
+  {
+   "key": "ca-national",
+   "q": "In the Lok Sabha debate of 30 November-1 December 2026 on the Constitution (132nd Amendment) Bill, which Union Minister introduced the Bill?",
+   "verdict": "ok",
+   "note": "Newsonair page: Meghwal introduced the 132nd Amendment Bill; Shah moved UT Laws Bill."
+  },
+  {
+   "key": "ca-national",
+   "q": "The Constitution (132nd Amendment) Bill, 2026 links the one-third reservation for women in legislatures to which exercise?",
+   "verdict": "ok",
+   "note": "PRS: reservation operative after first delimitation; Delimitation Commission rotates seats."
+  },
+  {
+   "key": "ca-national",
+   "q": "The Delimitation (Second) Bill, 2026 passed in December 2026 repeals which existing law?",
+   "verdict": "ok",
+   "note": "PRS Delimitation (Second) Bill page: repeals Delimitation Act 2002; chair is a sitting/former SC judge."
+  },
+  {
+   "key": "ca-national",
+   "q": "As announced by Parliamentary Affairs Minister Kiren Rijiju on 5 December 2026, the Winter Session of Parliament is scheduled to begin on:",
+   "verdict": "fix",
+   "note": "Blind A wrong; flag resolved: the 30 Nov-3 Dec sittings were a special sitting extending the un-prorogued Monsoon Session (Deccan Chronicle/The Federal: adjourned sine die 3 Dec). Newsonair 5 Dec + Deccan Herald: Winter Session 21-30 Dec 2026. Key C correct; stem clarified.",
+   "fix": {
+    "q": "After a special sitting of Parliament (30 November-3 December 2026) passed the delimitation Bills, Parliamentary Affairs Minister Kiren Rijiju announced on 5 December 2026 that the Winter Session would begin on:"
+   }
+  },
+  {
+   "key": "ca-national",
+   "q": "In August 2026 Parliament passed the Kerala (Alteration of Name) Bill, 2026. Under which Article does Parliament have the power to alter a state's name?",
+   "verdict": "ok",
+   "note": "Key confirmed; agrees with blind solver."
+  },
+  {
+   "key": "ca-national",
+   "q": "Before Kerala became 'Keralam' in 2026, which state's name was changed by an Act of Parliament in 2011?",
+   "verdict": "ok",
+   "note": "Key confirmed; agrees with blind solver."
+  },
+  {
+   "key": "ca-national",
+   "q": "The Tribunals Reforms Act, 2026, which came into force on 25 August 2026, replaced the Tribunals Reforms Act of which year?",
+   "verdict": "ok",
+   "note": "SCC Online + Taxscan: in force 25 Aug 2026, repeals Tribunals Reforms Act 2021."
+  },
+  {
+   "key": "ca-national",
+   "q": "The Supreme Court (Number of Judges) Amendment Act, 2026 raised the sanctioned strength of Supreme Court judges, excluding the Chief Justice of India, from 33 to:",
+   "verdict": "ok",
+   "note": "Bar & Bench, LiveLaw, Newsonair: 33->37 excl. CJI, assent 11 Aug 2026."
+  },
+  {
+   "key": "ca-national",
+   "q": "The Union Cabinet on 9 December 2026 approved Sagarmala 2.0 for 10 years (FY 2026-27 to 2035-36) with an outlay of about:",
+   "verdict": "ok",
+   "note": "Maritime Gateway + Deccan Chronicle: Rs 8,872.85 cr, FY27-FY36."
+  },
+  {
+   "key": "ca-national",
+   "q": "Under Sagarmala 2.0 (approved December 2026), a Maritime Research Institute is planned at the National Maritime Heritage Complex in:",
+   "verdict": "ok",
+   "note": "Maritime Gateway states Maritime Research Institute at NMHC Lothal; Deccan Chronicle does not mention it but blind independently picked Lothal; low risk."
+  },
+  {
+   "key": "ca-national",
+   "q": "Sagarmala 2.0, approved by the Cabinet in December 2026, aims to add about how much new port capacity?",
+   "verdict": "ok",
+   "note": "Blind C (260) wrong; Deccan Chronicle and Maritime Gateway both state ~160 MTPA."
+  },
+  {
+   "key": "ca-national",
+   "q": "On 9 December 2026 the Cabinet merged PM-DevINE, NESIDS-Roads and NESIDS-OTRI into a single scheme named:",
+   "verdict": "ok",
+   "note": "Newsonair + PM India (PIB): PM-DevINE, NESIDS-Roads, NESIDS-OTRI merged into PM-DevINE 2.0."
+  },
+  {
+   "key": "ca-national",
+   "q": "The Cabinet decision of 9 December 2026 continuing the North Eastern Region schemes covers the cycle of which Finance Commission?",
+   "verdict": "ok",
+   "note": "Newsonair/PMIndia: 16th FC cycle FY27-FY31."
+  },
+  {
+   "key": "ca-national",
+   "q": "The three North East schemes continued by the Cabinet in December 2026 belong to which Union Ministry?",
+   "verdict": "ok",
+   "note": "PMIndia/Newsonair: MDoNER Central Sector Schemes; Rs 20,000 cr initial outlay."
+  },
+  {
+   "key": "ca-national",
+   "q": "On 25 November 2026 the Cabinet approved a scheme for the Construction and Infrastructure Equipment (CIE) Manufacturing Ecosystem with an outlay of:",
+   "verdict": "ok",
+   "note": "Newsonair 25 Nov: Rs 11,000 cr, MHI, FY27-FY34. Q20 reworded to remove giveaway."
+  },
+  {
+   "key": "ca-national",
+   "q": "The Rs 11,000 crore Construction and Infrastructure Equipment manufacturing scheme approved in November 2026 will be run by which ministry?",
+   "verdict": "fix",
+   "note": "Newsonair: Ministry of Heavy Industries. Stem reworded so it no longer reveals Q19 answer.",
+   "fix": {
+    "q": "The Construction and Infrastructure Equipment (CIE) manufacturing scheme approved by the Cabinet on 25 November 2026 will be implemented by which ministry?"
+   }
+  },
+  {
+   "key": "ca-national",
+   "q": "On 25 November 2026 the Cabinet approved a second container terminal under PPP at which port?",
+   "verdict": "ok",
+   "note": "Blind A wrong; Newsonair + DT Next/The Week: second container terminal at Kamarajar Port (Rs 4,288 cr, 2 mn TEU)."
+  },
+  {
+   "key": "ca-national",
+   "q": "The greenfield airport approved by the Cabinet on 25 November 2026 at Doloo (Silchar) is in which state?",
+   "verdict": "ok",
+   "note": "Newsonair + DT Next headline: Rs 2,014 cr airport, Silchar, Assam."
+  },
+  {
+   "key": "ca-national",
+   "q": "On 4 November 2026 the Cabinet approved a viability gap funding scheme for grid-scale energy storage with an outlay of:",
+   "verdict": "ok",
+   "note": "Business Today + newkerala/PM India results: Rs 14,500 cr VGF for 92 GWh."
+  },
+  {
+   "key": "ca-national",
+   "q": "Under the grid-scale energy storage scheme approved in November 2026, how much of the 92 GWh is pumped storage?",
+   "verdict": "ok",
+   "note": "Blind B wrong; New Kerala (IANS) + Drishti: 60 GWh pumped, 30 battery, 2 emerging."
+  },
+  {
+   "key": "ca-national",
+   "q": "VISTAR, approved by the Cabinet on 4 November 2026, stands for Viksit Bharat Initiative for Statistical Transformation, Analytics and:",
+   "verdict": "ok",
+   "note": "Business Today: VISTAR = ...Analytics & Research; Rs 4,371.10 cr; MoSPI."
+  },
+  {
+   "key": "ca-national",
+   "q": "The VISTAR scheme approved in November 2026 to modernise India's statistical system belongs to which ministry?",
+   "verdict": "ok",
+   "note": "Business Today: MoSPI."
+  },
+  {
+   "key": "ca-national",
+   "q": "The Cabinet on 4 November 2026 approved a capital expenditure support scheme for critical mineral processing worth:",
+   "verdict": "ok",
+   "note": "Blind A wrong; PM India (PIB), India TV, YourStory: Rs 2,814 cr capex support for critical mineral processing, 4 Nov 2026."
+  },
+  {
+   "key": "ca-national",
+   "q": "How many fast-track courts for cases of child abuse and rape did the Cabinet approve on 4 November 2026?",
+   "verdict": "ok",
+   "note": "Business Today + Newsonair/YourStory 4 Nov 2026: FTSC scheme continued to 2031 and expanded to 850 courts (rape and POCSO)."
+  },
+  {
+   "key": "ca-national",
+   "q": "In October 2026 the Cabinet renamed the National Social Assistance Programme and approved it for 2026-27 to 2030-31 with an outlay of:",
+   "verdict": "ok",
+   "note": "Swarajya + DD News/Upstox: Rs 53,428 cr, renamed PM Samajik Sahayata Yojana, 14 Oct 2026."
+  },
+  {
+   "key": "ca-national",
+   "q": "Under the revamped social assistance scheme approved in October 2026, the benchmark disability required for the disability pension falls from 80% to:",
+   "verdict": "ok",
+   "note": "Swarajya + Drishti/Upstox: benchmark disability 80%->40%, min age removed."
+  },
+  {
+   "key": "ca-national",
+   "q": "The Pradhan Mantri Viksit Gram Swaraj Yojana, approved in October 2026 for 2026-27 to 2030-31, has an outlay of about:",
+   "verdict": "ok",
+   "note": "Blind C wrong; Adda247 + DD News/Deccan Chronicle: Rs 7,395.55 cr."
+  },
+  {
+   "key": "ca-national",
+   "q": "Under PM Viksit Gram Swaraj Yojana, Gram Panchayat Development Plans are prepared on which portal?",
+   "verdict": "ok",
+   "note": "Key confirmed; agrees with blind solver."
+  },
+  {
+   "key": "ca-national",
+   "q": "The GOBARdhan scheme approved by the Cabinet in August 2026 as a national unified scheme for compressed biogas has an outlay of:",
+   "verdict": "ok",
+   "note": "Blind A wrong; Newsonair + PM India: GOBARdhan Rs 23,731 cr, FY27-FY36, 6 Aug 2026."
+  },
+  {
+   "key": "ca-national",
+   "q": "The expanded Khelo India Scheme with enhanced assistance to National Sports Federations, approved on 31 July 2026, has an outlay of:",
+   "verdict": "ok",
+   "note": "Newsonair + PIB: Rs 36,441 cr, 31 Jul 2026."
+  },
+  {
+   "key": "ca-national",
+   "q": "The Cabinet continued PM-KISAN up to 2030-31 in 2026 with a total outlay of:",
+   "verdict": "ok",
+   "note": "Tribune + PIB briefing: Rs 3,15,614 cr (3.15 lakh cr)."
+  },
+  {
+   "key": "ca-national",
+   "q": "The India Semiconductor Mission 2.0 (Semicon 2.0) was approved by the Cabinet on 15 July 2026 with an outlay of about:",
+   "verdict": "ok",
+   "note": "ISM official site + Business Today: Rs 1,27,500 cr, 15 Jul 2026."
+  },
+  {
+   "key": "ca-national",
+   "q": "The Modified UDAN regional connectivity scheme, approved for 2026-27 to 2035-36, has an outlay of:",
+   "verdict": "ok",
+   "note": "PIB/PM India + Newsonair: Rs 28,840 cr, FY27-FY36, approved 25 Mar 2026."
+  },
+  {
+   "key": "ca-national",
+   "q": "The EPFO wage ceiling for mandatory coverage was raised in September 2026, with effect from 17 September, from Rs 15,000 a month to:",
+   "verdict": "ok",
+   "note": "PM India (PIB) + Business Today/Newsonair: Rs 15,000->25,000 effective 17 Sep 2026."
+  },
+  {
+   "key": "ca-national",
+   "q": "Under Census 2027, house-listing and housing census operations were held between which months of 2026?",
+   "verdict": "ok",
+   "note": "Business Standard/Newsonair: houselisting April-September 2026."
+  },
+  {
+   "key": "ca-national",
+   "q": "On 16 November 2026, self-enumeration for the second phase (population enumeration) of Census 2027 began in Goa, Punjab, Uttar Pradesh and the non-snow-bound areas of which state?",
+   "verdict": "ok",
+   "note": "Newsonair + ThePrint/Business Today: Goa, Punjab, UP, non-snow-bound Uttarakhand, 16 Nov 2026."
+  },
+  {
+   "key": "ca-national",
+   "q": "For most states and UTs, population enumeration under Census 2027 is scheduled to run from 25 January 2027 to the end of which month?",
+   "verdict": "ok",
+   "note": "Newsonair: other states 25 Jan-28 Feb 2027."
+  },
+  {
+   "key": "ca-national",
+   "q": "The Union Cabinet approved a budget of about how much for Census 2027, described as India's first fully digital census?",
+   "verdict": "fix",
+   "note": "Outlook, Newsonair, PIB/PMIndia: Rs 11,718.24 cr approved 12 Dec 2025; stem date-stamped.",
+   "fix": {
+    "q": "In December 2025 the Union Cabinet approved a budget of about how much for Census 2027, described as India's first fully digital census?"
+   }
+  },
+  {
+   "key": "ca-national",
+   "q": "On 3 November 2026 which state became the first in India to introduce a comprehensive Silt Management Policy?",
+   "verdict": "fix",
+   "note": "Bihar confirmed first (GKToday, Utkarsh, Drishti). But policy approved 15 Sep 2026; CM announced on 3 Nov. Stem reworded to avoid wrong date claim.",
+   "fix": {
+    "q": "In 2026, which state became the first in India to introduce a comprehensive Silt Management Policy?",
+    "explanation": "The Bihar Water Sources Restoration and Silt Management Policy, 2026 was approved in September and highlighted by CM Samrat Choudhary on 3 November 2026; Bihar also signed an MoU with MoRTH to use river silt in highway construction. Source: Drishti IAS, Nov 2026; GKToday."
+   }
+  },
+  {
+   "key": "ca-national",
+   "q": "Uttarakhand declared 28 November as Disaster Management Day in 2026 to honour the rescue of 41 workers from which tunnel?",
+   "verdict": "ok",
+   "note": "Drishti + Adda247/GKToday: 28 Nov Disaster Management Day, Silkyara rescue."
+  },
+  {
+   "key": "ca-days",
+   "q": "International Human Solidarity Day is observed every year on:",
+   "verdict": "ok",
+   "note": "Key confirmed; agrees with blind solver."
+  },
+  {
+   "key": "ca-days",
+   "q": "International Human Solidarity Day was established by the UN General Assembly in which year?",
+   "verdict": "ok",
+   "note": "Key confirmed; agrees with blind solver."
+  },
+  {
+   "key": "ca-days",
+   "q": "Armed Forces Flag Day is observed in India on 7 December. In which year did a defence ministry committee decide to observe it annually?",
+   "verdict": "ok",
+   "note": "Key confirmed; agrees with blind solver."
+  },
+  {
+   "key": "ca-days",
+   "q": "Vijay Diwas is observed on 16 December. Who signed the Instrument of Surrender for Pakistan at Dhaka in 1971?",
+   "verdict": "ok",
+   "note": "Key confirmed; agrees with blind solver."
+  },
+  {
+   "key": "ca-days",
+   "q": "National Mathematics Day on 22 December honours which mathematician?",
+   "verdict": "ok",
+   "note": "Key confirmed; agrees with blind solver."
+  },
+  {
+   "key": "ca-days",
+   "q": "National Mathematics Day was declared by the Government of India in which year?",
+   "verdict": "fix",
+   "note": "Announced 26 Dec 2011 (first observed 2012); wording clarified.",
+   "fix": {
+    "q": "In which year did Prime Minister Manmohan Singh announce that 22 December would be observed as National Mathematics Day?"
+   }
+  },
+  {
+   "key": "ca-days",
+   "q": "Good Governance Day, observed on 25 December, marks the birth anniversary of which leader?",
+   "verdict": "ok",
+   "note": "Key confirmed; agrees with blind solver."
+  },
+  {
+   "key": "ca-days",
+   "q": "What is the theme of World Soil Day 2026, observed on 5 December?",
+   "verdict": "ok",
+   "note": "Blind A (2025 theme) wrong; FAO key-messages-2026 + Agriland/Innovation News: 2026 theme is \"Tackle soil compaction, boost food production\", Tashkent event 3 Dec. Note: options B (2024) is real; C confirmed 2026."
+  },
+  {
+   "key": "ca-days",
+   "q": "The theme of International Mountain Day 2026 (11 December), linked to the International Year of Rangelands and Pastoralists 2026, is:",
+   "verdict": "ok",
+   "note": "FAO + Vajiram/CBD: 2026 theme \"Mountain pastoralists: Sustaining rangelands, knowledge and livelihoods\"."
+  },
+  {
+   "key": "ca-days",
+   "q": "The theme of the International Day of Persons with Disabilities (3 December) 2026 marks which anniversary?",
+   "verdict": "ok",
+   "note": "Adda247/IBTimes/Drishti: \"The CRPD at 20: Building on Progress, Advancing the Future\"."
+  },
+  {
+   "key": "ca-days",
+   "q": "The Indian Navy's Navy Day 2026 operational demonstration, with Navy Day observed on 4 December, was held at which place?",
+   "verdict": "ok",
+   "note": "Blind A wrong (2025 venue); PIB MoD + DD News: 2026 demo at Ernakulam Wharf, Kochi, 3 Dec 2026, theme Surakshit Sagar Samridh Bharat."
+  },
+  {
+   "key": "ca-days",
+   "q": "Indian Navy Day on 4 December commemorates which 1971 operation?",
+   "verdict": "ok",
+   "note": "Key confirmed; agrees with blind solver."
+  },
+  {
+   "key": "ca-days",
+   "q": "Goa Liberation Day, 19 December, marks the end of Portuguese rule in 1961 through which military operation?",
+   "verdict": "ok",
+   "note": "Key confirmed; agrees with blind solver."
+  },
+  {
+   "key": "ca-days",
+   "q": "Human Rights Day (10 December) commemorates the adoption of the Universal Declaration of Human Rights by the UN General Assembly in which year?",
+   "verdict": "ok",
+   "note": "Key confirmed; agrees with blind solver."
+  },
+  {
+   "key": "ca-days",
+   "q": "Goa attained full statehood in 1987. On which date is Goa Statehood Day celebrated?",
+   "verdict": "fix",
+   "note": "Statehood Day 30 May correct; source URL typo fixed.",
+   "fix": {
+    "source_url": "https://en.wikipedia.org/wiki/Goa_Liberation_Day"
+   }
+  }
+ ]
+}

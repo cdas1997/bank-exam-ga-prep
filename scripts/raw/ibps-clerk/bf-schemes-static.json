@@ -1,0 +1,1906 @@
+{
+ "batches": [
+  {
+   "key": "bf-schemes",
+   "name": "Government schemes & financial inclusion",
+   "questions": [
+    {
+     "q": "Pradhan Mantri Jan Dhan Yojana (PMJDY), the national mission for financial inclusion, was launched on which date?",
+     "options": [
+      "15 August 2014",
+      "28 August 2014",
+      "2 October 2014",
+      "26 January 2015"
+     ],
+     "answer": "B",
+     "explanation": "PMJDY was launched on 28 August 2014 and has completed 12 years. It is run by the Department of Financial Services; accounts come with a RuPay debit card. Source: PMJDY portal / PIB, Aug 2026.",
+     "likely": 4,
+     "fact": "PMJDY was launched on 28 Aug 2014.",
+     "event_date": "2014-08-28",
+     "kind": "static-news",
+     "source_url": "https://pmjdy.gov.in/account",
+     "second_source_url": "https://www.angelone.in/news/economy/pm-jan-dhan-yojana-completes-12-years-accounts-cross-59-crore-deposits-reach-3-17-lakh-crore",
+     "confidence": "high"
+    },
+    {
+     "q": "As per the PMJDY progress report (data as on 16 September 2026), the total number of Jan Dhan beneficiaries stood at about:",
+     "options": [
+      "55.8 crore",
+      "57.1 crore",
+      "59.3 crore",
+      "62.4 crore"
+     ],
+     "answer": "C",
+     "explanation": "PMJDY portal data of 16 Sep 2026 shows 59.31 crore beneficiaries; PIB gave 58.63 crore on 1 Jul 2026 with deposits of Rs 3.08 lakh crore. Source: PMJDY portal; PIB, 2026.",
+     "likely": 4,
+     "fact": "PMJDY had about 59.3 crore beneficiaries as on 16 Sep 2026.",
+     "event_date": "2026-09-16",
+     "kind": "news",
+     "source_url": "https://pmjdy.gov.in/account",
+     "second_source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2287200",
+     "confidence": "high"
+    },
+    {
+     "q": "As per 2026 PMJDY data, women account holders make up about what share of all Jan Dhan accounts?",
+     "options": [
+      "About 48%",
+      "About 62%",
+      "About 67%",
+      "About 56%"
+     ],
+     "answer": "D",
+     "explanation": "Women hold about 55.7% of PMJDY accounts (33.04 crore of 59.31 crore, as on 16 Sep 2026). Source: PMJDY portal, Sep 2026.",
+     "likely": 3,
+     "fact": "Women are about 56% of Jan Dhan accounts.",
+     "event_date": "2026-09-16",
+     "kind": "news",
+     "source_url": "https://pmjdy.gov.in/account",
+     "second_source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2287200",
+     "confidence": "medium"
+    },
+    {
+     "q": "The RuPay debit card given to a PMJDY account holder carries free accident insurance cover of how much for accounts opened after 28 August 2018?",
+     "options": [
+      "Rs 2 lakh",
+      "Rs 30,000",
+      "Rs 1 lakh",
+      "Rs 5 lakh"
+     ],
+     "answer": "A",
+     "explanation": "Cover is Rs 2 lakh for accounts opened after 28 Aug 2018 and Rs 1 lakh for earlier ones. Source: Department of Financial Services, Annual Report 2025-26.",
+     "likely": 3,
+     "fact": "PMJDY RuPay card accident cover is Rs 2 lakh (post 28 Aug 2018).",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://financialservices.gov.in/beta/sites/default/files/DFS-website.pdf",
+     "second_source_url": "https://pmjdy.gov.in/account",
+     "confidence": "high"
+    },
+    {
+     "q": "The overdraft facility available on a PMJDY account is up to:",
+     "options": [
+      "Rs 5,000",
+      "Rs 10,000",
+      "Rs 25,000",
+      "Rs 50,000"
+     ],
+     "answer": "B",
+     "explanation": "The OD limit was raised from Rs 5,000 to Rs 10,000 in 2018 and the age limit to 65 years. Source: PMJDY portal (pmjdy.gov.in).",
+     "likely": 3,
+     "fact": "PMJDY overdraft limit is Rs 10,000.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://pmjdy.gov.in/faq",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "In January 2026 the Union Cabinet approved continuing Atal Pension Yojana (APY) up to which financial year?",
+     "options": [
+      "FY 2027-28",
+      "FY 2028-29",
+      "FY 2030-31",
+      "FY 2035-36"
+     ],
+     "answer": "C",
+     "explanation": "Cabinet (21 Jan 2026) approved APY up to FY 2030-31 with funding for promotion and gap funding; over 8.66 crore subscribers had enrolled by 19 Jan 2026. PFRDA runs APY. Source: PMIndia, 21 Jan 2026.",
+     "likely": 4,
+     "fact": "Cabinet extended APY to FY 2030-31 on 21 Jan 2026.",
+     "event_date": "2026-01-21",
+     "kind": "news",
+     "source_url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-for-continuation-of-atal-pension-yojana-apy-and-extension-of-funding-support-for-promotional-and-developmental-activities-and-gap-funding-till-2030-31/",
+     "second_source_url": "https://www.businesstoday.in/personal-finance/retirement-planning/story/budget-2026-union-cabinet-approves-extension-of-atal-pension-yojana-till-fy31-512197-2026-01-22",
+     "confidence": "high"
+    },
+    {
+     "q": "As on 19 January 2026, over how many crore subscribers had enrolled in Atal Pension Yojana?",
+     "options": [
+      "5.20 crore",
+      "6.75 crore",
+      "10.4 crore",
+      "8.66 crore"
+     ],
+     "answer": "D",
+     "explanation": "The Cabinet note of 21 Jan 2026 gave over 8.66 crore APY subscribers as on 19 Jan 2026. APY gives Rs 1,000 to Rs 5,000 a month from age 60. Source: PMIndia, 21 Jan 2026.",
+     "likely": 3,
+     "fact": "APY had over 8.66 crore subscribers on 19 Jan 2026.",
+     "event_date": "2026-01-21",
+     "kind": "news",
+     "source_url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-for-continuation-of-atal-pension-yojana-apy-and-extension-of-funding-support-for-promotional-and-developmental-activities-and-gap-funding-till-2030-31/",
+     "second_source_url": "https://www.businesstoday.in/personal-finance/retirement-planning/story/budget-2026-union-cabinet-approves-extension-of-atal-pension-yojana-till-fy31-512197-2026-01-22",
+     "confidence": "high"
+    },
+    {
+     "q": "The entry age for joining Atal Pension Yojana (APY) is:",
+     "options": [
+      "18 to 40 years",
+      "18 to 50 years",
+      "18 to 60 years",
+      "21 to 45 years"
+     ],
+     "answer": "A",
+     "explanation": "APY is open to Indian citizens aged 18 to 40; income-tax payers cannot join since 1 Oct 2022. Guaranteed pension is Rs 1,000 to Rs 5,000 a month from 60. Source: PIB / PFRDA.",
+     "likely": 4,
+     "fact": "APY entry age is 18-40.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-for-continuation-of-atal-pension-yojana-apy-and-extension-of-funding-support-for-promotional-and-developmental-activities-and-gap-funding-till-2030-31/",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Which of the following is NOT correct about Atal Pension Yojana (APY)?",
+     "options": [
+      "It is administered by PFRDA",
+      "Income-tax payers can newly enrol in it",
+      "It is open to citizens aged 18 to 40 years",
+      "It guarantees a monthly pension of Rs 1,000 to Rs 5,000 from age 60"
+     ],
+     "answer": "B",
+     "explanation": "Since 1 Oct 2022, people who are or have been income-tax payers cannot join APY. Source: PFRDA / PIB.",
+     "likely": 3,
+     "fact": "Income-tax payers cannot newly join APY.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-for-continuation-of-atal-pension-yojana-apy-and-extension-of-funding-support-for-promotional-and-developmental-activities-and-gap-funding-till-2030-31/",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "What is the annual premium for the Rs 2 lakh life cover under Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)?",
+     "options": [
+      "Rs 20",
+      "Rs 330",
+      "Rs 436",
+      "Rs 12"
+     ],
+     "answer": "C",
+     "explanation": "PMJJBY costs Rs 436 a year (raised from Rs 330 in June 2022) for ages 18 to 50, with cover continuing to 55 if renewed. Source: Department of Financial Services, Annual Report 2025-26.",
+     "likely": 4,
+     "fact": "PMJJBY premium is Rs 436 a year.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://financialservices.gov.in/beta/sites/default/files/DFS-website.pdf",
+     "second_source_url": "https://jansuraksha.gov.in",
+     "confidence": "high"
+    },
+    {
+     "q": "What is the annual premium of Pradhan Mantri Suraksha Bima Yojana (PMSBY), which gives Rs 2 lakh accident death cover?",
+     "options": [
+      "Rs 12",
+      "Rs 100",
+      "Rs 436",
+      "Rs 20"
+     ],
+     "answer": "D",
+     "explanation": "PMSBY costs Rs 20 a year for ages 18 to 70; partial permanent disability is covered up to Rs 1 lakh. Source: Department of Financial Services, Annual Report 2025-26.",
+     "likely": 4,
+     "fact": "PMSBY premium is Rs 20 a year.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://financialservices.gov.in/beta/sites/default/files/DFS-website.pdf",
+     "second_source_url": "https://jansuraksha.gov.in",
+     "confidence": "high"
+    },
+    {
+     "q": "PMJJBY, PMSBY and Atal Pension Yojana were all launched on which date?",
+     "options": [
+      "9 May 2015",
+      "28 August 2014",
+      "8 April 2015",
+      "1 July 2015"
+     ],
+     "answer": "A",
+     "explanation": "The three social-security schemes were launched together in Kolkata on 9 May 2015. Source: PIB / Jan Suraksha portal.",
+     "likely": 3,
+     "fact": "PMJJBY, PMSBY and APY were launched on 9 May 2015.",
+     "event_date": "2015-05-09",
+     "kind": "static",
+     "source_url": "https://jansuraksha.gov.in",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Mudra (Micro Units Development and Refinance Agency) is a subsidiary of which institution?",
+     "options": [
+      "NABARD",
+      "SIDBI",
+      "State Bank of India",
+      "EXIM Bank"
+     ],
+     "answer": "B",
+     "explanation": "MUDRA is a wholly owned subsidiary of SIDBI; PM Mudra Yojana was launched on 8 April 2015. Source: SIDBI / Mudra portal.",
+     "likely": 3,
+     "fact": "MUDRA is a subsidiary of SIDBI.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.mudra.org.in",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Under PM Mudra Yojana, loans up to Rs 50,000 fall in which category?",
+     "options": [
+      "Kishor",
+      "Tarun",
+      "Shishu",
+      "Tarun Plus"
+     ],
+     "answer": "C",
+     "explanation": "Shishu up to Rs 50,000; Kishor Rs 50,000 to 5 lakh; Tarun Rs 5 to 10 lakh; Tarun Plus Rs 10 to 20 lakh (added in 2024). Source: Department of Financial Services, Annual Report 2025-26.",
+     "likely": 4,
+     "fact": "Mudra Shishu covers loans up to Rs 50,000.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://financialservices.gov.in/beta/sites/default/files/DFS-website.pdf",
+     "second_source_url": "https://www.mudra.org.in",
+     "confidence": "high"
+    },
+    {
+     "q": "Under PM Mudra Yojana, the 'Tarun Plus' category covers loans of what size?",
+     "options": [
+      "Above Rs 5 lakh up to Rs 10 lakh",
+      "Above Rs 20 lakh up to Rs 50 lakh",
+      "Above Rs 10 lakh up to Rs 25 lakh",
+      "Above Rs 10 lakh up to Rs 20 lakh"
+     ],
+     "answer": "D",
+     "explanation": "Tarun Plus was notified on 24 Oct 2024 for borrowers who repaid earlier Tarun loans; the limit was raised in Budget 2024-25. Source: Department of Financial Services, Annual Report 2025-26.",
+     "likely": 3,
+     "fact": "Tarun Plus is above Rs 10 lakh up to Rs 20 lakh.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://financialservices.gov.in/beta/sites/default/files/DFS-website.pdf",
+     "second_source_url": "https://www.mudra.org.in",
+     "confidence": "high"
+    },
+    {
+     "q": "In November 2026 the Union Cabinet extended the Credit Guarantee Fund for Micro Units (CGFMU) under PM Mudra Yojana up to:",
+     "options": [
+      "31 March 2031",
+      "31 March 2028",
+      "31 March 2029",
+      "31 March 2030"
+     ],
+     "answer": "A",
+     "explanation": "On 11 Nov 2026 the Cabinet extended CGFMU to 31 March 2031 with a Rs 5,000 crore corpus, along with Stand-Up India. Source: reports of the Cabinet decision, 11 Nov 2026.",
+     "likely": 3,
+     "fact": "CGFMU extended to 31 Mar 2031 on 11 Nov 2026.",
+     "event_date": "2026-11-11",
+     "kind": "news",
+     "source_url": "https://calcguru.in/tax-updates/cabinet-cgfmu-mudra-guarantee-fee-standup-india-extended-2031/",
+     "second_source_url": "https://www.morungexpress.com/cabinet-extends-stand-up-india-scheme-till-2031",
+     "confidence": "medium"
+    },
+    {
+     "q": "Stand-Up India, launched in April 2016, supports loans to which group of entrepreneurs?",
+     "options": [
+      "Farmers and fishermen",
+      "Women and SC/ST entrepreneurs",
+      "Street vendors",
+      "Ex-servicemen"
+     ],
+     "answer": "B",
+     "explanation": "It gives composite loans of Rs 10 lakh to Rs 1 crore for greenfield enterprises, at least one SC/ST and one woman borrower per bank branch. Source: Stand-Up India portal; Wikipedia.",
+     "likely": 3,
+     "fact": "Stand-Up India targets women and SC/ST entrepreneurs.",
+     "event_date": "2016-04-05",
+     "kind": "static",
+     "source_url": "https://www.standupmitra.in",
+     "second_source_url": "https://en.wikipedia.org/wiki/Stand-Up_India",
+     "confidence": "high"
+    },
+    {
+     "q": "In November 2026 the Union Cabinet extended Stand-Up India for five years, up to:",
+     "options": [
+      "31 March 2028",
+      "31 March 2029",
+      "31 March 2031",
+      "31 December 2030"
+     ],
+     "answer": "C",
+     "explanation": "The Cabinet decision of 11 Nov 2026 extends the scheme to 31 March 2031 and aims to support about 2.5 lakh more entrepreneurs. Source: Morung Express / Swarajya, 11-12 Nov 2026.",
+     "likely": 4,
+     "fact": "Stand-Up India extended to 31 Mar 2031 on 11 Nov 2026.",
+     "event_date": "2026-11-11",
+     "kind": "news",
+     "source_url": "https://www.morungexpress.com/cabinet-extends-stand-up-india-scheme-till-2031",
+     "second_source_url": "https://swarajyamag.com/business/centre-approves-five-year-extension-of-stand-up-india-scheme-rs-4111-crore-corpus-to-support-women-and-scst-entrepreneurs",
+     "confidence": "high"
+    },
+    {
+     "q": "The Cabinet decision of 11 November 2026 extending Stand-Up India came with a credit guarantee corpus of:",
+     "options": [
+      "Rs 2,500 crore",
+      "Rs 5,000 crore",
+      "Rs 10,000 crore",
+      "Rs 4,111 crore"
+     ],
+     "answer": "D",
+     "explanation": "The corpus is Rs 4,111 crore for FY27 to FY31. Loans stay between Rs 10 lakh and Rs 1 crore. Source: Swarajya, 11 Nov 2026.",
+     "likely": 3,
+     "fact": "Stand-Up India corpus is Rs 4,111 crore.",
+     "event_date": "2026-11-11",
+     "kind": "news",
+     "source_url": "https://swarajyamag.com/business/centre-approves-five-year-extension-of-stand-up-india-scheme-rs-4111-crore-corpus-to-support-women-and-scst-entrepreneurs",
+     "second_source_url": "https://www.morungexpress.com/cabinet-extends-stand-up-india-scheme-till-2031",
+     "confidence": "high"
+    },
+    {
+     "q": "PM SVANidhi, launched in June 2020, provides working-capital loans to whom?",
+     "options": [
+      "Street vendors",
+      "Small farmers",
+      "Women self-help groups",
+      "Traditional artisans"
+     ],
+     "answer": "A",
+     "explanation": "PM SVANidhi (PM Street Vendor's AtmaNirbhar Nidhi) was launched on 1 Jun 2020 by the Ministry of Housing and Urban Affairs. Source: PM SVANidhi portal, MoHUA.",
+     "likely": 4,
+     "fact": "PM SVANidhi is for street vendors.",
+     "event_date": "2020-06-01",
+     "kind": "static",
+     "source_url": "https://pmsvanidhi.mohua.gov.in",
+     "second_source_url": "https://financialservices.gov.in/beta/sites/default/files/DFS-website.pdf",
+     "confidence": "high"
+    },
+    {
+     "q": "Under the restructured PM SVANidhi (lending till 31 March 2030), the three loan tranches are:",
+     "options": [
+      "Rs 10,000, Rs 20,000 and Rs 50,000",
+      "Rs 15,000, Rs 25,000 and Rs 50,000",
+      "Rs 15,000, Rs 30,000 and Rs 60,000",
+      "Rs 20,000, Rs 30,000 and Rs 50,000"
+     ],
+     "answer": "B",
+     "explanation": "The first tranche rose from Rs 10,000 to 15,000 and the second from 20,000 to 25,000; the third stays Rs 50,000. Source: Department of Financial Services, Annual Report 2025-26.",
+     "likely": 3,
+     "fact": "SVANidhi tranches are Rs 15,000, 25,000 and 50,000.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://financialservices.gov.in/beta/sites/default/files/DFS-website.pdf",
+     "second_source_url": "https://pmsvanidhi.mohua.gov.in",
+     "confidence": "medium"
+    },
+    {
+     "q": "Street vendors repaying their second PM SVANidhi loan can get a UPI-linked RuPay credit card with a limit of:",
+     "options": [
+      "Rs 10,000",
+      "Rs 50,000",
+      "Rs 30,000",
+      "Rs 1 lakh"
+     ],
+     "answer": "C",
+     "explanation": "The card has a Rs 30,000 limit with partial guarantee. Source: Department of Financial Services, Annual Report 2025-26.",
+     "likely": 3,
+     "fact": "SVANidhi RuPay credit card limit is Rs 30,000.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://financialservices.gov.in/beta/sites/default/files/DFS-website.pdf",
+     "second_source_url": "https://pmsvanidhi.mohua.gov.in",
+     "confidence": "medium"
+    },
+    {
+     "q": "For the October-December 2026 quarter, the interest rate on Sukanya Samriddhi Yojana was kept at:",
+     "options": [
+      "7.1%",
+      "7.7%",
+      "8.5%",
+      "8.2%"
+     ],
+     "answer": "D",
+     "explanation": "The Finance Ministry kept all small savings rates unchanged for Q3 FY27: SSY 8.2%, SCSS 8.2%, PPF 7.1%, NSC 7.7%. Source: Business Today, 30 Sep 2026.",
+     "likely": 5,
+     "fact": "SSY rate is 8.2% for Oct-Dec 2026.",
+     "event_date": "2026-09-30",
+     "kind": "news",
+     "source_url": "https://www.businesstoday.in/personal-finance/story/small-savings-scheme-interest-rates-unchanged-for-q3-fy27-check-ppf-scss-ssy-rates-558892-2026-09-30",
+     "second_source_url": "https://stableinvestor.com/2026/09/small-savings-scheme-rates-oct-dec-2026.html",
+     "confidence": "high"
+    },
+    {
+     "q": "What is the maximum amount that can be deposited in a Sukanya Samriddhi account in a financial year?",
+     "options": [
+      "Rs 1.5 lakh",
+      "Rs 1 lakh",
+      "Rs 2 lakh",
+      "Rs 3 lakh"
+     ],
+     "answer": "A",
+     "explanation": "Minimum is Rs 250 and maximum Rs 1.5 lakh a year; the account can be opened for a girl below 10 years. Source: Business Today, 30 Sep 2026.",
+     "likely": 4,
+     "fact": "SSY maximum annual deposit is Rs 1.5 lakh.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.businesstoday.in/personal-finance/story/small-savings-scheme-interest-rates-unchanged-for-q3-fy27-check-ppf-scss-ssy-rates-558892-2026-09-30",
+     "second_source_url": "https://stableinvestor.com/2026/09/small-savings-scheme-rates-oct-dec-2026.html",
+     "confidence": "high"
+    },
+    {
+     "q": "The Public Provident Fund (PPF) interest rate for the October-December 2026 quarter was:",
+     "options": [
+      "6.7%",
+      "7.1%",
+      "7.5%",
+      "8.2%"
+     ],
+     "answer": "B",
+     "explanation": "PPF stays at 7.1% (annual compounding) for Q3 FY27. Source: Business Today, 30 Sep 2026.",
+     "likely": 5,
+     "fact": "PPF rate is 7.1% for Oct-Dec 2026.",
+     "event_date": "2026-09-30",
+     "kind": "news",
+     "source_url": "https://www.businesstoday.in/personal-finance/story/small-savings-scheme-interest-rates-unchanged-for-q3-fy27-check-ppf-scss-ssy-rates-558892-2026-09-30",
+     "second_source_url": "https://stableinvestor.com/2026/09/small-savings-scheme-rates-oct-dec-2026.html",
+     "confidence": "high"
+    },
+    {
+     "q": "What is the maturity period of a Public Provident Fund (PPF) account?",
+     "options": [
+      "5 years",
+      "10 years",
+      "15 years",
+      "20 years"
+     ],
+     "answer": "C",
+     "explanation": "PPF has a 15-year tenure, extendable in blocks of 5 years; maximum deposit is Rs 1.5 lakh a year. Source: National Savings Institute / India Post.",
+     "likely": 3,
+     "fact": "PPF tenure is 15 years.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.indiapost.gov.in/Financial/Pages/Content/PPF.aspx",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The Senior Citizens' Savings Scheme (SCSS) interest rate for October-December 2026 quarter is:",
+     "options": [
+      "7.1%",
+      "7.7%",
+      "7.5%",
+      "8.2%"
+     ],
+     "answer": "D",
+     "explanation": "SCSS is unchanged at 8.2%, paid quarterly. Source: Business Today, 30 Sep 2026.",
+     "likely": 4,
+     "fact": "SCSS rate is 8.2%.",
+     "event_date": "2026-09-30",
+     "kind": "news",
+     "source_url": "https://www.businesstoday.in/personal-finance/story/small-savings-scheme-interest-rates-unchanged-for-q3-fy27-check-ppf-scss-ssy-rates-558892-2026-09-30",
+     "second_source_url": "https://stableinvestor.com/2026/09/small-savings-scheme-rates-oct-dec-2026.html",
+     "confidence": "high"
+    },
+    {
+     "q": "What is the maximum amount an individual can deposit in the Senior Citizens' Savings Scheme (SCSS)?",
+     "options": [
+      "Rs 30 lakh",
+      "Rs 9 lakh",
+      "Rs 15 lakh",
+      "Rs 50 lakh"
+     ],
+     "answer": "A",
+     "explanation": "The limit was raised from Rs 15 lakh to Rs 30 lakh from 1 April 2023. Minimum age is 60 and tenure is 5 years. Source: National Savings Institute.",
+     "likely": 4,
+     "fact": "SCSS limit is Rs 30 lakh.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.nsiindia.gov.in",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The National Savings Certificate (NSC) earns what interest rate in the October-December 2026 quarter?",
+     "options": [
+      "7.1%",
+      "7.7%",
+      "7.5%",
+      "8.2%"
+     ],
+     "answer": "B",
+     "explanation": "NSC (5-year) remains at 7.7%; Kisan Vikas Patra stays at 7.5%. Source: Business Today / Free Press Journal, 30 Sep 2026.",
+     "likely": 4,
+     "fact": "NSC rate is 7.7%.",
+     "event_date": "2026-09-30",
+     "kind": "news",
+     "source_url": "https://www.businesstoday.in/personal-finance/story/small-savings-scheme-interest-rates-unchanged-for-q3-fy27-check-ppf-scss-ssy-rates-558892-2026-09-30",
+     "second_source_url": "https://stableinvestor.com/2026/09/small-savings-scheme-rates-oct-dec-2026.html",
+     "confidence": "high"
+    },
+    {
+     "q": "The Kisan Vikas Patra (KVP) interest rate in the October-December 2026 quarter is:",
+     "options": [
+      "6.7%",
+      "7.1%",
+      "7.5%",
+      "7.7%"
+     ],
+     "answer": "C",
+     "explanation": "KVP stays at 7.5% and doubles the money in 115 months. Source: Business Today, 30 Sep 2026.",
+     "likely": 3,
+     "fact": "KVP rate is 7.5%.",
+     "event_date": "2026-09-30",
+     "kind": "news",
+     "source_url": "https://www.businesstoday.in/personal-finance/story/small-savings-scheme-interest-rates-unchanged-for-q3-fy27-check-ppf-scss-ssy-rates-558892-2026-09-30",
+     "second_source_url": "https://stableinvestor.com/2026/09/small-savings-scheme-rates-oct-dec-2026.html",
+     "confidence": "medium"
+    },
+    {
+     "q": "Pradhan Mantri Awas Yojana-Urban 2.0 aims to support how many urban families with housing?",
+     "options": [
+      "50 lakh",
+      "2 crore",
+      "3 crore",
+      "1 crore"
+     ],
+     "answer": "D",
+     "explanation": "PMAY-U 2.0 (from September 2024) targets one crore urban families over five years; it is run by the Ministry of Housing and Urban Affairs. Source: PIB / PMAY-U portal.",
+     "likely": 3,
+     "fact": "PMAY-U 2.0 targets 1 crore urban families.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://pmay-urban.gov.in",
+     "second_source_url": "https://newsonair.gov.in/govt-sanctions-1-75-lakh-houses-under-pradhan-mantri-awas-yojana-urban-2-0/",
+     "confidence": "high"
+    },
+    {
+     "q": "As reported on 20 November 2026, total sanctions under PMAY-Urban 2.0 had crossed:",
+     "options": [
+      "24 lakh houses",
+      "14 lakh houses",
+      "18 lakh houses",
+      "30 lakh houses"
+     ],
+     "answer": "A",
+     "explanation": "The 11th CSMC meeting sanctioned 1.75 lakh more houses, taking the cumulative total past 24 lakh. Source: News On AIR, 20 Nov 2026.",
+     "likely": 3,
+     "fact": "PMAY-U 2.0 sanctions crossed 24 lakh by 20 Nov 2026.",
+     "event_date": "2026-11-20",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/govt-sanctions-1-75-lakh-houses-under-pradhan-mantri-awas-yojana-urban-2-0/",
+     "second_source_url": "https://organiser.org/2026/10/19/414879/bharat/pmay-u-2-0-centre-approves-1-93-lakh-more-houses-total-sanctions-reach-20-80-lakh/",
+     "confidence": "medium"
+    },
+    {
+     "q": "Pradhan Mantri Awas Yojana-Gramin (PMAY-G) is implemented by which ministry?",
+     "options": [
+      "Ministry of Housing and Urban Affairs",
+      "Ministry of Rural Development",
+      "Ministry of Panchayati Raj",
+      "Ministry of Finance"
+     ],
+     "answer": "B",
+     "explanation": "PMAY-G (from 2016, replacing Indira Awaas Yojana) is run by the Ministry of Rural Development; the 2024 approval covers 2 crore more houses up to 2028-29. Source: PMAY-G portal.",
+     "likely": 3,
+     "fact": "PMAY-G is run by the Ministry of Rural Development.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://pmayg.nic.in",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "In the 22nd instalment of PM-KISAN released on 13 March 2026 from Guwahati, about how many crore farmers received Rs 2,000 each?",
+     "options": [
+      "8.10 crore",
+      "10.5 crore",
+      "9.32 crore",
+      "11.2 crore"
+     ],
+     "answer": "C",
+     "explanation": "PM Modi released over Rs 18,640 crore to nearly 9.32 crore farmers on 13 Mar 2026. Source: PIB, Mar 2026.",
+     "likely": 3,
+     "fact": "22nd PM-KISAN instalment reached about 9.32 crore farmers.",
+     "event_date": "2026-03-13",
+     "kind": "news",
+     "source_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026319829701.pdf",
+     "second_source_url": "https://www.angelone.in/news/government-schemes/pm-kisan-scheme-22nd-instalment-around-9-32-crore-farmers-receive-2-000",
+     "confidence": "high"
+    },
+    {
+     "q": "In July 2026 the Cabinet approved continuing PM-KISAN to 2030-31 with an outlay of:",
+     "options": [
+      "Rs 1.85 lakh crore",
+      "Rs 2.40 lakh crore",
+      "Rs 4.50 lakh crore",
+      "Rs 3.15 lakh crore"
+     ],
+     "answer": "D",
+     "explanation": "PM-KISAN gives Rs 6,000 a year in three instalments of Rs 2,000 by DBT to eligible farmer families. Source: PMIndia, 31 Jul 2026.",
+     "likely": 4,
+     "fact": "PM-KISAN continuation outlay is Rs 3.15 lakh crore.",
+     "event_date": "2026-07-31",
+     "kind": "news",
+     "source_url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-pradhan-mantri-surya-sarovar-yojana-pm-ssy-for-development-of-floating-solar-photovoltaic-projects-with-energy-storage-systems-with-a-total-outlay-of-rs-5070-crore/",
+     "second_source_url": "https://www.drishtiias.com/state-pcs-current-affairs/pm-releases-22nd-instalment-of-pm-kisan-from-guwahati/print_manually",
+     "confidence": "medium"
+    },
+    {
+     "q": "PM Vishwakarma, launched on 17 September 2023, provides collateral-free loans in two tranches of:",
+     "options": [
+      "Rs 1 lakh and Rs 2 lakh at 5%",
+      "Rs 50,000 and Rs 1 lakh at 4%",
+      "Rs 2 lakh and Rs 3 lakh at 7%",
+      "A single Rs 3 lakh loan at 6%"
+     ],
+     "answer": "A",
+     "explanation": "The scheme (Ministry of MSME) covers 18 traditional trades, with a Rs 15,000 toolkit incentive and a stipend of Rs 500 a day for training. Source: PM Vishwakarma portal.",
+     "likely": 3,
+     "fact": "PM Vishwakarma loans are Rs 1 lakh then Rs 2 lakh at 5%.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://pmvishwakarma.gov.in",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The PM Vishwakarma scheme is implemented by which ministry?",
+     "options": [
+      "Ministry of Labour and Employment",
+      "Ministry of MSME",
+      "Ministry of Textiles",
+      "Ministry of Skill Development"
+     ],
+     "answer": "B",
+     "explanation": "It covers 18 traditional trades and gives a Rs 15,000 toolkit e-voucher. Source: PM Vishwakarma portal.",
+     "likely": 3,
+     "fact": "PM Vishwakarma is run by the Ministry of MSME.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://pmvishwakarma.gov.in",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "PM Surya Sarovar Yojana, approved by the Cabinet in July 2026 with Rs 5,070 crore, supports which type of project?",
+     "options": [
+      "Rooftop solar for households",
+      "Offshore wind farms",
+      "Floating solar with energy storage",
+      "Green hydrogen hubs"
+     ],
+     "answer": "C",
+     "explanation": "The MNRE scheme targets 5,000 MW of floating solar projects with storage, implemented through SECI. Source: PMIndia, 31 Jul 2026.",
+     "likely": 4,
+     "fact": "PM Surya Sarovar Yojana backs floating solar with storage.",
+     "event_date": "2026-07-31",
+     "kind": "news",
+     "source_url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-pradhan-mantri-surya-sarovar-yojana-pm-ssy-for-development-of-floating-solar-photovoltaic-projects-with-energy-storage-systems-with-a-total-outlay-of-rs-5070-crore/",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "On 4 November 2026 the Cabinet approved a viability gap funding scheme for grid-scale energy storage with an outlay of:",
+     "options": [
+      "Rs 5,070 crore",
+      "Rs 11,000 crore",
+      "Rs 27,000 crore",
+      "Rs 14,500 crore"
+     ],
+     "answer": "D",
+     "explanation": "The scheme runs FY27 to FY31 and supports 92 GWh of storage capacity. Source: Business Today, 4 Nov 2026.",
+     "likely": 4,
+     "fact": "Energy storage VGF scheme is Rs 14,500 crore.",
+     "event_date": "2026-11-04",
+     "kind": "news",
+     "source_url": "https://www.businesstoday.in/india/story/cabinet-approves-rs-14500-cr-energy-storage-scheme-rs-4371-cr-vistar-plan-850-fast-track-courts-cleared-565711-2026-11-04",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "The PM-KISAN scheme, giving Rs 6,000 a year to farmer families, was launched in which year?",
+     "options": [
+      "2019",
+      "2015",
+      "2017",
+      "2021"
+     ],
+     "answer": "A",
+     "explanation": "PM-KISAN started on 24 Feb 2019 from Gorakhpur; the Ministry of Agriculture and Farmers Welfare runs it. Source: PM-KISAN portal.",
+     "likely": 3,
+     "fact": "PM-KISAN was launched in 2019.",
+     "event_date": "2019-02-24",
+     "kind": "static",
+     "source_url": "https://pmkisan.gov.in",
+     "second_source_url": "",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "key": "sg-static",
+   "name": "Static GK",
+   "questions": [
+    {
+     "q": "Which city is the headquarters of UCO Bank?",
+     "options": [
+      "Mumbai",
+      "Chennai",
+      "Kolkata",
+      "New Delhi"
+     ],
+     "answer": "C",
+     "explanation": "UCO Bank (United Commercial Bank, 1943) is headquartered in Kolkata. Source: UCO Bank / Wikipedia.",
+     "likely": 3,
+     "fact": "UCO Bank HQ is Kolkata.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/UCO_Bank",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The headquarters of Bank of Maharashtra is in which city?",
+     "options": [
+      "Mumbai",
+      "Nagpur",
+      "Nashik",
+      "Pune"
+     ],
+     "answer": "D",
+     "explanation": "Bank of Maharashtra is headquartered in Pune; its tagline is 'One Family One Bank'. Source: Bank of Maharashtra / Wikipedia.",
+     "likely": 3,
+     "fact": "Bank of Maharashtra HQ is Pune.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Bank_of_Maharashtra",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Punjab & Sind Bank has its headquarters in:",
+     "options": [
+      "New Delhi",
+      "Amritsar",
+      "Chandigarh",
+      "Ludhiana"
+     ],
+     "answer": "A",
+     "explanation": "Punjab & Sind Bank, founded in Amritsar in 1908, has its head office in New Delhi. Source: Punjab & Sind Bank / Wikipedia.",
+     "likely": 3,
+     "fact": "Punjab & Sind Bank HQ is New Delhi.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Punjab_%26_Sind_Bank",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Canara Bank has its headquarters in which city?",
+     "options": [
+      "Mangaluru",
+      "Bengaluru",
+      "Chennai",
+      "Hyderabad"
+     ],
+     "answer": "B",
+     "explanation": "Canara Bank (founded 1906 in Mangaluru by Ammembal Subba Rao Pai) is headquartered in Bengaluru. Source: Canara Bank / Wikipedia.",
+     "likely": 3,
+     "fact": "Canara Bank HQ is Bengaluru.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Canara_Bank",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Karnataka Bank, a private sector bank, is headquartered in:",
+     "options": [
+      "Bengaluru",
+      "Mysuru",
+      "Mangaluru",
+      "Udupi"
+     ],
+     "answer": "C",
+     "explanation": "Karnataka Bank, founded in 1924, has its head office in Mangaluru. Source: Karnataka Bank / Wikipedia.",
+     "likely": 3,
+     "fact": "Karnataka Bank HQ is Mangaluru.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Karnataka_Bank",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Jammu & Kashmir Bank has its registered headquarters in:",
+     "options": [
+      "Jammu",
+      "Leh",
+      "Chandigarh",
+      "Srinagar"
+     ],
+     "answer": "D",
+     "explanation": "J&K Bank is headquartered in Srinagar. Source: J&K Bank / Wikipedia.",
+     "likely": 3,
+     "fact": "J&K Bank HQ is Srinagar.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Jammu_%26_Kashmir_Bank",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The Insurance Regulatory and Development Authority of India (IRDAI) is headquartered in:",
+     "options": [
+      "Hyderabad",
+      "New Delhi",
+      "Mumbai",
+      "Bengaluru"
+     ],
+     "answer": "A",
+     "explanation": "IRDAI moved from Delhi to Hyderabad in 2001. SEBI is in Mumbai and PFRDA in New Delhi. Source: IRDAI / Wikipedia.",
+     "likely": 4,
+     "fact": "IRDAI HQ is Hyderabad.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Insurance_Regulatory_and_Development_Authority_of_India",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Where is the headquarters of the Pension Fund Regulatory and Development Authority (PFRDA)?",
+     "options": [
+      "Mumbai",
+      "New Delhi",
+      "Hyderabad",
+      "Pune"
+     ],
+     "answer": "B",
+     "explanation": "PFRDA, which runs NPS and Atal Pension Yojana, is headquartered in New Delhi. Source: PFRDA / Wikipedia.",
+     "likely": 3,
+     "fact": "PFRDA HQ is New Delhi.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Pension_Fund_Regulatory_and_Development_Authority",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "India Post Payments Bank (IPPB) has its headquarters in:",
+     "options": [
+      "Mumbai",
+      "Kolkata",
+      "New Delhi",
+      "Chennai"
+     ],
+     "answer": "C",
+     "explanation": "IPPB was launched on 1 Sep 2018 and is headquartered in New Delhi. Source: IPPB / Wikipedia.",
+     "likely": 2,
+     "fact": "IPPB HQ is New Delhi.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/India_Post_Payments_Bank",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "IDBI Bank, whose majority stake the Cabinet cleared for sale to Fairfax in October 2026, is headquartered in:",
+     "options": [
+      "New Delhi",
+      "Pune",
+      "Kolkata",
+      "Mumbai"
+     ],
+     "answer": "D",
+     "explanation": "The Cabinet approved sale of a 60.72% stake for Rs 52,878 crore to a Fairfax entity; the bank is headquartered in Mumbai. Source: Business Today / Moneylife, Oct 2026.",
+     "likely": 4,
+     "fact": "IDBI Bank HQ is Mumbai (sale to Fairfax approved Oct 2026).",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://www.moneylife.in/article/idbi-bank-strategic-sale-govt-lic-to-sell-6072-percentage-stake-for-52878-crore-to-fairfax-subsidiary/81942.html",
+     "second_source_url": "https://www.freepressjournal.in/business/fairfax-to-acquire-6072-stake-in-idbi-bank-for-52878-crore",
+     "confidence": "high"
+    },
+    {
+     "q": "Bandhan Bank has its headquarters in which city?",
+     "options": [
+      "Kolkata",
+      "Guwahati",
+      "Patna",
+      "Bhubaneswar"
+     ],
+     "answer": "A",
+     "explanation": "Bandhan Bank began operations in 2015 and is headquartered in Kolkata. Source: Bandhan Bank / Wikipedia.",
+     "likely": 3,
+     "fact": "Bandhan Bank HQ is Kolkata.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Bandhan_Bank",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The tagline 'The Name You Can Bank Upon' belongs to which bank?",
+     "options": [
+      "Bank of Baroda",
+      "Punjab National Bank",
+      "Canara Bank",
+      "Union Bank of India"
+     ],
+     "answer": "B",
+     "explanation": "PNB, founded in 1894 in Lahore, uses this tagline. Bank of Baroda uses 'India's International Bank'. Source: PNB / Wikipedia.",
+     "likely": 3,
+     "fact": "PNB tagline is 'The Name You Can Bank Upon'.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Punjab_National_Bank",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Which bank uses the tagline 'Together We Can'?",
+     "options": [
+      "Bank of India",
+      "Indian Bank",
+      "Canara Bank",
+      "UCO Bank"
+     ],
+     "answer": "C",
+     "explanation": "'Together We Can' is Canara Bank's tagline. UCO Bank uses 'Honours Your Trust'. Source: Canara Bank / Wikipedia.",
+     "likely": 3,
+     "fact": "Canara Bank tagline is 'Together We Can'.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Canara_Bank",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "The World Trade Organization (WTO) is headquartered in which city?",
+     "options": [
+      "Paris",
+      "New York",
+      "Vienna",
+      "Geneva"
+     ],
+     "answer": "D",
+     "explanation": "WTO was established on 1 Jan 1995 and is based in Geneva. Source: WTO.",
+     "likely": 4,
+     "fact": "WTO HQ is Geneva.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.wto.org/english/thewto_e/whatis_e/who_we_are_e.htm",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The International Atomic Energy Agency (IAEA) is headquartered in:",
+     "options": [
+      "Vienna",
+      "Geneva",
+      "Paris",
+      "The Hague"
+     ],
+     "answer": "A",
+     "explanation": "IAEA is based in Vienna, Austria; OPEC is also headquartered in Vienna. Source: IAEA.",
+     "likely": 3,
+     "fact": "IAEA HQ is Vienna.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.iaea.org/about/overview",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "OPEC, the organisation of petroleum exporting countries, has its headquarters in which city?",
+     "options": [
+      "Riyadh",
+      "Vienna",
+      "Geneva",
+      "Dubai"
+     ],
+     "answer": "B",
+     "explanation": "OPEC moved its HQ from Geneva to Vienna in 1965. Source: OPEC.",
+     "likely": 3,
+     "fact": "OPEC HQ is Vienna.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.opec.org/",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The Food and Agriculture Organization (FAO) has its headquarters in:",
+     "options": [
+      "Geneva",
+      "Paris",
+      "Rome",
+      "Nairobi"
+     ],
+     "answer": "C",
+     "explanation": "FAO is based in Rome; WFP and IFAD are also in Rome. Source: FAO.",
+     "likely": 3,
+     "fact": "FAO HQ is Rome.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.fao.org/about/en",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The United Nations Environment Programme (UNEP) is headquartered in:",
+     "options": [
+      "Geneva",
+      "Vienna",
+      "Bonn",
+      "Nairobi"
+     ],
+     "answer": "D",
+     "explanation": "UNEP is headquartered in Nairobi, Kenya. Source: UNEP.",
+     "likely": 3,
+     "fact": "UNEP HQ is Nairobi.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.unep.org/about-un-environment",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Interpol, the international criminal police organisation, has its general secretariat in:",
+     "options": [
+      "Lyon",
+      "Paris",
+      "Brussels",
+      "The Hague"
+     ],
+     "answer": "A",
+     "explanation": "Interpol is headquartered in Lyon, France. Source: Interpol.",
+     "likely": 3,
+     "fact": "Interpol HQ is Lyon.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.interpol.int/en/Who-we-are/Our-history",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The International Civil Aviation Organization (ICAO) is headquartered in:",
+     "options": [
+      "Geneva",
+      "Montreal",
+      "London",
+      "Paris"
+     ],
+     "answer": "B",
+     "explanation": "ICAO, a UN agency, is based in Montreal, Canada. Source: ICAO.",
+     "likely": 2,
+     "fact": "ICAO HQ is Montreal.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.icao.int/about-icao/Pages/default.aspx",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The International Solar Alliance (ISA), co-founded by India and France, has its headquarters in:",
+     "options": [
+      "New Delhi",
+      "Paris",
+      "Gurugram",
+      "Abu Dhabi"
+     ],
+     "answer": "C",
+     "explanation": "ISA is headquartered in Gurugram, Haryana. Source: ISA.",
+     "likely": 4,
+     "fact": "ISA HQ is Gurugram.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://isolaralliance.org/about/background",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The Organisation for Economic Co-operation and Development (OECD) is headquartered in:",
+     "options": [
+      "Geneva",
+      "Brussels",
+      "London",
+      "Paris"
+     ],
+     "answer": "D",
+     "explanation": "OECD is based in Paris; FATF and the IEA are also in Paris. Source: OECD.",
+     "likely": 3,
+     "fact": "OECD HQ is Paris.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.oecd.org/en/about.html",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The African Union (AU), which India's G20 presidency brought in as a permanent member in 2023, has its headquarters in:",
+     "options": [
+      "Addis Ababa",
+      "Nairobi",
+      "Abuja",
+      "Johannesburg"
+     ],
+     "answer": "A",
+     "explanation": "The AU is headquartered in Addis Ababa, Ethiopia. Source: African Union.",
+     "likely": 3,
+     "fact": "AU HQ is Addis Ababa.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://au.int/en/overview",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Kerala was renamed 'Keralam' with effect from 25 August 2026. What is its capital?",
+     "options": [
+      "Kochi",
+      "Thiruvananthapuram",
+      "Kozhikode",
+      "Thrissur"
+     ],
+     "answer": "B",
+     "explanation": "Parliament passed the Kerala (Alteration of Name) Bill on 11-12 Aug 2026 and it came into force on 25 Aug 2026. Source: Onmanorama, 26 Aug 2026.",
+     "likely": 4,
+     "fact": "Keralam's capital is Thiruvananthapuram.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://www.onmanorama.com/news/kerala/2026/08/26/its-official-kerala-is-now-keralam-as-centre-notifies-name-change.html",
+     "second_source_url": "https://newsonair.gov.in/bill-altering-name-of-state-of-kerala-to-keralam-gets-nod-from-parliament/",
+     "confidence": "high"
+    },
+    {
+     "q": "Port Blair, capital of the Andaman and Nicobar Islands, was renamed in 2024 as:",
+     "options": [
+      "Veer Savarkar Nagar",
+      "Swaraj Dweep",
+      "Sri Vijaya Puram",
+      "Netaji Puram"
+     ],
+     "answer": "C",
+     "explanation": "The Centre renamed Port Blair as Sri Vijaya Puram on 13 Sep 2024. Source: PIB / Home Minister's post, Sep 2024.",
+     "likely": 3,
+     "fact": "Port Blair is now Sri Vijaya Puram.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://en.wikipedia.org/wiki/Sri_Vijaya_Puram",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "Uzbekistan, which joined the New Development Bank in June 2026, has which capital?",
+     "options": [
+      "Samarkand",
+      "Bishkek",
+      "Astana",
+      "Tashkent"
+     ],
+     "answer": "D",
+     "explanation": "Tashkent is the capital and the currency is the Uzbekistani som. Source: Wikipedia (Uzbekistan).",
+     "likely": 3,
+     "fact": "Uzbekistan's capital is Tashkent.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://en.wikipedia.org/wiki/Uzbekistan",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "UPI went live in Greece in June 2026. What is the currency of Greece?",
+     "options": [
+      "Euro",
+      "Drachma",
+      "Lira",
+      "Zloty"
+     ],
+     "answer": "A",
+     "explanation": "Greece uses the euro, having adopted it in 2001; its capital is Athens. Source: Wikipedia (Greece).",
+     "likely": 3,
+     "fact": "Greece's currency is the euro.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://en.wikipedia.org/wiki/Greece",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "What is the currency of Bangladesh?",
+     "options": [
+      "Rupee",
+      "Taka",
+      "Rufiyaa",
+      "Ngultrum"
+     ],
+     "answer": "B",
+     "explanation": "Bangladesh's capital is Dhaka and its currency the taka. Source: Wikipedia (Bangladesh).",
+     "likely": 3,
+     "fact": "Bangladesh's currency is the taka.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Bangladesh",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "What is the capital of Turkey?",
+     "options": [
+      "Istanbul",
+      "Izmir",
+      "Ankara",
+      "Bursa"
+     ],
+     "answer": "C",
+     "explanation": "Ankara became Turkey's capital in 1923; the currency is the lira. Source: Wikipedia (Turkey).",
+     "likely": 2,
+     "fact": "Turkey's capital is Ankara.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Turkey",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "What is the capital of Australia?",
+     "options": [
+      "Sydney",
+      "Melbourne",
+      "Perth",
+      "Canberra"
+     ],
+     "answer": "D",
+     "explanation": "Canberra, a planned city, is Australia's capital. Source: Wikipedia (Canberra).",
+     "likely": 2,
+     "fact": "Australia's capital is Canberra.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Canberra",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "What is the capital of Brazil, which hosted COP30 in Belem in November 2025?",
+     "options": [
+      "Brasilia",
+      "Rio de Janeiro",
+      "Sao Paulo",
+      "Belem"
+     ],
+     "answer": "A",
+     "explanation": "Brasilia has been the capital since 1960; the currency is the real. Source: Wikipedia (Brazil).",
+     "likely": 3,
+     "fact": "Brazil's capital is Brasilia.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://en.wikipedia.org/wiki/Brazil",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "What is the currency of South Africa, which hosted the G20 summit in Johannesburg in 2025?",
+     "options": [
+      "Dollar",
+      "Rand",
+      "Shilling",
+      "Naira"
+     ],
+     "answer": "B",
+     "explanation": "South Africa's currency is the rand; its executive capital is Pretoria. Source: Wikipedia (South Africa).",
+     "likely": 3,
+     "fact": "South Africa's currency is the rand.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://en.wikipedia.org/wiki/South_African_rand",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Kaziranga National Park, famous for the one-horned rhinoceros, is in which state?",
+     "options": [
+      "West Bengal",
+      "Arunachal Pradesh",
+      "Assam",
+      "Meghalaya"
+     ],
+     "answer": "C",
+     "explanation": "Kaziranga is a UNESCO World Heritage Site in Assam and a tiger reserve. Source: Wikipedia (Kaziranga).",
+     "likely": 4,
+     "fact": "Kaziranga is in Assam.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Keibul Lamjao, the world's only floating national park, is in which state?",
+     "options": [
+      "Assam",
+      "Nagaland",
+      "Tripura",
+      "Manipur"
+     ],
+     "answer": "D",
+     "explanation": "It lies on Loktak Lake in Manipur and protects the Sangai (brow-antlered deer). Source: Wikipedia (Keibul Lamjao).",
+     "likely": 4,
+     "fact": "Keibul Lamjao NP is in Manipur.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Keibul_Lamjao_National_Park",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Hemis National Park, known for the snow leopard, is in:",
+     "options": [
+      "Ladakh",
+      "Himachal Pradesh",
+      "Uttarakhand",
+      "Sikkim"
+     ],
+     "answer": "A",
+     "explanation": "Hemis National Park is in Ladakh and is among the largest national parks in South Asia. Source: Wikipedia (Hemis National Park).",
+     "likely": 3,
+     "fact": "Hemis NP is in Ladakh.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Hemis_National_Park",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Bhitarkanika National Park, famous for saltwater crocodiles, is in which state?",
+     "options": [
+      "West Bengal",
+      "Odisha",
+      "Andhra Pradesh",
+      "Tamil Nadu"
+     ],
+     "answer": "B",
+     "explanation": "Bhitarkanika is in Kendrapara district, Odisha, and is a Ramsar site. Source: Wikipedia (Bhitarkanika).",
+     "likely": 3,
+     "fact": "Bhitarkanika is in Odisha.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Bhitarkanika_National_Park",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Betla National Park, part of Palamu Tiger Reserve, is in which state?",
+     "options": [
+      "Chhattisgarh",
+      "Bihar",
+      "Jharkhand",
+      "Odisha"
+     ],
+     "answer": "C",
+     "explanation": "Betla National Park is in Latehar district, Jharkhand. Source: Wikipedia (Betla National Park).",
+     "likely": 3,
+     "fact": "Betla NP is in Jharkhand.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Betla_National_Park",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Nameri Tiger Reserve, on the Jia Bhoroli river, is in which state?",
+     "options": [
+      "Arunachal Pradesh",
+      "Nagaland",
+      "Manipur",
+      "Assam"
+     ],
+     "answer": "D",
+     "explanation": "Nameri National Park lies in Sonitpur district, Assam, at the foothills of the Eastern Himalayas. Source: Wikipedia (Nameri).",
+     "likely": 3,
+     "fact": "Nameri is in Assam.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Nameri_National_Park",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Gir National Park, the home of the Asiatic lion, is in which state?",
+     "options": [
+      "Gujarat",
+      "Rajasthan",
+      "Madhya Pradesh",
+      "Maharashtra"
+     ],
+     "answer": "A",
+     "explanation": "Gir in Saurashtra is the last natural habitat of the Asiatic lion. Source: Wikipedia (Gir Forest National Park).",
+     "likely": 3,
+     "fact": "Gir NP is in Gujarat.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Gir_Forest_National_Park",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Hirakud Dam, one of the longest earthen dams in the world, is built on which river?",
+     "options": [
+      "Godavari",
+      "Mahanadi",
+      "Krishna",
+      "Brahmaputra"
+     ],
+     "answer": "B",
+     "explanation": "Hirakud Dam is near Sambalpur, Odisha, on the Mahanadi. Source: Wikipedia (Hirakud Dam).",
+     "likely": 3,
+     "fact": "Hirakud Dam is on the Mahanadi.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Hirakud_Dam",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Sardar Sarovar Dam, in Gujarat, is built on which river?",
+     "options": [
+      "Tapti",
+      "Sabarmati",
+      "Narmada",
+      "Mahi"
+     ],
+     "answer": "C",
+     "explanation": "Sardar Sarovar Dam is at Kevadia (Ekta Nagar) on the Narmada. Source: Wikipedia (Sardar Sarovar Dam).",
+     "likely": 3,
+     "fact": "Sardar Sarovar is on the Narmada.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Sardar_Sarovar_Dam",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Nagarjuna Sagar Dam, between Telangana and Andhra Pradesh, is built on which river?",
+     "options": [
+      "Godavari",
+      "Tungabhadra",
+      "Penna",
+      "Krishna"
+     ],
+     "answer": "D",
+     "explanation": "Nagarjuna Sagar on the Krishna is among the world's largest masonry dams. Source: Wikipedia (Nagarjuna Sagar Dam).",
+     "likely": 3,
+     "fact": "Nagarjuna Sagar is on the Krishna.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Nagarjuna_Sagar_Dam",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Idukki Arch Dam in Kerala is built on which river?",
+     "options": [
+      "Periyar",
+      "Pamba",
+      "Bharathappuzha",
+      "Chaliyar"
+     ],
+     "answer": "A",
+     "explanation": "Idukki Dam is a double-curvature arch dam on the Periyar. Source: Wikipedia (Idukki Dam).",
+     "likely": 3,
+     "fact": "Idukki Dam is on the Periyar.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Idukki_Dam",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Which is the longest river of peninsular India?",
+     "options": [
+      "Krishna",
+      "Godavari",
+      "Mahanadi",
+      "Kaveri"
+     ],
+     "answer": "B",
+     "explanation": "Godavari (about 1,465 km) is the longest peninsular river, called 'Dakshin Ganga'. Source: Wikipedia (Godavari River).",
+     "likely": 3,
+     "fact": "Godavari is the longest peninsular river.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Godavari_River",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The Narendra Modi Stadium, venue of the 8 March 2026 T20 World Cup final, is in which city?",
+     "options": [
+      "Mumbai",
+      "Kolkata",
+      "Ahmedabad",
+      "Surat"
+     ],
+     "answer": "C",
+     "explanation": "It is the world's largest cricket stadium by capacity (about 1.32 lakh) and was formerly the Motera Stadium. Source: Wikipedia (Narendra Modi Stadium).",
+     "likely": 4,
+     "fact": "Narendra Modi Stadium is in Ahmedabad.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://en.wikipedia.org/wiki/Narendra_Modi_Stadium",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Eden Gardens, the oldest functioning international cricket stadium in India, is in which city?",
+     "options": [
+      "Mumbai",
+      "Chennai",
+      "Delhi",
+      "Kolkata"
+     ],
+     "answer": "D",
+     "explanation": "Eden Gardens was built in 1864 and is home to the Cricket Association of Bengal. Source: Wikipedia (Eden Gardens).",
+     "likely": 3,
+     "fact": "Eden Gardens is in Kolkata.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Eden_Gardens",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The M. A. Chidambaram Stadium, popularly called Chepauk, is in:",
+     "options": [
+      "Chennai",
+      "Bengaluru",
+      "Hyderabad",
+      "Kochi"
+     ],
+     "answer": "A",
+     "explanation": "Chepauk is the home ground of Chennai Super Kings. Source: Wikipedia (M. A. Chidambaram Stadium).",
+     "likely": 3,
+     "fact": "Chepauk is in Chennai.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/M._A._Chidambaram_Stadium",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Barabati Stadium is in which Indian city?",
+     "options": [
+      "Bhubaneswar",
+      "Cuttack",
+      "Raipur",
+      "Ranchi"
+     ],
+     "answer": "B",
+     "explanation": "Barabati Stadium in Cuttack, Odisha is a cricket venue; Kalinga Stadium is in Bhubaneswar. Source: Wikipedia (Barabati Stadium).",
+     "likely": 2,
+     "fact": "Barabati Stadium is in Cuttack.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Barabati_Stadium",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Lavani is a popular folk dance of which state?",
+     "options": [
+      "Gujarat",
+      "Goa",
+      "Maharashtra",
+      "Karnataka"
+     ],
+     "answer": "C",
+     "explanation": "Lavani is a Maharashtrian folk form known for dholki rhythm. Source: Wikipedia (Lavani).",
+     "likely": 3,
+     "fact": "Lavani is from Maharashtra.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Lavani",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Ghoomar is a traditional folk dance of which state?",
+     "options": [
+      "Gujarat",
+      "Haryana",
+      "Punjab",
+      "Rajasthan"
+     ],
+     "answer": "D",
+     "explanation": "Ghoomar is performed by women in swirling ghagras, originally by the Bhil tribe. Source: Wikipedia (Ghoomar).",
+     "likely": 3,
+     "fact": "Ghoomar is from Rajasthan.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Ghoomar",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Yakshagana is a traditional theatre form of which state?",
+     "options": [
+      "Karnataka",
+      "Kerala",
+      "Tamil Nadu",
+      "Andhra Pradesh"
+     ],
+     "answer": "A",
+     "explanation": "Yakshagana is popular in coastal Karnataka. Source: Wikipedia (Yakshagana).",
+     "likely": 3,
+     "fact": "Yakshagana is from Karnataka.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Yakshagana",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The Cheraw, or bamboo dance, belongs to which state?",
+     "options": [
+      "Nagaland",
+      "Mizoram",
+      "Manipur",
+      "Tripura"
+     ],
+     "answer": "B",
+     "explanation": "Cheraw is performed with bamboo staves; Chapchar Kut is a Mizo festival. Source: Wikipedia (Cheraw).",
+     "likely": 3,
+     "fact": "Cheraw is from Mizoram.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Cheraw",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Bathukamma, a floral festival, is the state festival of:",
+     "options": [
+      "Andhra Pradesh",
+      "Karnataka",
+      "Telangana",
+      "Odisha"
+     ],
+     "answer": "C",
+     "explanation": "Bathukamma is celebrated by women during Navaratri in Telangana. Source: Wikipedia (Bathukamma).",
+     "likely": 3,
+     "fact": "Bathukamma is Telangana's state festival.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Bathukamma",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Bihu is the main festival of which state?",
+     "options": [
+      "West Bengal",
+      "Odisha",
+      "Tripura",
+      "Assam"
+     ],
+     "answer": "D",
+     "explanation": "Bihu comes in three forms: Rongali, Kongali and Bhogali. Source: Wikipedia (Bihu).",
+     "likely": 3,
+     "fact": "Bihu is from Assam.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Bihu",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Who was the first woman President of India?",
+     "options": [
+      "Pratibha Patil",
+      "Sarojini Naidu",
+      "Indira Gandhi",
+      "Sucheta Kripalani"
+     ],
+     "answer": "A",
+     "explanation": "Pratibha Patil held office from 2007 to 2012; Droupadi Murmu is the second woman President. Source: Wikipedia (Pratibha Patil).",
+     "likely": 3,
+     "fact": "Pratibha Patil was India's first woman President.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Pratibha_Patil",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Who was the first Chief Election Commissioner of India?",
+     "options": [
+      "T. N. Seshan",
+      "Sukumar Sen",
+      "K. V. K. Sundaram",
+      "S. P. Sen Verma"
+     ],
+     "answer": "B",
+     "explanation": "Sukumar Sen served from 1950 to 1958 and conducted the first general elections of 1951-52. Source: Wikipedia (Sukumar Sen).",
+     "likely": 3,
+     "fact": "Sukumar Sen was the first CEC.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Sukumar_Sen",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Who became the first Indian astronaut to visit the International Space Station, in 2025?",
+     "options": [
+      "Rakesh Sharma",
+      "Prasanth Balakrishnan Nair",
+      "Shubhanshu Shukla",
+      "Ajit Krishnan"
+     ],
+     "answer": "C",
+     "explanation": "Group Captain Shukla flew on Axiom-4 in June 2025. Rakesh Sharma was the first Indian in space (1984). Source: Wikipedia (Shubhanshu Shukla).",
+     "likely": 4,
+     "fact": "Shubhanshu Shukla was the first Indian on the ISS.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://en.wikipedia.org/wiki/Shubhanshu_Shukla",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Who was the first Indian Governor of the Reserve Bank of India?",
+     "options": [
+      "Osborne Smith",
+      "Benegal Rama Rau",
+      "I. G. Patel",
+      "C. D. Deshmukh"
+     ],
+     "answer": "D",
+     "explanation": "C. D. Deshmukh served from 1943 to 1949; the first Governor Osborne Smith was British. Source: RBI.",
+     "likely": 4,
+     "fact": "C. D. Deshmukh was the first Indian RBI Governor.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=2201",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Who was independent India's first Finance Minister?",
+     "options": [
+      "R. K. Shanmukham Chetty",
+      "John Mathai",
+      "C. D. Deshmukh",
+      "Morarji Desai"
+     ],
+     "answer": "A",
+     "explanation": "He presented the first Budget on 26 Nov 1947. Source: Wikipedia (R. K. Shanmukham Chetty).",
+     "likely": 3,
+     "fact": "R. K. Shanmukham Chetty was the first FM.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/R._K._Shanmukham_Chetty",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "India's first satellite, launched in 1975, was named:",
+     "options": [
+      "Bhaskara",
+      "Aryabhata",
+      "Rohini",
+      "APPLE"
+     ],
+     "answer": "B",
+     "explanation": "Aryabhata was launched on 19 Apr 1975 from the Soviet Union. Source: ISRO.",
+     "likely": 3,
+     "fact": "Aryabhata was India's first satellite.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.isro.gov.in/Aryabhata.html",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Which Article of the Constitution provides for the Election Commission of India?",
+     "options": [
+      "Article 280",
+      "Article 315",
+      "Article 324",
+      "Article 148"
+     ],
+     "answer": "C",
+     "explanation": "Article 324 vests superintendence of elections in the Election Commission, set up on 25 Jan 1950. Source: Constitution of India.",
+     "likely": 4,
+     "fact": "Article 324 is the Election Commission.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://legislative.gov.in/constitution-of-india/",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The Finance Commission is constituted under which Article of the Constitution?",
+     "options": [
+      "Article 324",
+      "Article 148",
+      "Article 263",
+      "Article 280"
+     ],
+     "answer": "D",
+     "explanation": "The President appoints it every five years. Article 279A is the GST Council. Source: Constitution of India.",
+     "likely": 4,
+     "fact": "Article 280 is the Finance Commission.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://legislative.gov.in/constitution-of-india/",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The Comptroller and Auditor General of India (CAG) is provided for in which Article?",
+     "options": [
+      "Article 148",
+      "Article 76",
+      "Article 124",
+      "Article 280"
+     ],
+     "answer": "A",
+     "explanation": "Article 148 covers the CAG; Article 76 covers the Attorney General. Source: Constitution of India.",
+     "likely": 3,
+     "fact": "Article 148 is the CAG.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://legislative.gov.in/constitution-of-india/",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The GST Council was created under which Article of the Constitution?",
+     "options": [
+      "Article 280",
+      "Article 279A",
+      "Article 246A",
+      "Article 268"
+     ],
+     "answer": "B",
+     "explanation": "Article 279A was inserted by the 101st Amendment Act, 2016. Source: Constitution of India.",
+     "likely": 4,
+     "fact": "Article 279A is the GST Council.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://legislative.gov.in/constitution-of-india/",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Which of the following is NOT a constitutional body?",
+     "options": [
+      "Election Commission",
+      "Finance Commission",
+      "NITI Aayog",
+      "Union Public Service Commission"
+     ],
+     "answer": "C",
+     "explanation": "NITI Aayog (2015) was set up by a Cabinet resolution, replacing the Planning Commission; the other three are in the Constitution. Source: NITI Aayog.",
+     "likely": 3,
+     "fact": "NITI Aayog is non-constitutional.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.niti.gov.in/",
+     "second_source_url": "",
+     "confidence": "high"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,522 @@
+{
+ "verdicts": [
+  {
+   "id": "04d4fbb2ae",
+   "verdict": "ok",
+   "note": "FIDE/Al Jazeera confirm 7.5-5.5, Game 13"
+  },
+  {
+   "id": "fdc85e9cdb",
+   "verdict": "ok",
+   "note": "Outlook: 4th, 85 medals"
+  },
+  {
+   "id": "6491a0ae94",
+   "verdict": "fix",
+   "note": "tally confirmed (Outlook/ IBTimes); Hangzhou record is 107 not 106",
+   "fix": {
+    "explanation": "India won 21 gold, 27 silver and 37 bronze medals, 85 in all, and finished fourth. Its record is 107 medals (28 gold) at Hangzhou 2022. Source: Outlook India, 4 Oct 2026."
+   }
+  },
+  {
+   "id": "46a255a77c",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "6ccf767e94",
+   "verdict": "ok",
+   "note": "Outlook/Euronews: Geneva"
+  },
+  {
+   "id": "2d0e1955fa",
+   "verdict": "ok",
+   "note": "confirmed Uzbek"
+  },
+  {
+   "id": "19a79cb754",
+   "verdict": "ok",
+   "note": "Al Jazeera: Mexico City, Verstappen won race"
+  },
+  {
+   "id": "ee4fc718ab",
+   "verdict": "ok",
+   "note": "theScore/heavy confirm Kane"
+  },
+  {
+   "id": "7f99edd16b",
+   "verdict": "ok",
+   "note": "China 169 gold"
+  },
+  {
+   "id": "49aaed55a4",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "da2eaf2425",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "37ce1c51cc",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "a5df31a2c0",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "2bca3c79fa",
+   "verdict": "ok",
+   "note": "Al Jazeera confirms"
+  },
+  {
+   "id": "96ec0581de",
+   "verdict": "fix",
+   "note": "ATP Tour/AP confirm; tiebreak score conflicts across sources, removed",
+   "fix": {
+    "explanation": "Alcaraz beat Zverev in straight sets on 22 November 2026 for his first ATP Finals title. Turin has hosted the event since 2021. Source: ATP Tour, 22 Nov 2026."
+   }
+  },
+  {
+   "id": "096ecc3334",
+   "verdict": "ok",
+   "note": "Al Jazeera/AIR: Italy 2-1, Musetti-Vavassori doubles"
+  },
+  {
+   "id": "97d9e09dc6",
+   "verdict": "ok",
+   "note": "Reuters/Star: Lanier 21-11 21-11 Naraoka"
+  },
+  {
+   "id": "502eef4f96",
+   "verdict": "ok",
+   "note": "Outlook/Korea Times: An beat Yamaguchi 21-17 21-14"
+  },
+  {
+   "id": "b9a58cdebe",
+   "verdict": "ok",
+   "note": "New Delhi confirmed"
+  },
+  {
+   "id": "0947c2a896",
+   "verdict": "ok",
+   "note": "theScore: Putellas 3rd title"
+  },
+  {
+   "id": "6b013adcd9",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "55a1713ccb",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "89236df53b",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "f550294a52",
+   "verdict": "ok",
+   "note": "AIR/Khaleej: 39 medals, 13 gold"
+  },
+  {
+   "id": "6406560f77",
+   "verdict": "ok",
+   "note": "7 boxing golds confirmed"
+  },
+  {
+   "id": "e5b0490586",
+   "verdict": "ok",
+   "note": "FIDE/AIR: Uzbekistan Open gold, India silver"
+  },
+  {
+   "id": "abf2f52f6f",
+   "verdict": "ok",
+   "note": "Mercedes clinched constructors before finale (reports)"
+  },
+  {
+   "id": "10b0eb2370",
+   "verdict": "ok",
+   "note": "F1.com: Verstappen won, Antonelli 3rd"
+  },
+  {
+   "id": "b1a1baf1ba",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "85f2c604d0",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "9f1d41273a",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "675b9429a0",
+   "verdict": "ok",
+   "note": "AIR: 103"
+  },
+  {
+   "id": "07af1c2eb4",
+   "verdict": "ok",
+   "note": "AIR/newswire.lk: Maduru Oya 13-26 Nov"
+  },
+  {
+   "id": "f4998d51c5",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "99911da98f",
+   "verdict": "ok",
+   "note": "ISRO GSLV-F17 page: EOS-05 first imaging sat from GEO, 4 Sep"
+  },
+  {
+   "id": "7b77735930",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "14a7026e6c",
+   "verdict": "ok",
+   "note": "AIR confirms"
+  },
+  {
+   "id": "069c2d17ed",
+   "verdict": "fix",
+   "note": "removed unverified '58th' ordinal claim; MP has 9 reserves of 58 (2026 lists)",
+   "fix": {
+    "explanation": "Madhya Pradesh has the most tiger reserves in India, including Kanha, Bandhavgarh, Pench, Panna, Satpura, Sanjay-Dubri, Veerangana Durgavati, Ratapani and Madhav. Source: NTCA."
+   }
+  },
+  {
+   "id": "064a981647",
+   "verdict": "ok",
+   "note": "ISRO/Space.com: 18 Jul 2026 orbit"
+  },
+  {
+   "id": "7d4ff039c0",
+   "verdict": "ok",
+   "note": "AIR 3 Aug 2026: 101st, Arunachal first"
+  },
+  {
+   "id": "18b63eb176",
+   "verdict": "ok",
+   "note": "TN 20, highest"
+  },
+  {
+   "id": "f26571acbf",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "1016d17f29",
+   "verdict": "ok",
+   "note": "AIR/army.mil: 22nd edn began 15 Sep"
+  },
+  {
+   "id": "cb4bd9dba7",
+   "verdict": "ok",
+   "note": "AIR: 18th edn Pithoragarh from 21 Sep"
+  },
+  {
+   "id": "0faf06eba0",
+   "verdict": "ok",
+   "note": "Republic/Pioneer: Army exercise 18/19-30 Nov, 2025 edn Rajasthan"
+  },
+  {
+   "id": "0031052c84",
+   "verdict": "ok",
+   "note": "Outlook/Republic: US F-35As first time in Indian exercise, Jodhpur 26 Sep-12 Oct"
+  },
+  {
+   "id": "a3ba515a7f",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "c6b1c68686",
+   "verdict": "ok",
+   "note": "Navy/L&T reports: first major warship by Indian private shipyard, Karwar 16 Oct"
+  },
+  {
+   "id": "a0b112fe49",
+   "verdict": "ok",
+   "note": "UNCCD: Ulaanbaatar 17-28 Aug 2026"
+  },
+  {
+   "id": "ea5d9608ac",
+   "verdict": "ok",
+   "note": "UNI/DD: 33rd edn Visakhapatnam 21-26 Oct"
+  },
+  {
+   "id": "f6832d83ee",
+   "verdict": "ok",
+   "note": "Hyderabad, moved 2001"
+  },
+  {
+   "id": "51bb37b79d",
+   "verdict": "ok",
+   "note": "DD News/Moneylife: CCEA approved 60.72% Rs 52,878 cr Oct 2026"
+  },
+  {
+   "id": "83cb89f63c",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "1533e56568",
+   "verdict": "ok",
+   "note": "isa.int: Gurugram"
+  },
+  {
+   "id": "05ec314986",
+   "verdict": "ok",
+   "note": "Onmanorama: in force 25 Aug 2026"
+  },
+  {
+   "id": "778485fc71",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "a5883ab7ef",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "e3ea056d74",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "87b4bfcac0",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "a2a3a8a909",
+   "verdict": "fix",
+   "note": "option A text truncated ('D. Deshmukh'); corrected to C. D. Deshmukh",
+   "fix": {
+    "options": [
+     "C. D. Deshmukh",
+     "I. G. Patel",
+     "Osborne Smith",
+     "Benegal Rama Rau"
+    ],
+    "answer": "A"
+   }
+  },
+  {
+   "id": "529967e2c2",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "0dd21ee849",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "5c4c65dc50",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "c08a6be3ca",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "7408cf2a57",
+   "verdict": "ok",
+   "note": "bank site: Lokmangal Pune; One Family One Bank"
+  },
+  {
+   "id": "da2da88429",
+   "verdict": "ok",
+   "note": "bank docs: 21 Rajendra Place, New Delhi"
+  },
+  {
+   "id": "a9641a0736",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "57e83ea093",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "cc8a7bb673",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "02528785b6",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "aef1d09489",
+   "verdict": "ok",
+   "note": "Kolkata (Salt Lake)"
+  },
+  {
+   "id": "a352b13bd9",
+   "verdict": "ok",
+   "note": "PNB site/various confirm tagline"
+  },
+  {
+   "id": "4060bbdc7e",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "562913c01d",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "152dbc65b1",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "1a93db0b29",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "9e87d58ec8",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "f133760502",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "0ebff1ec59",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "cadeecf09a",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "5d4a362a53",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "030b36b767",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "1975eef19e",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "67ef2e9ee4",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "6ed65c2dad",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "ae97e496c9",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "614c6f50bb",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "5ba5ebbef8",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "37afb32c72",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "58cc024f28",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "06d32f4694",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "04dc4d25ea",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "b73467112c",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "ab1ec23f6f",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "ad2434b416",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "e513dda674",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "34724f1c19",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "762acf4493",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "ea73c49852",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  },
+  {
+   "id": "a1ae983f03",
+   "verdict": "ok",
+   "note": "consistent with knowledge; static/standard fact"
+  }
+ ]
+}

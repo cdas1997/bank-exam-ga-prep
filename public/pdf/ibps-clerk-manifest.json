@@ -1,0 +1,20 @@
+{
+ "bankSha256": "f921c0b51387019fc53dfa7b2ccb16b769c34d6b742edac8242d72a5c8e32770",
+ "keys": [
+  "ca-national",
+  "ca-international",
+  "ca-appointments",
+  "ca-awards",
+  "ca-sports",
+  "ca-science",
+  "ca-reports",
+  "ca-days",
+  "bf-rbi",
+  "bf-regulators",
+  "bf-terms",
+  "bf-schemes",
+  "bf-economy",
+  "bf-intl-orgs",
+  "sg-static"
+ ]
+}

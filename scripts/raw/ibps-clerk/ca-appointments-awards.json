@@ -1,0 +1,916 @@
+{
+ "batches": [
+  {
+   "key": "ca-appointments",
+   "name": "Appointments",
+   "questions": [
+    {
+     "q": "As of December 2026, who is the Governor of the Reserve Bank of India?",
+     "options": [
+      "Shaktikanta Das",
+      "Urjit Patel",
+      "Sanjay Malhotra",
+      "Poonam Gupta"
+     ],
+     "answer": "C",
+     "explanation": "Sanjay Malhotra is the 26th RBI Governor and chaired the MPC of 2-4 December 2026, which raised the repo rate to 6.00%. He succeeded Shaktikanta Das in December 2024. Source: RBI MPC statement, 4 Dec 2026.",
+     "likely": 5,
+     "fact": "Sanjay Malhotra is the RBI Governor as of Dec 2026.",
+     "event_date": "2026-12-04",
+     "kind": "static-news",
+     "source_url": "https://staticgk-quizzes.blogspot.com/2026/02/whos-who-in-india-2026-list-of-new.html",
+     "second_source_url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?Id=24130",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who became a Deputy Governor of the RBI for a three-year term from 3 May 2026, succeeding T. Rabi Sankar?",
+     "options": [
+      "Rohit Jain",
+      "Swaminathan J",
+      "S. C. Murmu",
+      "Suman Ray"
+     ],
+     "answer": "A",
+     "explanation": "Rohit Jain took over as RBI Deputy Governor on 3 May 2026 for three years, replacing T. Rabi Sankar. The other Deputy Governors include Poonam Gupta and S. C. Murmu. Source: Angel One / Drishti IAS, May 2026.",
+     "likely": 4,
+     "fact": "Rohit Jain became RBI Deputy Governor from 3 May 2026.",
+     "event_date": "2026-05-03",
+     "kind": "news",
+     "source_url": "https://www.drishtiias.com/state-pcs-current-affairs/rohit-jain-appointed-as-rbi-deputy-governor",
+     "second_source_url": "https://www.angelone.in/news/hindi/economy/rohit-jain-appointed-rbi-deputy-governor-for-3-year-term-from-may-3-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "Who took charge as MD and CEO of HDFC Bank from 27 October 2026, succeeding Sashidhar Jagdishan?",
+     "options": [
+      "Anup Saha",
+      "Anup Bagchi",
+      "Sandeep Bakhshi",
+      "Srinivasa Rangan"
+     ],
+     "answer": "B",
+     "explanation": "Anup Bagchi, formerly of ICICI Bank, was named HDFC Bank MD and CEO for three years from 27 Oct 2026 after RBI approval. Sashidhar Jagdishan retired on 26 Oct 2026. Source: Business Today, 1 Oct 2026.",
+     "likely": 5,
+     "fact": "Anup Bagchi became HDFC Bank MD and CEO from 27 Oct 2026.",
+     "event_date": "2026-10-27",
+     "kind": "news",
+     "source_url": "https://www.businesstoday.in/latest/corporate/story/hdfc-bank-appoints-anup-bagchi-as-md-ceo-for-three-year-term-from-october-27-559151-2026-10-01",
+     "second_source_url": "https://www.deccanchronicle.com/amp/nation/rbi-approves-anup-bagchi-as-md-ceo-of-hdfc-bank-anup-saha-for-kotak-bank-1992272",
+     "confidence": "high"
+    },
+    {
+     "q": "Who has been named the next MD and CEO of Kotak Mahindra Bank, to take over from 1 January 2027?",
+     "options": [
+      "Anup Bagchi",
+      "Ashok Vaswani",
+      "Uday Kotak",
+      "Anup Saha"
+     ],
+     "answer": "D",
+     "explanation": "Anup Kumar Saha, an insider and former Bajaj Finance chief, succeeds Ashok Vaswani as Kotak Mahindra Bank MD and CEO from 1 Jan 2027 after RBI approval. Source: Deccan Chronicle, 2026.",
+     "likely": 4,
+     "fact": "Anup Saha will be Kotak Mahindra Bank MD and CEO from 1 Jan 2027.",
+     "event_date": "2026-11-01",
+     "kind": "news",
+     "source_url": "https://www.zawya.com/en/world/indias-kotak-mahindra-bank-names-insider-anup-kumar-saha-as-next-ceo-1459969",
+     "second_source_url": "https://www.outlookbusiness.com/amp/story/corporate/kotak-mahindra-bank-appoints-anup-saha-as-md-ceo-shares-rise",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who is the Managing Director and CEO of Canara Bank as of December 2026?",
+     "options": [
+      "K. Satyanarayana Raju",
+      "Asheesh Pandey",
+      "Brajesh Kumar Singh",
+      "Binod Kumar"
+     ],
+     "answer": "C",
+     "explanation": "Brajesh Kumar Singh, earlier an Executive Director at Indian Bank, was appointed Canara Bank MD and CEO with a term till April 2029. He succeeded K. Satyanarayana Raju. Source: Free Press Journal, 2026.",
+     "likely": 3,
+     "fact": "Brajesh Kumar Singh is Canara Bank MD and CEO.",
+     "event_date": "2026-06-01",
+     "kind": "news",
+     "source_url": "https://www.freepressjournal.in/business/canara-bank-gets-new-chief-brajesh-kumar-singh-takes-charge-as-md-ceo-till-april-2029",
+     "second_source_url": "https://www.peoplematters.in/news/appointments/brajesh-kumar-singh-named-md-and-ceo-of-canara-bank-until-2029-50044",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who is the MD and CEO of Union Bank of India, in office since 30 September 2025?",
+     "options": [
+      "Asheesh Pandey",
+      "Kalyan Kumar",
+      "Brajesh Kumar Singh",
+      "Binod Kumar"
+     ],
+     "answer": "A",
+     "explanation": "Asheesh Pandey, previously an Executive Director at Bank of Maharashtra, became Union Bank of India MD and CEO on 30 Sep 2025. Kalyan Kumar heads Central Bank of India from the same date. Source: psuconnect.in, 2025.",
+     "likely": 3,
+     "fact": "Asheesh Pandey is Union Bank of India MD and CEO.",
+     "event_date": "2025-09-30",
+     "kind": "static-news",
+     "source_url": "https://www.psuconnect.in/bank-news/indian-banking-leadership-reshuffle-november-december",
+     "second_source_url": "https://www.outlookbusiness.com/corporate/govt-clears-appointments-of-12-executive-directors-for-various-state-owned-banks",
+     "confidence": "medium"
+    },
+    {
+     "q": "As of December 2026, who is the Chairman of the State Bank of India?",
+     "options": [
+      "Dinesh Kumar Khara",
+      "C. S. Setty",
+      "Sanjay Malhotra",
+      "Challa Sreenivasulu"
+     ],
+     "answer": "B",
+     "explanation": "Challa Sreenivasulu Setty took over as SBI Chairman on 28 Aug 2024 for three years, replacing Dinesh Khara. SBI is headquartered in Mumbai. Source: Free Press Journal, 2024.",
+     "likely": 4,
+     "fact": "C. S. Setty is the SBI Chairman.",
+     "event_date": "2024-08-28",
+     "kind": "static-news",
+     "source_url": "https://www.freepressjournal.in/amp/business/government-appoints-cssetty-as-sbi-chairman-for-3-years",
+     "second_source_url": "https://www.business-standard.com/amp/specials/bs-events/bs-bfsi-summit-tuhin-kanta-pandey-to-c-s-setty-here-are-the-key-speakers-125102800007_1.html",
+     "confidence": "high"
+    },
+    {
+     "q": "Who is the Chairman of SEBI as of December 2026?",
+     "options": [
+      "Madhabi Puri Buch",
+      "Ajay Seth",
+      "Sanjay Malhotra",
+      "Tuhin Kanta Pandey"
+     ],
+     "answer": "D",
+     "explanation": "Tuhin Kanta Pandey, the 11th SEBI Chairman, took charge in March 2025 for three years. IRDAI Chairman is Ajay Seth. Source: Business Standard, 2025.",
+     "likely": 4,
+     "fact": "Tuhin Kanta Pandey is SEBI Chairman.",
+     "event_date": "2025-03-01",
+     "kind": "static-news",
+     "source_url": "https://staticgk-quizzes.blogspot.com/2026/02/whos-who-in-india-2026-list-of-new.html",
+     "second_source_url": "https://www.business-standard.com/amp/specials/bs-events/bs-bfsi-summit-tuhin-kanta-pandey-to-c-s-setty-here-are-the-key-speakers-125102800007_1.html",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who is the Chairman of the Insurance Regulatory and Development Authority of India (IRDAI), appointed for three years in 2025?",
+     "options": [
+      "Tuhin Kanta Pandey",
+      "Debasish Panda",
+      "Ajay Seth",
+      "Sivasubramanian Ramann"
+     ],
+     "answer": "C",
+     "explanation": "Ajay Seth, a former Economic Affairs Secretary, was appointed IRDAI Chairman for a three-year term from September 2025. IRDAI is headquartered in Hyderabad. Source: Business Standard, 24 Jul 2025.",
+     "likely": 3,
+     "fact": "Ajay Seth is IRDAI Chairman.",
+     "event_date": "2025-07-24",
+     "kind": "static-news",
+     "source_url": "https://www.business-standard.com/industry/news/ajay-seth-appointed-irdai-chairman-for-three-year-term-125072400850_1.html",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who was appointed the third Chief of Defence Staff (CDS) of India in May 2026, succeeding General Anil Chauhan?",
+     "options": [
+      "General Upendra Dwivedi",
+      "Lt Gen N. S. Raja Subramani",
+      "Lt Gen Dhiraj Seth",
+      "Admiral Krishna Swaminathan"
+     ],
+     "answer": "B",
+     "explanation": "Lt Gen N. S. Raja Subramani (retd) was named the third CDS, succeeding Gen Anil Chauhan on 31 May 2026. The first CDS was Gen Bipin Rawat. Source: Business Today, 9 May 2026.",
+     "likely": 4,
+     "fact": "N. S. Raja Subramani is the third CDS.",
+     "event_date": "2026-05-09",
+     "kind": "news",
+     "source_url": "https://www.businesstoday.in/india/story/lt-gen-ns-raja-subramani-named-new-cds-vice-admiral-swaminathan-to-lead-navy-530637-2026-05-09",
+     "second_source_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/lt-gen-ns-raja-subramani-appointed-3rd-cds/print_manually",
+     "confidence": "high"
+    },
+    {
+     "q": "Who succeeded Admiral Dinesh Kumar Tripathi as the Chief of the Naval Staff from 31 May 2026?",
+     "options": [
+      "Admiral Krishna Swaminathan",
+      "Admiral Karambir Singh",
+      "Air Chief Marshal A. P. Singh",
+      "Admiral R. Hari Kumar"
+     ],
+     "answer": "A",
+     "explanation": "Vice Admiral Krishna Swaminathan was appointed Navy chief, succeeding Adm Dinesh Kumar Tripathi on 31 May 2026. The Navy chief heads the Indian Navy; HQ is New Delhi. Source: Business Today, 9 May 2026.",
+     "likely": 4,
+     "fact": "Krishna Swaminathan became Navy chief on 31 May 2026.",
+     "event_date": "2026-05-31",
+     "kind": "news",
+     "source_url": "https://www.businesstoday.in/india/story/lt-gen-ns-raja-subramani-named-new-cds-vice-admiral-swaminathan-to-lead-navy-530637-2026-05-09",
+     "second_source_url": "https://www.indiatodayne.in/national/story/lt-gen-ns-raja-subramani-named-next-cds-vice-admiral-krishna-swaminathan-appointed-new-navy-chief-1389122-2026-05-09",
+     "confidence": "high"
+    },
+    {
+     "q": "Who took over as the 31st Chief of the Army Staff on 30 June 2026, succeeding General Upendra Dwivedi?",
+     "options": [
+      "Lt Gen N. S. Raja Subramani",
+      "Lt Gen Pratik Sharma",
+      "Lt Gen Ajai Singh",
+      "Lt Gen Dhiraj Seth"
+     ],
+     "answer": "D",
+     "explanation": "Lt Gen Dhiraj Seth succeeded Gen Upendra Dwivedi as Army chief when the latter retired on 30 June 2026. Source: Daily Pioneer, 2026.",
+     "likely": 3,
+     "fact": "Dhiraj Seth is the 31st Army chief from 30 Jun 2026.",
+     "event_date": "2026-06-30",
+     "kind": "news",
+     "source_url": "https://dailypioneer.com/news/slug-lite/lt-gen-dhiraj-seth-appointed-next-indian-army-chief-to-succeed-general-upendra-dwivedi",
+     "second_source_url": "https://www.business-standard.com/external-affairs-defence-security/news/govt-appoints-new-cds-navy-chief-amid-theatre-command-restructuring-push-126051000573_1.html",
+     "confidence": "medium"
+    },
+    {
+     "q": "As of December 2026, who is the Chief Justice of India?",
+     "options": [
+      "Justice B. R. Gavai",
+      "Justice Surya Kant",
+      "Justice Sanjiv Khanna",
+      "Justice P. S. Narasimha"
+     ],
+     "answer": "B",
+     "explanation": "Justice Surya Kant took oath as the 53rd CJI on 24 Nov 2025, succeeding B. R. Gavai, and retires on 9 Feb 2027. Source: SCC Online, 24 Nov 2025.",
+     "likely": 4,
+     "fact": "Surya Kant is the 53rd CJI, in office till 9 Feb 2027.",
+     "event_date": "2025-11-24",
+     "kind": "static-news",
+     "source_url": "https://www.scconline.com/blog/post/2025/11/24/justice-surya-kant-takes-oath-53rd-cji-profile/",
+     "second_source_url": "https://www.businesstoday.in/amp/india/story/justice-surya-kant-sworn-in-as-the-53rd-chief-justice-of-india-503369-2025-11-24",
+     "confidence": "high"
+    },
+    {
+     "q": "Who is the Comptroller and Auditor General (CAG) of India, sworn in on 21 November 2024?",
+     "options": [
+      "Girish Chandra Murmu",
+      "Rajiv Mehrishi",
+      "K. Sanjay Murthy",
+      "Gyanesh Kumar"
+     ],
+     "answer": "C",
+     "explanation": "K. Sanjay Murthy, a former Higher Education Secretary, was sworn in as CAG on 21 Nov 2024, succeeding G. C. Murmu. Audit Diwas is observed on 16 November. Source: CAG of India website.",
+     "likely": 3,
+     "fact": "K. Sanjay Murthy is the CAG.",
+     "event_date": "2024-11-21",
+     "kind": "static-news",
+     "source_url": "https://cag.gov.in/en/page-cag-of-india",
+     "second_source_url": "https://oneindia.com/india/who-is-k-sanjay-murthy-india-s-new-comptroller-and-auditor-general-011-3991155.html",
+     "confidence": "high"
+    },
+    {
+     "q": "Who is the Managing Director and CEO of LIC of India?",
+     "options": [
+      "R. Doraiswamy",
+      "Siddhartha Mohanty",
+      "R. Chander",
+      "Sanjay Malhotra"
+     ],
+     "answer": "A",
+     "explanation": "R. Doraiswamy is LIC's MD and CEO (asked in SBI PO 2026). R. Chander became an MD of LIC on 1 Dec 2025. LIC is headquartered in Mumbai. Source: IIFL, 2026.",
+     "likely": 3,
+     "fact": "R. Doraiswamy is MD and CEO of LIC.",
+     "event_date": "2026-01-01",
+     "kind": "static-news",
+     "source_url": "https://www.indiainfoline.com/news/companies/lic-appoints-r-doraiswamy-as-new-md-ceo",
+     "second_source_url": "https://www.psuconnect.in/bank-news/indian-banking-leadership-reshuffle-november-december",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who was named interim MD and CEO of Karnataka Bank from 16 November 2026 for up to two months?",
+     "options": [
+      "Raghavendra Srinivas Bhat",
+      "Pratap Singh",
+      "Mahesh Pai",
+      "Biji S. S."
+     ],
+     "answer": "D",
+     "explanation": "Karnataka Bank's board appointed Biji S. S. interim MD and CEO after Raghavendra Srinivas Bhat's tenure ended on 15 Nov 2026, with RBI approval. Source: People Matters, Nov 2026.",
+     "likely": 2,
+     "fact": "Biji S. S. is interim MD and CEO of Karnataka Bank from 16 Nov 2026.",
+     "event_date": "2026-11-15",
+     "kind": "news",
+     "source_url": "https://www.peoplematters.in/news/leadership/karnataka-bank-appoints-biji-ss-as-interim-md-and-ceo-for-two-months-53347",
+     "second_source_url": "https://www.investywise.com/?p=138284",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who is the Director-General of the World Trade Organization (WTO), whose second term began on 1 September 2025?",
+     "options": [
+      "Roberto Azevedo",
+      "Ngozi Okonjo-Iweala",
+      "Kristalina Georgieva",
+      "Tedros Adhanom Ghebreyesus"
+     ],
+     "answer": "B",
+     "explanation": "Ngozi Okonjo-Iweala, the first woman and first African WTO head, began a second four-year term on 1 Sep 2025. WTO is headquartered in Geneva. Source: WTO General Council, 2026.",
+     "likely": 3,
+     "fact": "Ngozi Okonjo-Iweala is WTO DG.",
+     "event_date": "2025-09-01",
+     "kind": "static-news",
+     "source_url": "https://www.wto.org/english/news_e/news26_e/gc_11mar26_315_e.htm",
+     "second_source_url": "https://www.gktoday.in/major-international-organisations-and-their-leadership-roles/",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who is the President of the World Bank Group, whose term runs from June 2023 to May 2028?",
+     "options": [
+      "David Malpass",
+      "Kristalina Georgieva",
+      "Ajay Banga",
+      "Masato Kanda"
+     ],
+     "answer": "C",
+     "explanation": "Ajay Banga became World Bank President in June 2023 for a five-year term. The IMF MD is Kristalina Georgieva; the ADB President is Masato Kanda. Source: Government of Japan (MOFA) list, 2026.",
+     "likely": 3,
+     "fact": "Ajay Banga is World Bank President.",
+     "event_date": "2023-06-02",
+     "kind": "static-news",
+     "source_url": "https://www.mofa.go.jp/mofaj/files/100141767.pdf",
+     "second_source_url": "https://www.gktoday.in/major-international-organisations-and-their-leadership-roles/",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who is the Managing Director of the International Monetary Fund (IMF), with a term running to September 2029?",
+     "options": [
+      "Kristalina Georgieva",
+      "Gita Gopinath",
+      "Christine Lagarde",
+      "Ngozi Okonjo-Iweala"
+     ],
+     "answer": "A",
+     "explanation": "Kristalina Georgieva has led the IMF since October 2019 and was reappointed to a term ending in September 2029. IMF is headquartered in Washington, D.C. Source: Government of Japan (MOFA) list, 2026.",
+     "likely": 3,
+     "fact": "Kristalina Georgieva is IMF MD.",
+     "event_date": "2024-10-01",
+     "kind": "static-news",
+     "source_url": "https://www.mofa.go.jp/mofaj/files/100141767.pdf",
+     "second_source_url": "https://www.gktoday.in/major-international-organisations-and-their-leadership-roles/",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who is the President of the Asian Development Bank (ADB), in office since 24 February 2025?",
+     "options": [
+      "Masatsugu Asakawa",
+      "Takehiko Nakao",
+      "Jin Liqun",
+      "Masato Kanda"
+     ],
+     "answer": "D",
+     "explanation": "Masato Kanda of Japan is the 11th ADB President since 24 Feb 2025. ADB is headquartered in Manila. Source: GKToday.",
+     "likely": 2,
+     "fact": "Masato Kanda is ADB President.",
+     "event_date": "2025-02-24",
+     "kind": "static-news",
+     "source_url": "https://www.gktoday.in/major-international-organisations-and-their-leadership-roles/",
+     "second_source_url": "https://www.mofa.go.jp/mofaj/files/100141767.pdf",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who is the Secretary-General of the United Nations as of 15 December 2026, before his term ends on 31 December 2026?",
+     "options": [
+      "Ban Ki-moon",
+      "Antonio Guterres",
+      "Kofi Annan",
+      "Rafael Grossi"
+     ],
+     "answer": "B",
+     "explanation": "Antonio Guterres's second term ends on 31 Dec 2026; the Security Council has been holding straw polls on candidates including Michelle Bachelet, Rafael Grossi and Rebeca Grynspan. UN HQ is in New York. Source: UN News / Al Jazeera, 30 Jul 2026.",
+     "likely": 4,
+     "fact": "Guterres is UN SG until 31 Dec 2026.",
+     "event_date": "2026-12-15",
+     "kind": "static-news",
+     "source_url": "https://un.org/en/sg-selection-and-appointment",
+     "second_source_url": "https://www.aljazeera.com/news/2026/7/30/un-launches-hunt-for-next-chief-amid-rising-challenges",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who succeeded Jitendra Gupta as Director General of the Department of Posts from 1 October 2026?",
+     "options": [
+      "Alok Pandey",
+      "Anita Karwal",
+      "Manisha Sinha",
+      "Neerja Sethi"
+     ],
+     "answer": "C",
+     "explanation": "Manisha Sinha took over as Director General (Postal Services) from 1 Oct 2026, succeeding Jitendra Gupta. Source: Indian Masterminds, Oct 2026.",
+     "likely": 1,
+     "fact": "Manisha Sinha is DG Postal Services from 1 Oct 2026.",
+     "event_date": "2026-10-01",
+     "kind": "news",
+     "source_url": "https://indianmasterminds.com/news/manisha-sinha-dg-postal-services-alok-pandey-member-financial-services-235872/",
+     "second_source_url": "",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "key": "ca-awards",
+   "name": "Awards, honours & books",
+   "questions": [
+    {
+     "q": "The Nobel Prize in Physics 2026 was awarded to Francis Halzen for his work on which observatory?",
+     "options": [
+      "LIGO",
+      "IceCube Neutrino Observatory",
+      "Large Hadron Collider",
+      "Event Horizon Telescope"
+     ],
+     "answer": "B",
+     "explanation": "Francis Halzen won the 2026 Physics Nobel (announced 6 Oct) for the IceCube Neutrino Observatory at the South Pole. Prize announcements are made in Stockholm. Source: Vajiram & Ravi, Oct 2026.",
+     "likely": 4,
+     "fact": "2026 Physics Nobel: Francis Halzen, IceCube.",
+     "event_date": "2026-10-06",
+     "kind": "news",
+     "source_url": "https://vajiramandravi.com/current-affairs/nobel-prize-2026/",
+     "second_source_url": "https://www.nobelprize.org/nobel_prizes/lists/all/index.html",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who won the Nobel Prize in Literature 2026?",
+     "options": [
+      "Han Kang",
+      "Jon Fosse",
+      "Anne Carson",
+      "Margaret Atwood"
+     ],
+     "answer": "C",
+     "explanation": "Canadian poet Anne Carson won the 2026 Literature Nobel, announced on 8 Oct 2026. Han Kang won in 2024 and Laszlo Krasznahorkai in 2025. Source: NobelPrize.org, Oct 2026.",
+     "likely": 4,
+     "fact": "Anne Carson won the 2026 Literature Nobel.",
+     "event_date": "2026-10-08",
+     "kind": "news",
+     "source_url": "https://www.nobelprize.org/uploads/2026/11/Slideshow_All_NobelPrizes_2026_NobelPrizeLessons.pdf",
+     "second_source_url": "https://vajiramandravi.com/current-affairs/nobel-prize-2026/",
+     "confidence": "medium"
+    },
+    {
+     "q": "The 2026 Nobel Peace Prize was awarded to which person?",
+     "options": [
+      "Maria Ressa",
+      "Narges Mohammadi",
+      "Denis Mukwege",
+      "Navanethem Pillay"
+     ],
+     "answer": "D",
+     "explanation": "South African jurist and former UN High Commissioner for Human Rights Navi Pillay won the 2026 Peace Nobel (announced 9 Oct). The Peace Prize is presented in Oslo. Source: Vajiram & Ravi, Oct 2026.",
+     "likely": 4,
+     "fact": "Navi Pillay won the 2026 Nobel Peace Prize.",
+     "event_date": "2026-10-09",
+     "kind": "news",
+     "source_url": "https://vajiramandravi.com/current-affairs/nobel-prize-2026/",
+     "second_source_url": "https://www.newtimes.co.rw/article/39778/news/international/who-are-the-nobel-prize-winners-of-2026/amp",
+     "confidence": "medium"
+    },
+    {
+     "q": "The 2026 Nobel Prize in Physiology or Medicine was awarded for discoveries concerning which technique?",
+     "options": [
+      "Optogenetics",
+      "CRISPR gene editing",
+      "mRNA vaccines",
+      "Immune checkpoint therapy"
+     ],
+     "answer": "A",
+     "explanation": "Karl Deisseroth, Peter Hegemann and Georg Nagel won for light-gated ion channels, i.e. optogenetics (announced 5 Oct 2026). Source: Vajiram & Ravi, Oct 2026.",
+     "likely": 3,
+     "fact": "2026 Medicine Nobel was for optogenetics.",
+     "event_date": "2026-10-05",
+     "kind": "news",
+     "source_url": "https://vajiramandravi.com/current-affairs/nobel-prize-2026/",
+     "second_source_url": "https://www.nobelprize.org/nobel_prizes/lists/all/index.html",
+     "confidence": "medium"
+    },
+    {
+     "q": "The 2026 Nobel Prize in Chemistry was shared by Kenso Soai and which other scientist?",
+     "options": [
+      "Carolyn Bertozzi",
+      "Frances Arnold",
+      "Henri B. Kagan",
+      "Benjamin List"
+     ],
+     "answer": "C",
+     "explanation": "Henri B. Kagan and Kenso Soai won for non-linear effects and autocatalysis in asymmetric synthesis (announced 7 Oct 2026). Source: Vajiram & Ravi, Oct 2026.",
+     "likely": 3,
+     "fact": "Kagan and Soai shared the 2026 Chemistry Nobel.",
+     "event_date": "2026-10-07",
+     "kind": "news",
+     "source_url": "https://vajiramandravi.com/current-affairs/nobel-prize-2026/",
+     "second_source_url": "https://www.nobelprize.org/nobel_prizes/lists/all/index.html",
+     "confidence": "medium"
+    },
+    {
+     "q": "The 2026 Nobel Memorial Prize in Economic Sciences was shared by Robert E. Hall and which other economist?",
+     "options": [
+      "Daron Acemoglu",
+      "Michael Woodford",
+      "Joel Mokyr",
+      "Ben Bernanke"
+     ],
+     "answer": "B",
+     "explanation": "Robert E. Hall and Michael Woodford won (announced 12 Oct 2026) for models that help governments and central banks manage economic fluctuations. Source: NobelPrize.org / Vajiram & Ravi, Oct 2026.",
+     "likely": 3,
+     "fact": "Hall and Woodford won the 2026 Economics Nobel.",
+     "event_date": "2026-10-12",
+     "kind": "news",
+     "source_url": "https://vajiramandravi.com/current-affairs/nobel-prize-2026/",
+     "second_source_url": "https://www.nobelprize.org/nobel_prizes/lists/all/index.html",
+     "confidence": "medium"
+    },
+    {
+     "q": "The 2026 Booker Prize for Fiction was won by which author, at 81 the oldest winner?",
+     "options": [
+      "Kiran Desai",
+      "Ian McEwan",
+      "David Szalay",
+      "M. John Harrison"
+     ],
+     "answer": "D",
+     "explanation": "M. John Harrison won for 'The End of Everything' (announced 9 Nov 2026 in London). He is the first science fiction writer to win. Source: The Star, 10 Nov 2026.",
+     "likely": 5,
+     "fact": "M. John Harrison won the 2026 Booker for The End of Everything.",
+     "event_date": "2026-11-09",
+     "kind": "news",
+     "source_url": "https://www.thestar.com.my/news/world/2026/11/10/british-writer-john-harrison-wins-2026-booker-prize-for-039the-end-of-everything039",
+     "second_source_url": "https://www.nobelprize.org/nobel_prizes/lists/all/index.html",
+     "confidence": "medium"
+    },
+    {
+     "q": "What is the prize money of the Booker Prize for Fiction won by M. John Harrison in November 2026?",
+     "options": [
+      "GBP 50,000",
+      "GBP 25,000",
+      "GBP 100,000",
+      "GBP 10,000"
+     ],
+     "answer": "A",
+     "explanation": "The Booker Prize carries GBP 50,000 for the winner. The 2026 winner was announced on 9 Nov 2026. Source: The Star, 10 Nov 2026.",
+     "likely": 4,
+     "fact": "Booker Prize money is GBP 50,000.",
+     "event_date": "2026-11-09",
+     "kind": "static-news",
+     "source_url": "https://www.thestar.com.my/news/world/2026/11/10/british-writer-john-harrison-wins-2026-booker-prize-for-039the-end-of-everything039",
+     "second_source_url": "https://www.nobelprize.org/nobel_prizes/lists/all/index.html",
+     "confidence": "medium"
+    },
+    {
+     "q": "The 60th Jnanpith Award (for 2025), announced in March 2026, was given to which Tamil poet and lyricist?",
+     "options": [
+      "Gulzar",
+      "R. Vairamuthu",
+      "Vinod Kumar Shukla",
+      "Perumal Murugan"
+     ],
+     "answer": "B",
+     "explanation": "R. Vairamuthu got the 60th Jnanpith, the first Tamil poet to do so and only the third Tamil writer. The Jnanpith is India's highest literary award. Source: Drishti IAS, Mar 2026.",
+     "likely": 4,
+     "fact": "Vairamuthu won the 60th Jnanpith Award.",
+     "event_date": "2026-03-14",
+     "kind": "news",
+     "source_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/60th-jnanpith-award/print_manually",
+     "second_source_url": "https://www.gktoday.in/r-vairamuthu-awarded-2025-jnanpith-honour",
+     "confidence": "high"
+    },
+    {
+     "q": "Mamta Kalia won the Sahitya Akademi Award 2025 (announced March 2026) in which language?",
+     "options": [
+      "Urdu",
+      "Bengali",
+      "Hindi",
+      "Maithili"
+     ],
+     "answer": "C",
+     "explanation": "Mamta Kalia won in Hindi for her memoir 'Jeete Jee Allahabad'; 24 writers were honoured. The award carries Rs 1 lakh. Source: Outlook India, Mar 2026.",
+     "likely": 3,
+     "fact": "Mamta Kalia won the Hindi Sahitya Akademi Award 2025.",
+     "event_date": "2026-03-16",
+     "kind": "news",
+     "source_url": "https://www.outlookindia.com/national/navtej-sarna-mamta-kalia-among-24-winners-of-sahitya-akademi-awards-2025",
+     "second_source_url": "https://theprint.in/india/sahitya-akademi-awards-24-writers-honoured-including-mamta-kalia-ex-diplomat-navtej-sarna/2880559",
+     "confidence": "medium"
+    },
+    {
+     "q": "What was the cash prize of the Sahitya Akademi Awards 2025, announced in March 2026?",
+     "options": [
+      "Rs 50,000",
+      "Rs 5,00,000",
+      "Rs 11,00,000",
+      "Rs 1,00,000"
+     ],
+     "answer": "D",
+     "explanation": "Each winner receives a plaque, a shawl and Rs 1 lakh. 24 languages were covered. Source: News On Air, 16 Mar 2026.",
+     "likely": 2,
+     "fact": "Sahitya Akademi Award carries Rs 1 lakh.",
+     "event_date": "2026-03-16",
+     "kind": "static-news",
+     "source_url": "https://www.newsonair.gov.in/sahitya-akademi-announces-winners-of-sahitya-akademi-awards-2025-in-24-indian-languages",
+     "second_source_url": "https://www.outlookindia.com/national/navtej-sarna-mamta-kalia-among-24-winners-of-sahitya-akademi-awards-2025",
+     "confidence": "medium"
+    },
+    {
+     "q": "In the National Sports Awards announced on 18 August 2026 (2025 cycle), which highest sports honour was not awarded to anyone?",
+     "options": [
+      "Arjuna Award",
+      "Major Dhyan Chand Khel Ratna",
+      "Dronacharya Award",
+      "Maulana Abul Kalam Azad Trophy"
+     ],
+     "answer": "B",
+     "explanation": "No Khel Ratna was given, only the third time it was left vacant after 2008 and 2014. Hockey's Hardik Singh was the sole nominee; 17 Arjuna awards were given. Source: The Print / Adda247, Aug 2026.",
+     "likely": 5,
+     "fact": "Khel Ratna was not awarded in the 2025 cycle.",
+     "event_date": "2026-08-18",
+     "kind": "news",
+     "source_url": "https://theprint.in/sport/no-khel-ratna-for-2025-tejaswin-divya-and-gayatri-gopichand-among-arjuna-awardees/3018100/",
+     "second_source_url": "https://currentaffairs.adda247.com/president-droupadi-murmu-presents-national-sports-awards-tejaswin-shankar-divya-deshmukh-win-arjuna-award/",
+     "confidence": "medium"
+    },
+    {
+     "q": "Divya Deshmukh, who received the Arjuna Award in the National Sports Awards 2025, is a player of which sport?",
+     "options": [
+      "Chess",
+      "Badminton",
+      "Shooting",
+      "Boxing"
+     ],
+     "answer": "A",
+     "explanation": "Chess player Divya Deshmukh was among the Arjuna awardees, along with decathlete Tejaswin Shankar and badminton's Gayatri Gopichand. The President presented the awards in Nov 2026. Source: Adda247, 2026.",
+     "likely": 3,
+     "fact": "Divya Deshmukh (chess) won the Arjuna Award.",
+     "event_date": "2026-08-18",
+     "kind": "news",
+     "source_url": "https://currentaffairs.adda247.com/president-droupadi-murmu-presents-national-sports-awards-tejaswin-shankar-divya-deshmukh-win-arjuna-award/",
+     "second_source_url": "https://www.mykhel.com/more-sports/national-sports-awards-2025-announced-tejaswin-divya-gayatri-treesa-among-arjuna-awardees-450533.html",
+     "confidence": "medium"
+    },
+    {
+     "q": "Bo Kyi, a 2026 Ramon Magsaysay Award winner announced on 31 August 2026, is from which country?",
+     "options": [
+      "Singapore",
+      "Bangladesh",
+      "Thailand",
+      "Myanmar"
+     ],
+     "answer": "D",
+     "explanation": "The 2026 awardees are Tommy Koh (Singapore), Runa Khan (Bangladesh) and Bo Kyi (Myanmar). The awards were presented in Manila on 15 Nov 2026. Source: AP, 31 Aug 2026.",
+     "likely": 3,
+     "fact": "Bo Kyi of Myanmar won the 2026 Magsaysay Award.",
+     "event_date": "2026-08-31",
+     "kind": "news",
+     "source_url": "https://mb.com.ph/2026/08/31/3-transformative-leaders-named-2026-ramon-magsaysay-awardees",
+     "second_source_url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/08/31/singapore-diplomat-myanmar-activist-and-bangladeshi-aid-giver-win-magsaysay-awards",
+     "confidence": "high"
+    },
+    {
+     "q": "Who won the men's Ballon d'Or 2026, announced on 26 October 2026?",
+     "options": [
+      "Kylian Mbappe",
+      "Lamine Yamal",
+      "Harry Kane",
+      "Ousmane Dembele"
+     ],
+     "answer": "C",
+     "explanation": "Harry Kane won, the first Englishman since Michael Owen in 2001, ahead of Mbappe and Yamal. Alexia Putellas won the women's award for the third time. Source: TheScore, Oct 2026.",
+     "likely": 4,
+     "fact": "Harry Kane won the 2026 Ballon d'Or.",
+     "event_date": "2026-10-26",
+     "kind": "news",
+     "source_url": "https://www.thescore.com/news/3635375/2026-ballon-d-or-kane-ends-englands-drought-putellas-claims-3-rd-trophy",
+     "second_source_url": "https://heavy.com/sports/soccer/harry-kane-wins-2026-ballon-dor/",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who won the women's Ballon d'Or 2026, her third title?",
+     "options": [
+      "Aitana Bonmati",
+      "Alexia Putellas",
+      "Ada Hegerberg",
+      "Lucy Bronze"
+     ],
+     "answer": "B",
+     "explanation": "Alexia Putellas of Barcelona took her third Ballon d'Or Feminin on 26 Oct 2026 in London. Harry Kane won the men's award. Source: TheScore, Oct 2026.",
+     "likely": 3,
+     "fact": "Alexia Putellas won the 2026 women's Ballon d'Or.",
+     "event_date": "2026-10-26",
+     "kind": "news",
+     "source_url": "https://www.thescore.com/news/3635375/2026-ballon-d-or-kane-ends-englands-drought-putellas-claims-3-rd-trophy",
+     "second_source_url": "https://m.allfootballapp.com/amp/news/La-Liga/2026-Ballon-dOr-Awards-Roundup-Kane-claims-top-prize-Yamal-wins-third-straight-Kopa-Trophy/5734596",
+     "confidence": "medium"
+    },
+    {
+     "q": "Miss Universe 2026 (75th edition, November 2026) was won by Jennifer Barreto of which country?",
+     "options": [
+      "Puerto Rico",
+      "Mexico",
+      "Philippines",
+      "Venezuela"
+     ],
+     "answer": "A",
+     "explanation": "Jennifer Barreto of Puerto Rico was crowned in San Juan, reportedly the first mother to win. She succeeded Fatima Bosch of Mexico. India missed the top 12. Source: Khaleej Times, Nov 2026.",
+     "likely": 4,
+     "fact": "Jennifer Barreto (Puerto Rico) is Miss Universe 2026.",
+     "event_date": "2026-11-25",
+     "kind": "news",
+     "source_url": "https://www.khaleejtimes.com/miss-universe-2026-pageant-winner-puerto-rico",
+     "second_source_url": "https://abc11.com/story/miss-universe-jennifer-barreto-puerto-rico-crowned-winner-another-turbulent-year-worlds-biggest-pageant/20078920/",
+     "confidence": "high"
+    },
+    {
+     "q": "Joheirry Mola, who won Miss World 2026 (73rd edition) on 5 September 2026, represented which country?",
+     "options": [
+      "Spain",
+      "Malaysia",
+      "Dominican Republic",
+      "India"
+     ],
+     "answer": "C",
+     "explanation": "Joheirry Mola of the Dominican Republic won in Vietnam; Spain's Elisabeth Reynes was first runner-up. Source: Khaleej Times, Sep 2026.",
+     "likely": 3,
+     "fact": "Joheirry Mola (Dominican Republic) is Miss World 2026.",
+     "event_date": "2026-09-05",
+     "kind": "news",
+     "source_url": "https://www.khaleejtimes.com/world/miss-world-2026-dominican-republic-joheirry-mola-wins?amp=1",
+     "second_source_url": "https://www.complex.com/pop-culture/a/bernadette-giacomazzo/miss-dominican-republic-miss-world-2026",
+     "confidence": "medium"
+    },
+    {
+     "q": "The Golden Peacock at the 57th IFFI, Goa (closed 28 November 2026), was won by which film?",
+     "options": [
+      "Visitation",
+      "Kantara: Chapter 1",
+      "Article 370",
+      "Aqui"
+     ],
+     "answer": "D",
+     "explanation": "'Aqui' directed by Tiago Guedes won the Golden Peacock; Rishab Shetty won Best Actor for 'Kantara: Chapter 1'. Source: GKToday, 28 Nov 2026.",
+     "likely": 3,
+     "fact": "Aqui won the Golden Peacock at IFFI 2026.",
+     "event_date": "2026-11-28",
+     "kind": "news",
+     "source_url": "https://www.gktoday.in/iffi-2026-announces-winners-at-goa-closing-ceremony/",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "Which actor was honoured with the Padma Vibhushan posthumously in the Padma Awards 2026?",
+     "options": [
+      "Mammootty",
+      "Dharmendra",
+      "Rohit Sharma",
+      "Vijay Amritraj"
+     ],
+     "answer": "B",
+     "explanation": "Dharmendra received the Padma Vibhushan posthumously; Mammootty and Alka Yagnik got Padma Bhushan. 131 Padma awards were announced on 25 Jan 2026. Source: Outlook India, Jan 2026.",
+     "likely": 3,
+     "fact": "Dharmendra got the Padma Vibhushan 2026 posthumously.",
+     "event_date": "2026-01-25",
+     "kind": "news",
+     "source_url": "https://www.outlookindia.com/art-entertainment/padma-awards-2026-dharmendra-rohit-sharma-among-top-honourees",
+     "second_source_url": "https://www.manoramayearbook.in/current-affairs/india/2026/01/27/padma-awards-2026-full-list-of-winners.html",
+     "confidence": "medium"
+    },
+    {
+     "q": "How many Padma Awards were announced on 25 January 2026?",
+     "options": [
+      "139",
+      "106",
+      "125",
+      "131"
+     ],
+     "answer": "D",
+     "explanation": "The list had 5 Padma Vibhushan, 13 Padma Bhushan and 113 Padma Shri awards, totalling 131. Source: Millennium Post, Jan 2026.",
+     "likely": 2,
+     "fact": "131 Padma awards were announced in 2026.",
+     "event_date": "2026-01-25",
+     "kind": "news",
+     "source_url": "https://www.millenniumpost.in/big-stories/govt-announces-131-padma-awards-spanning-grassroots-heroes-icons-645626",
+     "second_source_url": "https://www.manoramayearbook.in/current-affairs/india/2026/01/27/padma-awards-2026-full-list-of-winners.html",
+     "confidence": "medium"
+    },
+    {
+     "q": "In which city is the Nobel Peace Prize presented every year?",
+     "options": [
+      "Oslo",
+      "Stockholm",
+      "Copenhagen",
+      "Geneva"
+     ],
+     "answer": "A",
+     "explanation": "The Peace Prize is presented in Oslo; the other Nobel Prizes in Stockholm. The 2026 Peace Prize went to Navi Pillay. Source: NobelPrize.org.",
+     "likely": 3,
+     "fact": "The Nobel Peace Prize is presented in Oslo.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.nobelprize.org/prizes/info/all-nobel-prizes/",
+     "second_source_url": "https://www.nobelprize.org/nobel_prizes/lists/all/index.html",
+     "confidence": "high"
+    },
+    {
+     "q": "The Ramon Magsaysay Award, whose 2026 winners were announced in August, is given by a foundation based in which city?",
+     "options": [
+      "Jakarta",
+      "Bangkok",
+      "Manila",
+      "Singapore"
+     ],
+     "answer": "C",
+     "explanation": "The Ramon Magsaysay Award Foundation is in Manila, and the 2026 ceremony was held at the Metropolitan Theater there on 15 Nov. Source: Manila Bulletin, 31 Aug 2026.",
+     "likely": 2,
+     "fact": "Magsaysay Award Foundation is in Manila.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://mb.com.ph/2026/08/31/3-transformative-leaders-named-2026-ramon-magsaysay-awardees",
+     "second_source_url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/08/31/singapore-diplomat-myanmar-activist-and-bangladeshi-aid-giver-win-magsaysay-awards",
+     "confidence": "medium"
+    },
+    {
+     "q": "Which former President of India's autobiography 'Triumph of the Indian Republic: My Life, My Struggles' was released by PM Modi on 12 August 2026?",
+     "options": [
+      "Pranab Mukherjee",
+      "Pratibha Patil",
+      "Ram Nath Kovind",
+      "A. P. J. Abdul Kalam"
+     ],
+     "answer": "C",
+     "explanation": "PM Modi released Ram Nath Kovind's autobiography at Vigyan Bhavan, New Delhi. Kovind was the 14th President of India. Source: GKToday, Aug 2026.",
+     "likely": 4,
+     "fact": "Kovind wrote 'Triumph of the Indian Republic'.",
+     "event_date": "2026-08-12",
+     "kind": "news",
+     "source_url": "https://www.gktoday.in/pm-modi-releases-ram-nath-kovinds-autobiography/",
+     "second_source_url": "https://newsarenaindia.com/nation/at-ex-prez-kovind-s-book-launch-pm-asks-youth-read-autobiograhies/84442",
+     "confidence": "high"
+    },
+    {
+     "q": "Who is the author of the book 'Apnapan', launched on 26 May 2026 with personal insights into PM Modi's leadership?",
+     "options": [
+      "Amit Shah",
+      "Shivraj Singh Chouhan",
+      "Rajnath Singh",
+      "Nitin Gadkari"
+     ],
+     "answer": "B",
+     "explanation": "Union Agriculture Minister Shivraj Singh Chouhan wrote 'Apnapan', launched at the NASC Complex, Pusa, New Delhi. Source: Devdiscourse, May 2026.",
+     "likely": 3,
+     "fact": "Shivraj Singh Chouhan authored Apnapan.",
+     "event_date": "2026-05-26",
+     "kind": "news",
+     "source_url": "https://www.devdiscourse.com/article/law-order/3908227-shivraj-singh-briefs-new-book-apnapan-offering-personal-insights-into-pm-modis-leadership",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who released a commemorative book on Operation Sindoor, with testimonies of 100 service personnel, on 29 May 2026?",
+     "options": [
+      "Rajnath Singh",
+      "Narendra Modi",
+      "S. Jaishankar",
+      "General Anil Chauhan"
+     ],
+     "answer": "A",
+     "explanation": "Defence Minister Rajnath Singh released the volume on 29 May 2026. Operation Sindoor was India's May 2025 strike on terror camps. Source: Organiser, 29 May 2026.",
+     "likely": 3,
+     "fact": "Rajnath Singh released the Operation Sindoor book.",
+     "event_date": "2026-05-29",
+     "kind": "news",
+     "source_url": "https://organiser.org/2026/05/29/355741/bharat/rajnath-singh-releases-commemorative-book-on-operation-sindoor-chronicles-unparalleled-valour-of-the-indian-soldiers/amp/",
+     "second_source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2266570",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who is the author of the novel 'Crimson Spring', which won the Sahitya Akademi Award 2025 in English?",
+     "options": [
+      "Amitav Ghosh",
+      "Vikram Seth",
+      "Jerry Pinto",
+      "Navtej Sarna"
+     ],
+     "answer": "D",
+     "explanation": "Former diplomat Navtej Sarna won for 'Crimson Spring'; Mamta Kalia won in Hindi. Source: Outlook India, Mar 2026.",
+     "likely": 3,
+     "fact": "Navtej Sarna wrote Crimson Spring.",
+     "event_date": "2026-03-16",
+     "kind": "news",
+     "source_url": "https://www.outlookindia.com/national/navtej-sarna-mamta-kalia-among-24-winners-of-sahitya-akademi-awards-2025",
+     "second_source_url": "https://theprint.in/india/sahitya-akademi-awards-24-writers-honoured-including-mamta-kalia-ex-diplomat-navtej-sarna/2880559",
+     "confidence": "medium"
+    },
+    {
+     "q": "'The End of Everything', the 2026 Booker Prize winner, is the work of a writer known mainly for which genre?",
+     "options": [
+      "Crime fiction",
+      "Science fiction",
+      "Historical romance",
+      "Travel writing"
+     ],
+     "answer": "B",
+     "explanation": "M. John Harrison, 81, is the first science fiction writer to win the Booker. Source: The Star, 10 Nov 2026.",
+     "likely": 2,
+     "fact": "Harrison is the first sci-fi writer to win Booker.",
+     "event_date": "2026-11-09",
+     "kind": "news",
+     "source_url": "https://www.thestar.com.my/news/world/2026/11/10/british-writer-john-harrison-wins-2026-booker-prize-for-039the-end-of-everything039",
+     "second_source_url": "",
+     "confidence": "medium"
+    }
+   ]
+  }
+ ]
+}

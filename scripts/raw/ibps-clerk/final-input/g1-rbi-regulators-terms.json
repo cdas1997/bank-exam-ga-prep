@@ -1,0 +1,1364 @@
+{
+ "questions": [
+  {
+   "id": "542c7cb202",
+   "q": "By how many basis points did the RBI raise the repo rate on 4 December 2026?",
+   "options": [
+    "25 bps",
+    "35 bps",
+    "50 bps",
+    "75 bps"
+   ],
+   "answer": "C",
+   "explanation": "The hike of 50 bps took repo from 5.50% to 6.00%, its largest since 2022. In October 2026 the hike was 25 bps. Source: RBI, 4 Dec 2026.",
+   "likely": 5,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-04"
+  },
+  {
+   "id": "a3ec7a4ee5",
+   "q": "As of December 2026, the Standing Deposit Facility (SDF) rate is:",
+   "options": [
+    "6.25%",
+    "5.75%",
+    "6.00%",
+    "5.50%"
+   ],
+   "answer": "B",
+   "explanation": "SDF is 25 bps below the repo rate, so 5.75%. MSF and Bank Rate are 6.25%. Source: RBI, 4 Dec 2026.",
+   "likely": 5,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-04"
+  },
+  {
+   "id": "f2a351d0d2",
+   "q": "After the MPC of 2-4 December 2026, the Marginal Standing Facility (MSF) rate stands at:",
+   "options": [
+    "5.75%",
+    "6.00%",
+    "6.25%",
+    "6.50%"
+   ],
+   "answer": "C",
+   "explanation": "MSF is 25 bps above the repo rate: 6.25%. The Bank Rate is aligned with it. Source: RBI, 4 Dec 2026.",
+   "likely": 5,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-04"
+  },
+  {
+   "id": "900dadfa29",
+   "q": "In its December 2026 policy, the RBI's monetary policy stance is:",
+   "options": [
+    "Withdrawal of accommodation",
+    "Accommodative",
+    "Neutral",
+    "Calibrated tightening"
+   ],
+   "answer": "D",
+   "explanation": "The stance was retained as calibrated tightening; it had been changed from neutral in October 2026. Prof. Ram Singh preferred a neutral stance. Source: RBI, 4 Dec 2026.",
+   "likely": 5,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-04"
+  },
+  {
+   "id": "b231a4fc41",
+   "q": "The RBI's real GDP growth projection for 2026-27, announced on 4 December 2026, is:",
+   "options": [
+    "6.8%",
+    "7.9%",
+    "7.5%",
+    "7.1%"
+   ],
+   "answer": "C",
+   "explanation": "The projection was raised from 7.1% in October to 7.5%. Q2 FY27 actual growth was 7.9%. Source: RBI, 4 Dec 2026.",
+   "likely": 5,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-04"
+  },
+  {
+   "id": "48b7efdbd7",
+   "q": "The Reserve Bank of India was established on:",
+   "options": [
+    "1 April 1934",
+    "1 April 1935",
+    "26 January 1950",
+    "1 January 1949"
+   ],
+   "answer": "B",
+   "explanation": "It was set up under the RBI Act, 1934. It was nationalised on 1 January 1949. Source: RBI.",
+   "likely": 5,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "28af05ab34",
+   "q": "Headline CPI inflation in October 2026, cited in the RBI's December policy, was:",
+   "options": [
+    "6.8%",
+    "5.5%",
+    "6.1%",
+    "4.5%"
+   ],
+   "answer": "C",
+   "explanation": "CPI rose to 6.1% from 5.5% in September, breaching the 6% upper tolerance level for the first time in two years. The inflation target is 4% with a 2% band either side. Source: RBI, 4 Dec 2026.",
+   "likely": 4,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-04"
+  },
+  {
+   "id": "991e57c12a",
+   "q": "Which member of the MPC voted for a 25 bps hike instead of 50 bps on 4 December 2026?",
+   "options": [
+    "Prof. Ram Singh",
+    "Dr. Nagesh Kumar",
+    "Dr. Poonam Gupta",
+    "Saugata Bhattacharya"
+   ],
+   "answer": "B",
+   "explanation": "The decision was 5-1; Dr. Nagesh Kumar preferred 25 bps. Prof. Ram Singh voted for 50 bps but preferred a neutral stance. Source: RBI, 4 Dec 2026.",
+   "likely": 4,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-04"
+  },
+  {
+   "id": "f745bd8d05",
+   "q": "As of December 2026, the minimum Cash Reserve Ratio (CRR) for commercial banks is:",
+   "options": [
+    "3.0%",
+    "3.5%",
+    "4.0%",
+    "3.75%"
+   ],
+   "answer": "A",
+   "explanation": "CRR was cut in phases to 3.0% of NDTL from the fortnight beginning 29 Nov 2025. SLR stays at 18%. Source: RBI CRR and SLR Directions, updated 27 Nov 2026.",
+   "likely": 4,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "2026-11-27"
+  },
+  {
+   "id": "a6907cf14b",
+   "q": "As of December 2026, the Statutory Liquidity Ratio (SLR) for commercial banks is:",
+   "options": [
+    "20%",
+    "21.5%",
+    "16%",
+    "18%"
+   ],
+   "answer": "D",
+   "explanation": "SLR is 18% of NDTL; the RBI may specify it up to 40%. CRR is 3%. Source: RBI CRR and SLR Directions, updated 27 Nov 2026.",
+   "likely": 4,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "2026-11-27"
+  },
+  {
+   "id": "29a2f8f2f4",
+   "q": "Which of the following was announced on 4 December 2026 for banks in the RBI's Statement on Developmental and Regulatory Policies?",
+   "options": [
+    "Banks barred from issuing AT1 bonds",
+    "CRR raised to 3.5%",
+    "Banks may issue general-purpose bonds in India",
+    "Banks must cut MCLR by 25 bps"
+   ],
+   "answer": "C",
+   "explanation": "Banks can now issue general-purpose bonds subject to guardrails, in addition to regulatory-capital and infrastructure bonds; draft directions will follow. Source: RBI, 4 Dec 2026.",
+   "likely": 4,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-04"
+  },
+  {
+   "id": "efabb45c4f",
+   "q": "The RBI's 4 December 2026 announcement on a Single Access Route concerns investment by:",
+   "options": [
+    "NRIs in bank deposits",
+    "Banks in government securities",
+    "FPIs in corporate debt securities",
+    "FPIs in equity shares"
+   ],
+   "answer": "C",
+   "explanation": "The Single Access Route replaces the General Route and Voluntary Retention Route for fresh FPI investment in corporate debt, with no investment ceilings. Source: RBI, 4 Dec 2026.",
+   "likely": 4,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-04"
+  },
+  {
+   "id": "42489787b4",
+   "q": "RBI's list of D-SIBs released on 23 November 2026 includes SBI, HDFC Bank and:",
+   "options": [
+    "ICICI Bank",
+    "Punjab National Bank",
+    "Axis Bank",
+    "Bank of Baroda"
+   ],
+   "answer": "A",
+   "explanation": "Same three banks as in 2025; data as of 31 March 2026. D-SIBs must hold extra CET1 over the capital conservation buffer. Source: RBI, 23 Nov 2026.",
+   "likely": 4,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-11-23"
+  },
+  {
+   "id": "14e954f040",
+   "q": "In the 2026 D-SIB list, which bank is placed in the highest bucket (Bucket 4)?",
+   "options": [
+    "Punjab National Bank",
+    "HDFC Bank",
+    "ICICI Bank",
+    "State Bank of India"
+   ],
+   "answer": "D",
+   "explanation": "SBI's additional CET1 requirement is 0.80% of RWA. HDFC Bank is in Bucket 2 (0.40%). Source: RBI, 23 Nov 2026.",
+   "likely": 4,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-11-23"
+  },
+  {
+   "id": "04af18709b",
+   "q": "Under the RBI's Domestic Money Transfer Directions, 2026 (11 November 2026), the cash pay-out limit per transaction is:",
+   "options": [
+    "Rs 5,000",
+    "Rs 25,000",
+    "Rs 50,000",
+    "Rs 10,000"
+   ],
+   "answer": "D",
+   "explanation": "The monthly cap is Rs 25,000 per beneficiary. The directions repeal the 2011 and July 2024 circulars. Source: RBI, 11 Nov 2026.",
+   "likely": 4,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-11-11"
+  },
+  {
+   "id": "9d6d8b70c9",
+   "q": "Under the RBI Domestic Money Transfer Directions, 2026, the monthly limit of cash pay-out per beneficiary is:",
+   "options": [
+    "Rs 50,000",
+    "Rs 25,000",
+    "Rs 1,00,000",
+    "Rs 10,000"
+   ],
+   "answer": "B",
+   "explanation": "The per-transaction cash pay-out limit is Rs 10,000. Source: RBI, 11 Nov 2026.",
+   "likely": 4,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-11-11"
+  },
+  {
+   "id": "fd64c0679f",
+   "q": "The Reserve Bank of India was nationalised in:",
+   "options": [
+    "1949",
+    "1955",
+    "1935",
+    "1969"
+   ],
+   "answer": "A",
+   "explanation": "Nationalisation on 1 January 1949 made the Government fully the owner. 14 major banks were nationalised in 1969. Source: RBI.",
+   "likely": 4,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "7db40d51b4",
+   "q": "The Reserve Bank of India was set up under which Act?",
+   "options": [
+    "Companies Act, 1956",
+    "Banking Regulation Act, 1949",
+    "FEMA, 1999",
+    "Reserve Bank of India Act, 1934"
+   ],
+   "answer": "D",
+   "explanation": "The Act came into force in 1935. Banking Regulation Act is of 1949. Source: RBI.",
+   "likely": 4,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "45047337fc",
+   "q": "The Standing Deposit Facility (SDF) rate is set relative to the repo rate at:",
+   "options": [
+    "25 bps above",
+    "25 bps below",
+    "50 bps below",
+    "50 bps above"
+   ],
+   "answer": "B",
+   "explanation": "MSF is 25 bps above repo, so the corridor is 5.75% to 6.25% around repo 6.00% as of Dec 2026. Source: RBI, 4 Dec 2026.",
+   "likely": 4,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "2026-12-04"
+  },
+  {
+   "id": "31b50ff82c",
+   "q": "As of December 2026, the RBI's inflation target under the flexible inflation targeting framework has an upper tolerance level of:",
+   "options": [
+    "6%",
+    "7%",
+    "5%",
+    "8%"
+   ],
+   "answer": "A",
+   "explanation": "Target is 4% with a band of 2-6%. October 2026 CPI of 6.1% breached the upper limit. Source: RBI, 4 Dec 2026.",
+   "likely": 4,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "2026-12-04"
+  },
+  {
+   "id": "3faba6bdec",
+   "q": "Which MPC member preferred a neutral stance in the December 2026 policy, differing from the majority?",
+   "options": [
+    "Indranil Bhattacharyya",
+    "Prof. Ram Singh",
+    "Dr. Poonam Gupta",
+    "Dr. Nagesh Kumar"
+   ],
+   "answer": "B",
+   "explanation": "Prof. Ram Singh retained a neutral-stance view; the other five backed calibrated tightening. Source: RBI, 4 Dec 2026.",
+   "likely": 3,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-04"
+  },
+  {
+   "id": "32716f63fa",
+   "q": "The MPC meeting held on 2-4 December 2026 was the:",
+   "options": [
+    "64th meeting",
+    "65th meeting",
+    "63rd meeting",
+    "62nd meeting"
+   ],
+   "answer": "A",
+   "explanation": "The October 2026 meeting was the 63rd. The Governor chairs the six-member MPC. Source: RBI, 4 Dec 2026.",
+   "likely": 3,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-04"
+  },
+  {
+   "id": "c9fd613c2c",
+   "q": "The 63rd MPC meeting of October 2026 raised the repo rate to:",
+   "options": [
+    "6.00%",
+    "5.25%",
+    "5.50%",
+    "5.75%"
+   ],
+   "answer": "C",
+   "explanation": "A 25 bps hike took repo from 5.25% to 5.50%; the stance changed from neutral to calibrated tightening. Source: RBI, 7 Oct 2026.",
+   "likely": 3,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-10-07"
+  },
+  {
+   "id": "fb9d6216b3",
+   "q": "CRR is maintained by banks with the RBI in the form of:",
+   "options": [
+    "Cash",
+    "Government securities",
+    "Gold",
+    "Foreign currency"
+   ],
+   "answer": "A",
+   "explanation": "CRR is held as cash with the RBI, earning no interest; SLR is held in liquid assets such as G-secs, cash and gold. Source: RBI, CRR and SLR Directions.",
+   "likely": 3,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "dbec14f659",
+   "q": "The Single Access Route for FPIs in corporate debt replaces the General Route and the:",
+   "options": [
+    "Fully Accessible Route",
+    "Voluntary Retention Route",
+    "Special Rupee Route",
+    "Medium Term Route"
+   ],
+   "answer": "B",
+   "explanation": "VRR investments already made continue until their retention period ends. Source: RBI, 4 Dec 2026.",
+   "likely": 3,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-04"
+  },
+  {
+   "id": "995499b8ae",
+   "q": "In December 2026 the RBI decided that which groups may invest in all FPI-eligible corporate debt without limits, in addition to government securities?",
+   "options": [
+    "NRIs and OCIs",
+    "Only resident individuals",
+    "Only banks",
+    "Only FIIs registered with SEBI"
+   ],
+   "answer": "A",
+   "explanation": "NRIs and OCIs get limit-free access; other PROIs can invest without registering as FPIs. Source: RBI, 4 Dec 2026.",
+   "likely": 3,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-04"
+  },
+  {
+   "id": "bb132f12f3",
+   "q": "The 4 December 2026 RBI statement extended the Account Aggregator framework to which type of deposit accounts?",
+   "options": [
+    "Only NRO accounts",
+    "Only fixed deposits of senior citizens",
+    "Only minor accounts",
+    "Jointly held accounts and accounts of legal entities"
+   ],
+   "answer": "D",
+   "explanation": "Financial information on deposit accounts held by two or more individuals and by legal entities can now be shared via AA. Draft amendments will follow. Source: RBI, 4 Dec 2026.",
+   "likely": 3,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-04"
+  },
+  {
+   "id": "037e7c5bc9",
+   "q": "In the RBI's 2026 D-SIB list, the additional CET1 requirement for ICICI Bank (Bucket 1) is:",
+   "options": [
+    "0.20% of RWA",
+    "1.00% of RWA",
+    "0.60% of RWA",
+    "0.40% of RWA"
+   ],
+   "answer": "A",
+   "explanation": "Buckets 1 to 5 carry 0.20%, 0.40%, 0.60%, 0.80% and 1.00%. Source: RBI, 23 Nov 2026.",
+   "likely": 3,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-11-23"
+  },
+  {
+   "id": "0466e5ea98",
+   "q": "In the 2026 D-SIB list (data as of 31 March 2026), HDFC Bank is placed in which bucket?",
+   "options": [
+    "Bucket 3",
+    "Bucket 1",
+    "Bucket 4",
+    "Bucket 2"
+   ],
+   "answer": "D",
+   "explanation": "HDFC Bank must hold additional CET1 of 0.40% of RWA. Source: RBI, 23 Nov 2026.",
+   "likely": 3,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-11-23"
+  },
+  {
+   "id": "010629eddc",
+   "q": "The Financial Stability Report of the RBI is published:",
+   "options": [
+    "Every month",
+    "Twice a year",
+    "Once a year",
+    "Every quarter"
+   ],
+   "answer": "B",
+   "explanation": "Editions come out in June and December. Source: RBI.",
+   "likely": 3,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "dac4cfdd43",
+   "q": "The RBI's Central Office was first established in Kolkata and moved permanently to Mumbai in:",
+   "options": [
+    "1949",
+    "1947",
+    "1937",
+    "1935"
+   ],
+   "answer": "C",
+   "explanation": "The RBI's headquarters are in Mumbai. Source: RBI.",
+   "likely": 3,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "cb4abd5ee3",
+   "q": "The RBI manages foreign exchange under which Act?",
+   "options": [
+    "FEMA, 1999",
+    "SEBI Act, 1992",
+    "Banking Regulation Act, 1949",
+    "FERA, 1973"
+   ],
+   "answer": "A",
+   "explanation": "FEMA replaced FERA in 1999. Source: RBI.",
+   "likely": 3,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "2b97b130eb",
+   "q": "The MPC voted by what majority to raise the repo rate by 50 bps on 4 December 2026?",
+   "options": [
+    "3-3",
+    "4-2",
+    "5-1",
+    "6-0"
+   ],
+   "answer": "C",
+   "explanation": "Five members backed 50 bps; Dr. Nagesh Kumar wanted 25 bps. In October 2026 the repo vote was 6-0. Source: RBI, 4 Dec 2026.",
+   "likely": 3,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-04"
+  },
+  {
+   "id": "68e6ba6ef5",
+   "q": "The RBI's October 2026 policy decided to enable interoperability among which entities?",
+   "options": [
+    "Small finance banks",
+    "Credit information companies",
+    "Payments banks",
+    "NBFC-Account Aggregators"
+   ],
+   "answer": "D",
+   "explanation": "Interoperability among NBFC-AAs is to be implemented by 31 December 2026; depositories can also add bank deposit data to the CAS via AAs. Source: RBI, 7 Oct 2026.",
+   "likely": 3,
+   "topic": "bf-rbi",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-10-07"
+  },
+  {
+   "id": "e3543e7d23",
+   "q": "Under the 2026 Domestic Money Transfer Directions, a walk-in customer can remit up to what amount per transaction to a beneficiary's bank account through NEFT?",
+   "options": [
+    "Rs 50,000",
+    "Rs 25,000",
+    "Rs 2,00,000",
+    "Rs 10,000"
+   ],
+   "answer": "A",
+   "explanation": "The limit was retained from the earlier framework. Source: RBI, 11 Nov 2026.",
+   "likely": 3,
+   "topic": "bf-rbi",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-11-11"
+  },
+  {
+   "id": "cb34ad4c39",
+   "q": "Who became an RBI Deputy Governor for a three-year term from May 2026, succeeding T. Rabi Sankar?",
+   "options": [
+    "S. C. Murmu",
+    "Rajeshwar Rao",
+    "Swaminathan J",
+    "Rohit Jain"
+   ],
+   "answer": "D",
+   "explanation": "Rohit Jain was earlier an Executive Director at the RBI. The RBI Act provides for four Deputy Governors. Source: Drishti IAS, May 2026.",
+   "likely": 3,
+   "topic": "bf-rbi",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-05-03"
+  },
+  {
+   "id": "3efbbc8e55",
+   "q": "The RBI's Financial Stability Report of June 2026 showed the GNPA ratio of scheduled commercial banks at what level in March 2026?",
+   "options": [
+    "2.2%",
+    "1.8%",
+    "3.4%",
+    "2.6%"
+   ],
+   "answer": "B",
+   "explanation": "It was a multi-decadal low; the baseline projection is 1.9% by March 2028. The FSR is released twice a year, in June and December. Source: RBI FSR, June 2026 (released 30 June 2026).",
+   "likely": 3,
+   "topic": "bf-rbi",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-07-18"
+  },
+  {
+   "id": "ca810bd888",
+   "q": "The RBI was set up on the recommendation of which body?",
+   "options": [
+    "Hilton Young Commission",
+    "Nachiket Mor Committee",
+    "Kelkar Committee",
+    "Narasimham Committee"
+   ],
+   "answer": "A",
+   "explanation": "The 1926 Royal Commission on Indian Currency and Finance, known as the Hilton Young Commission, recommended a central bank. Source: Wikipedia.",
+   "likely": 3,
+   "topic": "bf-rbi",
+   "medium": true,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "3b9a6807cf",
+   "q": "The Reserve Bank - Integrated Ombudsman Scheme, 2026 came into effect from:",
+   "options": [
+    "1 July 2026",
+    "1 April 2026",
+    "1 October 2026",
+    "1 January 2026"
+   ],
+   "answer": "A",
+   "explanation": "It replaced RB-IOS 2021 and has no cap on disputed amount. Source: Angel One, 2026.",
+   "likely": 3,
+   "topic": "bf-rbi",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-07-01"
+  },
+  {
+   "id": "36585193fd",
+   "q": "The minutes of the December 2026 MPC meeting are scheduled for publication on:",
+   "options": [
+    "11 December 2026",
+    "18 December 2026",
+    "25 December 2026",
+    "4 January 2027"
+   ],
+   "answer": "B",
+   "explanation": "Minutes are published on the 14th day after the meeting. The next MPC meeting is 3-5 February 2027. Source: RBI, 4 Dec 2026.",
+   "likely": 2,
+   "topic": "bf-rbi",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-04"
+  },
+  {
+   "id": "4f5935952f",
+   "q": "On 14 October 2026 the Union Cabinet approved sale of a 60.72% stake in IDBI Bank to a subsidiary of which company?",
+   "options": [
+    "Warburg Pincus",
+    "Emirates NBD",
+    "Kotak Mahindra Bank",
+    "Fairfax Financial Holdings"
+   ],
+   "answer": "D",
+   "explanation": "The Government (30.48%) and LIC (30.24%) are selling the stake to a Fairfax Financial Holdings subsidiary, a Canadian firm, at Rs 81 per share. Source: Business Today, 14 Oct 2026.",
+   "likely": 5,
+   "topic": "bf-regulators",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-10-14"
+  },
+  {
+   "id": "ccdeabd873",
+   "q": "As of December 2026, who is the Chairman of the Securities and Exchange Board of India (SEBI)?",
+   "options": [
+    "Madhabi Puri Buch",
+    "Ajay Tyagi",
+    "Tuhin Kanta Pandey",
+    "Ajay Seth"
+   ],
+   "answer": "C",
+   "explanation": "Tuhin Kanta Pandey has headed SEBI since March 2025 (three-year term) and made the October 2026 announcement on direct plans. His predecessor was Madhabi Puri Buch; Ajay Seth heads IRDAI. Source: SEBI / Kotak Neo, 28 Oct 2026.",
+   "likely": 4,
+   "topic": "bf-regulators",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "static"
+  },
+  {
+   "id": "943da71541",
+   "q": "SEBI Chairman Tuhin Kanta Pandey announced on 28 October 2026 that from 1 November 2026 which type of mutual fund plan would be the default on AMC digital platforms?",
+   "options": [
+    "Dividend plans",
+    "Direct plans",
+    "Growth-option regular plans",
+    "Regular plans"
+   ],
+   "answer": "B",
+   "explanation": "Direct plans became the default on AMC websites and apps from 1 November 2026; investors choosing regular plans must be told about their higher expense ratio. Direct plans have no distributor commission. Source: Business Today, 29 Oct 2026.",
+   "likely": 4,
+   "topic": "bf-regulators",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-10-28"
+  },
+  {
+   "id": "0fc45f69cf",
+   "q": "Under the Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025, up to what percentage of foreign investment is allowed in Indian insurers, with the provisions in force from 5 February 2026?",
+   "options": [
+    "51%",
+    "74%",
+    "100%",
+    "49%"
+   ],
+   "answer": "C",
+   "explanation": "The Act raised the FDI limit in insurance from 74% to 100%; its foreign-investment provisions took effect on 5 February 2026. IRDAI regulates insurers. Source: Vajiram & Ravi, 2026.",
+   "likely": 4,
+   "topic": "bf-regulators",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-02-05"
+  },
+  {
+   "id": "06e4fa14be",
+   "q": "Who is the Chairperson of the Pension Fund Regulatory and Development Authority (PFRDA) as of December 2026?",
+   "options": [
+    "Deepak Mohanty",
+    "Ajay Seth",
+    "Manoj Mittal",
+    "Sivasubramanian Ramann"
+   ],
+   "answer": "D",
+   "explanation": "S. Ramann took charge on 20 June 2025 for five years (or age 65), succeeding Deepak Mohanty. He earlier served as CMD of SIDBI. Source: PFRDA, 20 Jun 2025.",
+   "likely": 4,
+   "topic": "bf-regulators",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "static"
+  },
+  {
+   "id": "4544fd7387",
+   "q": "Under the DICGC's Risk-Based Premium framework, in force from 1 April 2026, what is the annual premium range per Rs 100 of assessable deposits?",
+   "options": [
+    "10 to 15 paise",
+    "8 to 12 paise",
+    "5 to 10 paise",
+    "12 to 18 paise"
+   ],
+   "answer": "B",
+   "explanation": "Banks are placed in categories A to D with premiums of 8, 10, 11 and 12 paise, replacing the earlier flat 12 paise. Deposit insurance cover remains Rs 5 lakh per depositor per bank. Source: DICGC, Feb 2026.",
+   "likely": 4,
+   "topic": "bf-regulators",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-04-01"
+  },
+  {
+   "id": "19194629d7",
+   "q": "What is the approximate value of the deal in which a Fairfax subsidiary will buy 60.72% of IDBI Bank, approved by the Cabinet in October 2026?",
+   "options": [
+    "Rs 52,878 crore",
+    "Rs 65,000 crore",
+    "Rs 28,500 crore",
+    "Rs 41,200 crore"
+   ],
+   "answer": "A",
+   "explanation": "The deal values the stake at about Rs 52,878 crore (Rs 81 per share); the Government and LIC keep about 34% together after the sale. Source: Business Today, 14 Oct 2026.",
+   "likely": 4,
+   "topic": "bf-regulators",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-10-14"
+  },
+  {
+   "id": "125b8f38ac",
+   "q": "The SEBI Act, which gave SEBI statutory powers, was passed in which year?",
+   "options": [
+    "1996",
+    "2000",
+    "1992",
+    "1988"
+   ],
+   "answer": "C",
+   "explanation": "SEBI was set up as a non-statutory body in 1988 and got statutory status through the SEBI Act, 1992 (effective 30 January 1992). Its headquarters is in Mumbai. Source: SEBI.",
+   "likely": 4,
+   "topic": "bf-regulators",
+   "medium": true,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "fc97d60266",
+   "q": "SEBI's 'SCORES' is a web-based system meant for:",
+   "options": [
+    "Tracking stock-broker margins",
+    "Redressal of investor complaints",
+    "Mutual fund NAV publication",
+    "Online IPO applications"
+   ],
+   "answer": "B",
+   "explanation": "SCORES stands for SEBI Complaints Redress System; investors lodge complaints against listed companies and intermediaries online. SEBI also runs the SMART ODR platform for online dispute resolution. Source: SEBI; asked in IBPS Clerk Mains 29 Nov 2025 (recalls).",
+   "likely": 4,
+   "topic": "bf-regulators",
+   "medium": true,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "d93325908c",
+   "q": "Who is the Chairman of the Insurance Regulatory and Development Authority of India (IRDAI) as of December 2026?",
+   "options": [
+    "Tuhin Kanta Pandey",
+    "Sivasubramanian Ramann",
+    "Debasish Panda",
+    "Ajay Seth"
+   ],
+   "answer": "D",
+   "explanation": "Ajay Seth, former Finance Secretary, was appointed IRDAI Chairman for three years from 2025, succeeding Debasish Panda. Ramann heads PFRDA. Source: Business Standard, 24 Jul 2025.",
+   "likely": 4,
+   "topic": "bf-regulators",
+   "medium": true,
+   "kind": "static-news",
+   "event_date": "static"
+  },
+  {
+   "id": "8ca3fab0c1",
+   "q": "From which date was the National Pension System (NPS) opened to all citizens of India on a voluntary basis?",
+   "options": [
+    "1 May 2015",
+    "1 April 2010",
+    "1 January 2004",
+    "1 May 2009"
+   ],
+   "answer": "D",
+   "explanation": "NPS was launched on 1 January 2004 for central government employees (except armed forces) and opened to all citizens on 1 May 2009. Source: Oliveboard, IBPS Clerk Mains 2025 recall, 29 Nov 2025.",
+   "likely": 4,
+   "topic": "bf-regulators",
+   "medium": true,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "47725e717c",
+   "q": "The National Bank for Agriculture and Rural Development (NABARD) was established in which year?",
+   "options": [
+    "1982",
+    "1975",
+    "1990",
+    "1969"
+   ],
+   "answer": "A",
+   "explanation": "NABARD was set up on 12 July 1982 on the recommendation of the Shivaraman Committee; its head office is in Mumbai. SIDBI followed in 1990. Source: NABARD.",
+   "likely": 4,
+   "topic": "bf-regulators",
+   "medium": true,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "1b856800bc",
+   "q": "The SHG-Bank Linkage Programme, a major microfinance initiative, was launched by which institution in 1992?",
+   "options": [
+    "NABARD",
+    "RBI",
+    "NHB",
+    "SIDBI"
+   ],
+   "answer": "A",
+   "explanation": "NABARD launched the SHG-Bank Linkage Programme in 1992, linking self-help groups to banks for credit. It was asked in IBPS Clerk Mains 2025. Source: Oliveboard, 29 Nov 2025.",
+   "likely": 4,
+   "topic": "bf-regulators",
+   "medium": true,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "38d10bd23a",
+   "q": "NPCI deferred on 13 October 2026, until after Diwali, which proposed charge that was due from 15 October 2026?",
+   "options": [
+    "A Rs 5 fee on every UPI transaction",
+    "A 0.4% MDR on UPI payments to merchants above Rs 2,000",
+    "A 1% fee on UPI Lite payments",
+    "A 0.4% fee on person-to-person UPI transfers"
+   ],
+   "answer": "B",
+   "explanation": "The 0.4% MDR on select P2M UPI payments above Rs 2,000 is capped at Rs 300; P2P payments and payments up to Rs 2,000 are exempt. NPCI is headquartered in Mumbai. Source: Deccan Herald, 13 Oct 2026.",
+   "likely": 4,
+   "topic": "bf-regulators",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-10-13"
+  },
+  {
+   "id": "39ccb3ed7c",
+   "q": "As per NPCI data, how many UPI transactions were recorded in November 2026?",
+   "options": [
+    "24.72 billion",
+    "26.10 billion",
+    "25.47 billion",
+    "24.51 billion"
+   ],
+   "answer": "A",
+   "explanation": "UPI processed 24.72 billion transactions worth Rs 31.13 lakh crore in November 2026, about 21% more than a year earlier. October 2026 (25.47 billion) was the record month. Source: Business Today, 1 Dec 2026.",
+   "likely": 4,
+   "topic": "bf-regulators",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-12-01"
+  },
+  {
+   "id": "ac59bbafe4",
+   "q": "Who is the Chairman and Managing Director of the Small Industries Development Bank of India (SIDBI) as of late 2026?",
+   "options": [
+    "Sivasubramanian Ramann",
+    "Shaji K V",
+    "Manoj Mittal",
+    "Harsha Bangari"
+   ],
+   "answer": "C",
+   "explanation": "Manoj Mittal has been SIDBI CMD since July 2024; he earlier led IFCI. In September 2026 the Finance Ministry secured USD 1 billion from the IFC for SIDBI's MSME lending. Source: SIDBI, Oct 2026.",
+   "likely": 3,
+   "topic": "bf-regulators",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "static"
+  },
+  {
+   "id": "40769b6241",
+   "q": "The SEBI Board, at its 215th meeting on 24 September 2026, approved new regulations to replace the 2020 regulations for which market intermediaries?",
+   "options": [
+    "Stock brokers",
+    "Credit rating agencies",
+    "Portfolio managers",
+    "Investment advisers"
+   ],
+   "answer": "C",
+   "explanation": "The Board approved the SEBI (Portfolio Managers) Regulations, 2026, replacing the 2020 rules, and the SEBI (Settlement of Administrative and Civil Proceedings) Regulations, 2026. Source: SEBI press release PR 59/2026, 24 Sep 2026.",
+   "likely": 3,
+   "topic": "bf-regulators",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-09-24"
+  },
+  {
+   "id": "f6b4e7f1cc",
+   "q": "The PFRDA was given statutory status by an Act of Parliament passed in which year?",
+   "options": [
+    "2015",
+    "2003",
+    "2008",
+    "2013"
+   ],
+   "answer": "D",
+   "explanation": "PFRDA was set up in 2003 by government order and became statutory with the PFRDA Act, 2013. It regulates NPS and Atal Pension Yojana; its headquarters is New Delhi. Source: PFRDA.",
+   "likely": 3,
+   "topic": "bf-regulators",
+   "medium": true,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "c049dc2d53",
+   "q": "The head office of SIDBI is located in:",
+   "options": [
+    "Lucknow",
+    "Mumbai",
+    "Hyderabad",
+    "Kolkata"
+   ],
+   "answer": "A",
+   "explanation": "SIDBI was set up in 1990 as the principal financier of MSMEs, with its head office in Lucknow. NABARD and Exim Bank are in Mumbai. Source: SIDBI.",
+   "likely": 3,
+   "topic": "bf-regulators",
+   "medium": true,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "399e42236e",
+   "q": "Export-Import Bank of India (Exim Bank), the apex financier of foreign trade, began operations in which year?",
+   "options": [
+    "1988",
+    "1982",
+    "1969",
+    "1990"
+   ],
+   "answer": "B",
+   "explanation": "Exim Bank was set up by an Act of Parliament in 1981 and began operating on 1 January 1982; its head office is in Mumbai. Source: Exim Bank of India.",
+   "likely": 3,
+   "topic": "bf-regulators",
+   "medium": true,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "061c6bb890",
+   "q": "A loan account is classified as a Non-Performing Asset (NPA) when interest or principal stays overdue for more than:",
+   "options": [
+    "180 days",
+    "30 days",
+    "90 days",
+    "60 days"
+   ],
+   "answer": "C",
+   "explanation": "Under RBI norms an account not regularised within 90 days is an NPA; before that it is tracked as SMA-0, SMA-1 or SMA-2. RBI's April 2026 directions bring an Expected Credit Loss model from 1 April 2027. Source: RBI norms via bank customer-education notes.",
+   "likely": 5,
+   "topic": "bf-terms",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "6b130877b8",
+   "q": "As per RBI, what is the minimum amount that can be remitted through RTGS?",
+   "options": [
+    "Rs 2,00,000",
+    "Rs 50,000",
+    "Rs 1,00,000",
+    "Rs 5,00,000"
+   ],
+   "answer": "A",
+   "explanation": "RTGS has a minimum of Rs 2 lakh and no maximum ceiling; NEFT has no minimum. RTGS settles individually and finally in real time. Source: RBI FAQ on RTGS (updated Oct 2026).",
+   "likely": 5,
+   "topic": "bf-terms",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "2acf94e392",
+   "q": "Under the Liberalised Remittance Scheme (LRS), a resident individual can remit up to how much per financial year?",
+   "options": [
+    "USD 10,00,000",
+    "USD 5,00,000",
+    "USD 1,00,000",
+    "USD 2,50,000"
+   ],
+   "answer": "D",
+   "explanation": "The LRS limit is USD 2,50,000 per resident individual per financial year for permitted current or capital account transactions. Source: RBI.",
+   "likely": 5,
+   "topic": "bf-terms",
+   "medium": true,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "e3ee69c7e6",
+   "q": "Deposit insurance by the DICGC covers each depositor in a bank up to what amount, a limit unchanged by the Risk-Based Premium system of April 2026?",
+   "options": [
+    "Rs 1 lakh",
+    "Rs 10 lakh",
+    "Rs 5 lakh",
+    "Rs 3 lakh"
+   ],
+   "answer": "C",
+   "explanation": "Cover is Rs 5 lakh per depositor per bank, raised from Rs 1 lakh in February 2020, and includes principal and interest. Source: DICGC.",
+   "likely": 5,
+   "topic": "bf-terms",
+   "medium": true,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "5ff75c370f",
+   "q": "The repo rate is the rate at which the RBI:",
+   "options": [
+    "Lends to banks without any collateral",
+    "Borrows surplus funds from banks without collateral",
+    "Lends short-term funds to banks against government securities",
+    "Pays interest on banks' CRR balances"
+   ],
+   "answer": "C",
+   "explanation": "Repo is a collateralised overnight-to-short-term loan from the RBI; the MPC raised the repo rate by 50 bps to 6.00% on 4 December 2026. Reverse repo is the rate at which RBI absorbs funds. Source: RBI, 4 Dec 2026.",
+   "likely": 5,
+   "topic": "bf-terms",
+   "medium": true,
+   "kind": "static-news",
+   "event_date": "2026-12-04"
+  },
+  {
+   "id": "db6dc9d131",
+   "q": "Under RBI's early-recognition framework, an account overdue for 45 days is classified as:",
+   "options": [
+    "SMA-2",
+    "SMA-0",
+    "SMA-1",
+    "Sub-standard asset"
+   ],
+   "answer": "C",
+   "explanation": "SMA-0 is 1-30 days, SMA-1 is 31-60 days and SMA-2 is 61-90 days overdue; beyond 90 days the account is an NPA. Source: RBI norms via bank customer-education notes.",
+   "likely": 4,
+   "topic": "bf-terms",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "8581d1a2fe",
+   "q": "An asset that has remained in the sub-standard category for 12 months is classified as a:",
+   "options": [
+    "Standard asset",
+    "Special Mention Account",
+    "Doubtful asset",
+    "Loss asset"
+   ],
+   "answer": "C",
+   "explanation": "Sub-standard assets are NPAs for up to 12 months; after 12 months they become doubtful. A loss asset is one where loss has been identified by the bank, auditors or RBI. Source: RBI master circular on IRAC norms.",
+   "likely": 4,
+   "topic": "bf-terms",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "fbdeaf74a5",
+   "q": "The Unique Transaction Reference (UTR) number of an RTGS transaction has how many characters?",
+   "options": [
+    "35",
+    "12",
+    "16",
+    "22"
+   ],
+   "answer": "D",
+   "explanation": "RBI says the UTR is a 22-character code identifying an RTGS transaction. UPI reference numbers are 12 digits. Source: RBI FAQ on RTGS.",
+   "likely": 4,
+   "topic": "bf-terms",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "977f24952c",
+   "q": "As per RBI KYC norms, how often must KYC be periodically updated for high-risk customers?",
+   "options": [
+    "At least every 2 years",
+    "At least every 8 years",
+    "At least every 5 years",
+    "At least every 10 years"
+   ],
+   "answer": "A",
+   "explanation": "Periodic KYC updation is at least every 2 years for high-risk, 8 years for medium-risk and 10 years for low-risk customers. Source: RBI Master Direction on KYC; Upstox.",
+   "likely": 4,
+   "topic": "bf-terms",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "851e0ec4c2",
+   "q": "The Cash Reserve Ratio (CRR) is the percentage of a bank's Net Demand and Time Liabilities (NDTL) that it must keep:",
+   "options": [
+    "As government bonds with the RBI",
+    "As approved securities with itself",
+    "As gold with the RBI",
+    "As cash balance with the RBI"
+   ],
+   "answer": "D",
+   "explanation": "CRR is held as cash with the RBI and earns no interest; it is changed to manage liquidity. SLR, by contrast, is held in cash, gold or approved securities with the bank itself. Source: RBI.",
+   "likely": 4,
+   "topic": "bf-terms",
+   "medium": true,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "c79a14e407",
+   "q": "In the RBI's policy corridor, the Marginal Standing Facility (MSF) rate is set how far above the repo rate?",
+   "options": [
+    "50 basis points",
+    "100 basis points",
+    "25 basis points",
+    "At the same level"
+   ],
+   "answer": "C",
+   "explanation": "MSF and Bank Rate are 25 bps above repo (6.25% vs 6.00% after 4 Dec 2026), and SDF is 25 bps below (5.75%). Under MSF, banks borrow overnight against government securities. Source: RBI, 4 Dec 2026.",
+   "likely": 4,
+   "topic": "bf-terms",
+   "medium": true,
+   "kind": "static-news",
+   "event_date": "static"
+  },
+  {
+   "id": "976d0ae110",
+   "q": "As per RBI's Basel III norms for Indian banks, what is the minimum Total Capital (CRAR) to be held as a percentage of risk-weighted assets?",
+   "options": [
+    "9%",
+    "8%",
+    "10.5%",
+    "12%"
+   ],
+   "answer": "A",
+   "explanation": "Indian banks must hold at least 9% total capital, of which CET1 is at least 5.5%, plus a 2.5% capital conservation buffer; the Basel Committee minimum is 8%. Source: RBI Master Direction on capital adequacy.",
+   "likely": 4,
+   "topic": "bf-terms",
+   "medium": true,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "ec97b669c2",
+   "q": "In banking, the 'CASA ratio' measures the share of a bank's total deposits held in:",
+   "options": [
+    "Corporate and secured accounts",
+    "Current and savings accounts",
+    "Cash and securities",
+    "Certificates and term accounts"
+   ],
+   "answer": "B",
+   "explanation": "CASA means Current Account Savings Account; a higher ratio means cheaper funds and better margins because these deposits pay little or no interest. Source: banking reference.",
+   "likely": 4,
+   "topic": "bf-terms",
+   "medium": true,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "0ccdef7d4e",
+   "q": "From 7 August 2026, NPCI allows UPI payments up to what amount per transaction to be approved by on-device biometrics instead of a PIN?",
+   "options": [
+    "Rs 10,000",
+    "Rs 25,000",
+    "Rs 5,000",
+    "Rs 1,00,000"
+   ],
+   "answer": "A",
+   "explanation": "NPCI circular OC-226A (3 Jul 2026) raised the biometric limit from Rs 5,000 to Rs 10,000. Banks and apps may still apply lower limits. Source: TeamLease RegTech on NPCI circular, Jul 2026.",
+   "likely": 4,
+   "topic": "bf-terms",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-07-03"
+  },
+  {
+   "id": "799eb33764",
+   "q": "A cheque is valid for how long from the date of issue, after which it is called a stale cheque?",
+   "options": [
+    "6 months",
+    "1 month",
+    "3 months",
+    "12 months"
+   ],
+   "answer": "C",
+   "explanation": "RBI fixed cheque validity at three months from the date of the instrument (since 1 April 2012). A post-dated cheque carries a future date and cannot be paid before it. Source: RBI.",
+   "likely": 4,
+   "topic": "bf-terms",
+   "medium": true,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "59c488a7d4",
+   "q": "A Certificate of Deposit (CD) is a negotiable, unsecured money market instrument issued by:",
+   "options": [
+    "Mutual funds",
+    "Scheduled commercial banks",
+    "The Government of India",
+    "Companies and corporates"
+   ],
+   "answer": "B",
+   "explanation": "CDs are issued by banks against funds deposited with them, with maturity of 7 days to 1 year. Companies issue commercial paper instead. Source: RBI financial markets page.",
+   "likely": 4,
+   "topic": "bf-terms",
+   "medium": true,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "e165edae19",
+   "q": "Treasury bills are issued by the Government of India for how many days at the longest?",
+   "options": [
+    "1,095 days",
+    "91 days",
+    "182 days",
+    "364 days"
+   ],
+   "answer": "D",
+   "explanation": "T-bills come in 91, 182 and 364-day maturities and are issued at a discount and redeemed at face value; they carry no coupon. Source: BankBazaar / Taxmann.",
+   "likely": 4,
+   "topic": "bf-terms",
+   "medium": true,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "e39d2b6f99",
+   "q": "The IFSC code used for NEFT/RTGS transfers consists of how many characters, with the fifth being zero?",
+   "options": [
+    "9",
+    "11",
+    "12",
+    "16"
+   ],
+   "answer": "B",
+   "explanation": "The Indian Financial System Code has 11 characters: four letters for the bank, a zero, and six characters for the branch. Source: RBI.",
+   "likely": 4,
+   "topic": "bf-terms",
+   "medium": true,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "e690a9adf6",
+   "q": "RTGS became available on a 24x7x365 basis from which date?",
+   "options": [
+    "1 January 2023",
+    "16 December 2019",
+    "1 April 2016",
+    "14 December 2020"
+   ],
+   "answer": "D",
+   "explanation": "RBI made RTGS round-the-clock from 14 December 2020; NEFT had become 24x7 a year earlier, on 16 December 2019. Source: RBI FAQ on RTGS.",
+   "likely": 3,
+   "topic": "bf-terms",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "564463aa19",
+   "q": "The Statutory Liquidity Ratio (SLR) requires banks to hold a share of NDTL in liquid assets. Which of these can NOT be counted towards SLR?",
+   "options": [
+    "Government securities",
+    "Cash balance with the RBI under CRR",
+    "Gold",
+    "Cash in hand"
+   ],
+   "answer": "B",
+   "explanation": "SLR is met with cash, gold and unencumbered approved securities held by the bank itself; the CRR balance with RBI is separate and cannot be double-counted. SLR is 18% of NDTL in RBI weekly tables. Source: RBI.",
+   "likely": 3,
+   "topic": "bf-terms",
+   "medium": true,
+   "kind": "static",
+   "event_date": "static"
+  }
+ ]
+}

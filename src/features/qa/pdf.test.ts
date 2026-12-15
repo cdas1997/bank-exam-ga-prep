@@ -11,6 +11,7 @@ const ROOT = new URL('../../../', import.meta.url);
 /** The bank file each course is built from and the manifest scripts/build_pdfs.py writes for it. */
 const FILES: Record<Exclude<ExamKey, typeof ExamKey.WbpscClerk>, { bank: string; manifest: string }> = {
   [ExamKey.IbpsPo]: { bank: 'src/data/bank.json', manifest: 'public/pdf/manifest.json' },
+  [ExamKey.IbpsClerk]: { bank: 'src/data/ibps-clerk-bank.json', manifest: 'public/pdf/ibps-clerk-manifest.json' },
   [ExamKey.SbiClerk]: { bank: 'src/data/sbi-clerk-bank.json', manifest: 'public/pdf/sbi-clerk-manifest.json' },
   [ExamKey.NiclAssistant]: { bank: 'src/data/nicl-bank.json', manifest: 'public/pdf/nicl-manifest.json' },
 };

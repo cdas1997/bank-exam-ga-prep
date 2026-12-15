@@ -1,0 +1,1240 @@
+{
+ "batches": [
+  {
+   "key": "ca-reports",
+   "name": "Reports & indices",
+   "questions": [
+    {
+     "q": "India ranked at which position among 122 countries in the Global Hunger Index 2026?",
+     "options": [
+      "94th",
+      "100th",
+      "102nd",
+      "107th"
+     ],
+     "answer": "B",
+     "explanation": "India ranked 100th of 122 countries with a score of 24.1, which is the 'serious' category. India was 102nd of 123 in 2025. Source: Outlook India, 22 Oct 2026.",
+     "likely": 4,
+     "fact": "India ranks 100th of 122 countries in GHI 2026.",
+     "event_date": "2026-10-14",
+     "kind": "news",
+     "source_url": "https://www.outlookindia.com/national/india-ranks-100th-in-global-hunger-index-behind-bangladesh-and-nepal-but-ahead-of-pakistan",
+     "second_source_url": "https://athiyamanteam.com/tnpsc/tnpsc-daily-notes-global-indices-reports-2026-16-october-2026/",
+     "confidence": "high"
+    },
+    {
+     "q": "Global Hunger Index 2026 is published by Concern Worldwide and which German organisation?",
+     "options": [
+      "Welthungerhilfe",
+      "Misereor",
+      "Brot fur die Welt",
+      "Oxfam Deutschland"
+     ],
+     "answer": "A",
+     "explanation": "The GHI is published by Ireland's Concern Worldwide and Germany's Welthungerhilfe, with partners such as Helvetas. Source: Outlook India, 22 Oct 2026.",
+     "likely": 3,
+     "fact": "GHI is co-published by Welthungerhilfe and Concern Worldwide.",
+     "event_date": "2026-10-14",
+     "kind": "static-news",
+     "source_url": "https://www.outlookindia.com/national/india-ranks-100th-in-global-hunger-index-behind-bangladesh-and-nepal-but-ahead-of-pakistan",
+     "second_source_url": "https://athiyamanteam.com/tnpsc/tnpsc-daily-notes-global-indices-reports-2026-16-october-2026/",
+     "confidence": "high"
+    },
+    {
+     "q": "India's Global Hunger Index 2026 score of 24.1 places it in which severity category?",
+     "options": [
+      "Moderate",
+      "Alarming",
+      "Extremely alarming",
+      "Serious"
+     ],
+     "answer": "D",
+     "explanation": "A score of 24.1 falls in the 'serious' band (20 to 34.9). Child wasting in India is the highest in South Asia in the report. Source: Outlook India, 22 Oct 2026.",
+     "likely": 3,
+     "fact": "India's GHI 2026 score of 24.1 is in the 'serious' category.",
+     "event_date": "2026-10-14",
+     "kind": "news",
+     "source_url": "https://www.outlookindia.com/national/india-ranks-100th-in-global-hunger-index-behind-bangladesh-and-nepal-but-ahead-of-pakistan",
+     "second_source_url": "https://athiyamanteam.com/tnpsc/tnpsc-daily-notes-global-indices-reports-2026-16-october-2026/",
+     "confidence": "high"
+    },
+    {
+     "q": "Which of these South Asian countries was ranked 106th in the Global Hunger Index 2026, below India?",
+     "options": [
+      "Nepal",
+      "Bangladesh",
+      "Pakistan",
+      "Sri Lanka"
+     ],
+     "answer": "C",
+     "explanation": "Pakistan (score 25.5) ranked 106th, below India's 100th. Nepal, Bangladesh and Sri Lanka scored better than India. Source: Outlook India, 22 Oct 2026.",
+     "likely": 3,
+     "fact": "Pakistan ranks 106th in GHI 2026.",
+     "event_date": "2026-10-14",
+     "kind": "news",
+     "source_url": "https://www.outlookindia.com/national/india-ranks-100th-in-global-hunger-index-behind-bangladesh-and-nepal-but-ahead-of-pakistan",
+     "second_source_url": "https://currentaffairspulse.com/important-current-affairs/indias-rank-in-global-indices-2026",
+     "confidence": "medium"
+    },
+    {
+     "q": "In the Global Innovation Index 2026, released on 30 September 2026, what was India's rank among 139 economies?",
+     "options": [
+      "40th",
+      "38th",
+      "48th",
+      "33rd"
+     ],
+     "answer": "B",
+     "explanation": "India ranked 38th, the same as in 2025, and is first among lower-middle-income economies and in Central and Southern Asia. Switzerland is first. Source: WIPO, 30 Sep 2026.",
+     "likely": 4,
+     "fact": "India is 38th in GII 2026.",
+     "event_date": "2026-09-30",
+     "kind": "news",
+     "source_url": "https://www.wipo.int/web-publications/global-innovation-index-2026/en/gii-2026-results.html",
+     "second_source_url": "https://currentaffairs.adda247.com/global-innovation-index-2026-india-ranks-38th-switzerland-retains-top-position/",
+     "confidence": "high"
+    },
+    {
+     "q": "Which country topped the Global Innovation Index 2026?",
+     "options": [
+      "Switzerland",
+      "Sweden",
+      "United States",
+      "Singapore"
+     ],
+     "answer": "A",
+     "explanation": "Switzerland is first, followed by Sweden and the United States, the order reported for GII 2026. India is 38th. Source: WIPO, 30 Sep 2026.",
+     "likely": 3,
+     "fact": "Switzerland tops GII 2026.",
+     "event_date": "2026-09-30",
+     "kind": "news",
+     "source_url": "https://www.wipo.int/web-publications/global-innovation-index-2026/en/gii-2026-results.html",
+     "second_source_url": "https://currentaffairs.adda247.com/global-innovation-index-2026-india-ranks-38th-switzerland-retains-top-position/",
+     "confidence": "high"
+    },
+    {
+     "q": "The Global Innovation Index is published by which organisation, headquartered in Geneva?",
+     "options": [
+      "World Trade Organization",
+      "World Economic Forum",
+      "International Labour Organization",
+      "World Intellectual Property Organization"
+     ],
+     "answer": "D",
+     "explanation": "The GII is published by WIPO, a UN agency headquartered in Geneva. India is 38th of 139 economies in the 2026 edition. Source: WIPO, 30 Sep 2026.",
+     "likely": 4,
+     "fact": "The GII is published by WIPO.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://www.wipo.int/web-publications/global-innovation-index-2026/en/gii-2026-results.html",
+     "second_source_url": "https://currentaffairs.adda247.com/global-innovation-index-2026-india-ranks-38th-switzerland-retains-top-position/",
+     "confidence": "high"
+    },
+    {
+     "q": "What is India's rank in the World Economic Forum's Global Gender Gap Index 2026?",
+     "options": [
+      "129th",
+      "127th",
+      "131st",
+      "135th"
+     ],
+     "answer": "C",
+     "explanation": "India retained its 131st position out of 145 economies. Iceland is first. Source: World Economic Forum, 16 Sep 2026.",
+     "likely": 4,
+     "fact": "India is 131st in the Global Gender Gap Index 2026.",
+     "event_date": "2026-09-16",
+     "kind": "news",
+     "source_url": "https://www.weforum.org/publications/global-gender-gap-report-2026/benchmarking-gender-gaps-2026",
+     "second_source_url": "https://utkarsh.com/current-affairs/international/index-update/india-retained-131st-rank-on-global-gender-gap-index-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "Which country is ranked first in the Global Gender Gap Index 2026?",
+     "options": [
+      "Finland",
+      "Iceland",
+      "Norway",
+      "Sweden"
+     ],
+     "answer": "B",
+     "explanation": "Iceland has closed about 93% of its gender gap and has been first since the 2009 edition. Finland and Norway follow. Source: World Economic Forum, 2026.",
+     "likely": 3,
+     "fact": "Iceland tops the Global Gender Gap Index 2026.",
+     "event_date": "2026-09-16",
+     "kind": "news",
+     "source_url": "https://www.weforum.org/publications/global-gender-gap-report-2026/benchmarking-gender-gaps-2026",
+     "second_source_url": "https://utkarsh.com/current-affairs/international/index-update/india-retained-131st-rank-on-global-gender-gap-index-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "UNDP's Human Development Report 2026, released on 1 December 2026, ranks India at which position among 193 countries?",
+     "options": [
+      "127th",
+      "130th",
+      "124th",
+      "133rd"
+     ],
+     "answer": "A",
+     "explanation": "India is 127th with an HDI of 0.700, up from 130th in the 2025 report. HDR is published by UNDP. Source: Insights on India, 2 Dec 2026.",
+     "likely": 4,
+     "fact": "India ranks 127th in HDR 2026.",
+     "event_date": "2026-12-01",
+     "kind": "news",
+     "source_url": "https://www.insightsonindia.com/2026/12/02/the-human-development-report-hdr-2026/",
+     "second_source_url": "https://www.nextias.com/ca/current-affairs/02-12-2026/human-development-report-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "In the Human Development Report 2026, India moved into which HDI category for the first time?",
+     "options": [
+      "Medium human development",
+      "Very high human development",
+      "Low human development",
+      "High human development"
+     ],
+     "answer": "D",
+     "explanation": "With an HDI of 0.700, India entered the 'high human development' group for the first time, after nearly two decades in the medium group. Source: UNDP HDR 2026, as reported on 2 Dec 2026.",
+     "likely": 4,
+     "fact": "India entered the high human development category in HDR 2026.",
+     "event_date": "2026-12-01",
+     "kind": "news",
+     "source_url": "https://www.insightsonindia.com/2026/12/02/the-human-development-report-hdr-2026/",
+     "second_source_url": "https://www.nextias.com/ca/current-affairs/02-12-2026/human-development-report-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "The Human Development Report is published by which UN body?",
+     "options": [
+      "United Nations Environment Programme",
+      "World Bank",
+      "United Nations Development Programme",
+      "United Nations Children's Fund"
+     ],
+     "answer": "C",
+     "explanation": "The Human Development Report and its HDI are published by UNDP. The 2026 edition was released on 1 Dec 2026 and ranks India 127th. Source: Insights on India, 2 Dec 2026.",
+     "likely": 4,
+     "fact": "HDR is published by UNDP.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://www.insightsonindia.com/2026/12/02/the-human-development-report-hdr-2026/",
+     "second_source_url": "https://www.nextias.com/ca/current-affairs/02-12-2026/human-development-report-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "Climate Change Performance Index 2027, released in November 2026, ranks India at which position?",
+     "options": [
+      "23rd",
+      "28th",
+      "19th",
+      "34th"
+     ],
+     "answer": "B",
+     "explanation": "India slipped five places from 23rd to 28th with a score of 60.85, rated 'Medium'. The index was released on 11 Nov 2026 at COP31 in Antalya. Source: ThePrint, 12 Nov 2026.",
+     "likely": 4,
+     "fact": "India ranks 28th in CCPI 2027.",
+     "event_date": "2026-11-11",
+     "kind": "news",
+     "source_url": "https://theprint.in/environment/india-rank-28-climate-change-performance-index/3096863/",
+     "second_source_url": "https://m.thewire.in/article/environment/india-slips-five-places-to-28th-in-climate-change-performance-index",
+     "confidence": "high"
+    },
+    {
+     "q": "In the Climate Change Performance Index 2027, how many of the top positions were left empty because no country performed well enough?",
+     "options": [
+      "Three",
+      "One",
+      "Two",
+      "Five"
+     ],
+     "answer": "A",
+     "explanation": "Ranks 1 to 3 were empty; Denmark in 4th place was the top-placed country. India is 28th. Source: ThePrint, 12 Nov 2026.",
+     "likely": 3,
+     "fact": "No country was ranked 1st to 3rd in CCPI 2027.",
+     "event_date": "2026-11-11",
+     "kind": "news",
+     "source_url": "https://theprint.in/environment/india-rank-28-climate-change-performance-index/3096863/",
+     "second_source_url": "https://currentaffairspulse.com/important-current-affairs/indias-rank-in-global-indices-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "The Climate Change Performance Index is published by Germanwatch, NewClimate Institute and which network?",
+     "options": [
+      "Greenpeace International",
+      "World Resources Institute",
+      "Carbon Disclosure Project",
+      "Climate Action Network"
+     ],
+     "answer": "D",
+     "explanation": "Germanwatch, NewClimate Institute and Climate Action Network publish the CCPI. Germanwatch is based in Germany. Source: Germanwatch via ThePrint, 12 Nov 2026.",
+     "likely": 3,
+     "fact": "CCPI is published by Germanwatch, NewClimate Institute and Climate Action Network.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://theprint.in/environment/india-rank-28-climate-change-performance-index/3096863/",
+     "second_source_url": "https://currentaffairspulse.com/important-current-affairs/indias-rank-in-global-indices-2026",
+     "confidence": "medium"
+    },
+    {
+     "q": "India ranked 127th among 163 countries in the Global Peace Index 2026. Which organisation publishes this index?",
+     "options": [
+      "Stockholm International Peace Research Institute",
+      "Freedom House",
+      "Institute for Economics and Peace",
+      "International Crisis Group"
+     ],
+     "answer": "C",
+     "explanation": "The GPI is published by the Institute for Economics and Peace (IEP), Sydney. India fell from 115th in 2025 to 127th. Source: IEP via Drishti IAS, June 2026.",
+     "likely": 3,
+     "fact": "The Global Peace Index is published by IEP; India is 127th in 2026.",
+     "event_date": "2026-06-09",
+     "kind": "static-news",
+     "source_url": "https://www.drishtiias.com/state-pcs-current-affairs/global-peace-index-2026",
+     "second_source_url": "https://currentaffairs.adda247.com/global-peace-index-2026-top-10-safest-countries-in-the-world/",
+     "confidence": "high"
+    },
+    {
+     "q": "Which country is ranked the most peaceful in the Global Peace Index 2026?",
+     "options": [
+      "New Zealand",
+      "Iceland",
+      "Switzerland",
+      "Denmark"
+     ],
+     "answer": "B",
+     "explanation": "Iceland stays on top; New Zealand and Switzerland follow. India is 127th of 163. Source: Institute for Economics and Peace, June 2026.",
+     "likely": 3,
+     "fact": "Iceland tops GPI 2026.",
+     "event_date": "2026-06-09",
+     "kind": "news",
+     "source_url": "https://www.drishtiias.com/state-pcs-current-affairs/global-peace-index-2026",
+     "second_source_url": "https://currentaffairs.adda247.com/global-peace-index-2026-top-10-safest-countries-in-the-world/",
+     "confidence": "high"
+    },
+    {
+     "q": "What is India's rank in the Global Peace Index 2026 among 163 countries?",
+     "options": [
+      "127th",
+      "115th",
+      "108th",
+      "136th"
+     ],
+     "answer": "A",
+     "explanation": "India ranked 127th with a score of 2.409, down from 115th in 2025. Source: Institute for Economics and Peace, June 2026.",
+     "likely": 3,
+     "fact": "India is 127th in GPI 2026.",
+     "event_date": "2026-06-09",
+     "kind": "news",
+     "source_url": "https://www.drishtiias.com/state-pcs-current-affairs/global-peace-index-2026",
+     "second_source_url": "https://currentaffairs.adda247.com/global-peace-index-2026-top-10-safest-countries-in-the-world/",
+     "confidence": "high"
+    },
+    {
+     "q": "In the World Press Freedom Index 2026 by Reporters Without Borders, India's rank out of 180 countries is",
+     "options": [
+      "151st",
+      "161st",
+      "142nd",
+      "157th"
+     ],
+     "answer": "D",
+     "explanation": "India is 157th of 180, down from 151st. RSF is based in Paris. Source: RSF, 30 Apr 2026.",
+     "likely": 3,
+     "fact": "India is 157th in the World Press Freedom Index 2026.",
+     "event_date": "2026-04-30",
+     "kind": "news",
+     "source_url": "https://currentaffairspulse.com/important-current-affairs/indias-rank-in-global-indices-2026",
+     "second_source_url": "https://athiyamanteam.com/tnpsc/tnpsc-daily-notes-global-indices-reports-2026-16-october-2026/",
+     "confidence": "medium"
+    },
+    {
+     "q": "The World Happiness Report 2026 ranks India at which position among 147 countries?",
+     "options": [
+      "126th",
+      "108th",
+      "116th",
+      "94th"
+     ],
+     "answer": "C",
+     "explanation": "India is 116th; Finland is first. The report uses Gallup World Poll data. Source: World Happiness Report, 20 Mar 2026.",
+     "likely": 3,
+     "fact": "India is 116th in the World Happiness Report 2026.",
+     "event_date": "2026-03-20",
+     "kind": "news",
+     "source_url": "https://currentaffairspulse.com/important-current-affairs/indias-rank-in-global-indices-2026",
+     "second_source_url": "https://athiyamanteam.com/tnpsc/tnpsc-daily-notes-global-indices-reports-2026-16-october-2026/",
+     "confidence": "medium"
+    },
+    {
+     "q": "UN SDSN's Sustainable Development Report 2026 ranks India 94th among 167 countries. Which country is first?",
+     "options": [
+      "Sweden",
+      "Finland",
+      "Denmark",
+      "Norway"
+     ],
+     "answer": "B",
+     "explanation": "India's 94th place is its best so far (99th earlier). Finland tops the Sustainable Development Report. Source: ForumIAS, June 2026.",
+     "likely": 3,
+     "fact": "Finland tops SDR 2026 and India is 94th.",
+     "event_date": "2026-06-23",
+     "kind": "news",
+     "source_url": "https://forumias.com/blog/un-sustainable-development-goals-sdg-index-2026/",
+     "second_source_url": "https://currentaffairspulse.com/important-current-affairs/indias-rank-in-global-indices-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "In Transparency International's Corruption Perceptions Index 2025, released in February 2026, India ranked at which position among 182 countries?",
+     "options": [
+      "91st",
+      "96th",
+      "82nd",
+      "101st"
+     ],
+     "answer": "A",
+     "explanation": "India was 91st of 182 countries. Denmark is first. Transparency International is based in Berlin. Source: Transparency International, Feb 2026.",
+     "likely": 3,
+     "fact": "India is 91st in CPI 2025.",
+     "event_date": "2026-02-10",
+     "kind": "news",
+     "source_url": "https://currentaffairspulse.com/important-current-affairs/indias-rank-in-global-indices-2026",
+     "second_source_url": "https://athiyamanteam.com/tnpsc/tnpsc-daily-notes-global-indices-reports-2026-16-october-2026/",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who topped the M3M Hurun India Rich List 2026, released on 23 September 2026, with a wealth of Rs 9.23 lakh crore?",
+     "options": [
+      "Mukesh Ambani and family",
+      "Shiv Nadar and family",
+      "Cyrus Poonawalla and family",
+      "Gautam Adani and family"
+     ],
+     "answer": "D",
+     "explanation": "Adani reclaimed the top spot, replacing Ambani, who is second with Rs 8.63 lakh crore. The list has 1,810 individuals. Source: Hurun India, 23 Sep 2026.",
+     "likely": 4,
+     "fact": "Gautam Adani tops the Hurun India Rich List 2026.",
+     "event_date": "2026-09-23",
+     "kind": "news",
+     "source_url": "https://hurunindia.com/research/releases/6acdba29d07fd1a343941006-m3m-hurun-india-rich-list-2026",
+     "second_source_url": "https://www.businesstoday.in/india/story/hurun-india-rich-list-2026-adani-reclaims-top-spot-with-rs9-23-lakh-cr-valuation-check-where-others-stand-557470-2026-09-24",
+     "confidence": "high"
+    },
+    {
+     "q": "Who is the richest woman in the M3M Hurun India Rich List 2026, ranked fifth overall with Rs 2.79 lakh crore?",
+     "options": [
+      "Kiran Mazumdar-Shaw",
+      "Falguni Nayar",
+      "Roshni Nadar Malhotra",
+      "Savitri Jindal"
+     ],
+     "answer": "C",
+     "explanation": "Roshni Nadar Malhotra and family remain India's richest woman. Cyrus Poonawalla is fourth with Rs 3.03 lakh crore. Source: Hurun India, 23 Sep 2026.",
+     "likely": 3,
+     "fact": "Roshni Nadar Malhotra is the richest woman in Hurun India 2026.",
+     "event_date": "2026-09-23",
+     "kind": "news",
+     "source_url": "https://www.businesstoday.in/india/story/hurun-india-rich-list-2026-adani-reclaims-top-spot-with-rs9-23-lakh-cr-valuation-check-where-others-stand-557470-2026-09-24",
+     "second_source_url": "https://hurunindia.com/research/releases/6acdba29d07fd1a343941006-m3m-hurun-india-rich-list-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "How many Indian billionaires were counted in the Hurun India Rich List 2026, a record?",
+     "options": [
+      "334",
+      "391",
+      "284",
+      "450"
+     ],
+     "answer": "B",
+     "explanation": "The number touched a record 391, with 27 new billionaires entering the list. Source: Hurun India, 23 Sep 2026.",
+     "likely": 3,
+     "fact": "Hurun India Rich List 2026 counts 391 billionaires.",
+     "event_date": "2026-09-23",
+     "kind": "news",
+     "source_url": "https://www.businesstoday.in/india/story/hurun-india-rich-list-2026-adani-reclaims-top-spot-with-rs9-23-lakh-cr-valuation-check-where-others-stand-557470-2026-09-24",
+     "second_source_url": "https://hurunindia.com/research/releases/6acdba29d07fd1a343941006-m3m-hurun-india-rich-list-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "Which country tops the Henley Passport Index 2026 (January edition) with visa-free access to 192 destinations?",
+     "options": [
+      "Singapore",
+      "Japan",
+      "South Korea",
+      "United Arab Emirates"
+     ],
+     "answer": "A",
+     "explanation": "Singapore is first; India ranked 80th, up from 85th. Henley & Partners uses IATA data. Source: Henley & Partners, 13 Jan 2026.",
+     "likely": 3,
+     "fact": "Singapore tops Henley Passport Index Jan 2026.",
+     "event_date": "2026-01-13",
+     "kind": "news",
+     "source_url": "https://athiyamanteam.com/tnpsc/tnpsc-daily-notes-global-indices-reports-2026-16-october-2026/",
+     "second_source_url": "https://currentaffairspulse.com/important-current-affairs/indias-rank-in-global-indices-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "Which country ranked first in the World Economic Forum's Travel and Tourism Development Index 2026, in which India ranked 31st?",
+     "options": [
+      "United States",
+      "Spain",
+      "France",
+      "Japan"
+     ],
+     "answer": "D",
+     "explanation": "India rose nine places to 31st among 110 economies. Japan is first. Source: World Economic Forum, 25 Sep 2026.",
+     "likely": 2,
+     "fact": "Japan tops the TTDI 2026; India 31st.",
+     "event_date": "2026-09-25",
+     "kind": "news",
+     "source_url": "https://currentaffairspulse.com/important-current-affairs/indias-rank-in-global-indices-2026",
+     "second_source_url": "https://forumias.com/blog/un-sustainable-development-goals-sdg-index-2026/",
+     "confidence": "medium"
+    },
+    {
+     "q": "As of the RBI's Financial Stability Report released in July 2026, scheduled commercial banks' gross NPA ratio in March 2026 was about",
+     "options": [
+      "2.3%",
+      "3.1%",
+      "1.8%",
+      "4.5%"
+     ],
+     "answer": "C",
+     "explanation": "GNPA stood at 1.8%, a multi-decade low, with CRAR at 17.7%. The FSR is released twice a year. Source: RBI FSR, 18 Jul 2026.",
+     "likely": 3,
+     "fact": "SCBs' GNPA was 1.8% in Mar 2026.",
+     "event_date": "2026-07-18",
+     "kind": "news",
+     "source_url": "https://currentaffairs.adda247.com/rbi-financial-stability-report-2026-top-takeaways-you-should-know/",
+     "second_source_url": "",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "key": "bf-economy",
+   "name": "Indian economy & Budget",
+   "questions": [
+    {
+     "q": "In the MPC meeting of 2-4 December 2026, the RBI raised the policy repo rate to",
+     "options": [
+      "5.75%",
+      "5.50%",
+      "6.00%",
+      "6.25%"
+     ],
+     "answer": "C",
+     "explanation": "The RBI raised the repo rate by 50 bps from 5.50% to 6.00%. SDF is 5.75% and MSF and Bank Rate are 6.25%. Source: RBI, 4 Dec 2026.",
+     "likely": 5,
+     "fact": "The Dec 2026 MPC raised the repo rate to 6.00%.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352",
+     "confidence": "high"
+    },
+    {
+     "q": "By how many basis points did the RBI raise the repo rate on 4 December 2026?",
+     "options": [
+      "25 basis points",
+      "50 basis points",
+      "35 basis points",
+      "75 basis points"
+     ],
+     "answer": "B",
+     "explanation": "The rate went from 5.50% to 6.00%, a 50 bps hike; some economists had expected 25 bps. The October 2026 hike was 25 bps. Source: RBI, 4 Dec 2026.",
+     "likely": 4,
+     "fact": "Dec 2026 hike was 50 bps.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.business-standard.com/economy/news/repo-rate-inflation-and-gdp-projections-key-takeaways-from-rbi-mpc-meet-126120400291_1.html",
+     "confidence": "high"
+    },
+    {
+     "q": "In its December 2026 policy, the RBI's MPC retained which monetary policy stance?",
+     "options": [
+      "Calibrated tightening",
+      "Neutral",
+      "Accommodative",
+      "Withdrawal of accommodation"
+     ],
+     "answer": "A",
+     "explanation": "The stance of calibrated tightening was adopted in October 2026 and retained in December. The Governor is Sanjay Malhotra. Source: RBI, 4 Dec 2026.",
+     "likely": 4,
+     "fact": "MPC retained calibrated tightening in Dec 2026.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352",
+     "confidence": "high"
+    },
+    {
+     "q": "After the RBI's policy of 4 December 2026, the Standing Deposit Facility (SDF) rate stands at",
+     "options": [
+      "5.50%",
+      "6.00%",
+      "6.25%",
+      "5.75%"
+     ],
+     "answer": "D",
+     "explanation": "The SDF rate is 5.75%, 25 bps below the repo rate. MSF and Bank Rate are 6.25%. Source: RBI, 4 Dec 2026.",
+     "likely": 4,
+     "fact": "SDF rate is 5.75% after the Dec 2026 MPC.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.business-standard.com/economy/news/repo-rate-inflation-and-gdp-projections-key-takeaways-from-rbi-mpc-meet-126120400291_1.html",
+     "confidence": "high"
+    },
+    {
+     "q": "After the RBI's policy of 4 December 2026, the Marginal Standing Facility (MSF) rate and Bank Rate are",
+     "options": [
+      "6.00%",
+      "5.75%",
+      "6.25%",
+      "6.50%"
+     ],
+     "answer": "C",
+     "explanation": "Both are 6.25%, 25 bps above the 6.00% repo rate. Source: RBI, 4 Dec 2026.",
+     "likely": 4,
+     "fact": "MSF and Bank Rate are 6.25%.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.business-standard.com/economy/news/repo-rate-inflation-and-gdp-projections-key-takeaways-from-rbi-mpc-meet-126120400291_1.html",
+     "confidence": "high"
+    },
+    {
+     "q": "In its December 2026 policy, the RBI projected India's real GDP growth for FY27 at",
+     "options": [
+      "7.1%",
+      "7.5%",
+      "6.8%",
+      "7.9%"
+     ],
+     "answer": "B",
+     "explanation": "The projection was raised from 7.1% to 7.5%. Q3 FY27 is projected at 7.5% and Q4 at 7.1%. Source: RBI, 4 Dec 2026.",
+     "likely": 5,
+     "fact": "RBI projects FY27 GDP growth of 7.5%.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.business-standard.com/economy/news/repo-rate-inflation-and-gdp-projections-key-takeaways-from-rbi-mpc-meet-126120400291_1.html",
+     "confidence": "high"
+    },
+    {
+     "q": "In its December 2026 policy, the RBI projected CPI inflation for FY27 at",
+     "options": [
+      "5.3%",
+      "4.0%",
+      "5.2%",
+      "6.1%"
+     ],
+     "answer": "A",
+     "explanation": "The projection was raised from 5.2% to 5.3%; Q3 is projected at 6.3% and Q4 at 6.1%. Source: RBI, 4 Dec 2026.",
+     "likely": 4,
+     "fact": "RBI projects FY27 CPI inflation of 5.3%.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.business-standard.com/economy/news/repo-rate-inflation-and-gdp-projections-key-takeaways-from-rbi-mpc-meet-126120400291_1.html",
+     "confidence": "high"
+    },
+    {
+     "q": "How many members does the Monetary Policy Committee (MPC) of the RBI have?",
+     "options": [
+      "Five",
+      "Seven",
+      "Nine",
+      "Six"
+     ],
+     "answer": "D",
+     "explanation": "The MPC has six members: three from the RBI, including the Governor as chair, and three nominated by the Government. The Governor has a casting vote. Source: Wikipedia, as of Dec 2026.",
+     "likely": 3,
+     "fact": "MPC has six members.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Monetary_Policy_Committee_(India)",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "In the RBI's inflation targeting framework, the upper tolerance limit for CPI inflation is",
+     "options": [
+      "5%",
+      "4%",
+      "6%",
+      "7%"
+     ],
+     "answer": "C",
+     "explanation": "The target is 4% with a band of 2% to 6%. October 2026 CPI of 6.09% and November's 6.17% both breached 6%. Source: Wikipedia, as of Dec 2026.",
+     "likely": 4,
+     "fact": "Upper tolerance limit for CPI is 6%.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://en.wikipedia.org/wiki/Monetary_Policy_Committee_(India)",
+     "second_source_url": "https://www.tribuneindia.com/news/business/indias-retail-inflation-at-6-17-breaches-rbis-upper-limit-for-second-straight-month-in-november",
+     "confidence": "high"
+    },
+    {
+     "q": "India's real GDP growth for Q2 FY27 (July-September 2026), released on 30 November 2026, was",
+     "options": [
+      "7.8%",
+      "7.9%",
+      "8.1%",
+      "7.2%"
+     ],
+     "answer": "B",
+     "explanation": "Real GDP grew 7.9% against 8.1% a year earlier, while nominal GDP grew 12.5%. Q1 FY27 growth was 7.8%. Source: MoSPI, 30 Nov 2026.",
+     "likely": 5,
+     "fact": "Q2 FY27 real GDP growth is 7.9%.",
+     "event_date": "2026-11-30",
+     "kind": "news",
+     "source_url": "https://www.outlookindia.com/national/indias-gdp-grows-79-in-q2-as-manufacturing-services-power-expansion",
+     "second_source_url": "https://www.aninews.in/news/business/indias-gdp-grows-79-in-q2-fy27-nominal-gdp-expands-12520261130161922/",
+     "confidence": "high"
+    },
+    {
+     "q": "India's real GDP growth for Q1 FY27 (April-June 2026), released on 31 August 2026, was",
+     "options": [
+      "7.8%",
+      "6.7%",
+      "8.2%",
+      "7.4%"
+     ],
+     "answer": "A",
+     "explanation": "The NSO estimated 7.8% for Q1 FY27, which rose to 7.9% in Q2. Source: MoSPI, 31 Aug 2026.",
+     "likely": 3,
+     "fact": "Q1 FY27 real GDP growth was 7.8%.",
+     "event_date": "2026-08-31",
+     "kind": "news",
+     "source_url": "https://www.business-standard.com/amp/markets/capital-market-news/india-s-gdp-expands-7-8-in-q1fy27-nominal-growth-tops-10-126083101003_1.html",
+     "second_source_url": "https://www.outlookindia.com/national/indias-gdp-grows-79-in-q2-as-manufacturing-services-power-expansion",
+     "confidence": "medium"
+    },
+    {
+     "q": "What was India's nominal GDP growth in Q2 FY27 (July-September 2026)?",
+     "options": [
+      "7.9%",
+      "10.3%",
+      "14.2%",
+      "12.5%"
+     ],
+     "answer": "D",
+     "explanation": "Nominal GDP grew 12.5% in Q2, up from 10.3% in Q1, while real GDP grew 7.9%. Source: MoSPI, 30 Nov 2026.",
+     "likely": 3,
+     "fact": "Q2 FY27 nominal GDP growth is 12.5%.",
+     "event_date": "2026-11-30",
+     "kind": "news",
+     "source_url": "https://www.aninews.in/news/business/indias-gdp-grows-79-in-q2-fy27-nominal-gdp-expands-12520261130161922/",
+     "second_source_url": "https://www.outlookindia.com/national/indias-gdp-grows-79-in-q2-as-manufacturing-services-power-expansion",
+     "confidence": "high"
+    },
+    {
+     "q": "GDP estimates in India are released by the National Statistics Office, which functions under which ministry?",
+     "options": [
+      "Ministry of Finance",
+      "NITI Aayog",
+      "Ministry of Statistics and Programme Implementation",
+      "Ministry of Commerce and Industry"
+     ],
+     "answer": "C",
+     "explanation": "The NSO under MoSPI released the Q2 FY27 GDP estimates on 30 Nov 2026. MoSPI also releases CPI. Source: Outlook India, 30 Nov 2026.",
+     "likely": 4,
+     "fact": "MoSPI/NSO releases GDP estimates.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://www.outlookindia.com/national/indias-gdp-grows-79-in-q2-as-manufacturing-services-power-expansion",
+     "second_source_url": "https://www.tribuneindia.com/news/business/indias-retail-inflation-at-6-17-breaches-rbis-upper-limit-for-second-straight-month-in-november",
+     "confidence": "high"
+    },
+    {
+     "q": "Real GVA growth of the manufacturing sector in Q2 FY27 (July-September 2026) was",
+     "options": [
+      "6.9%",
+      "9.3%",
+      "7.8%",
+      "11.8%"
+     ],
+     "answer": "B",
+     "explanation": "Manufacturing grew 9.3% in real terms in Q2 FY27, against 9.2% in Q1. Source: MoSPI, 30 Nov 2026.",
+     "likely": 3,
+     "fact": "Manufacturing real GVA grew 9.3% in Q2 FY27.",
+     "event_date": "2026-11-30",
+     "kind": "news",
+     "source_url": "https://www.outlookindia.com/national/indias-gdp-grows-79-in-q2-as-manufacturing-services-power-expansion",
+     "second_source_url": "https://www.aninews.in/news/business/indias-gdp-grows-79-in-q2-fy27-nominal-gdp-expands-12520261130161922/",
+     "confidence": "medium"
+    },
+    {
+     "q": "India's retail inflation based on CPI for November 2026, released on 14 December 2026, was",
+     "options": [
+      "6.17%",
+      "6.09%",
+      "5.46%",
+      "4.82%"
+     ],
+     "answer": "A",
+     "explanation": "CPI inflation rose to 6.17% from 6.09% in October, above the RBI's 6% limit for the second month. Food inflation was 9.04%. Source: MoSPI, 14 Dec 2026.",
+     "likely": 5,
+     "fact": "Nov 2026 CPI inflation is 6.17%.",
+     "event_date": "2026-12-14",
+     "kind": "news",
+     "source_url": "https://www.business-standard.com/economy/news/india-retail-inflation-november-2026-cpi-food-inflation-onion-prices-126121400775_1.html",
+     "second_source_url": "https://ddnews.gov.in/en/indias-retail-inflation-rises-to-6-17-in-november-food-inflation-at-9-04/",
+     "confidence": "high"
+    },
+    {
+     "q": "India's CPI inflation for October 2026 was 6.09%. This was the first time in about two years that it crossed which level?",
+     "options": [
+      "The RBI's 4% target",
+      "The 8% mark",
+      "The 5% mark",
+      "The RBI's 6% upper tolerance limit"
+     ],
+     "answer": "D",
+     "explanation": "October's 6.09% breached the 6% ceiling, and November's 6.17% did so again. Source: MoSPI, 12 Nov 2026.",
+     "likely": 4,
+     "fact": "Oct 2026 CPI of 6.09% breached the 6% limit.",
+     "event_date": "2026-11-12",
+     "kind": "news",
+     "source_url": "https://theprint.in/economy/indias-october-retail-inflation-breaches-rbis-6-ceiling-odds-of-december-repo-rate-hike-rise/3097181/",
+     "second_source_url": "https://www.tribuneindia.com/news/business/indias-retail-inflation-at-6-17-breaches-rbis-upper-limit-for-second-straight-month-in-november",
+     "confidence": "high"
+    },
+    {
+     "q": "Food inflation in India in November 2026 (CPI) was",
+     "options": [
+      "8.94%",
+      "7.21%",
+      "9.04%",
+      "10.3%"
+     ],
+     "answer": "C",
+     "explanation": "Food inflation rose to 9.04% from 8.94% in October. Rural inflation was 6.74% and urban 5.46%. Source: MoSPI, 14 Dec 2026.",
+     "likely": 4,
+     "fact": "Nov 2026 food inflation is 9.04%.",
+     "event_date": "2026-12-14",
+     "kind": "news",
+     "source_url": "https://www.business-standard.com/economy/news/india-retail-inflation-november-2026-cpi-food-inflation-onion-prices-126121400775_1.html",
+     "second_source_url": "https://ddnews.gov.in/en/indias-retail-inflation-rises-to-6-17-in-november-food-inflation-at-9-04/",
+     "confidence": "high"
+    },
+    {
+     "q": "The new CPI series released from January 2026 uses which base year?",
+     "options": [
+      "2012",
+      "2024",
+      "2019",
+      "2022-23"
+     ],
+     "answer": "B",
+     "explanation": "MoSPI shifted the CPI base year from 2012 to 2024 from the January 2026 release. Source: ThePrint, 12 Nov 2026.",
+     "likely": 3,
+     "fact": "New CPI series has base year 2024.",
+     "event_date": "2026-01-12",
+     "kind": "static-news",
+     "source_url": "https://theprint.in/economy/indias-october-retail-inflation-breaches-rbis-6-ceiling-odds-of-december-repo-rate-hike-rise/3097181/",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "India's WPI-based wholesale inflation for November 2026, released on 14 December 2026, was",
+     "options": [
+      "11.92%",
+      "12.29%",
+      "6.17%",
+      "9.35%"
+     ],
+     "answer": "A",
+     "explanation": "WPI inflation eased to 11.92% from 12.29% in October; fuel and power inflation was 31.22%. Source: Ministry of Commerce and Industry, 14 Dec 2026.",
+     "likely": 4,
+     "fact": "Nov 2026 WPI inflation is 11.92%.",
+     "event_date": "2026-12-14",
+     "kind": "news",
+     "source_url": "https://www.aninews.in/news/business/indias-wholesale-inflation-moderates-to-1192-in-november-202620261214123110/",
+     "second_source_url": "https://www.businesstoday.in/india/story/indias-wholesale-inflation-eases-to-11-92-in-november-why-fuel-and-power-remain-a-concern-573067-2026-12-14",
+     "confidence": "high"
+    },
+    {
+     "q": "The Wholesale Price Index data in India is released by which ministry?",
+     "options": [
+      "Ministry of Finance",
+      "Ministry of Statistics and Programme Implementation",
+      "Ministry of Agriculture",
+      "Ministry of Commerce and Industry"
+     ],
+     "answer": "D",
+     "explanation": "The Office of the Economic Adviser under the Commerce and Industry ministry releases WPI on the 14th of each month. Source: ANI, 14 Dec 2026.",
+     "likely": 3,
+     "fact": "WPI is released by the Commerce and Industry ministry.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://www.aninews.in/news/business/indias-wholesale-inflation-moderates-to-1192-in-november-202620261214123110/",
+     "second_source_url": "https://www.businesstoday.in/india/story/indias-wholesale-inflation-eases-to-11-92-in-november-why-fuel-and-power-remain-a-concern-573067-2026-12-14",
+     "confidence": "high"
+    },
+    {
+     "q": "Gross GST collection in November 2026 was about",
+     "options": [
+      "Rs 1.70 lakh crore",
+      "Rs 1.96 lakh crore",
+      "Rs 2.17 lakh crore",
+      "Rs 2.45 lakh crore"
+     ],
+     "answer": "C",
+     "explanation": "Gross GST was Rs 2,16,548 crore, up 27.2% from Rs 1,70,276 crore a year earlier. Source: All India Radio, 1 Dec 2026.",
+     "likely": 4,
+     "fact": "Nov 2026 gross GST was Rs 2.17 lakh crore.",
+     "event_date": "2026-12-01",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/gross-gst-collections-rise-over-27-to-%E2%82%B92-16-lakh-crore-in-november/",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "On which date did GST come into effect in India?",
+     "options": [
+      "1 April 2017",
+      "1 July 2017",
+      "1 January 2018",
+      "15 August 2017"
+     ],
+     "answer": "B",
+     "explanation": "GST was launched on 1 July 2017 through the 101st Constitutional Amendment. The 56th GST Council meeting in September 2025 simplified rates. Source: Wikipedia, as of Dec 2026.",
+     "likely": 3,
+     "fact": "GST took effect on 1 July 2017.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "GST was introduced by which Constitution Amendment Act?",
+     "options": [
+      "101st Amendment",
+      "42nd Amendment",
+      "73rd Amendment",
+      "91st Amendment"
+     ],
+     "answer": "A",
+     "explanation": "The One Hundred and First Amendment enabled GST in 2016-17. Source: Wikipedia, as of Dec 2026.",
+     "likely": 3,
+     "fact": "GST came via the 101st Amendment.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Under the GST rate changes effective 22 September 2025, which two rates were merged into the 5% and 18% slabs?",
+     "options": [
+      "5% and 12%",
+      "18% and 28%",
+      "3% and 12%",
+      "12% and 28%"
+     ],
+     "answer": "D",
+     "explanation": "The 12% and 28% slabs were removed, and a special 40% rate applies to luxury and sin goods. Source: Wikipedia, as of Dec 2026.",
+     "likely": 4,
+     "fact": "12% and 28% GST slabs were merged into 5% and 18%.",
+     "event_date": "2025-09-22",
+     "kind": "static-news",
+     "source_url": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "As of the week ended 4 December 2026, India's foreign exchange reserves stood at about",
+     "options": [
+      "USD 785.70 billion",
+      "USD 734 billion",
+      "USD 698.59 billion",
+      "USD 650 billion"
+     ],
+     "answer": "C",
+     "explanation": "Reserves fell by USD 802 million; gold reserves rose USD 4.74 billion to USD 95.93 billion. Source: RBI weekly data, 11 Dec 2026.",
+     "likely": 4,
+     "fact": "Forex reserves were USD 698.59 bn in the week ended 4 Dec 2026.",
+     "event_date": "2026-12-11",
+     "kind": "news",
+     "source_url": "https://www.business-standard.com/finance/news/india-s-forex-kitty-drops-by-802-million-to-698-59-billion-rbi-data-126121100874_1.html",
+     "second_source_url": "https://www.aninews.in/news/business/indias-forex-reserves-decline-despite-usd-474-billion-jump-in-gold-reserves-rbi20261211174029/",
+     "confidence": "high"
+    },
+    {
+     "q": "India's all-time high forex reserves, touched in the week ended 4 September 2026, were about",
+     "options": [
+      "USD 745.9 billion",
+      "USD 785.7 billion",
+      "USD 698.6 billion",
+      "USD 820 billion"
+     ],
+     "answer": "B",
+     "explanation": "The record was USD 785.7 billion; by 4 Dec 2026 reserves were about USD 87 billion lower. Source: RBI, 11 Dec 2026.",
+     "likely": 3,
+     "fact": "Peak forex reserves were USD 785.7 bn in Sep 2026.",
+     "event_date": "2026-09-04",
+     "kind": "news",
+     "source_url": "https://www.aninews.in/news/business/indias-forex-reserves-decline-despite-usd-474-billion-jump-in-gold-reserves-rbi20261211174029/",
+     "second_source_url": "https://www.business-standard.com/finance/news/india-s-forex-kitty-drops-by-802-million-to-698-59-billion-rbi-data-126121100874_1.html",
+     "confidence": "high"
+    },
+    {
+     "q": "In its World Economic Outlook of October 2026, the IMF projected India's growth for FY27 at",
+     "options": [
+      "7.0%",
+      "6.4%",
+      "7.5%",
+      "6.7%"
+     ],
+     "answer": "A",
+     "explanation": "The IMF raised India's forecast to 7.0% from 6.4% in July. Source: DD News, 14 Oct 2026.",
+     "likely": 4,
+     "fact": "IMF Oct 2026 WEO projects India at 7.0%.",
+     "event_date": "2026-10-13",
+     "kind": "news",
+     "source_url": "https://ddnews.gov.in/en/imf-raises-indias-growth-forecast-to-7-for-2026-keeps-it-among-fastest-growing-major-economies/",
+     "second_source_url": "https://en.wikipedia.org/wiki/Economy_of_India",
+     "confidence": "medium"
+    },
+    {
+     "q": "In its India Development Update of October 2026, the World Bank raised India's FY27 growth forecast to",
+     "options": [
+      "6.6%",
+      "7.0%",
+      "7.5%",
+      "7.1%"
+     ],
+     "answer": "D",
+     "explanation": "The World Bank had forecast 6.6% in April 2026. The October update cited strong domestic demand and exports. Source: World Bank, 6 Oct 2026.",
+     "likely": 4,
+     "fact": "World Bank Oct 2026 forecasts 7.1% for FY27.",
+     "event_date": "2026-10-06",
+     "kind": "news",
+     "source_url": "https://www.worldbank.org/en/news/press-release/2026/10/06/india-development-update-oct-2026",
+     "second_source_url": "https://www.etvbharat.com/amp/en/business/world-bank-ups-india-gdp-growth-projection-for-fy27-enn26100603098",
+     "confidence": "high"
+    },
+    {
+     "q": "The Union Budget 2026-27 estimated the fiscal deficit for 2026-27 at what percentage of GDP?",
+     "options": [
+      "4.4%",
+      "4.8%",
+      "4.3%",
+      "3.9%"
+     ],
+     "answer": "C",
+     "explanation": "The fiscal deficit for BE 2026-27 is 4.3% of GDP, against the 4.4% revised estimate for 2025-26. Source: PIB, 1 Feb 2026.",
+     "likely": 4,
+     "fact": "Budget 2026-27 fiscal deficit is 4.3% of GDP.",
+     "event_date": "2026-02-01",
+     "kind": "news",
+     "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221455&reg=48&lang=2",
+     "second_source_url": "https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf",
+     "confidence": "high"
+    },
+    {
+     "q": "Union Budget 2026-27 set public capital expenditure at",
+     "options": [
+      "Rs 11.2 lakh crore",
+      "Rs 12.2 lakh crore",
+      "Rs 10.0 lakh crore",
+      "Rs 13.5 lakh crore"
+     ],
+     "answer": "B",
+     "explanation": "Capex rose from Rs 11.2 lakh crore the year before. Source: Union Budget 2026-27, 1 Feb 2026.",
+     "likely": 4,
+     "fact": "Budget 2026-27 capex is Rs 12.2 lakh crore.",
+     "event_date": "2026-02-01",
+     "kind": "news",
+     "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221455&reg=48&lang=2",
+     "second_source_url": "https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf",
+     "confidence": "high"
+    },
+    {
+     "q": "In Budget 2026-27, central government debt is estimated at what percentage of GDP?",
+     "options": [
+      "55.6%",
+      "56.1%",
+      "60.4%",
+      "50.0%"
+     ],
+     "answer": "A",
+     "explanation": "Debt is 55.6% of GDP in BE 2026-27, against 56.1% in RE 2025-26. Source: PIB, 1 Feb 2026.",
+     "likely": 3,
+     "fact": "Budget 2026-27 debt-to-GDP is 55.6%.",
+     "event_date": "2026-02-01",
+     "kind": "news",
+     "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221455&reg=48&lang=2",
+     "second_source_url": "https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf",
+     "confidence": "high"
+    },
+    {
+     "q": "How many high-speed rail corridors were announced in the Union Budget 2026-27?",
+     "options": [
+      "Four",
+      "Five",
+      "Ten",
+      "Seven"
+     ],
+     "answer": "D",
+     "explanation": "The Budget announced seven new high-speed rail corridors as growth connectors. Source: Union Budget 2026-27, 1 Feb 2026.",
+     "likely": 4,
+     "fact": "Budget 2026-27 announced seven high-speed rail corridors.",
+     "event_date": "2026-02-01",
+     "kind": "news",
+     "source_url": "https://www.scconline.com/blog/post/2026/02/02/union-budget-2026-27-highlights-key-announcements/",
+     "second_source_url": "https://anandrathi.com/blog/union-budget-2026-27-major-announcements-sector-impact",
+     "confidence": "high"
+    },
+    {
+     "q": "Union Budget 2026-27, presented on 1 February 2026, was which consecutive Union Budget of Finance Minister Nirmala Sitharaman?",
+     "options": [
+      "Seventh",
+      "Eighth",
+      "Ninth",
+      "Tenth"
+     ],
+     "answer": "C",
+     "explanation": "Budget 2026-27 was her ninth in a row, including the 2024 interim Budget. Source: Vantage News, Feb 2026.",
+     "likely": 3,
+     "fact": "Budget 2026-27 was Sitharaman's ninth consecutive Budget.",
+     "event_date": "2026-02-01",
+     "kind": "news",
+     "source_url": "https://vantagenews.substack.com/p/no-holds-barred-look-at-nirmala-sitharamans",
+     "second_source_url": "https://www.scconline.com/blog/post/2026/02/02/union-budget-2026-27-highlights-key-announcements/",
+     "confidence": "medium"
+    },
+    {
+     "q": "The new Income-tax Act, 2025 came into force from",
+     "options": [
+      "1 January 2026",
+      "1 April 2026",
+      "1 April 2025",
+      "1 October 2026"
+     ],
+     "answer": "B",
+     "explanation": "Under it Form 16 becomes Form 130 and Form 26AS becomes Form 168. Source: Upstox, 2026.",
+     "likely": 3,
+     "fact": "Income-tax Act 2025 is in force from 1 Apr 2026.",
+     "event_date": "2026-04-01",
+     "kind": "static-news",
+     "source_url": "https://upstox.com/news/personal-finance/tax/form-16-becomes-form-130-for-salaried-employees-key-faqs-all-you-need-to-know/article-191108/",
+     "second_source_url": "https://www.scconline.com/blog/post/2026/02/02/union-budget-2026-27-highlights-key-announcements/",
+     "confidence": "medium"
+    },
+    {
+     "q": "The Economic Survey 2025-26, tabled on 29 January 2026, projected India's real GDP growth for FY27 in the range of",
+     "options": [
+      "6.8% to 7.2%",
+      "6.3% to 6.8%",
+      "7.2% to 7.6%",
+      "7.0% to 7.5%"
+     ],
+     "answer": "A",
+     "explanation": "It put potential growth at about 7% and the FY26 estimate at 7.4%. Source: All India Radio, 29 Jan 2026.",
+     "likely": 4,
+     "fact": "Economic Survey projects FY27 growth of 6.8-7.2%.",
+     "event_date": "2026-01-29",
+     "kind": "news",
+     "source_url": "https://www.newsonair.gov.in/indias-potential-growth-accelerates-to-7-cea-v-anantha-nageswaran/",
+     "second_source_url": "https://www.newsgram.com/economy/2026/01/29/economic-survey-2025-26-key-takeaways-gdp",
+     "confidence": "high"
+    },
+    {
+     "q": "The Economic Survey 2025-26 was presented by which Chief Economic Adviser?",
+     "options": [
+      "Sanjeev Sanyal",
+      "Arvind Panagariya",
+      "T. V. Somanathan",
+      "V. Anantha Nageswaran"
+     ],
+     "answer": "D",
+     "explanation": "The Survey is prepared by the Economic Division of the Department of Economic Affairs under the CEA. Source: All India Radio, 29 Jan 2026.",
+     "likely": 3,
+     "fact": "CEA V. Anantha Nageswaran presented the Economic Survey 2025-26.",
+     "event_date": "2026-01-29",
+     "kind": "static-news",
+     "source_url": "https://www.newsonair.gov.in/indias-potential-growth-accelerates-to-7-cea-v-anantha-nageswaran/",
+     "second_source_url": "https://www.newsgram.com/economy/2026/01/29/economic-survey-2025-26-key-takeaways-gdp",
+     "confidence": "high"
+    },
+    {
+     "q": "Who chaired the 16th Finance Commission, whose recommendations cover 2026-31?",
+     "options": [
+      "N. K. Singh",
+      "Y. V. Reddy",
+      "Arvind Panagariya",
+      "Vijay Kelkar"
+     ],
+     "answer": "C",
+     "explanation": "It was constituted on 31 December 2023; the 15th FC was chaired by N. K. Singh. Source: PRS India, 2026.",
+     "likely": 4,
+     "fact": "Arvind Panagariya chaired the 16th FC.",
+     "event_date": "2026-02-01",
+     "kind": "static-news",
+     "source_url": "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31",
+     "second_source_url": "https://en.wikipedia.org/wiki/Finance_Commission_of_India",
+     "confidence": "high"
+    },
+    {
+     "q": "The 16th Finance Commission recommended states' share in the divisible pool of central taxes for 2026-31 at",
+     "options": [
+      "42%",
+      "41%",
+      "40%",
+      "50%"
+     ],
+     "answer": "B",
+     "explanation": "The share was retained at 41%, the same as the 15th FC, and the Government accepted it. Source: PRS India, 2026.",
+     "likely": 4,
+     "fact": "16th FC retained 41% devolution.",
+     "event_date": "2026-02-01",
+     "kind": "news",
+     "source_url": "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31",
+     "second_source_url": "https://www.business-standard.com/budget/news/16th-finance-commission-retains-41-percent-devolution-gdp-criterion-126020101042_1.html",
+     "confidence": "high"
+    },
+    {
+     "q": "Under which Article of the Constitution does the President constitute the Finance Commission?",
+     "options": [
+      "Article 280",
+      "Article 112",
+      "Article 266",
+      "Article 275"
+     ],
+     "answer": "A",
+     "explanation": "Article 280 requires a Finance Commission every five years or earlier. Article 112 covers the annual financial statement. Source: Wikipedia, as of Dec 2026.",
+     "likely": 3,
+     "fact": "Finance Commission is constituted under Article 280.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Finance_Commission_of_India",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "At its meeting of 5-7 October 2026, the RBI's MPC raised the repo rate by 25 bps to",
+     "options": [
+      "5.25%",
+      "5.75%",
+      "6.00%",
+      "5.50%"
+     ],
+     "answer": "D",
+     "explanation": "The October hike took the repo rate from 5.25% to 5.50% and changed the stance from neutral to calibrated tightening. It was raised to 6.00% in December. Source: RBI, 7 Oct 2026.",
+     "likely": 3,
+     "fact": "Oct 2026 MPC raised repo to 5.50%.",
+     "event_date": "2026-10-07",
+     "kind": "news",
+     "source_url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63839",
+     "second_source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "confidence": "high"
+    }
+   ]
+  }
+ ]
+}

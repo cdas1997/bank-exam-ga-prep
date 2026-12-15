@@ -20,9 +20,34 @@ const SBI_SET_MIX: Record<string, number> = {
   'sg-general': 2,
 };
 
+/** Questions per topic in every IBPS Clerk paper set: 20 current affairs, 15 banking, 5 static. */
+const IBPS_CLERK_SET_MIX: Record<string, number> = {
+  'ca-national': 4,
+  'ca-international': 3,
+  'ca-appointments': 2,
+  'ca-awards': 3,
+  'ca-sports': 3,
+  'ca-science': 2,
+  'ca-reports': 2,
+  'ca-days': 1,
+  'bf-rbi': 4,
+  'bf-regulators': 2,
+  'bf-terms': 2,
+  'bf-schemes': 3,
+  'bf-economy': 3,
+  'bf-intl-orgs': 1,
+  'sg-static': 5,
+};
+
 describe('exam courses', () => {
   it('lists the upcoming exam first and finds a course by key', () => {
-    expect(EXAMS.map((e) => e.key)).toEqual([ExamKey.WbpscClerk, ExamKey.SbiClerk, ExamKey.NiclAssistant, ExamKey.IbpsPo]);
+    expect(EXAMS.map((e) => e.key)).toEqual([
+      ExamKey.IbpsClerk,
+      ExamKey.WbpscClerk,
+      ExamKey.SbiClerk,
+      ExamKey.NiclAssistant,
+      ExamKey.IbpsPo,
+    ]);
     expect(examByKey(ExamKey.IbpsPo)?.name).toBe('IBPS PO Mains 2026');
     expect(examByKey(null)).toBeNull();
   });
@@ -54,6 +79,43 @@ describe('exam courses', () => {
     it('keeps 80 Computer Knowledge questions in their own group', () => {
       const computer = nicl?.bank.topics.filter((t) => t.group === 'computer') ?? [];
       expect(computer.reduce((n, t) => n + t.questions.length, 0)).toBe(80);
+    });
+  });
+
+  describe('IBPS Clerk Mains', () => {
+    const clerk = examByKey(ExamKey.IbpsClerk);
+    const bank = clerk?.bank;
+
+    it('is the 40-question, 20-minute GA section marked +1.25 / -0.3125 out of 50, dated 27 December 2026', () => {
+      expect(clerk?.paper.questions).toBe(40);
+      expect(clerk?.paper.seconds).toBe(1200);
+      expect(clerk?.marking).toEqual({ right: 1.25, wrong: 0.3125 });
+      expect(clerk?.maxMarks).toBe(50);
+      expect(bank?.examDate).toBe('2026-12-27');
+    });
+
+    it('has 400 questions in 15 topics', () => {
+      expect(bank?.all).toHaveLength(400);
+      expect(bank?.topics.map((t) => t.key)).toEqual(Object.keys(IBPS_CLERK_SET_MIX));
+      for (const topic of bank?.topics ?? []) expect(topic.questions.length, topic.key).toBe((IBPS_CLERK_SET_MIX[topic.key] ?? 0) * 10);
+    });
+
+    it('has 10 sets of 40 that use every question exactly once, each with the same topic mix', () => {
+      expect(bank?.sets.map((s) => s.questions.length)).toEqual(Array<number>(10).fill(40));
+      const ids = bank?.sets.flatMap((s) => s.questions.map((q) => q.id)) ?? [];
+      expect(new Set(ids).size).toBe(400);
+      for (const set of bank?.sets ?? []) {
+        const mix: Record<string, number> = {};
+        for (const q of set.questions) mix[q.topic] = (mix[q.topic] ?? 0) + 1;
+        expect(mix, `set ${set.n}`).toEqual(IBPS_CLERK_SET_MIX);
+      }
+    });
+
+    it('has four distinct options and an explanation on every question', () => {
+      for (const q of bank?.all ?? []) {
+        expect(new Set(q.options.map((o) => o.trim().toLowerCase())).size, q.id).toBe(4);
+        expect(q.explanation.length, q.id).toBeGreaterThan(20);
+      }
     });
   });
 

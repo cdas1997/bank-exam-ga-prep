@@ -1,0 +1,299 @@
+{
+ "verdicts": [
+  {
+   "id": "c4331120a0",
+   "verdict": "ok",
+   "note": "Business Today 1/27 Oct 2026 + HDFC site confirm"
+  },
+  {
+   "id": "f90c304785",
+   "verdict": "ok",
+   "note": "RBI press release: 50 bp hike to 6.00% on 4 Dec 2026"
+  },
+  {
+   "id": "5a115dfd31",
+   "verdict": "ok",
+   "note": "known; Feb 2025"
+  },
+  {
+   "id": "bbb398cb3c",
+   "verdict": "fix",
+   "note": "newsonair/ThePrint 12 Oct 2026 confirm; removed cross-giveaway to 8928aabfd0",
+   "fix": {
+    "explanation": "President Droupadi Murmu's order of 12 October 2026 moved Om Prakash Mathur, till then Governor of Sikkim, to Keralam; Dushyant Gautam was named Governor of Sikkim. Mathur was sworn in on 23 Oct 2026. Source: All India Radio (newsonair) / ThePrint, Oct 2026."
+   }
+  },
+  {
+   "id": "a4ca17dd77",
+   "verdict": "ok",
+   "note": "PSU Watch/Reuters 7 Dec 2026 confirm"
+  },
+  {
+   "id": "659194c2ec",
+   "verdict": "ok",
+   "note": "DD News 2 Dec 2026 confirm"
+  },
+  {
+   "id": "344fcb27de",
+   "verdict": "ok",
+   "note": "known 2024"
+  },
+  {
+   "id": "c57887117c",
+   "verdict": "ok",
+   "note": "Business Today 9 May 2026 confirm"
+  },
+  {
+   "id": "3defa0f5a0",
+   "verdict": "ok",
+   "note": "confirmed"
+  },
+  {
+   "id": "b55515bef9",
+   "verdict": "ok",
+   "note": "known"
+  },
+  {
+   "id": "dbde39f3b0",
+   "verdict": "ok",
+   "note": "newsonair/Deccan Chronicle confirm"
+  },
+  {
+   "id": "e993b90462",
+   "verdict": "ok",
+   "note": "confirmed, RBI approval, 1 Jan 2027"
+  },
+  {
+   "id": "edf9892427",
+   "verdict": "ok",
+   "note": "term ends 31 Dec 2026"
+  },
+  {
+   "id": "8928aabfd0",
+   "verdict": "fix",
+   "note": "confirmed; removed cross-giveaway to bbb398cb3c",
+   "fix": {
+    "explanation": "The 12 October 2026 order made Arlekar full-time Governor of Tamil Nadu; he had held additional charge of Tamil Nadu since March 2026. Source: All India Radio (newsonair), 12 Oct 2026."
+   }
+  },
+  {
+   "id": "b4f7aa0829",
+   "verdict": "ok",
+   "note": "PIB 1 Jul 2026 confirm"
+  },
+  {
+   "id": "c4aa3aa936",
+   "verdict": "ok",
+   "note": "Tribune/newsonair confirm"
+  },
+  {
+   "id": "2cd526ad4b",
+   "verdict": "fix",
+   "note": "9 May 2026 confirmed; interim-charge claim unverified, removed",
+   "fix": {
+    "explanation": "Dr. Ashok Kumar Panda, earlier SAIL's Director (Finance), assumed charge as SAIL CMD on 9 May 2026, after Amarendu Prakash's tenure ended in April 2026. Source: Angel One / Devdiscourse, May 2026."
+   }
+  },
+  {
+   "id": "280df7025b",
+   "verdict": "ok",
+   "note": "known"
+  },
+  {
+   "id": "4d0714e765",
+   "verdict": "ok",
+   "note": "passed earlier checks; not re-searched"
+  },
+  {
+   "id": "c68fdaa9d6",
+   "verdict": "ok",
+   "note": "DFS order: from 1 Jun 2026 till Apr 2029"
+  },
+  {
+   "id": "6a783ca70a",
+   "verdict": "ok",
+   "note": "multiple outlets: oldest winner, first SF writer"
+  },
+  {
+   "id": "a7135af017",
+   "verdict": "fix",
+   "note": "confirmed (ThePrint/Tribune); removed Arjuna count that answers 6260530927",
+   "fix": {
+    "explanation": "No Major Dhyan Chand Khel Ratna was given for 2025; it was last left vacant in 2014. Hockey's Hardik Singh had been the sole recommendation. Source: The Print / Tribune, Aug 2026."
+   }
+  },
+  {
+   "id": "39275e3896",
+   "verdict": "ok",
+   "note": "newsonair 16 Sep 2026 confirm"
+  },
+  {
+   "id": "ea8d34b0f9",
+   "verdict": "ok",
+   "note": "Tribune/Federal confirm"
+  },
+  {
+   "id": "f02c70e0b8",
+   "verdict": "fix",
+   "note": "confirmed (crowned 24 Nov 2026); 'India missed top 12' unverified, removed",
+   "fix": {
+    "explanation": "Jennifer Barreto of Puerto Rico was crowned Miss Universe on 24 Nov 2026 in San Juan, reportedly the first mother to win; it is Puerto Rico's sixth title. Source: Gulf News / Khaleej Times, Nov 2026."
+   }
+  },
+  {
+   "id": "680e123a16",
+   "verdict": "fix",
+   "note": "fact confirmed (pmindia.gov.in); distractor misspelled 'P. J. Abdul Kalam'",
+   "fix": {
+    "options": [
+     "Pranab Mukherjee",
+     "Ram Nath Kovind",
+     "A. P. J. Abdul Kalam",
+     "Pratibha Patil"
+    ],
+    "answer": "B"
+   }
+  },
+  {
+   "id": "ba11ae344e",
+   "verdict": "ok",
+   "note": "nobelprize.org motivation IceCube; Halzen is IceCube PI"
+  },
+  {
+   "id": "231d696228",
+   "verdict": "ok",
+   "note": "nobelprize.org confirm"
+  },
+  {
+   "id": "3113185b90",
+   "verdict": "ok",
+   "note": "nobelprize.org confirm"
+  },
+  {
+   "id": "4b09118660",
+   "verdict": "ok",
+   "note": "NPR/Booker site confirm"
+  },
+  {
+   "id": "b9caa722d8",
+   "verdict": "ok",
+   "note": "first Mandarin winner confirmed"
+  },
+  {
+   "id": "4e9dc54f05",
+   "verdict": "fix",
+   "note": "confirmed (Magsaysay kit/AP); removed giveaway to 954b67a553",
+   "fix": {
+    "explanation": "Tommy Koh, diplomat, international lawyer and professor emeritus at the National University of Singapore, is from Singapore. Source: GMA News / Manila Bulletin, 31 Aug 2026."
+   }
+  },
+  {
+   "id": "4f37ab856b",
+   "verdict": "ok",
+   "note": "Euronews/AP confirm"
+  },
+  {
+   "id": "3a687ea301",
+   "verdict": "fix",
+   "note": "confirmed; ceremony date '16 Dec' unverified, generalised",
+   "fix": {
+    "explanation": "The International Criminal Court and its officials won the 2026 Sakharov Prize. Other finalists were Tundu Lissu and the Rahimi sisters of Iran. The ceremony is held in Strasbourg in December. Source: UNRIC / Brussels Times, 22 Oct 2026."
+   }
+  },
+  {
+   "id": "e4f29cfd54",
+   "verdict": "fix",
+   "note": "removed line that answers a7135af017",
+   "fix": {
+    "explanation": "Instituted in 1991 as the Rajiv Gandhi Khel Ratna, the award was renamed the Major Dhyan Chand Khel Ratna in 2021 after the hockey legend."
+   }
+  },
+  {
+   "id": "37132ea82f",
+   "verdict": "ok",
+   "note": "newsonair confirm"
+  },
+  {
+   "id": "954b67a553",
+   "verdict": "fix",
+   "note": "confirmed; removed giveaway to 4e9dc54f05",
+   "fix": {
+    "explanation": "Bo Kyi is a human rights activist from Myanmar. The 2026 awards were presented in Manila on 15 Nov 2026. Source: AP, 31 Aug 2026."
+   }
+  },
+  {
+   "id": "a1736850b9",
+   "verdict": "fix",
+   "note": "removed line that answers 3113185b90",
+   "fix": {
+    "explanation": "The Nobel Peace Prize is presented in Oslo, Norway, on 10 December; the other Nobel Prizes are presented in Stockholm. Source: NobelPrize.org."
+   }
+  },
+  {
+   "id": "2bd01ae94f",
+   "verdict": "ok",
+   "note": "Nobel Foundation press release confirm"
+  },
+  {
+   "id": "9b6202e3cb",
+   "verdict": "ok",
+   "note": "newsonair 22 May 2026 confirm"
+  },
+  {
+   "id": "6260530927",
+   "verdict": "fix",
+   "note": "17 confirmed; removed giveaways to a7135af017 and c5c95dc47d",
+   "fix": {
+    "explanation": "Seventeen sportspersons, including high jumper Tejaswin Shankar and badminton's Gayatri Gopichand, received the Arjuna Award for 2025 (announced 18 Aug 2026). Source: The Print / The Logical Indian, Aug 2026."
+   }
+  },
+  {
+   "id": "99a6fcc8c0",
+   "verdict": "ok",
+   "note": "confirmed"
+  },
+  {
+   "id": "405c973e1d",
+   "verdict": "ok",
+   "note": "confirmed"
+  },
+  {
+   "id": "163cd074d0",
+   "verdict": "ok",
+   "note": "confirmed"
+  },
+  {
+   "id": "d9c287cba3",
+   "verdict": "ok",
+   "note": "Outlook confirm Hindi"
+  },
+  {
+   "id": "c5c95dc47d",
+   "verdict": "fix",
+   "note": "confirmed; ceremony date conflicting in sources (13 vs 17 Nov), removed",
+   "fix": {
+    "explanation": "Chess player Divya Deshmukh was among the Arjuna awardees for 2025, along with high jumper Tejaswin Shankar and badminton's Gayatri Gopichand. Source: Tribune / Adda247, 2026."
+   }
+  },
+  {
+   "id": "5bdd85bf14",
+   "verdict": "ok",
+   "note": "Gulf News/Khaleej confirm"
+  },
+  {
+   "id": "a12744e24e",
+   "verdict": "ok",
+   "note": "Outlook/Adda247 confirm"
+  },
+  {
+   "id": "76160f1577",
+   "verdict": "ok",
+   "note": "PIB/Outlook confirm"
+  },
+  {
+   "id": "e7fa6c6f64",
+   "verdict": "drop",
+   "note": "search budget exhausted; 'Apnapan' launch not verified"
+  }
+ ]
+}

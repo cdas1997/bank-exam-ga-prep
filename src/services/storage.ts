@@ -105,3 +105,16 @@ export function peekProgress({ name, examKey }: ProfileSlot): { answered: number
 export function saveProfile({ name, examKey }: ProfileSlot, profile: Profile): boolean {
   return write(profileKey(name, examKey), profile);
 }
+
+function wishKey({ name, examKey }: ProfileSlot): string {
+  return `${PREFIX}wish.${examKey}.user.${encodeURIComponent(name.toLowerCase())}`;
+}
+
+/** Whether this user has already closed the course's first-visit best wishes. */
+export function hasSeenWish(slot: ProfileSlot): boolean {
+  return read(wishKey(slot)) === true;
+}
+
+export function markWishSeen(slot: ProfileSlot): void {
+  write(wishKey(slot), true);
+}

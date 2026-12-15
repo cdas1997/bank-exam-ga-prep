@@ -1,0 +1,1240 @@
+{
+ "batches": [
+  {
+   "key": "ca-sports",
+   "name": "Sports",
+   "questions": [
+    {
+     "q": "At the 20th Asian Games held at Aichi-Nagoya from 19 September to 4 October 2026, India finished at which position in the medal table?",
+     "options": [
+      "Second",
+      "Fourth",
+      "Third",
+      "Fifth"
+     ],
+     "answer": "B",
+     "explanation": "India finished fourth with 85 medals (21 gold, 27 silver, 37 bronze), the same rank as at Hangzhou 2022. China topped the table. Source: Outlook India, 4 Oct 2026.",
+     "likely": 4,
+     "fact": "India finished 4th in the medal table at the 2026 Asian Games.",
+     "event_date": "2026-10-04",
+     "kind": "news",
+     "source_url": "https://www.outlookindia.com/sports/others/india-asian-games-2026-wrap-total-medals-final-position-missed-chances-highlights-new-success",
+     "second_source_url": "https://www.olympics.com/en/news/asian-games-2026-medal-tally-india-winners-table-list",
+     "confidence": "high"
+    },
+    {
+     "q": "How many gold medals did India win at the 20th Asian Games 2026 in Aichi-Nagoya, Japan?",
+     "options": [
+      "21",
+      "16",
+      "28",
+      "24"
+     ],
+     "answer": "A",
+     "explanation": "India won 21 gold, 27 silver and 37 bronze medals, 85 in all, and finished fourth. Its record is 106 medals at Hangzhou 2022. Source: Outlook India, 4 Oct 2026.",
+     "likely": 4,
+     "fact": "India won 21 gold medals at Asian Games 2026.",
+     "event_date": "2026-10-04",
+     "kind": "news",
+     "source_url": "https://www.outlookindia.com/sports/others/india-asian-games-2026-wrap-total-medals-final-position-missed-chances-highlights-new-success",
+     "second_source_url": "https://www.olympics.com/en/news/asian-games-2026-medal-tally-india-winners-table-list",
+     "confidence": "high"
+    },
+    {
+     "q": "Which country topped the medal table at the 2026 Asian Games held at Aichi-Nagoya, Japan?",
+     "options": [
+      "Japan",
+      "South Korea",
+      "India",
+      "China"
+     ],
+     "answer": "D",
+     "explanation": "China finished first with 169 gold medals, ahead of host Japan and South Korea. India was fourth. Source: Outlook India, 4 Oct 2026.",
+     "likely": 3,
+     "fact": "China topped the 2026 Asian Games medal table.",
+     "event_date": "2026-10-04",
+     "kind": "news",
+     "source_url": "https://www.outlookindia.com/sports/others/india-asian-games-2026-wrap-total-medals-final-position-missed-chances-highlights-new-success",
+     "second_source_url": "https://www.olympics.com/en/news/asian-games-2026-medal-tally-india-winners-table-list",
+     "confidence": "high"
+    },
+    {
+     "q": "At the closing ceremony of the 2026 Asian Games, the Olympic Council of Asia flag was handed over to which city, the host of the 2030 edition?",
+     "options": [
+      "Riyadh",
+      "Dubai",
+      "Doha",
+      "Manama"
+     ],
+     "answer": "C",
+     "explanation": "Doha, Qatar, will host the 21st Asian Games in 2030. Source: Qatar News Agency, 4 Oct 2026.",
+     "likely": 3,
+     "fact": "Doha will host the 2030 Asian Games.",
+     "event_date": "2026-10-04",
+     "kind": "news",
+     "source_url": "https://qna.org.qa/en/News-Area/News/2026-10/4/new-identity-of-doha-2030-unveiled-at-closing-ceremony-of-asian-games-aichinagoya",
+     "second_source_url": "https://www.olympics.com/en/news/asian-games-2026-medal-tally-india-winners-table-list",
+     "confidence": "medium"
+    },
+    {
+     "q": "What is the name of the official mascot of the 20th Asian Games 2026 held in Aichi-Nagoya?",
+     "options": [
+      "Miraitowa",
+      "Honohon",
+      "Someity",
+      "Cobi"
+     ],
+     "answer": "B",
+     "explanation": "Honohon is the official mascot of Asian Games 2026, which Japan hosted from 19 September to 4 October 2026. Source: Olympic Council of Asia, Sep 2026.",
+     "likely": 2,
+     "fact": "Honohon is the mascot of the 2026 Asian Games.",
+     "event_date": "2026-09-19",
+     "kind": "news",
+     "source_url": "https://oca.asia/news/5211-meet-honohon-the-mascot-of-the-20th-asian-games-2026.html",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "India retained the men's cricket gold at the 2026 Asian Games by defeating which team in the final?",
+     "options": [
+      "Pakistan",
+      "Sri Lanka",
+      "Bangladesh",
+      "Afghanistan"
+     ],
+     "answer": "A",
+     "explanation": "India beat Pakistan in the final to win the men's cricket gold in October 2026. Women's hockey and kabaddi also brought gold. Source: All India Radio, 4 Oct 2026.",
+     "likely": 3,
+     "fact": "India beat Pakistan in the Asian Games 2026 men's cricket final.",
+     "event_date": "2026-10-03",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/india-signs-off-with-85-medals-after-gold-rush-in-cricket-hockey-kabaddi-at-asian-games/",
+     "second_source_url": "https://www.olympics.com/en/news/asian-games-2026-medal-tally-india-winners-table-list",
+     "confidence": "high"
+    },
+    {
+     "q": "The Indian women's hockey team won its first Asian Games gold since 1982 in October 2026 by beating which country in the final?",
+     "options": [
+      "Japan",
+      "South Korea",
+      "Thailand",
+      "China"
+     ],
+     "answer": "D",
+     "explanation": "India beat China 1-0 in the final. The Indian men's team also retained their gold, securing LA 2028 Olympic qualification. Source: All India Radio, 4 Oct 2026.",
+     "likely": 3,
+     "fact": "India women beat China 1-0 for hockey gold at Asian Games 2026.",
+     "event_date": "2026-10-02",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/india-signs-off-with-85-medals-after-gold-rush-in-cricket-hockey-kabaddi-at-asian-games/",
+     "second_source_url": "https://www.olympics.com/en/news/asian-games-2026-medal-tally-india-winners-table-list",
+     "confidence": "high"
+    },
+    {
+     "q": "Which country topped the medal table at the 2026 Commonwealth Games held in Glasgow?",
+     "options": [
+      "England",
+      "India",
+      "Australia",
+      "Canada"
+     ],
+     "answer": "C",
+     "explanation": "Australia topped the table yet again; India finished fourth with 39 medals. The Games closed on 2 August 2026. Source: The Week, 2 Aug 2026.",
+     "likely": 3,
+     "fact": "Australia topped the Glasgow 2026 Commonwealth Games table.",
+     "event_date": "2026-08-02",
+     "kind": "news",
+     "source_url": "https://www.theweek.in/news/sports/2026/08/02/cwg-2026-india-ends-fourth-with-39-medal-haul-as-australia-tops-chart-yet-again.html",
+     "second_source_url": "https://newsonair.gov.in/23rd-commonwealth-games-begin-in-glasgow-with-colourful-opening-ceremony/",
+     "confidence": "high"
+    },
+    {
+     "q": "How many medals did India win at the 2026 Commonwealth Games in Glasgow, where it finished fourth?",
+     "options": [
+      "61",
+      "39",
+      "50",
+      "27"
+     ],
+     "answer": "B",
+     "explanation": "India won 39 medals, 13 of them gold. India's best sport was boxing with seven golds. Source: The Week, 2 Aug 2026.",
+     "likely": 3,
+     "fact": "India won 39 medals at CWG 2026.",
+     "event_date": "2026-08-02",
+     "kind": "news",
+     "source_url": "https://www.theweek.in/news/sports/2026/08/02/cwg-2026-india-ends-fourth-with-39-medal-haul-as-australia-tops-chart-yet-again.html",
+     "second_source_url": "https://newsonair.gov.in/india-signs-off-with-85-medals-after-gold-rush-in-cricket-hockey-kabaddi-at-asian-games/",
+     "confidence": "medium"
+    },
+    {
+     "q": "In which sport did India win seven gold medals, its best from any sport, at the 2026 Commonwealth Games?",
+     "options": [
+      "Boxing",
+      "Wrestling",
+      "Weightlifting",
+      "Badminton"
+     ],
+     "answer": "A",
+     "explanation": "Boxing delivered seven of India's 13 golds at Glasgow 2026. India ended fourth overall with 39 medals. Source: The Week, 2 Aug 2026.",
+     "likely": 3,
+     "fact": "Boxing gave India seven golds at CWG 2026.",
+     "event_date": "2026-08-01",
+     "kind": "news",
+     "source_url": "https://www.theweek.in/news/sports/2026/08/02/cwg-2026-india-ends-fourth-with-39-medal-haul-as-australia-tops-chart-yet-again.html",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "Which Indian city will host the 2030 Commonwealth Games, the centenary edition of the Games?",
+     "options": [
+      "Mumbai",
+      "New Delhi",
+      "Hyderabad",
+      "Ahmedabad"
+     ],
+     "answer": "D",
+     "explanation": "Ahmedabad, Gujarat, was awarded the 2030 Commonwealth Games, marking 100 years of the Games. India last hosted in Delhi in 2010. Source: The Week, 2 Aug 2026.",
+     "likely": 4,
+     "fact": "Ahmedabad hosts the 2030 Commonwealth Games.",
+     "event_date": "2026-08-02",
+     "kind": "static-news",
+     "source_url": "https://www.theweek.in/news/sports/2026/08/02/cwg-2026-india-ends-fourth-with-39-medal-haul-as-australia-tops-chart-yet-again.html",
+     "second_source_url": "https://newsonair.gov.in/23rd-commonwealth-games-begin-in-glasgow-with-colourful-opening-ceremony/",
+     "confidence": "high"
+    },
+    {
+     "q": "Who was India's flag-bearer at the opening ceremony of the 2026 Commonwealth Games in Glasgow on 23 July 2026?",
+     "options": [
+      "P.V. Sindhu",
+      "Neeraj Chopra",
+      "Mirabai Chanu",
+      "Manu Bhaker"
+     ],
+     "answer": "C",
+     "explanation": "Weightlifter Mirabai Chanu led the Indian contingent at Glasgow 2026. The Games were scaled down to 10 sports. Source: All India Radio, 23 Jul 2026.",
+     "likely": 2,
+     "fact": "Mirabai Chanu was India's CWG 2026 opening flag-bearer.",
+     "event_date": "2026-07-23",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/23rd-commonwealth-games-begin-in-glasgow-with-colourful-opening-ceremony/",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The scaled-down 2026 Commonwealth Games in Glasgow featured how many sports?",
+     "options": [
+      "12",
+      "10",
+      "15",
+      "8"
+     ],
+     "answer": "B",
+     "explanation": "Glasgow 2026 had a reduced programme of 10 sports. Its mascot was a unicorn named Finnie. Source: All India Radio, 23 Jul 2026.",
+     "likely": 2,
+     "fact": "CWG 2026 featured 10 sports.",
+     "event_date": "2026-07-23",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/23rd-commonwealth-games-begin-in-glasgow-with-colourful-opening-ceremony/",
+     "second_source_url": "https://www.glasgow2026.com/about/finnie",
+     "confidence": "high"
+    },
+    {
+     "q": "Rumesh Pathirage, who won the men's javelin gold at the 2026 Commonwealth Games ahead of Neeraj Chopra, represents which country?",
+     "options": [
+      "Sri Lanka",
+      "Australia",
+      "Pakistan",
+      "Kenya"
+     ],
+     "answer": "A",
+     "explanation": "Pathirage gave Sri Lanka its first athletics gold in the Commonwealth javelin. Source: Al Jazeera, 31 Jul 2026.",
+     "likely": 2,
+     "fact": "Rumesh Pathirage of Sri Lanka won CWG 2026 javelin gold.",
+     "event_date": "2026-07-31",
+     "kind": "news",
+     "source_url": "https://www.aljazeera.com/sports/2026/7/31/pathirage-wins-sri-lankas-first-athletics-gold-in-commonwealth-javelin",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "Which country won the FIH Men's Hockey World Cup 2026 by beating Spain 1-0 in the final on 30 August 2026?",
+     "options": [
+      "Netherlands",
+      "Argentina",
+      "Australia",
+      "Germany"
+     ],
+     "answer": "D",
+     "explanation": "Germany retained the title with a 1-0 win over Spain. India's men's team won hockey gold at the Asian Games a month later. Source: All India Radio, 30 Aug 2026.",
+     "likely": 3,
+     "fact": "Germany won the 2026 FIH Men's Hockey World Cup.",
+     "event_date": "2026-08-30",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/germany-retain-fih-mens-hockey-world-cup-title-with-1-0-win-over-spain/",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Who won the 2026 World Chess Championship in Geneva in December 2026, defeating defending champion D. Gukesh?",
+     "options": [
+      "Fabiano Caruana",
+      "Hikaru Nakamura",
+      "Javokhir Sindarov",
+      "Arjun Erigaisi"
+     ],
+     "answer": "C",
+     "explanation": "Sindarov of Uzbekistan won 7.5-5.5 and became the 19th undisputed world champion, aged 21. Gukesh had won the title in 2024. Source: World Chess, 12 Dec 2026.",
+     "likely": 5,
+     "fact": "Javokhir Sindarov won the 2026 World Chess Championship.",
+     "event_date": "2026-12-10",
+     "kind": "news",
+     "source_url": "https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship",
+     "second_source_url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026",
+     "confidence": "high"
+    },
+    {
+     "q": "The 2026 World Chess Championship match between D. Gukesh and Javokhir Sindarov, played from 24 November 2026, was held in which city?",
+     "options": [
+      "Singapore",
+      "Geneva",
+      "Dubai",
+      "Zurich"
+     ],
+     "answer": "B",
+     "explanation": "The match was held at Cologny, Geneva, Switzerland, and ended in December 2026. Sindarov won. Source: FIDE, Nov 2026.",
+     "likely": 4,
+     "fact": "The 2026 World Chess Championship was held in Geneva.",
+     "event_date": "2026-11-24",
+     "kind": "news",
+     "source_url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-schedule-format-and-prize-fund-confirmed/",
+     "second_source_url": "https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship",
+     "confidence": "high"
+    },
+    {
+     "q": "Javokhir Sindarov, who won the 2026 World Chess Championship, represents which country?",
+     "options": [
+      "Uzbekistan",
+      "Kazakhstan",
+      "Russia",
+      "Azerbaijan"
+     ],
+     "answer": "A",
+     "explanation": "Sindarov is from Uzbekistan. Uzbekistan also won the Open gold at the 46th Chess Olympiad in Samarkand in September 2026. Source: World Chess, 12 Dec 2026.",
+     "likely": 4,
+     "fact": "Sindarov represents Uzbekistan.",
+     "event_date": "2026-12-10",
+     "kind": "news",
+     "source_url": "https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship",
+     "second_source_url": "https://www.fide.com/uzbekistans-dream-finish-olympiad-gold-in-samarkand/",
+     "confidence": "high"
+    },
+    {
+     "q": "Which country won the Open section gold at the 46th Chess Olympiad, which ended on 27 September 2026 in Samarkand?",
+     "options": [
+      "India",
+      "China",
+      "United States",
+      "Uzbekistan"
+     ],
+     "answer": "D",
+     "explanation": "Hosts Uzbekistan won the Open gold at Samarkand. Source: FIDE, 27 Sep 2026.",
+     "likely": 3,
+     "fact": "Uzbekistan won the Open gold at the 46th Chess Olympiad.",
+     "event_date": "2026-09-27",
+     "kind": "news",
+     "source_url": "https://www.fide.com/uzbekistans-dream-finish-olympiad-gold-in-samarkand/",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "Which Mercedes driver became the youngest Formula 1 World Champion by sealing the 2026 title at the Mexico City Grand Prix on 1 November 2026?",
+     "options": [
+      "George Russell",
+      "Max Verstappen",
+      "Kimi Antonelli",
+      "Lando Norris"
+     ],
+     "answer": "C",
+     "explanation": "Antonelli of Italy clinched the 2026 drivers' title in Mexico City. Verstappen won that race. Source: Formula1.com, 1 Nov 2026.",
+     "likely": 4,
+     "fact": "Kimi Antonelli is the 2026 F1 World Champion.",
+     "event_date": "2026-11-01",
+     "kind": "news",
+     "source_url": "https://www.formula1.com/en/latest/article/antonelli-crowned-youngest-ever-f1-champion-as-verstappen-wins-eventful-mexico-city-grand-prix.xpMMeef0KmRURs9IDs3LH",
+     "second_source_url": "https://www.mercedesamgf1.com/reports/race-report-podium-and-p3-in-the-drivers-championship-secured-in-abu-dhabi",
+     "confidence": "high"
+    },
+    {
+     "q": "Which team won the 2026 Formula 1 Constructors' Championship?",
+     "options": [
+      "Ferrari",
+      "Mercedes",
+      "McLaren",
+      "Red Bull"
+     ],
+     "answer": "B",
+     "explanation": "Mercedes won the constructors' title; Ferrari was the runner-up. Source: Mercedes-AMG F1, 6 Dec 2026.",
+     "likely": 3,
+     "fact": "Mercedes won the 2026 F1 Constructors' title.",
+     "event_date": "2026-12-06",
+     "kind": "news",
+     "source_url": "https://www.mercedesamgf1.com/reports/race-report-podium-and-p3-in-the-drivers-championship-secured-in-abu-dhabi",
+     "second_source_url": "https://grandepremio.com/en/f1/f1-2026-final-standings-full-drivers-and-constructors-championships-after-abu-dhabi-gp/",
+     "confidence": "medium"
+    },
+    {
+     "q": "Who won the 2026 Abu Dhabi Grand Prix, the final race of the Formula 1 season, on 6 December 2026?",
+     "options": [
+      "Max Verstappen",
+      "Kimi Antonelli",
+      "Charles Leclerc",
+      "Lando Norris"
+     ],
+     "answer": "A",
+     "explanation": "Verstappen won in Abu Dhabi while champion Antonelli finished third. Source: Mercedes-AMG F1, 6 Dec 2026.",
+     "likely": 3,
+     "fact": "Verstappen won the 2026 Abu Dhabi GP.",
+     "event_date": "2026-12-06",
+     "kind": "news",
+     "source_url": "https://www.mercedesamgf1.com/reports/race-report-podium-and-p3-in-the-drivers-championship-secured-in-abu-dhabi",
+     "second_source_url": "https://newslantern.com/news/27023/2026-12-06/max-verstappen-wins-2026-abu-dhabi-grand-prix-in-final-race-of-season",
+     "confidence": "medium"
+    },
+    {
+     "q": "At which Grand Prix did Kimi Antonelli clinch the 2026 Formula 1 drivers' title?",
+     "options": [
+      "Abu Dhabi",
+      "Sao Paulo",
+      "Singapore",
+      "Mexico City"
+     ],
+     "answer": "D",
+     "explanation": "He clinched the title in Mexico City on 1 November 2026 as the youngest champion in F1 history. Source: Formula1.com, 1 Nov 2026.",
+     "likely": 3,
+     "fact": "Antonelli clinched the title at the Mexico City GP.",
+     "event_date": "2026-11-01",
+     "kind": "news",
+     "source_url": "https://www.formula1.com/en/latest/article/antonelli-crowned-youngest-ever-f1-champion-as-verstappen-wins-eventful-mexico-city-grand-prix.xpMMeef0KmRURs9IDs3LH",
+     "second_source_url": "https://grandepremio.com/en/f1/f1-2026-final-standings-full-drivers-and-constructors-championships-after-abu-dhabi-gp/",
+     "confidence": "high"
+    },
+    {
+     "q": "Which team won the ICC Women's T20 World Cup 2026, beating hosts England in the final at Lord's on 5 July 2026?",
+     "options": [
+      "India",
+      "South Africa",
+      "Australia",
+      "New Zealand"
+     ],
+     "answer": "C",
+     "explanation": "Australia beat England in the final at Lord's. Source: ICC, 5 Jul 2026.",
+     "likely": 2,
+     "fact": "Australia won the 2026 Women's T20 World Cup.",
+     "event_date": "2026-07-05",
+     "kind": "news",
+     "source_url": "https://icc-cricket.com/tournaments/womens-t20-worldcup-2026/news/england-australia-final-womens-t20-world-cup-2026",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Who won the men's singles title at the Nitto ATP Finals 2026 in Turin by beating Alexander Zverev in the final?",
+     "options": [
+      "Jannik Sinner",
+      "Carlos Alcaraz",
+      "Novak Djokovic",
+      "Daniil Medvedev"
+     ],
+     "answer": "B",
+     "explanation": "Alcaraz won 6-2, 7-6(9-7) on 22 November 2026, his first ATP Finals title. Turin has hosted the event since 2021. Source: ATP Tour, 22 Nov 2026.",
+     "likely": 3,
+     "fact": "Alcaraz won the 2026 ATP Finals.",
+     "event_date": "2026-11-22",
+     "kind": "news",
+     "source_url": "https://www.atptour.com/en/news/nitto-atp-finals-2026-champion-story",
+     "second_source_url": "https://tennisexpress.com/blogs/news/atp-finals-2026-recap-champion-final-and-key-results",
+     "confidence": "high"
+    },
+    {
+     "q": "Which country won the Davis Cup Finals 2026 by beating Spain 2-1 in the final in November 2026?",
+     "options": [
+      "Italy",
+      "Spain",
+      "Argentina",
+      "Australia"
+     ],
+     "answer": "A",
+     "explanation": "Italy won a fourth consecutive Davis Cup, with Musetti and Vavassori winning the deciding doubles. Source: Olympics.com, 29 Nov 2026.",
+     "likely": 3,
+     "fact": "Italy won the 2026 Davis Cup.",
+     "event_date": "2026-11-29",
+     "kind": "news",
+     "source_url": "https://www.olympics.com/en/news/2026-davis-cup-final-italy-spain-tennis-results",
+     "second_source_url": "https://www.atptour.com/en/news/spain-italy-davis-cup-2026-final-doubles",
+     "confidence": "high"
+    },
+    {
+     "q": "Who won the men's singles title at the BWF World Championships 2026 in New Delhi, beating Kodai Naraoka in the final?",
+     "options": [
+      "Viktor Axelsen",
+      "Shi Yuqi",
+      "Anthony Ginting",
+      "Alex Lanier"
+     ],
+     "answer": "D",
+     "explanation": "Lanier became the first French player to win the men's singles world title, 21-11, 21-11. Source: Olympics.com, 23 Aug 2026.",
+     "likely": 3,
+     "fact": "Alex Lanier won BWF Worlds 2026 men's singles.",
+     "event_date": "2026-08-23",
+     "kind": "news",
+     "source_url": "https://www.olympics.com/en/news/bwf-world-championships-2026-alex-lanier-champion",
+     "second_source_url": "https://www.aninews.in/news/sports/others/bwf-world-championships-2026-frances-alex-lanier-an-se-young-of-korea-clinch-singles-titles20260823195256/",
+     "confidence": "high"
+    },
+    {
+     "q": "Who won the women's singles title at the BWF World Championships 2026 held in New Delhi in August 2026?",
+     "options": [
+      "Akane Yamaguchi",
+      "Carolina Marin",
+      "An Se Young",
+      "Tai Tzu-ying"
+     ],
+     "answer": "C",
+     "explanation": "South Korea's An Se Young beat defending champion Akane Yamaguchi 21-17, 21-14 for her second world title. Source: Olympics.com, 23 Aug 2026.",
+     "likely": 3,
+     "fact": "An Se Young won BWF Worlds 2026 women's singles.",
+     "event_date": "2026-08-23",
+     "kind": "news",
+     "source_url": "https://www.olympics.com/en/news/bwf-world-championships-2026-alex-lanier-champion",
+     "second_source_url": "https://www.aninews.in/news/sports/others/bwf-world-championships-2026-frances-alex-lanier-an-se-young-of-korea-clinch-singles-titles20260823195256/",
+     "confidence": "high"
+    },
+    {
+     "q": "The BWF World Championships 2026, held from 17 to 23 August 2026, were hosted by which Indian city?",
+     "options": [
+      "Hyderabad",
+      "New Delhi",
+      "Mumbai",
+      "Bengaluru"
+     ],
+     "answer": "B",
+     "explanation": "New Delhi hosted the Worlds. BWF is headquartered in Kuala Lumpur. Source: Olympics.com, 23 Aug 2026.",
+     "likely": 3,
+     "fact": "BWF Worlds 2026 was held in New Delhi.",
+     "event_date": "2026-08-17",
+     "kind": "news",
+     "source_url": "https://www.olympics.com/en/news/bwf-world-championships-2026-alex-lanier-champion",
+     "second_source_url": "https://www.aninews.in/news/sports/others/bwf-world-championships-2026-frances-alex-lanier-an-se-young-of-korea-clinch-singles-titles20260823195256/",
+     "confidence": "high"
+    },
+    {
+     "q": "Who won the men's Ballon d'Or 2026 at a ceremony in London in October 2026?",
+     "options": [
+      "Harry Kane",
+      "Kylian Mbappe",
+      "Lamine Yamal",
+      "Rodri"
+     ],
+     "answer": "A",
+     "explanation": "England and Bayern Munich striker Harry Kane won with 1,055 points; Mbappe was second. Source: Ballon d'Or, 26 Oct 2026.",
+     "likely": 4,
+     "fact": "Harry Kane won the 2026 Ballon d'Or.",
+     "event_date": "2026-10-26",
+     "kind": "news",
+     "source_url": "https://ballondor.com/news/posts/who-won-the-ballon-dor-2026-and-all-the-ranking-points-reactions",
+     "second_source_url": "https://sports.yahoo.com/articles/ballon-dor-2026-live-updates-140001627.html",
+     "confidence": "high"
+    },
+    {
+     "q": "Who won the women's Ballon d'Or in 2026, her third title?",
+     "options": [
+      "Aitana Bonmati",
+      "Ewa Pajor",
+      "Khadija Shaw",
+      "Alexia Putellas"
+     ],
+     "answer": "D",
+     "explanation": "Putellas of Spain won her third Ballon d'Or Feminin; Aitana Bonmati had won in 2025. Source: Ballon d'Or, 26 Oct 2026.",
+     "likely": 3,
+     "fact": "Alexia Putellas won the 2026 women's Ballon d'Or.",
+     "event_date": "2026-10-26",
+     "kind": "news",
+     "source_url": "https://ballondor.com/news/posts/who-won-the-ballon-dor-2026-and-all-the-ranking-points-reactions",
+     "second_source_url": "https://sports.yahoo.com/articles/ballon-dor-2026-live-updates-140001627.html",
+     "confidence": "high"
+    },
+    {
+     "q": "Who won the Kopa Trophy for the best young male player at the Ballon d'Or 2026?",
+     "options": [
+      "Pedri",
+      "Jude Bellingham",
+      "Lamine Yamal",
+      "Endrick"
+     ],
+     "answer": "C",
+     "explanation": "Yamal of Barcelona won the Kopa Trophy and finished third in the Ballon d'Or voting. Source: Ballon d'Or, 26 Oct 2026.",
+     "likely": 2,
+     "fact": "Lamine Yamal won the 2026 Kopa Trophy.",
+     "event_date": "2026-10-26",
+     "kind": "news",
+     "source_url": "https://sports.yahoo.com/articles/ballon-dor-2026-live-updates-140001627.html",
+     "second_source_url": "https://ballondor.com/news/posts/who-won-the-ballon-dor-2026-and-all-the-ranking-points-reactions",
+     "confidence": "medium"
+    },
+    {
+     "q": "Which city will host the 2028 Summer Olympic Games?",
+     "options": [
+      "Brisbane",
+      "Los Angeles",
+      "Paris",
+      "Tokyo"
+     ],
+     "answer": "B",
+     "explanation": "Los Angeles hosts in 2028; Brisbane follows in 2032. Source: Olympics.com.",
+     "likely": 3,
+     "fact": "LA hosts the 2028 Olympics.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.olympics.com/ioc/olympic-games",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Which region will host the 2030 Winter Olympic Games?",
+     "options": [
+      "French Alps",
+      "Salt Lake City",
+      "Sapporo",
+      "Vancouver"
+     ],
+     "answer": "A",
+     "explanation": "The 2030 Winter Games go to the French Alps; Salt Lake City follows in 2034. Source: Olympics.com.",
+     "likely": 2,
+     "fact": "French Alps host the 2030 Winter Olympics.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.olympics.com/ioc/olympic-games",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The Thomas Cup is associated with which sport?",
+     "options": [
+      "Tennis",
+      "Table tennis",
+      "Squash",
+      "Badminton"
+     ],
+     "answer": "D",
+     "explanation": "The Thomas Cup is the men's world team badminton championship; India won it in 2022. The women's equivalent is the Uber Cup. Source: BWF.",
+     "likely": 2,
+     "fact": "Thomas Cup is a badminton trophy.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://bwfbadminton.com/",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The term 'bully' is associated with which sport?",
+     "options": [
+      "Cricket",
+      "Kabaddi",
+      "Hockey",
+      "Football"
+     ],
+     "answer": "C",
+     "explanation": "A bully is used to restart play in field hockey. Hockey is India's national sport in popular usage; FIH is the world body. Source: FIH.",
+     "likely": 2,
+     "fact": "Bully is a hockey term.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.fih.hockey/",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "How many players of each team are on the court at a time in a kabaddi match?",
+     "options": [
+      "Six",
+      "Seven",
+      "Eight",
+      "Nine"
+     ],
+     "answer": "B",
+     "explanation": "Each kabaddi side fields seven players. India won both kabaddi golds at the 2026 Asian Games. Source: Olympics.com.",
+     "likely": 2,
+     "fact": "Kabaddi has seven players a side.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.olympics.com/en/news/kabaddi-rules-regulations-how-to-play",
+     "second_source_url": "https://newsonair.gov.in/india-signs-off-with-85-medals-after-gold-rush-in-cricket-hockey-kabaddi-at-asian-games/",
+     "confidence": "high"
+    },
+    {
+     "q": "Who was the first Indian to win an individual Olympic gold medal?",
+     "options": [
+      "Abhinav Bindra",
+      "Neeraj Chopra",
+      "Rajyavardhan Singh Rathore",
+      "Leander Paes"
+     ],
+     "answer": "A",
+     "explanation": "Bindra won 10 m air rifle gold at Beijing 2008. Neeraj Chopra won javelin gold at Tokyo 2020. Source: Olympics.com.",
+     "likely": 3,
+     "fact": "Abhinav Bindra was India's first individual Olympic gold medallist.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.olympics.com/en/athletes/abhinav-bindra",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Where is the headquarters of the International Cricket Council (ICC)?",
+     "options": [
+      "London",
+      "Lahore",
+      "Mumbai",
+      "Dubai"
+     ],
+     "answer": "D",
+     "explanation": "ICC moved from Lord's, London, to Dubai in 2005. Source: ICC.",
+     "likely": 2,
+     "fact": "ICC HQ is in Dubai.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.icc-cricket.com/about",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Which country won the 2026 FIFA World Cup by beating Argentina 1-0 after extra time in the final on 19 July 2026?",
+     "options": [
+      "France",
+      "Brazil",
+      "Spain",
+      "Germany"
+     ],
+     "answer": "C",
+     "explanation": "Spain won the 48-team World Cup hosted by the USA, Canada and Mexico. Source: Al Jazeera, 20 Jul 2026.",
+     "likely": 2,
+     "fact": "Spain won the 2026 FIFA World Cup.",
+     "event_date": "2026-07-19",
+     "kind": "news",
+     "source_url": "https://www.aljazeera.com/sports/2026/7/20/mbappe-takes-home-second-golden-boot-spain-sweeps-world-cup-awards",
+     "second_source_url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "key": "ca-science",
+   "name": "Science, defence & environment",
+   "questions": [
+    {
+     "q": "The NVS-03 satellite, launched by ISRO's GSLV-F18 on 30 October 2026, belongs to which satellite navigation system?",
+     "options": [
+      "GAGAN",
+      "NavIC",
+      "GPS",
+      "Galileo"
+     ],
+     "answer": "B",
+     "explanation": "NVS-03 strengthens NavIC, India's regional navigation system. It was launched from Sriharikota. Source: ISRO, 30 Oct 2026.",
+     "likely": 4,
+     "fact": "NVS-03 is a NavIC satellite launched by GSLV-F18.",
+     "event_date": "2026-10-30",
+     "kind": "news",
+     "source_url": "https://www.isro.gov.in/ISRO_EN/Mission_GSLVF18.html",
+     "second_source_url": "https://en.wikipedia.org/wiki/Satish_Dhawan_Space_Centre",
+     "confidence": "high"
+    },
+    {
+     "q": "GSLV-F17, launched by ISRO on 4 September 2026, placed which satellite, India's first imaging satellite in geosynchronous orbit?",
+     "options": [
+      "EOS-05",
+      "EOS-08",
+      "Cartosat-3",
+      "RISAT-2B"
+     ],
+     "answer": "A",
+     "explanation": "EOS-05 is a geosynchronous Earth observation satellite. Source: ISRO, 4 Sep 2026.",
+     "likely": 3,
+     "fact": "GSLV-F17 launched EOS-05.",
+     "event_date": "2026-09-04",
+     "kind": "news",
+     "source_url": "https://www.isro.gov.in/ISRO_EN/Mission_GSLVF17.html",
+     "second_source_url": "https://www.theweek.in/news/sci-tech/2026/09/04/isro-successfully-launches-gslv-f-17-carrying-eos-05-satellite-why-its-a-milestone-for-india.html",
+     "confidence": "high"
+    },
+    {
+     "q": "What is the name of the half-humanoid robot ISRO plans to fly on the first uncrewed Gaganyaan mission (G1)?",
+     "options": [
+      "Mitra",
+      "Gagan",
+      "Vyomdoot",
+      "Vyommitra"
+     ],
+     "answer": "D",
+     "explanation": "Vyommitra will fly on G1 aboard LVM3; the launch date has not been fixed. Source: The Week, 17 Oct 2026.",
+     "likely": 3,
+     "fact": "Vyommitra is the robot for Gaganyaan G1.",
+     "event_date": "2026-10-16",
+     "kind": "news",
+     "source_url": "https://www.theweek.in/news/sci-tech/2026/10/17/are-we-closer-to-uncrewed-gaganyaan-launch-mission-clears-key-test.amp.html",
+     "second_source_url": "https://www.businesstoday.in/science/story/when-will-indians-fly-to-space-isros-gaganyaan-mission-may-face-another-launch-delay-568958-2026-11-23",
+     "confidence": "high"
+    },
+    {
+     "q": "Which company built Vikram-1, which on 18 July 2026 became India's first privately developed rocket to reach orbit?",
+     "options": [
+      "Agnikul Cosmos",
+      "Pixxel",
+      "Skyroot Aerospace",
+      "Dhruva Space"
+     ],
+     "answer": "C",
+     "explanation": "Skyroot Aerospace of Hyderabad built Vikram-1. Source: Space.com, 18 Jul 2026.",
+     "likely": 3,
+     "fact": "Skyroot's Vikram-1 reached orbit.",
+     "event_date": "2026-07-18",
+     "kind": "news",
+     "source_url": "https://www.space.com/space-exploration/launches-spacecraft/skyroot-aerospace-india-first-private-orbital-launch-vikram-1",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "As of October 2026, how many Ramsar sites does India have after Sukhna Lake and Sauj Jheel were added on 15 October 2026?",
+     "options": [
+      "100",
+      "103",
+      "98",
+      "105"
+     ],
+     "answer": "B",
+     "explanation": "The total rose to 103 across 28 states and UTs. Source: All India Radio, 15 Oct 2026.",
+     "likely": 4,
+     "fact": "India has 103 Ramsar sites.",
+     "event_date": "2026-10-15",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/with-inclusion-of-sukhna-lake-and-sauj-jheel-indias-ramsar-tally-reaches-103/",
+     "second_source_url": "https://indianmasterminds.com/news/india-ramsar-sites-103-wetlands-2026-246612/",
+     "confidence": "high"
+    },
+    {
+     "q": "Sukhna Lake, designated a Ramsar site on 15 October 2026, is located in which place?",
+     "options": [
+      "Chandigarh",
+      "Srinagar",
+      "Bhopal",
+      "Udaipur"
+     ],
+     "answer": "A",
+     "explanation": "Sukhna Lake is in Chandigarh; Sauj Jheel in Uttar Pradesh was added the same day. Source: All India Radio, 15 Oct 2026.",
+     "likely": 3,
+     "fact": "Sukhna Lake is in Chandigarh.",
+     "event_date": "2026-10-15",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/indias-ramsar-site-tally-reaches-103-with-inclusion-of-chandigarhs-sukhna-lake-ups-sauj-jheel-says-union-minister-kirti-vardhan-singh/",
+     "second_source_url": "https://newsonair.gov.in/with-inclusion-of-sukhna-lake-and-sauj-jheel-indias-ramsar-tally-reaches-103/",
+     "confidence": "high"
+    },
+    {
+     "q": "Glaw Lake, designated India's 101st Ramsar site on 3 August 2026, is the first Ramsar site of which state?",
+     "options": [
+      "Sikkim",
+      "Nagaland",
+      "Mizoram",
+      "Arunachal Pradesh"
+     ],
+     "answer": "D",
+     "explanation": "Glaw Lake gave Arunachal Pradesh its first Ramsar site. Source: Ramsar sites list, Aug 2026.",
+     "likely": 3,
+     "fact": "Glaw Lake is Arunachal Pradesh's first Ramsar site.",
+     "event_date": "2026-08-03",
+     "kind": "news",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "Which state has the highest number of Ramsar sites in India?",
+     "options": [
+      "Uttar Pradesh",
+      "Kerala",
+      "Tamil Nadu",
+      "Odisha"
+     ],
+     "answer": "C",
+     "explanation": "Tamil Nadu leads, followed by Uttar Pradesh. India's total stood at 103 in October 2026. Source: Ramsar sites list.",
+     "likely": 3,
+     "fact": "Tamil Nadu has the most Ramsar sites.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India",
+     "second_source_url": "https://indianmasterminds.com/news/india-ramsar-sites-103-wetlands-2026-246612/",
+     "confidence": "medium"
+    },
+    {
+     "q": "Which state has the highest number of tiger reserves in India?",
+     "options": [
+      "Maharashtra",
+      "Madhya Pradesh",
+      "Karnataka",
+      "Uttarakhand"
+     ],
+     "answer": "B",
+     "explanation": "Madhya Pradesh has the most tiger reserves; Madhav Tiger Reserve is the 58th in India. Source: NTCA.",
+     "likely": 3,
+     "fact": "MP has the most tiger reserves.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://ntca.gov.in/tiger-reserves/",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "India's first cheetahs under Project Cheetah, brought to Kuno National Park in 2022, came from which country?",
+     "options": [
+      "Namibia",
+      "South Africa",
+      "Kenya",
+      "Botswana"
+     ],
+     "answer": "A",
+     "explanation": "The first batch came from Namibia; cheetahs were released in Madhya Pradesh's Nauradehi in October 2026. Source: Free Press Journal, 17 Sep 2026.",
+     "likely": 3,
+     "fact": "First Project Cheetah animals came from Namibia.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://www.freepressjournal.in/bhopal/4-years-of-project-cheetah-kuno-records-52-survivors-including-32-born-in-india",
+     "second_source_url": "https://www.newkerala.com/news/a/mps-nauradehi-sanctuary-becomes-3rd-cheetah-habitat-india-422.htm",
+     "confidence": "medium"
+    },
+    {
+     "q": "The joint military exercise 'Yudh Abhyas', whose 22nd edition began on 15 September 2026, is held between India and which country?",
+     "options": [
+      "Russia",
+      "France",
+      "Japan",
+      "United States"
+     ],
+     "answer": "D",
+     "explanation": "Yudh Abhyas is an annual India-US Army exercise. Source: IDSA Defence Newsletter, Sep 2026.",
+     "likely": 3,
+     "fact": "Yudh Abhyas is India-US.",
+     "event_date": "2026-09-15",
+     "kind": "news",
+     "source_url": "https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-September-2026.pdf",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "Exercise 'Nomadic Elephant', whose 18th edition began in Pithoragarh in September 2026, is a joint military exercise between India and which country?",
+     "options": [
+      "Kazakhstan",
+      "Nepal",
+      "Mongolia",
+      "Thailand"
+     ],
+     "answer": "C",
+     "explanation": "Nomadic Elephant is the India-Mongolia Army exercise. Source: IDSA Defence Newsletter, Sep 2026.",
+     "likely": 3,
+     "fact": "Nomadic Elephant is India-Mongolia.",
+     "event_date": "2026-09-21",
+     "kind": "news",
+     "source_url": "https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-September-2026.pdf",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "The 12th edition of the India-Sri Lanka joint military exercise Mitra Shakti was held from 13 to 26 November 2026 at which place?",
+     "options": [
+      "Belagavi, India",
+      "Maduru Oya, Sri Lanka",
+      "Pune, India",
+      "Trincomalee, Sri Lanka"
+     ],
+     "answer": "B",
+     "explanation": "A 170-member Indian contingent from the Rajputana Rifles took part; the focus was counter-terrorism. The 11th edition was at Belagavi in 2025. Source: PIB, Nov 2026.",
+     "likely": 4,
+     "fact": "Mitra Shakti 2026 was at Maduru Oya, Sri Lanka.",
+     "event_date": "2026-11-13",
+     "kind": "news",
+     "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335826&reg=48&lang=2",
+     "second_source_url": "https://ddnews.gov.in/en/170-member-indian-contingent-departs-for-india-sri-lanka-joint-military-exercise-mitra-shakti-2026/",
+     "confidence": "high"
+    },
+    {
+     "q": "The India-Malaysia joint military exercise Harimau Shakti 2026, held from 18 to 30 November 2026, is an exercise of which Indian force?",
+     "options": [
+      "Army",
+      "Navy",
+      "Air Force",
+      "Coast Guard"
+     ],
+     "answer": "A",
+     "explanation": "Harimau Shakti is the India-Malaysia Army exercise; the fifth edition was in Rajasthan in 2025. Source: ANI, 14 Nov 2026.",
+     "likely": 3,
+     "fact": "Harimau Shakti is an India-Malaysia Army exercise.",
+     "event_date": "2026-11-18",
+     "kind": "news",
+     "source_url": "https://www.aninews.in/news/world/asia/india-malaysia-to-hold-joint-military-exercise-harimau-shakti-2026-from-nov-18-3020261114050430/",
+     "second_source_url": "https://theopenpress.in/article/india-malaysia-joint-military-exercise-harimau-shakti-2026-november-18-30",
+     "confidence": "medium"
+    },
+    {
+     "q": "Exercise Tarang Shakti 2026, held at Jodhpur from 26 September to 12 October 2026, was hosted by which force?",
+     "options": [
+      "Indian Army",
+      "Indian Navy",
+      "Border Security Force",
+      "Indian Air Force"
+     ],
+     "answer": "D",
+     "explanation": "Tarang Shakti is the IAF's multinational air exercise; US F-35 fighters made their debut in an Indian exercise. Source: IDSA Defence Newsletter, Oct 2026.",
+     "likely": 3,
+     "fact": "Tarang Shakti 2026 was hosted by the IAF.",
+     "event_date": "2026-09-26",
+     "kind": "news",
+     "source_url": "https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "The Singapore-India Maritime Bilateral Exercise (SIMBEX), whose 33rd edition was held on 21-26 October 2026, is held between the Indian Navy and the navy of which country?",
+     "options": [
+      "Malaysia",
+      "Indonesia",
+      "Singapore",
+      "Thailand"
+     ],
+     "answer": "C",
+     "explanation": "SIMBEX 2026 was held at Visakhapatnam. Source: IDSA Defence Newsletter, Oct 2026.",
+     "likely": 2,
+     "fact": "SIMBEX is India-Singapore.",
+     "event_date": "2026-10-21",
+     "kind": "news",
+     "source_url": "https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "Pralay, flight-tested by DRDO on 5 November 2026 off the Odisha coast, is what type of weapon?",
+     "options": [
+      "Cruise missile",
+      "Quasi-ballistic missile",
+      "Anti-tank missile",
+      "Surface-to-air missile"
+     ],
+     "answer": "B",
+     "explanation": "Pralay is a surface-to-surface quasi-ballistic missile; the test reached about 21 km altitude. Source: All India Radio, 5 Nov 2026.",
+     "likely": 4,
+     "fact": "Pralay is a quasi-ballistic missile.",
+     "event_date": "2026-11-05",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/drdo-successfully-tests-indigenously-developed-pralay-missile/",
+     "second_source_url": "https://www.etvbharat.com/en/technology/india-successfully-tests-indigenous-pralay-missile-enn26110507095",
+     "confidence": "high"
+    },
+    {
+     "q": "The 'Agni-4' ballistic missile was test-fired on 6 August 2026 from the Integrated Test Range at Chandipur. Chandipur is in which state?",
+     "options": [
+      "Odisha",
+      "Andhra Pradesh",
+      "Tamil Nadu",
+      "Gujarat"
+     ],
+     "answer": "A",
+     "explanation": "Chandipur is in Balasore district, Odisha. Source: IDSA Defence Newsletter, Aug 2026.",
+     "likely": 3,
+     "fact": "Agni-4 test from Chandipur, Odisha.",
+     "event_date": "2026-08-06",
+     "kind": "news",
+     "source_url": "https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-August-2026.pdf",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "INS Samarthak, commissioned at Karwar on 16 October 2026, was built by which private shipbuilder?",
+     "options": [
+      "Mazagon Dock",
+      "Cochin Shipyard",
+      "Adani Defence",
+      "Larsen & Toubro"
+     ],
+     "answer": "D",
+     "explanation": "It is the first major warship built by an Indian private shipyard. Source: IDSA Defence Newsletter, Oct 2026.",
+     "likely": 3,
+     "fact": "INS Samarthak was built by L&T.",
+     "event_date": "2026-10-16",
+     "kind": "news",
+     "source_url": "https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "INS Nipun, commissioned into the Indian Navy at Mumbai on 31 August 2026, is what kind of vessel?",
+     "options": [
+      "Missile destroyer",
+      "Aircraft carrier",
+      "Diving Support Vessel",
+      "Submarine tender"
+     ],
+     "answer": "C",
+     "explanation": "INS Nipun is a diving support vessel. Source: IDSA Defence Newsletter, Aug 2026.",
+     "likely": 2,
+     "fact": "INS Nipun is a diving support vessel.",
+     "event_date": "2026-08-31",
+     "kind": "news",
+     "source_url": "https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-August-2026.pdf",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "The Defence Acquisition Council, which cleared proposals worth about Rs 2.12 lakh crore on 26 October 2026, is chaired by whom?",
+     "options": [
+      "Prime Minister",
+      "Defence Minister",
+      "Chief of Defence Staff",
+      "Defence Secretary"
+     ],
+     "answer": "B",
+     "explanation": "The DAC is headed by the Defence Minister, Rajnath Singh. Source: IDSA Defence Newsletter, Oct 2026.",
+     "likely": 2,
+     "fact": "DAC is chaired by the Defence Minister.",
+     "event_date": "2026-10-26",
+     "kind": "news",
+     "source_url": "https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "COP31, the UN climate conference of November 2026 that ended on 22 November without a final agreement, was hosted by which country?",
+     "options": [
+      "Turkiye",
+      "Australia",
+      "Ethiopia",
+      "Brazil"
+     ],
+     "answer": "A",
+     "explanation": "COP31 was held in Antalya, Turkiye, with Australia leading the negotiations. India's Environment Minister is Bhupender Yadav. Source: Deccan Herald, 22 Nov 2026.",
+     "likely": 4,
+     "fact": "COP31 was hosted by Turkiye in Antalya.",
+     "event_date": "2026-11-22",
+     "kind": "news",
+     "source_url": "https://www.deccanherald.com/india/india-engaged-constructively-tirelessly-till-end-says-minister-bhupender-yadav-as-cop31-ends-with-no-deal-4227672",
+     "second_source_url": "https://en.wikipedia.org/wiki/2026_United_Nations_Climate_Change_Conference",
+     "confidence": "high"
+    },
+    {
+     "q": "Which country will host COP32, the UN climate conference, in November 2027?",
+     "options": [
+      "Nigeria",
+      "Kenya",
+      "South Africa",
+      "Ethiopia"
+     ],
+     "answer": "D",
+     "explanation": "COP32 will be held in Addis Ababa from 8 to 19 November 2027. Source: Mongabay, Nov 2025.",
+     "likely": 3,
+     "fact": "Ethiopia hosts COP32.",
+     "event_date": "static",
+     "kind": "static-news",
+     "source_url": "https://news.mongabay.com/short-article/2025/11/ethiopia-set-to-be-named-host-of-2027-un-climate-talks/",
+     "second_source_url": "https://www.cop32addisababaethiopia.com/",
+     "confidence": "medium"
+    },
+    {
+     "q": "In the Climate Change Performance Index (CCPI) 2027, released at COP31 in November 2026, India was ranked at which position?",
+     "options": [
+      "10th",
+      "23rd",
+      "28th",
+      "33rd"
+     ],
+     "answer": "C",
+     "explanation": "India slipped five places to 28th in CCPI 2027. Source: Down To Earth, Nov 2026.",
+     "likely": 3,
+     "fact": "India ranked 28th in CCPI 2027.",
+     "event_date": "2026-11",
+     "kind": "news",
+     "source_url": "https://www.downtoearth.org.in/amp/story/climate-change/cop31-india-slips-five-places-to-28th-in-global-climate-action-ranking-finds-ccpi-2027-report",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "The Nobel Prize in Physics 2026, announced on 6 October 2026, was awarded to Francis Halzen for his work on which observatory?",
+     "options": [
+      "LIGO",
+      "IceCube Neutrino Observatory",
+      "CERN Large Hadron Collider",
+      "Hubble Space Telescope"
+     ],
+     "answer": "B",
+     "explanation": "Halzen was honoured for the IceCube Neutrino Observatory in Antarctica and the discovery of high-energy astrophysical neutrinos. Source: NobelPrize.org, 6 Oct 2026.",
+     "likely": 3,
+     "fact": "Halzen won the Physics Nobel 2026 for IceCube.",
+     "event_date": "2026-10-06",
+     "kind": "news",
+     "source_url": "https://www.nobelprize.org/prizes/physics/2026/summary/",
+     "second_source_url": "https://www.pbs.org/newshour/science/watch-live-winner-of-the-2026-nobel-prize-in-physics-is",
+     "confidence": "high"
+    },
+    {
+     "q": "MMX, launched on 20 October 2026 to bring back samples from Phobos, a moon of Mars, is a mission of which country's space agency?",
+     "options": [
+      "Japan",
+      "India",
+      "China",
+      "United States"
+     ],
+     "answer": "A",
+     "explanation": "MMX is the Martian Moons eXploration mission of JAXA. Source: JAXA, 20 Oct 2026.",
+     "likely": 2,
+     "fact": "MMX is a JAXA mission.",
+     "event_date": "2026-10-20",
+     "kind": "news",
+     "source_url": "https://global.jaxa.jp/press/2026/10/20261020-1_e.html",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "The Nancy Grace Roman Space Telescope, launched on 30 August 2026 to study dark energy and exoplanets, belongs to which space agency?",
+     "options": [
+      "ESA",
+      "JAXA",
+      "ISRO",
+      "NASA"
+     ],
+     "answer": "D",
+     "explanation": "Roman is a NASA infrared survey telescope. Source: NASA, 30 Aug 2026.",
+     "likely": 2,
+     "fact": "Roman telescope is NASA's.",
+     "event_date": "2026-08-30",
+     "kind": "news",
+     "source_url": "https://science.nasa.gov/mission/roman-space-telescope/",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "The 17th Conference of the Parties (COP17) of the UN Convention to Combat Desertification was held from 17 to 28 August 2026 in which country?",
+     "options": [
+      "Saudi Arabia",
+      "Kenya",
+      "Mongolia",
+      "India"
+     ],
+     "answer": "C",
+     "explanation": "UNCCD COP17 was held in Mongolia. COP16 was in Riyadh in 2024. Source: UNCCD, Aug 2026.",
+     "likely": 3,
+     "fact": "UNCCD COP17 was held in Mongolia.",
+     "event_date": "2026-08-17",
+     "kind": "news",
+     "source_url": "https://www.unccd.int/cop17",
+     "second_source_url": "",
+     "confidence": "medium"
+    }
+   ]
+  }
+ ]
+}

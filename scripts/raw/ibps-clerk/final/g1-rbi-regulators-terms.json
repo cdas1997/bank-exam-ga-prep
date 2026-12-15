@@ -1,0 +1,448 @@
+{
+ "verdicts": [
+  {
+   "id": "542c7cb202",
+   "verdict": "ok",
+   "note": "RBI prid=64116: +50 bps to 6.00%"
+  },
+  {
+   "id": "a3ec7a4ee5",
+   "verdict": "ok",
+   "note": "settled"
+  },
+  {
+   "id": "f2a351d0d2",
+   "verdict": "ok",
+   "note": "settled"
+  },
+  {
+   "id": "900dadfa29",
+   "verdict": "ok",
+   "note": "prid=64116 retained calibrated tightening"
+  },
+  {
+   "id": "b231a4fc41",
+   "verdict": "fix",
+   "note": "7.5% confirmed on RBI prid=64116; earlier 7.1% figure unconfirmed, removed",
+   "fix": {
+    "explanation": "The projection was revised upward to 7.5% for 2026-27. Q2 FY27 actual growth was 7.9%. Source: RBI, 4 Dec 2026."
+   }
+  },
+  {
+   "id": "48b7efdbd7",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "28af05ab34",
+   "verdict": "ok",
+   "note": "prid=64116: Oct CPI 6.1% from 5.5%, first breach in two years"
+  },
+  {
+   "id": "991e57c12a",
+   "verdict": "ok",
+   "note": "settled"
+  },
+  {
+   "id": "f745bd8d05",
+   "verdict": "ok",
+   "note": "settled"
+  },
+  {
+   "id": "a6907cf14b",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "29a2f8f2f4",
+   "verdict": "fix",
+   "note": "RBI prid=64118: it is a proposal with draft directions to follow; wording softened",
+   "fix": {
+    "q": "Which of the following did the RBI propose for banks in its Statement on Developmental and Regulatory Policies of 4 December 2026?",
+    "options": [
+     "Banks barred from issuing AT1 bonds",
+     "CRR raised to 3.5%",
+     "Banks to be allowed to issue general-purpose bonds in India",
+     "Banks must cut MCLR by 25 bps"
+    ],
+    "explanation": "Banks are to be allowed to issue general-purpose bonds subject to guardrails; at present they may issue bonds for regulatory capital and long-term bonds for infrastructure and affordable housing. Draft directions will follow for public consultation. Source: RBI, 4 Dec 2026.",
+    "answer": "C"
+   }
+  },
+  {
+   "id": "efabb45c4f",
+   "verdict": "ok",
+   "note": "prid=64118"
+  },
+  {
+   "id": "42489787b4",
+   "verdict": "ok",
+   "note": "RBI prid=64025"
+  },
+  {
+   "id": "14e954f040",
+   "verdict": "ok",
+   "note": "RBI prid=64025 SBI bucket 4 0.80%"
+  },
+  {
+   "id": "04af18709b",
+   "verdict": "ok",
+   "note": "RBI MD id=13752 / PSU Watch: Rs 10,000/txn"
+  },
+  {
+   "id": "9d6d8b70c9",
+   "verdict": "ok",
+   "note": "Rs 25,000/month per beneficiary"
+  },
+  {
+   "id": "fd64c0679f",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "7db40d51b4",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "45047337fc",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "31b50ff82c",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "3faba6bdec",
+   "verdict": "ok",
+   "note": "settled"
+  },
+  {
+   "id": "32716f63fa",
+   "verdict": "ok",
+   "note": "settled 64th"
+  },
+  {
+   "id": "c9fd613c2c",
+   "verdict": "ok",
+   "note": "Oct 2026: +25 bps to 5.50%, unanimous; stance to calibrated tightening"
+  },
+  {
+   "id": "fb9d6216b3",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "dbec14f659",
+   "verdict": "fix",
+   "note": "Confirmed RBI prid=64118; removed 'FPIs in corporate debt' which gave away efabb45c4f",
+   "fix": {
+    "q": "The Single Access Route announced by the RBI on 4 December 2026 replaces the General Route and the:"
+   }
+  },
+  {
+   "id": "995499b8ae",
+   "verdict": "fix",
+   "note": "RBI prid=64118 says 'other individual non-residents', not all PROIs",
+   "fix": {
+    "explanation": "NRIs and OCIs may invest in all FPI-eligible corporate debt and government securities without limits; other individual non-residents may invest without registering as FPIs. Source: RBI, 4 Dec 2026."
+   }
+  },
+  {
+   "id": "bb132f12f3",
+   "verdict": "ok",
+   "note": "prid=64118"
+  },
+  {
+   "id": "037e7c5bc9",
+   "verdict": "fix",
+   "note": "0.20% confirmed (RBI prid=64025); removed 'ICICI Bank' which gave away 42489787b4",
+   "fix": {
+    "q": "In the RBI's 2026 D-SIB list, the additional CET1 requirement for a bank placed in Bucket 1 is:"
+   }
+  },
+  {
+   "id": "0466e5ea98",
+   "verdict": "ok",
+   "note": "prid=64025 bucket 2"
+  },
+  {
+   "id": "010629eddc",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "dac4cfdd43",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "cb4abd5ee3",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "2b97b130eb",
+   "verdict": "ok",
+   "note": "settled 5-1; Oct repo vote unanimous"
+  },
+  {
+   "id": "68e6ba6ef5",
+   "verdict": "fix",
+   "note": "AA interoperability confirmed; unverified CAS/depositories claim removed",
+   "fix": {
+    "explanation": "Interoperability among NBFC-Account Aggregators is to be implemented by 31 December 2026. Source: RBI, 7 Oct 2026."
+   }
+  },
+  {
+   "id": "e3543e7d23",
+   "verdict": "ok",
+   "note": "RBI DMT Directions text: walk-in NEFT up to Rs 50,000"
+  },
+  {
+   "id": "cb34ad4c39",
+   "verdict": "ok",
+   "note": "RBI prid=62681: took charge 4 May 2026, 3 yrs, succeeded Rabi Sankar"
+  },
+  {
+   "id": "3efbbc8e55",
+   "verdict": "ok",
+   "note": "RBI FSR Jun 2026: 1.8%, 1.9% by Mar 2028"
+  },
+  {
+   "id": "ca810bd888",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "3b9a6807cf",
+   "verdict": "fix",
+   "note": "RBI prid=62052 confirms 1 July 2026; 'no cap on disputed amount' unverified, removed",
+   "fix": {
+    "explanation": "RB-IOS 2026 was issued on 16 January 2026 and applies to complaints filed on or after 1 July 2026; it replaced RB-IOS 2021, which still governs earlier complaints. Source: RBI, 16 Jan 2026."
+   }
+  },
+  {
+   "id": "36585193fd",
+   "verdict": "ok",
+   "note": "prid=64116: minutes 18 Dec; next 3-5 Feb 2027"
+  },
+  {
+   "id": "4f5935952f",
+   "verdict": "ok",
+   "note": "CCEA 14 Oct 2026 Fairfax subsidiary at Rs 81"
+  },
+  {
+   "id": "ccdeabd873",
+   "verdict": "ok",
+   "note": "Pandey term to 2028"
+  },
+  {
+   "id": "943da71541",
+   "verdict": "fix",
+   "note": "Confirmed (Moneylife/Cafemutual); removed chairman's name, which gave away ccdeabd873",
+   "fix": {
+    "q": "SEBI announced on 28 October 2026 that from 1 November 2026 which type of mutual fund plan would be the default on AMC digital platforms?"
+   }
+  },
+  {
+   "id": "0fc45f69cf",
+   "verdict": "ok",
+   "note": "PIB/India Briefing: 100%, effective 5 Feb 2026"
+  },
+  {
+   "id": "06e4fa14be",
+   "verdict": "ok",
+   "note": "BS: Ramann took charge 20 Jun 2025"
+  },
+  {
+   "id": "4544fd7387",
+   "verdict": "ok",
+   "note": "DICGC: 8/10/11/12 paise from 1 Apr 2026"
+  },
+  {
+   "id": "19194629d7",
+   "verdict": "fix",
+   "note": "Rs 52,878 crore confirmed (DD News, Moneylife); removed buyer name that gave away 4f5935952f",
+   "fix": {
+    "q": "What is the approximate value of the IDBI Bank strategic sale (60.72% stake at Rs 81 per share) approved by the Cabinet on 14 October 2026?"
+   }
+  },
+  {
+   "id": "125b8f38ac",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "fc97d60266",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "d93325908c",
+   "verdict": "ok",
+   "note": "BS: Seth appointed Jul 2025, charge 1 Sep 2025"
+  },
+  {
+   "id": "8ca3fab0c1",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "47725e717c",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "1b856800bc",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "38d10bd23a",
+   "verdict": "ok",
+   "note": "ThePrint/DH 13 Oct 2026"
+  },
+  {
+   "id": "39ccb3ed7c",
+   "verdict": "ok",
+   "note": "NPCI via FPJ/Inc42: 24.72 bn, Oct 25.47 bn"
+  },
+  {
+   "id": "ac59bbafe4",
+   "verdict": "fix",
+   "note": "SIDBI site/AR 2025-26 (board as on 31 Oct 2026) confirm; IFC loan claim unverified, removed",
+   "fix": {
+    "explanation": "Manoj Mittal has been SIDBI CMD since July 2024 (term to July 2027); he earlier led IFCI. Source: SIDBI website and Annual Report 2025-26."
+   }
+  },
+  {
+   "id": "40769b6241",
+   "verdict": "ok",
+   "note": "SEBI PR 59/2026 215th meeting"
+  },
+  {
+   "id": "f6b4e7f1cc",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "c049dc2d53",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "399e42236e",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "061c6bb890",
+   "verdict": "fix",
+   "note": "Answer fine; unverified ECL-from-2027 claim removed",
+   "fix": {
+    "explanation": "Under RBI norms an account not regularised within 90 days is an NPA; before that it is tracked as SMA-0, SMA-1 or SMA-2. Source: RBI IRAC norms."
+   }
+  },
+  {
+   "id": "6b130877b8",
+   "verdict": "fix",
+   "note": "Answer fine; removed unverified 'updated Oct 2026'",
+   "fix": {
+    "explanation": "RTGS has a minimum of Rs 2 lakh and no maximum ceiling; NEFT has no minimum. RTGS settles individually and finally in real time. Source: RBI FAQ on RTGS."
+   }
+  },
+  {
+   "id": "2acf94e392",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "e3ee69c7e6",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "5ff75c370f",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "db6dc9d131",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "8581d1a2fe",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "fbdeaf74a5",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "977f24952c",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "851e0ec4c2",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "c79a14e407",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "976d0ae110",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "ec97b669c2",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "0ccdef7d4e",
+   "verdict": "ok",
+   "note": "TeamLease RegTech on NPCI 3 Jul 2026 circular"
+  },
+  {
+   "id": "799eb33764",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "59c488a7d4",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "e165edae19",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "e39d2b6f99",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "e690a9adf6",
+   "verdict": "ok",
+   "note": "standard static fact"
+  },
+  {
+   "id": "564463aa19",
+   "verdict": "ok",
+   "note": "standard static fact"
+  }
+ ]
+}

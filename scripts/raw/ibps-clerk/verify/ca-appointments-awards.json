@@ -1,0 +1,307 @@
+{
+ "verdicts": [
+  {
+   "key": "ca-appointments",
+   "q": "As of December 2026, who is the Governor of the Reserve Bank of India?",
+   "verdict": "ok",
+   "note": "Blind solver agreed (high); keyed fact consistent with cited sources and checker's knowledge."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Who became a Deputy Governor of the RBI for a three-year term from 3 May 2026, succeeding T. Rabi Sankar?",
+   "verdict": "ok",
+   "note": "Blind solver agreed (high); keyed fact consistent with cited sources and checker's knowledge."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Who took charge as MD and CEO of HDFC Bank from 27 October 2026, succeeding Sashidhar Jagdishan?",
+   "verdict": "ok",
+   "note": "Blind solver agreed (high); keyed fact consistent with cited sources and checker's knowledge."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Who has been named the next MD and CEO of Kotak Mahindra Bank, to take over from 1 January 2027?",
+   "verdict": "ok",
+   "note": "Blind solver agreed (high); keyed fact consistent with cited sources and checker's knowledge."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Who is the Managing Director and CEO of Canara Bank as of December 2026?",
+   "verdict": "ok",
+   "note": "Blind said A (Raju); key C correct. Raju's term ended 31 Dec 2025; DFS order (financialservices.gov.in, May 2026) + FPJ/PeopleMatters: Brajesh Kumar Singh took charge 1 Jun 2026, till 30 Apr 2029."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Who is the MD and CEO of Union Bank of India, in office since 30 September 2025?",
+   "verdict": "ok",
+   "note": "Union Bank board-committee doc lists Pandey 30.09.2025-29.09.2028; AGM July 2026 approval; no successor reported."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "As of December 2026, who is the Chairman of the State Bank of India?",
+   "verdict": "ok",
+   "note": "Blind solver agreed (high); keyed fact consistent with cited sources and checker's knowledge."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Who is the Chairman of SEBI as of December 2026?",
+   "verdict": "ok",
+   "note": "Blind solver agreed (high); keyed fact consistent with cited sources and checker's knowledge."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Who is the Chairman of the Insurance Regulatory and Development Authority of India (IRDAI), appointed for three years in 2025?",
+   "verdict": "ok",
+   "note": "Business Standard: Ajay Seth took charge 1 Sep 2025 for 3 years; BS coverage shows him as chairman Oct-Nov 2026."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Who was appointed the third Chief of Defence Staff (CDS) of India in May 2026, succeeding General Anil Chauhan?",
+   "verdict": "ok",
+   "note": "Blind solver agreed (high); keyed fact consistent with cited sources and checker's knowledge."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Who succeeded Admiral Dinesh Kumar Tripathi as the Chief of the Naval Staff from 31 May 2026?",
+   "verdict": "ok",
+   "note": "Blind solver agreed (high); keyed fact consistent with cited sources and checker's knowledge."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Who took over as the 31st Chief of the Army Staff on 30 June 2026, succeeding General Upendra Dwivedi?",
+   "verdict": "ok",
+   "note": "PIB/AIR: Gen Dhiraj Seth took charge as 31st COAS on 30 Jun 2026."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "As of December 2026, who is the Chief Justice of India?",
+   "verdict": "ok",
+   "note": "Blind solver agreed (high); keyed fact consistent with cited sources and checker's knowledge."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Who is the Comptroller and Auditor General (CAG) of India, sworn in on 21 November 2024?",
+   "verdict": "ok",
+   "note": "Blind solver agreed (high); keyed fact consistent with cited sources and checker's knowledge."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Who is the Managing Director and CEO of LIC of India?",
+   "verdict": "drop",
+   "note": "Cannot confirm office-holder on 15 Dec 2026: Doraiswamy's term was 3 yrs or age 62, Business Standard said it ends Aug 2026, and a DFS Sep 2026 order on LIC MD exists; no extension/successor found."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Who was named interim MD and CEO of Karnataka Bank from 16 November 2026 for up to two months?",
+   "verdict": "ok",
+   "note": "PeopleMatters, PSUConnect, Investywise: Biji S S interim MD & CEO from 16 Nov 2026 for 2 months, RBI approval 11 Nov."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Who is the Director-General of the World Trade Organization (WTO), whose second term began on 1 September 2025?",
+   "verdict": "ok",
+   "note": "Blind solver agreed (high); keyed fact consistent with cited sources and checker's knowledge."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Who is the President of the World Bank Group, whose term runs from June 2023 to May 2028?",
+   "verdict": "ok",
+   "note": "Blind solver agreed (high); keyed fact consistent with cited sources and checker's knowledge."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Who is the Managing Director of the International Monetary Fund (IMF), with a term running to September 2029?",
+   "verdict": "ok",
+   "note": "Blind solver agreed (high); keyed fact consistent with cited sources and checker's knowledge."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Who is the President of the Asian Development Bank (ADB), in office since 24 February 2025?",
+   "verdict": "ok",
+   "note": "Blind solver agreed (high); keyed fact consistent with cited sources and checker's knowledge."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Who is the Secretary-General of the United Nations as of 15 December 2026, before his term ends on 31 December 2026?",
+   "verdict": "ok",
+   "note": "Blind solver agreed (high); keyed fact consistent with cited sources and checker's knowledge."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Who succeeded Jitendra Gupta as Director General of the Department of Posts from 1 October 2026?",
+   "verdict": "drop",
+   "note": "Only one news source (Indian Masterminds); no official DoP order found; UNI 27 Oct 2026 reports DG role restructured. Unconfirmed, drop."
+  },
+  {
+   "key": "ca-awards",
+   "q": "The Nobel Prize in Physics 2026 was awarded to Francis Halzen for his work on which observatory?",
+   "verdict": "ok",
+   "note": "NobelPrize.org 2026: Physics for IceCube Neutrino Observatory (Halzen)."
+  },
+  {
+   "key": "ca-awards",
+   "q": "Who won the Nobel Prize in Literature 2026?",
+   "verdict": "ok",
+   "note": "NobelPrize.org confirms Anne Carson, Literature 2026."
+  },
+  {
+   "key": "ca-awards",
+   "q": "The 2026 Nobel Peace Prize was awarded to which person?",
+   "verdict": "ok",
+   "note": "NobelPrize.org: Navi Pillay Peace 2026, lecture Oslo 10 Dec 2026."
+  },
+  {
+   "key": "ca-awards",
+   "q": "The 2026 Nobel Prize in Physiology or Medicine was awarded for discoveries concerning which technique?",
+   "verdict": "ok",
+   "note": "Blind solver agreed (high); keyed fact consistent with cited sources and checker's knowledge."
+  },
+  {
+   "key": "ca-awards",
+   "q": "The 2026 Nobel Prize in Chemistry was shared by Kenso Soai and which other scientist?",
+   "verdict": "ok",
+   "note": "NobelPrize.org: Kagan and Soai, Chemistry 2026."
+  },
+  {
+   "key": "ca-awards",
+   "q": "The 2026 Nobel Memorial Prize in Economic Sciences was shared by Robert E. Hall and which other economist?",
+   "verdict": "ok",
+   "note": "NobelPrize.org: Hall and Woodford, Economics 2026."
+  },
+  {
+   "key": "ca-awards",
+   "q": "The 2026 Booker Prize for Fiction was won by which author, at 81 the oldest winner?",
+   "verdict": "ok",
+   "note": "Scotsman, SCMP, IBTimes, LBC: M. John Harrison won 9 Nov 2026, oldest winner at 81 (beat Atwood, 79). Blind agreed."
+  },
+  {
+   "key": "ca-awards",
+   "q": "What is the prize money of the Booker Prize for Fiction won by M. John Harrison in November 2026?",
+   "verdict": "ok",
+   "note": "Multiple reports (Scotsman, InDaily): winner received GBP 50,000. Blind agreed."
+  },
+  {
+   "key": "ca-awards",
+   "q": "The 60th Jnanpith Award (for 2025), announced in March 2026, was given to which Tamil poet and lyricist?",
+   "verdict": "ok",
+   "note": "Blind solver agreed (high); keyed fact consistent with cited sources and checker's knowledge."
+  },
+  {
+   "key": "ca-awards",
+   "q": "Mamta Kalia won the Sahitya Akademi Award 2025 (announced March 2026) in which language?",
+   "verdict": "ok",
+   "note": "Blind solver agreed (high); keyed fact consistent with cited sources and checker's knowledge."
+  },
+  {
+   "key": "ca-awards",
+   "q": "What was the cash prize of the Sahitya Akademi Awards 2025, announced in March 2026?",
+   "verdict": "ok",
+   "note": "Blind solver agreed (high); keyed fact consistent with cited sources and checker's knowledge."
+  },
+  {
+   "key": "ca-awards",
+   "q": "In the National Sports Awards announced on 18 August 2026 (2025 cycle), which highest sports honour was not awarded to anyone?",
+   "verdict": "fix",
+   "note": "No Khel Ratna for 2025 confirmed (ThePrint, Tribune, Drishti). But the 'third time after 2008 and 2014' claim is unverified; removed from explanation.",
+   "fix": {
+    "explanation": "No Major Dhyan Chand Khel Ratna was given for 2025; it was last left vacant in 2014. Hockey's Hardik Singh had been the sole recommendation, and 17 Arjuna Awards were given. Source: The Print / Tribune, Aug 2026."
+   }
+  },
+  {
+   "key": "ca-awards",
+   "q": "Divya Deshmukh, who received the Arjuna Award in the National Sports Awards 2025, is a player of which sport?",
+   "verdict": "ok",
+   "note": "Blind solver agreed (high); keyed fact consistent with cited sources and checker's knowledge."
+  },
+  {
+   "key": "ca-awards",
+   "q": "Bo Kyi, a 2026 Ramon Magsaysay Award winner announced on 31 August 2026, is from which country?",
+   "verdict": "ok",
+   "note": "rmaward.asia, AP, Manila Bulletin: Bo Kyi (Myanmar), with Tommy Koh and Runa Khan; ceremony Manila 15 Nov 2026. Blind agreed."
+  },
+  {
+   "key": "ca-awards",
+   "q": "Who won the men's Ballon d'Or 2026, announced on 26 October 2026?",
+   "verdict": "ok",
+   "note": "UEFA.com: Harry Kane wins 2026 men's Ballon d'Or."
+  },
+  {
+   "key": "ca-awards",
+   "q": "Who won the women's Ballon d'Or 2026, her third title?",
+   "verdict": "ok",
+   "note": "Blind said A (Bonmati); key B correct. UEFA.com, SI, Flashscore: Alexia Putellas won 2026 Ballon d'Or Feminin, her third, ending Bonmati's 2023-25 run."
+  },
+  {
+   "key": "ca-awards",
+   "q": "Miss Universe 2026 (75th edition, November 2026) was won by Jennifer Barreto of which country?",
+   "verdict": "ok",
+   "note": "Euronews, TimesLive, Latin Times: Jennifer Barreto (Puerto Rico) crowned 24 Nov 2026 in San Juan."
+  },
+  {
+   "key": "ca-awards",
+   "q": "Joheirry Mola, who won Miss World 2026 (73rd edition) on 5 September 2026, represented which country?",
+   "verdict": "ok",
+   "note": "Gulf News, Khaleej Times, Tribune: Joheirry Mola (Dominican Rep.) won 5 Sep 2026 in Vietnam; Spain's Reynes 1st runner-up."
+  },
+  {
+   "key": "ca-awards",
+   "q": "The Golden Peacock at the 57th IFFI, Goa (closed 28 November 2026), was won by which film?",
+   "verdict": "ok",
+   "note": "Second sources found: Screen Daily, ThePrint, Outlook: Aqui (Tiago Guedes) won Golden Peacock at 57th IFFI; Rishab Shetty Best Actor."
+  },
+  {
+   "key": "ca-awards",
+   "q": "Which actor was honoured with the Padma Vibhushan posthumously in the Padma Awards 2026?",
+   "verdict": "ok",
+   "note": "PIB MHA release: Dharmendra Padma Vibhushan (posthumous); Mammootty, Alka Yagnik Padma Bhushan."
+  },
+  {
+   "key": "ca-awards",
+   "q": "How many Padma Awards were announced on 25 January 2026?",
+   "verdict": "ok",
+   "note": "PIB MHA release: 131 awards = 5 + 13 + 113."
+  },
+  {
+   "key": "ca-awards",
+   "q": "In which city is the Nobel Peace Prize presented every year?",
+   "verdict": "ok",
+   "note": "Blind solver agreed (high); keyed fact consistent with cited sources and checker's knowledge."
+  },
+  {
+   "key": "ca-awards",
+   "q": "The Ramon Magsaysay Award, whose 2026 winners were announced in August, is given by a foundation based in which city?",
+   "verdict": "ok",
+   "note": "Blind solver agreed (high); keyed fact consistent with cited sources and checker's knowledge."
+  },
+  {
+   "key": "ca-awards",
+   "q": "Which former President of India's autobiography 'Triumph of the Indian Republic: My Life, My Struggles' was released by PM Modi on 12 August 2026?",
+   "verdict": "ok",
+   "note": "PMIndia, NewsOnAir, Devdiscourse: PM released Kovind's autobiography 12 Aug 2026 at Vigyan Bhavan. Blind agreed."
+  },
+  {
+   "key": "ca-awards",
+   "q": "Who is the author of the book 'Apnapan', launched on 26 May 2026 with personal insights into PM Modi's leadership?",
+   "verdict": "ok",
+   "note": "PIB, NewsOnAir, IANS: Shivraj Singh Chouhan's 'Apnapan' launched 26 May 2026 (released by Venkaiah Naidu and Deve Gowda). Blind's guess correct."
+  },
+  {
+   "key": "ca-awards",
+   "q": "Who released a commemorative book on Operation Sindoor, with testimonies of 100 service personnel, on 29 May 2026?",
+   "verdict": "ok",
+   "note": "PIB (MoD), DD News, IANS: Rajnath Singh released the volume with testimonies of 100 personnel on 29 May 2026. Blind agreed."
+  },
+  {
+   "key": "ca-awards",
+   "q": "Who is the author of the novel 'Crimson Spring', which won the Sahitya Akademi Award 2025 in English?",
+   "verdict": "ok",
+   "note": "Blind solver agreed (high); keyed fact consistent with cited sources and checker's knowledge."
+  },
+  {
+   "key": "ca-awards",
+   "q": "'The End of Everything', the 2026 Booker Prize winner, is the work of a writer known mainly for which genre?",
+   "verdict": "ok",
+   "note": "Blind solver agreed (high); keyed fact consistent with cited sources and checker's knowledge."
+  }
+ ]
+}

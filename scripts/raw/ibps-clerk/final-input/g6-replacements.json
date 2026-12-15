@@ -1,0 +1,32 @@
+{
+ "questions": [
+  {
+   "id": "69dbfa1640",
+   "q": "The Bishkek Declaration adopted at the SCO summit of 1 September 2026 marked which anniversary of the organisation?",
+   "options": [
+    "20th",
+    "25th",
+    "30th",
+    "10th"
+   ],
+   "answer": "B",
+   "explanation": "The SCO, founded in 2001, marked 25 years with the Bishkek Declaration on the 25th Anniversary. Its secretariat is in Beijing. Source: SCO Secretariat, 1 Sep 2026.",
+   "likely": 3,
+   "topic": "ca-international"
+  },
+  {
+   "id": "57ecc0ce27",
+   "q": "Who released a commemorative book on Operation Sindoor, with testimonies of 100 service personnel, on 29 May 2026?",
+   "options": [
+    "S. Jaishankar",
+    "Narendra Modi",
+    "Rajnath Singh",
+    "General Anil Chauhan"
+   ],
+   "answer": "C",
+   "explanation": "Defence Minister Rajnath Singh released the volume on 29 May 2026. Operation Sindoor was India's May 2025 strike on terror camps. Source: Organiser, 29 May 2026.",
+   "likely": 3,
+   "topic": "ca-awards"
+  }
+ ]
+}

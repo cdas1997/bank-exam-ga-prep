@@ -127,6 +127,7 @@ export const ExamKey = {
   SbiClerk: 'sbi-clerk-mains-2026',
   NiclAssistant: 'nicl-assistant-mains-2026',
   WbpscClerk: 'wbpsc-clerkship-2026',
+  IbpsClerk: 'ibps-clerk-mains-2026',
 } as const;
 export type ExamKey = (typeof ExamKey)[keyof typeof ExamKey];
 

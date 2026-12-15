@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import { emptyProfile } from '@/lib/profile';
 import { ExamKey } from '@/lib/types';
-import { getCurrentExam, loadProfile, saveProfile, setCurrentExam } from './storage';
+import { getCurrentExam, hasSeenWish, loadProfile, markWishSeen, saveProfile, setCurrentExam } from './storage';
 
 const store = new Map<string, string>();
 const fakeStorage = {
@@ -46,5 +46,22 @@ describe('saved progress per exam', () => {
     expect(getCurrentExam()).toBeNull();
     setCurrentExam(null);
     expect(store.has('pogp.v1.exam')).toBe(false);
+  });
+});
+
+describe('first-visit best wishes', () => {
+  beforeEach(() => {
+    store.clear();
+    Object.defineProperty(globalThis, 'localStorage', { value: fakeStorage, configurable: true });
+  });
+
+  it('is remembered once closed, per user and per course', () => {
+    const asha = { name: 'Asha', examKey: ExamKey.IbpsClerk };
+    expect(hasSeenWish(asha)).toBe(false);
+    markWishSeen(asha);
+    expect(hasSeenWish(asha)).toBe(true);
+    expect(hasSeenWish({ name: 'ASHA', examKey: ExamKey.IbpsClerk })).toBe(true);
+    expect(hasSeenWish({ name: 'Ravi', examKey: ExamKey.IbpsClerk })).toBe(false);
+    expect(hasSeenWish({ name: 'Asha', examKey: ExamKey.SbiClerk })).toBe(false);
   });
 });

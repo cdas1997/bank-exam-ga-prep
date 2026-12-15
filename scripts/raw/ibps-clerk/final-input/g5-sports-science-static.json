@@ -1,0 +1,1704 @@
+{
+ "questions": [
+  {
+   "id": "04d4fbb2ae",
+   "q": "Who won the 2026 World Chess Championship in December 2026, defeating defending champion D. Gukesh?",
+   "options": [
+    "Fabiano Caruana",
+    "Arjun Erigaisi",
+    "Hikaru Nakamura",
+    "Javokhir Sindarov"
+   ],
+   "answer": "D",
+   "explanation": "Javokhir Sindarov of Uzbekistan won 7.5-5.5, clinching the title with a draw in Game 13 on 10 December 2026. At 21 he became the 19th undisputed world champion. Gukesh had won the title in 2024. Source: World Chess / Al Jazeera, Dec 2026.",
+   "likely": 5,
+   "topic": "ca-sports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-10"
+  },
+  {
+   "id": "fdc85e9cdb",
+   "q": "At the 20th Asian Games held at Aichi-Nagoya from 19 September to 4 October 2026, India finished at which position in the medal table?",
+   "options": [
+    "Second",
+    "Fifth",
+    "Fourth",
+    "Third"
+   ],
+   "answer": "C",
+   "explanation": "India finished fourth with 85 medals (21 gold, 27 silver, 37 bronze), the same rank as at Hangzhou 2022. China topped the table. Source: Outlook India, 4 Oct 2026.",
+   "likely": 4,
+   "topic": "ca-sports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-10-04"
+  },
+  {
+   "id": "6491a0ae94",
+   "q": "How many gold medals did India win at the 20th Asian Games 2026 in Aichi-Nagoya, Japan?",
+   "options": [
+    "21",
+    "24",
+    "16",
+    "28"
+   ],
+   "answer": "A",
+   "explanation": "India won 21 gold, 27 silver and 37 bronze medals, 85 in all, and finished fourth. Its record is 106 medals at Hangzhou 2022. Source: Outlook India, 4 Oct 2026.",
+   "likely": 4,
+   "topic": "ca-sports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-10-04"
+  },
+  {
+   "id": "46a255a77c",
+   "q": "Which Indian city will host the 2030 Commonwealth Games, the centenary edition of the Games?",
+   "options": [
+    "Mumbai",
+    "Hyderabad",
+    "New Delhi",
+    "Ahmedabad"
+   ],
+   "answer": "D",
+   "explanation": "Ahmedabad, Gujarat, was awarded the 2030 Commonwealth Games, marking 100 years of the Games. India last hosted in Delhi in 2010. Source: The Week, 2 Aug 2026.",
+   "likely": 4,
+   "topic": "ca-sports",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "2026-08-02"
+  },
+  {
+   "id": "6ccf767e94",
+   "q": "The 2026 World Chess Championship match, which began on 24 November 2026, was held in which city?",
+   "options": [
+    "Zurich",
+    "Singapore",
+    "Geneva",
+    "Dubai"
+   ],
+   "answer": "C",
+   "explanation": "The match was held at Cologny, Geneva, Switzerland, and ended in December 2026. Sindarov won. Source: FIDE, Nov 2026.",
+   "likely": 4,
+   "topic": "ca-sports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-11-24"
+  },
+  {
+   "id": "2d0e1955fa",
+   "q": "Grandmaster Javokhir Sindarov, who played D. Gukesh in the 2026 World Chess Championship match, represents which country?",
+   "options": [
+    "Kazakhstan",
+    "Azerbaijan",
+    "Russia",
+    "Uzbekistan"
+   ],
+   "answer": "D",
+   "explanation": "Sindarov is from Uzbekistan. Uzbekistan also won the Open gold at the 46th Chess Olympiad in Samarkand in September 2026. Source: World Chess, 12 Dec 2026.",
+   "likely": 4,
+   "topic": "ca-sports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-12-10"
+  },
+  {
+   "id": "19a79cb754",
+   "q": "Which Mercedes driver became the youngest Formula 1 World Champion by sealing the 2026 title at the Mexico City Grand Prix on 1 November 2026?",
+   "options": [
+    "George Russell",
+    "Lando Norris",
+    "Kimi Antonelli",
+    "Max Verstappen"
+   ],
+   "answer": "C",
+   "explanation": "Antonelli of Italy clinched the 2026 drivers' title in Mexico City. Verstappen won that race. Source: Formula1.com, 1 Nov 2026.",
+   "likely": 4,
+   "topic": "ca-sports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-11-01"
+  },
+  {
+   "id": "ee4fc718ab",
+   "q": "Who won the men's Ballon d'Or 2026 at a ceremony in London in October 2026?",
+   "options": [
+    "Kylian Mbappe",
+    "Harry Kane",
+    "Rodri",
+    "Lamine Yamal"
+   ],
+   "answer": "B",
+   "explanation": "England and Bayern Munich striker Harry Kane won the 2026 Ballon d'Or at the London Palladium on 26 October 2026; Kylian Mbappe was second and Lamine Yamal third. Source: UEFA / Yahoo Sports, 26 Oct 2026.",
+   "likely": 4,
+   "topic": "ca-sports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-10-26"
+  },
+  {
+   "id": "7f99edd16b",
+   "q": "Which country topped the medal table at the 2026 Asian Games held at Aichi-Nagoya, Japan?",
+   "options": [
+    "India",
+    "Japan",
+    "South Korea",
+    "China"
+   ],
+   "answer": "D",
+   "explanation": "China finished first with 169 gold medals, ahead of host Japan and South Korea. India was fourth. Source: Outlook India, 4 Oct 2026.",
+   "likely": 3,
+   "topic": "ca-sports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-10-04"
+  },
+  {
+   "id": "49aaed55a4",
+   "q": "India retained the men's cricket gold at the 2026 Asian Games by defeating which team in the final?",
+   "options": [
+    "Bangladesh",
+    "Afghanistan",
+    "Pakistan",
+    "Sri Lanka"
+   ],
+   "answer": "C",
+   "explanation": "India beat Pakistan in the final to win the men's cricket gold in October 2026. Women's hockey and kabaddi also brought gold. Source: All India Radio, 4 Oct 2026.",
+   "likely": 3,
+   "topic": "ca-sports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-10-03"
+  },
+  {
+   "id": "da2eaf2425",
+   "q": "The Indian women's hockey team won its first Asian Games gold since 1982 in October 2026 by beating which country in the final?",
+   "options": [
+    "Japan",
+    "China",
+    "Thailand",
+    "South Korea"
+   ],
+   "answer": "B",
+   "explanation": "India beat China 1-0 in the final. The Indian men's team also retained their gold, securing LA 2028 Olympic qualification. Source: All India Radio, 4 Oct 2026.",
+   "likely": 3,
+   "topic": "ca-sports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-10-02"
+  },
+  {
+   "id": "37ce1c51cc",
+   "q": "Which country topped the medal table at the 2026 Commonwealth Games held in Glasgow?",
+   "options": [
+    "Canada",
+    "England",
+    "Australia",
+    "India"
+   ],
+   "answer": "C",
+   "explanation": "Australia topped the table yet again; India finished fourth with 39 medals. The Games closed on 2 August 2026. Source: The Week, 2 Aug 2026.",
+   "likely": 3,
+   "topic": "ca-sports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-08-02"
+  },
+  {
+   "id": "a5df31a2c0",
+   "q": "Which country won the FIH Men's Hockey World Cup 2026 by beating Spain 1-0 in the final on 30 August 2026?",
+   "options": [
+    "Argentina",
+    "Germany",
+    "Netherlands",
+    "Australia"
+   ],
+   "answer": "B",
+   "explanation": "Germany retained the title with a 1-0 win over Spain. India's men's team won hockey gold at the Asian Games a month later. Source: All India Radio, 30 Aug 2026.",
+   "likely": 3,
+   "topic": "ca-sports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-08-30"
+  },
+  {
+   "id": "2bca3c79fa",
+   "q": "At which Grand Prix did Kimi Antonelli clinch the 2026 Formula 1 drivers' title?",
+   "options": [
+    "Singapore",
+    "Mexico City",
+    "Sao Paulo",
+    "Abu Dhabi"
+   ],
+   "answer": "B",
+   "explanation": "He clinched the title in Mexico City on 1 November 2026 as the youngest champion in F1 history. Source: Formula1.com, 1 Nov 2026.",
+   "likely": 3,
+   "topic": "ca-sports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-11-01"
+  },
+  {
+   "id": "96ec0581de",
+   "q": "Who won the men's singles title at the Nitto ATP Finals 2026 in Turin by beating Alexander Zverev in the final?",
+   "options": [
+    "Jannik Sinner",
+    "Novak Djokovic",
+    "Daniil Medvedev",
+    "Carlos Alcaraz"
+   ],
+   "answer": "D",
+   "explanation": "Alcaraz won 6-2, 7-6(9-7) on 22 November 2026, his first ATP Finals title. Turin has hosted the event since 2021. Source: ATP Tour, 22 Nov 2026.",
+   "likely": 3,
+   "topic": "ca-sports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-11-22"
+  },
+  {
+   "id": "096ecc3334",
+   "q": "Which country won the Davis Cup Finals 2026 by beating Spain 2-1 in the final in November 2026?",
+   "options": [
+    "Italy",
+    "Spain",
+    "Argentina",
+    "Australia"
+   ],
+   "answer": "A",
+   "explanation": "Italy won a fourth consecutive Davis Cup, with Musetti and Vavassori winning the deciding doubles. Source: Olympics.com, 29 Nov 2026.",
+   "likely": 3,
+   "topic": "ca-sports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-11-29"
+  },
+  {
+   "id": "97d9e09dc6",
+   "q": "Who won the men's singles title at the BWF World Championships 2026 in New Delhi, beating Kodai Naraoka in the final?",
+   "options": [
+    "Anthony Ginting",
+    "Viktor Axelsen",
+    "Shi Yuqi",
+    "Alex Lanier"
+   ],
+   "answer": "D",
+   "explanation": "Lanier became the first French player to win the men's singles world title, 21-11, 21-11. Source: Olympics.com, 23 Aug 2026.",
+   "likely": 3,
+   "topic": "ca-sports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-08-23"
+  },
+  {
+   "id": "502eef4f96",
+   "q": "Who won the women's singles title at the BWF World Championships 2026 held in New Delhi in August 2026?",
+   "options": [
+    "An Se Young",
+    "Akane Yamaguchi",
+    "Carolina Marin",
+    "Tai Tzu-ying"
+   ],
+   "answer": "A",
+   "explanation": "South Korea's An Se Young beat defending champion Akane Yamaguchi 21-17, 21-14 for her second world title. Source: Olympics.com, 23 Aug 2026.",
+   "likely": 3,
+   "topic": "ca-sports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-08-23"
+  },
+  {
+   "id": "b9a58cdebe",
+   "q": "The BWF World Championships 2026, held from 17 to 23 August 2026, were hosted by which Indian city?",
+   "options": [
+    "New Delhi",
+    "Bengaluru",
+    "Mumbai",
+    "Hyderabad"
+   ],
+   "answer": "A",
+   "explanation": "New Delhi hosted the Worlds. BWF is headquartered in Kuala Lumpur. Source: Olympics.com, 23 Aug 2026.",
+   "likely": 3,
+   "topic": "ca-sports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-08-17"
+  },
+  {
+   "id": "0947c2a896",
+   "q": "Who won the women's Ballon d'Or in 2026, her third title?",
+   "options": [
+    "Ewa Pajor",
+    "Khadija Shaw",
+    "Alexia Putellas",
+    "Aitana Bonmati"
+   ],
+   "answer": "C",
+   "explanation": "Putellas of Spain won her third Ballon d'Or Feminin; Aitana Bonmati had won in 2025. Source: Ballon d'Or, 26 Oct 2026.",
+   "likely": 3,
+   "topic": "ca-sports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-10-26"
+  },
+  {
+   "id": "6b013adcd9",
+   "q": "Which city will host the 2028 Summer Olympic Games?",
+   "options": [
+    "Los Angeles",
+    "Tokyo",
+    "Brisbane",
+    "Paris"
+   ],
+   "answer": "A",
+   "explanation": "Los Angeles hosts in 2028; Brisbane follows in 2032. Source: Olympics.com.",
+   "likely": 3,
+   "topic": "ca-sports",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "55a1713ccb",
+   "q": "Who was the first Indian to win an individual Olympic gold medal?",
+   "options": [
+    "Rajyavardhan Singh Rathore",
+    "Neeraj Chopra",
+    "Abhinav Bindra",
+    "Leander Paes"
+   ],
+   "answer": "C",
+   "explanation": "Bindra won 10 m air rifle gold at Beijing 2008. Neeraj Chopra won javelin gold at Tokyo 2020. Source: Olympics.com.",
+   "likely": 3,
+   "topic": "ca-sports",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "89236df53b",
+   "q": "At the closing ceremony of the 2026 Asian Games, the Olympic Council of Asia flag was handed over to which city, the host of the 2030 edition?",
+   "options": [
+    "Riyadh",
+    "Dubai",
+    "Manama",
+    "Doha"
+   ],
+   "answer": "D",
+   "explanation": "Doha, Qatar, will host the 21st Asian Games in 2030. Source: Qatar News Agency, 4 Oct 2026.",
+   "likely": 3,
+   "topic": "ca-sports",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-10-04"
+  },
+  {
+   "id": "f550294a52",
+   "q": "How many medals did India win at the 2026 Commonwealth Games in Glasgow, where it finished fourth?",
+   "options": [
+    "39",
+    "50",
+    "27",
+    "61"
+   ],
+   "answer": "A",
+   "explanation": "India won 39 medals, 13 of them gold. India's best sport was boxing with seven golds. Source: The Week, 2 Aug 2026.",
+   "likely": 3,
+   "topic": "ca-sports",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-08-02"
+  },
+  {
+   "id": "6406560f77",
+   "q": "In which sport did India win seven gold medals, its best from any sport, at the 2026 Commonwealth Games?",
+   "options": [
+    "Weightlifting",
+    "Wrestling",
+    "Badminton",
+    "Boxing"
+   ],
+   "answer": "D",
+   "explanation": "Boxing delivered seven of India's 13 golds at Glasgow 2026. India ended fourth overall with 39 medals. Source: The Week, 2 Aug 2026.",
+   "likely": 3,
+   "topic": "ca-sports",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-08-01"
+  },
+  {
+   "id": "e5b0490586",
+   "q": "Which country won the Open section gold at the 46th Chess Olympiad, which ended on 27 September 2026 in Samarkand?",
+   "options": [
+    "China",
+    "Uzbekistan",
+    "India",
+    "United States"
+   ],
+   "answer": "B",
+   "explanation": "Hosts Uzbekistan won the Open gold at Samarkand. Source: FIDE, 27 Sep 2026.",
+   "likely": 3,
+   "topic": "ca-sports",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-09-27"
+  },
+  {
+   "id": "abf2f52f6f",
+   "q": "Which team won the 2026 Formula 1 Constructors' Championship?",
+   "options": [
+    "McLaren",
+    "Ferrari",
+    "Red Bull",
+    "Mercedes"
+   ],
+   "answer": "D",
+   "explanation": "Mercedes won the constructors' title; Ferrari was the runner-up. Source: Mercedes-AMG F1, 6 Dec 2026.",
+   "likely": 3,
+   "topic": "ca-sports",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-12-06"
+  },
+  {
+   "id": "10b0eb2370",
+   "q": "Who won the 2026 Abu Dhabi Grand Prix, the final race of the Formula 1 season, on 6 December 2026?",
+   "options": [
+    "Charles Leclerc",
+    "Lando Norris",
+    "Max Verstappen",
+    "Kimi Antonelli"
+   ],
+   "answer": "C",
+   "explanation": "Verstappen won in Abu Dhabi while champion Antonelli finished third. Source: Mercedes-AMG F1, 6 Dec 2026.",
+   "likely": 3,
+   "topic": "ca-sports",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-12-06"
+  },
+  {
+   "id": "b1a1baf1ba",
+   "q": "What is the name of the official mascot of the 20th Asian Games 2026 held in Aichi-Nagoya?",
+   "options": [
+    "Miraitowa",
+    "Cobi",
+    "Someity",
+    "Honohon"
+   ],
+   "answer": "D",
+   "explanation": "Honohon is the official mascot of Asian Games 2026, which Japan hosted from 19 September to 4 October 2026. Source: Olympic Council of Asia, Sep 2026.",
+   "likely": 2,
+   "topic": "ca-sports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-09-19"
+  },
+  {
+   "id": "85f2c604d0",
+   "q": "Who was India's flag-bearer at the opening ceremony of the 2026 Commonwealth Games in Glasgow on 23 July 2026?",
+   "options": [
+    "Neeraj Chopra",
+    "P.V. Sindhu",
+    "Manu Bhaker",
+    "Mirabai Chanu"
+   ],
+   "answer": "D",
+   "explanation": "Weightlifter Mirabai Chanu led the Indian contingent at Glasgow 2026. The Games were scaled down to 10 sports. Source: All India Radio, 23 Jul 2026.",
+   "likely": 2,
+   "topic": "ca-sports",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-07-23"
+  },
+  {
+   "id": "9f1d41273a",
+   "q": "The NVS-03 satellite, launched by ISRO's GSLV-F18 on 30 October 2026, belongs to which satellite navigation system?",
+   "options": [
+    "Galileo",
+    "GAGAN",
+    "NavIC",
+    "GPS"
+   ],
+   "answer": "C",
+   "explanation": "NVS-03 strengthens NavIC, India's regional navigation system. It was launched from Sriharikota. Source: ISRO, 30 Oct 2026.",
+   "likely": 4,
+   "topic": "ca-science",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-10-30"
+  },
+  {
+   "id": "675b9429a0",
+   "q": "As of October 2026, how many Ramsar sites does India have after Sukhna Lake and Sauj Jheel were added on 15 October 2026?",
+   "options": [
+    "103",
+    "98",
+    "105",
+    "100"
+   ],
+   "answer": "A",
+   "explanation": "The total rose to 103 across 28 states and UTs. Source: All India Radio, 15 Oct 2026.",
+   "likely": 4,
+   "topic": "ca-science",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-10-15"
+  },
+  {
+   "id": "07af1c2eb4",
+   "q": "The 12th edition of the India-Sri Lanka joint military exercise Mitra Shakti was held from 13 to 26 November 2026 at which place?",
+   "options": [
+    "Belagavi, India",
+    "Pune, India",
+    "Maduru Oya, Sri Lanka",
+    "Trincomalee, Sri Lanka"
+   ],
+   "answer": "C",
+   "explanation": "A 170-member Indian contingent from the Rajputana Rifles took part; the focus was counter-terrorism. The 11th edition was at Belagavi in 2025. Source: PIB, Nov 2026.",
+   "likely": 4,
+   "topic": "ca-science",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-11-13"
+  },
+  {
+   "id": "f4998d51c5",
+   "q": "Pralay, flight-tested by DRDO on 5 November 2026 off the Odisha coast, is what type of weapon?",
+   "options": [
+    "Anti-tank missile",
+    "Quasi-ballistic missile",
+    "Surface-to-air missile",
+    "Cruise missile"
+   ],
+   "answer": "B",
+   "explanation": "Pralay is an indigenous surface-to-surface quasi-ballistic missile developed by DRDO. The 5 November 2026 user-evaluation trial was conducted from Dr APJ Abdul Kalam Island off the Odisha coast. Source: All India Radio, 5 Nov 2026.",
+   "likely": 4,
+   "topic": "ca-science",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-11-05"
+  },
+  {
+   "id": "99911da98f",
+   "q": "GSLV-F17, launched by ISRO on 4 September 2026, placed which satellite, India's first imaging satellite in geosynchronous orbit?",
+   "options": [
+    "EOS-08",
+    "RISAT-2B",
+    "EOS-05",
+    "Cartosat-3"
+   ],
+   "answer": "C",
+   "explanation": "EOS-05 is a geosynchronous Earth observation satellite. Source: ISRO, 4 Sep 2026.",
+   "likely": 3,
+   "topic": "ca-science",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-09-04"
+  },
+  {
+   "id": "7b77735930",
+   "q": "What is the name of the half-humanoid robot ISRO plans to fly on the first uncrewed Gaganyaan mission (G1)?",
+   "options": [
+    "Mitra",
+    "Vyomdoot",
+    "Gagan",
+    "Vyommitra"
+   ],
+   "answer": "D",
+   "explanation": "Vyommitra will fly on G1 aboard LVM3; the launch date has not been fixed. Source: The Week, 17 Oct 2026.",
+   "likely": 3,
+   "topic": "ca-science",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-10-16"
+  },
+  {
+   "id": "14a7026e6c",
+   "q": "Sukhna Lake, designated a Ramsar site on 15 October 2026, is located in which place?",
+   "options": [
+    "Bhopal",
+    "Udaipur",
+    "Chandigarh",
+    "Srinagar"
+   ],
+   "answer": "C",
+   "explanation": "Sukhna Lake is in Chandigarh; Sauj Jheel in Uttar Pradesh was added the same day. Source: All India Radio, 15 Oct 2026.",
+   "likely": 3,
+   "topic": "ca-science",
+   "medium": false,
+   "kind": "news",
+   "event_date": "2026-10-15"
+  },
+  {
+   "id": "069c2d17ed",
+   "q": "Which state has the highest number of tiger reserves in India?",
+   "options": [
+    "Uttarakhand",
+    "Karnataka",
+    "Maharashtra",
+    "Madhya Pradesh"
+   ],
+   "answer": "D",
+   "explanation": "Madhya Pradesh has the most tiger reserves; Madhav Tiger Reserve is the 58th in India. Source: NTCA.",
+   "likely": 3,
+   "topic": "ca-science",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "064a981647",
+   "q": "Which company built Vikram-1, which on 18 July 2026 became India's first privately developed rocket to reach orbit?",
+   "options": [
+    "Skyroot Aerospace",
+    "Pixxel",
+    "Dhruva Space",
+    "Agnikul Cosmos"
+   ],
+   "answer": "A",
+   "explanation": "Skyroot Aerospace of Hyderabad built Vikram-1. Source: Space.com, 18 Jul 2026.",
+   "likely": 3,
+   "topic": "ca-science",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-07-18"
+  },
+  {
+   "id": "7d4ff039c0",
+   "q": "Glaw Lake, designated India's 101st Ramsar site on 3 August 2026, is the first Ramsar site of which state?",
+   "options": [
+    "Mizoram",
+    "Nagaland",
+    "Sikkim",
+    "Arunachal Pradesh"
+   ],
+   "answer": "D",
+   "explanation": "Glaw Lake gave Arunachal Pradesh its first Ramsar site. Source: Ramsar sites list, Aug 2026.",
+   "likely": 3,
+   "topic": "ca-science",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-08-03"
+  },
+  {
+   "id": "18b63eb176",
+   "q": "Which state has the highest number of Ramsar sites in India?",
+   "options": [
+    "Uttar Pradesh",
+    "Kerala",
+    "Tamil Nadu",
+    "Odisha"
+   ],
+   "answer": "C",
+   "explanation": "Tamil Nadu leads, followed by Uttar Pradesh. India's total stood at 103 in October 2026. Source: Ramsar sites list.",
+   "likely": 3,
+   "topic": "ca-science",
+   "medium": true,
+   "kind": "static-news",
+   "event_date": "static"
+  },
+  {
+   "id": "f26571acbf",
+   "q": "India's first cheetahs under Project Cheetah, brought to Kuno National Park in 2022, came from which country?",
+   "options": [
+    "Botswana",
+    "Namibia",
+    "Kenya",
+    "South Africa"
+   ],
+   "answer": "B",
+   "explanation": "The first eight cheetahs came from Namibia and were released at Kuno on 17 September 2022; a second batch of 12 came from South Africa in February 2023. Source: Free Press Journal, 17 Sep 2026.",
+   "likely": 3,
+   "topic": "ca-science",
+   "medium": true,
+   "kind": "static-news",
+   "event_date": "static"
+  },
+  {
+   "id": "1016d17f29",
+   "q": "The joint military exercise 'Yudh Abhyas', whose 22nd edition began on 15 September 2026, is held between India and which country?",
+   "options": [
+    "Russia",
+    "United States",
+    "France",
+    "Japan"
+   ],
+   "answer": "B",
+   "explanation": "Yudh Abhyas is an annual India-US Army exercise. Source: IDSA Defence Newsletter, Sep 2026.",
+   "likely": 3,
+   "topic": "ca-science",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-09-15"
+  },
+  {
+   "id": "cb4bd9dba7",
+   "q": "Exercise 'Nomadic Elephant', whose 18th edition began in Pithoragarh in September 2026, is a joint military exercise between India and which country?",
+   "options": [
+    "Nepal",
+    "Thailand",
+    "Kazakhstan",
+    "Mongolia"
+   ],
+   "answer": "D",
+   "explanation": "Nomadic Elephant is the India-Mongolia Army exercise. Source: IDSA Defence Newsletter, Sep 2026.",
+   "likely": 3,
+   "topic": "ca-science",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-09-21"
+  },
+  {
+   "id": "0faf06eba0",
+   "q": "The India-Malaysia joint military exercise Harimau Shakti 2026, held from 18 to 30 November 2026, is an exercise of which Indian force?",
+   "options": [
+    "Coast Guard",
+    "Army",
+    "Navy",
+    "Air Force"
+   ],
+   "answer": "B",
+   "explanation": "Harimau Shakti is the India-Malaysia Army exercise; the fifth edition was in Rajasthan in 2025. Source: ANI, 14 Nov 2026.",
+   "likely": 3,
+   "topic": "ca-science",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-11-18"
+  },
+  {
+   "id": "0031052c84",
+   "q": "Exercise Tarang Shakti 2026, held at Jodhpur from 26 September to 12 October 2026, was hosted by which force?",
+   "options": [
+    "Indian Navy",
+    "Border Security Force",
+    "Indian Air Force",
+    "Indian Army"
+   ],
+   "answer": "C",
+   "explanation": "Tarang Shakti is the IAF's multinational air exercise; US F-35 fighters made their debut in an Indian exercise. Source: IDSA Defence Newsletter, Oct 2026.",
+   "likely": 3,
+   "topic": "ca-science",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-09-26"
+  },
+  {
+   "id": "a3ba515a7f",
+   "q": "The 'Agni-4' ballistic missile was test-fired on 6 August 2026 from the Integrated Test Range at Chandipur. Chandipur is in which state?",
+   "options": [
+    "Gujarat",
+    "Odisha",
+    "Tamil Nadu",
+    "Andhra Pradesh"
+   ],
+   "answer": "B",
+   "explanation": "Chandipur is in Balasore district, Odisha. Source: IDSA Defence Newsletter, Aug 2026.",
+   "likely": 3,
+   "topic": "ca-science",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-08-06"
+  },
+  {
+   "id": "c6b1c68686",
+   "q": "INS Samarthak, commissioned at Karwar on 16 October 2026, was built by which private shipbuilder?",
+   "options": [
+    "Adani Defence",
+    "Mazagon Dock",
+    "Larsen & Toubro",
+    "Cochin Shipyard"
+   ],
+   "answer": "C",
+   "explanation": "It is the first major warship built by an Indian private shipyard. Source: IDSA Defence Newsletter, Oct 2026.",
+   "likely": 3,
+   "topic": "ca-science",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-10-16"
+  },
+  {
+   "id": "a0b112fe49",
+   "q": "The 17th Conference of the Parties (COP17) of the UN Convention to Combat Desertification was held from 17 to 28 August 2026 in which country?",
+   "options": [
+    "Saudi Arabia",
+    "India",
+    "Mongolia",
+    "Kenya"
+   ],
+   "answer": "C",
+   "explanation": "UNCCD COP17 was held in Mongolia. COP16 was in Riyadh in 2024. Source: UNCCD, Aug 2026.",
+   "likely": 3,
+   "topic": "ca-science",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-08-17"
+  },
+  {
+   "id": "ea5d9608ac",
+   "q": "The Singapore-India Maritime Bilateral Exercise (SIMBEX), whose 33rd edition was held on 21-26 October 2026, is held between the Indian Navy and the navy of which country?",
+   "options": [
+    "Thailand",
+    "Malaysia",
+    "Singapore",
+    "Indonesia"
+   ],
+   "answer": "C",
+   "explanation": "SIMBEX 2026 was held at Visakhapatnam. Source: IDSA Defence Newsletter, Oct 2026.",
+   "likely": 2,
+   "topic": "ca-science",
+   "medium": true,
+   "kind": "news",
+   "event_date": "2026-10-21"
+  },
+  {
+   "id": "f6832d83ee",
+   "q": "The Insurance Regulatory and Development Authority of India (IRDAI) is headquartered in:",
+   "options": [
+    "Mumbai",
+    "Hyderabad",
+    "Bengaluru",
+    "New Delhi"
+   ],
+   "answer": "B",
+   "explanation": "IRDAI moved from Delhi to Hyderabad in 2001. SEBI is in Mumbai and PFRDA in New Delhi. Source: IRDAI / Wikipedia.",
+   "likely": 4,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "51bb37b79d",
+   "q": "IDBI Bank, whose majority stake the Cabinet cleared for sale to Fairfax in October 2026, is headquartered in:",
+   "options": [
+    "Mumbai",
+    "New Delhi",
+    "Pune",
+    "Kolkata"
+   ],
+   "answer": "A",
+   "explanation": "The Cabinet approved sale of a 60.72% stake for Rs 52,878 crore to a Fairfax entity; the bank is headquartered in Mumbai. Source: Business Today / Moneylife, Oct 2026.",
+   "likely": 4,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "static"
+  },
+  {
+   "id": "83cb89f63c",
+   "q": "The World Trade Organization (WTO) is headquartered in which city?",
+   "options": [
+    "Paris",
+    "Vienna",
+    "Geneva",
+    "New York"
+   ],
+   "answer": "C",
+   "explanation": "WTO was established on 1 Jan 1995 and is based in Geneva. Source: WTO.",
+   "likely": 4,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "1533e56568",
+   "q": "The International Solar Alliance (ISA), co-founded by India and France, has its headquarters in:",
+   "options": [
+    "Gurugram",
+    "Paris",
+    "New Delhi",
+    "Abu Dhabi"
+   ],
+   "answer": "A",
+   "explanation": "ISA is headquartered in Gurugram, Haryana. Source: ISA.",
+   "likely": 4,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "static"
+  },
+  {
+   "id": "05ec314986",
+   "q": "Kerala was renamed 'Keralam' with effect from 25 August 2026. What is its capital?",
+   "options": [
+    "Kochi",
+    "Thrissur",
+    "Thiruvananthapuram",
+    "Kozhikode"
+   ],
+   "answer": "C",
+   "explanation": "Parliament passed the Kerala (Alteration of Name) Bill on 11-12 Aug 2026 and it came into force on 25 Aug 2026. Source: Onmanorama, 26 Aug 2026.",
+   "likely": 4,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "static"
+  },
+  {
+   "id": "778485fc71",
+   "q": "Kaziranga National Park, famous for the one-horned rhinoceros, is in which state?",
+   "options": [
+    "Arunachal Pradesh",
+    "West Bengal",
+    "Assam",
+    "Meghalaya"
+   ],
+   "answer": "C",
+   "explanation": "Kaziranga is a UNESCO World Heritage Site in Assam and a tiger reserve. Source: Wikipedia (Kaziranga).",
+   "likely": 4,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "a5883ab7ef",
+   "q": "Keibul Lamjao, the world's only floating national park, is in which state?",
+   "options": [
+    "Manipur",
+    "Assam",
+    "Nagaland",
+    "Tripura"
+   ],
+   "answer": "A",
+   "explanation": "It lies on Loktak Lake in Manipur and protects the Sangai (brow-antlered deer). Source: Wikipedia (Keibul Lamjao).",
+   "likely": 4,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "e3ea056d74",
+   "q": "The Narendra Modi Stadium, venue of the 8 March 2026 T20 World Cup final, is in which city?",
+   "options": [
+    "Mumbai",
+    "Kolkata",
+    "Surat",
+    "Ahmedabad"
+   ],
+   "answer": "D",
+   "explanation": "It is the world's largest cricket stadium by capacity (about 1.32 lakh) and was formerly the Motera Stadium. Source: Wikipedia (Narendra Modi Stadium).",
+   "likely": 4,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "static"
+  },
+  {
+   "id": "87b4bfcac0",
+   "q": "Who became the first Indian astronaut to visit the International Space Station, in 2025?",
+   "options": [
+    "Ajit Krishnan",
+    "Rakesh Sharma",
+    "Prasanth Balakrishnan Nair",
+    "Shubhanshu Shukla"
+   ],
+   "answer": "D",
+   "explanation": "Group Captain Shukla flew on Axiom-4 in June 2025. Rakesh Sharma was the first Indian in space (1984). Source: Wikipedia (Shubhanshu Shukla).",
+   "likely": 4,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "static"
+  },
+  {
+   "id": "a2a3a8a909",
+   "q": "Who was the first Indian Governor of the Reserve Bank of India?",
+   "options": [
+    "D. Deshmukh",
+    "I. G. Patel",
+    "Osborne Smith",
+    "Benegal Rama Rau"
+   ],
+   "answer": "A",
+   "explanation": "C. D. Deshmukh served from 1943 to 1949; the first Governor Osborne Smith was British. Source: RBI.",
+   "likely": 4,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "529967e2c2",
+   "q": "Which Article of the Constitution provides for the Election Commission of India?",
+   "options": [
+    "Article 148",
+    "Article 324",
+    "Article 315",
+    "Article 280"
+   ],
+   "answer": "B",
+   "explanation": "Article 324 vests superintendence of elections in the Election Commission, set up on 25 Jan 1950. Source: Constitution of India.",
+   "likely": 4,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "0dd21ee849",
+   "q": "The Finance Commission is constituted under which Article of the Constitution?",
+   "options": [
+    "Article 324",
+    "Article 263",
+    "Article 148",
+    "Article 280"
+   ],
+   "answer": "D",
+   "explanation": "The President appoints it every five years. Article 279A is the GST Council. Source: Constitution of India.",
+   "likely": 4,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "5c4c65dc50",
+   "q": "The GST Council was created under which Article of the Constitution?",
+   "options": [
+    "Article 246A",
+    "Article 279A",
+    "Article 268",
+    "Article 280"
+   ],
+   "answer": "B",
+   "explanation": "Article 279A was inserted by the 101st Amendment Act, 2016. Source: Constitution of India.",
+   "likely": 4,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "c08a6be3ca",
+   "q": "Which city is the headquarters of UCO Bank?",
+   "options": [
+    "Kolkata",
+    "Chennai",
+    "Mumbai",
+    "New Delhi"
+   ],
+   "answer": "A",
+   "explanation": "UCO Bank (United Commercial Bank, 1943) is headquartered in Kolkata. Source: UCO Bank / Wikipedia.",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "7408cf2a57",
+   "q": "The headquarters of Bank of Maharashtra is in which city?",
+   "options": [
+    "Pune",
+    "Nashik",
+    "Mumbai",
+    "Nagpur"
+   ],
+   "answer": "A",
+   "explanation": "Bank of Maharashtra is headquartered in Pune; its tagline is 'One Family One Bank'. Source: Bank of Maharashtra / Wikipedia.",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "da2da88429",
+   "q": "Punjab & Sind Bank has its headquarters in:",
+   "options": [
+    "Ludhiana",
+    "New Delhi",
+    "Amritsar",
+    "Chandigarh"
+   ],
+   "answer": "B",
+   "explanation": "Punjab & Sind Bank, founded in Amritsar in 1908, has its head office in New Delhi. Source: Punjab & Sind Bank / Wikipedia.",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "a9641a0736",
+   "q": "Canara Bank has its headquarters in which city?",
+   "options": [
+    "Chennai",
+    "Bengaluru",
+    "Hyderabad",
+    "Mangaluru"
+   ],
+   "answer": "B",
+   "explanation": "Canara Bank (founded 1906 in Mangaluru by Ammembal Subba Rao Pai) is headquartered in Bengaluru. Source: Canara Bank / Wikipedia.",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "57e83ea093",
+   "q": "Karnataka Bank, a private sector bank, is headquartered in:",
+   "options": [
+    "Mysuru",
+    "Bengaluru",
+    "Udupi",
+    "Mangaluru"
+   ],
+   "answer": "D",
+   "explanation": "Karnataka Bank, founded in 1924, has its head office in Mangaluru. Source: Karnataka Bank / Wikipedia.",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "cc8a7bb673",
+   "q": "Jammu & Kashmir Bank has its registered headquarters in:",
+   "options": [
+    "Chandigarh",
+    "Srinagar",
+    "Jammu",
+    "Leh"
+   ],
+   "answer": "B",
+   "explanation": "J&K Bank is headquartered in Srinagar. Source: J&K Bank / Wikipedia.",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "02528785b6",
+   "q": "Where is the headquarters of the Pension Fund Regulatory and Development Authority (PFRDA)?",
+   "options": [
+    "New Delhi",
+    "Mumbai",
+    "Hyderabad",
+    "Pune"
+   ],
+   "answer": "A",
+   "explanation": "PFRDA, which runs NPS and Atal Pension Yojana, is headquartered in New Delhi. Source: PFRDA / Wikipedia.",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "aef1d09489",
+   "q": "Bandhan Bank has its headquarters in which city?",
+   "options": [
+    "Guwahati",
+    "Kolkata",
+    "Patna",
+    "Bhubaneswar"
+   ],
+   "answer": "B",
+   "explanation": "Bandhan Bank began operations in 2015 and is headquartered in Kolkata. Source: Bandhan Bank / Wikipedia.",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "a352b13bd9",
+   "q": "The tagline 'The Name You Can Bank Upon' belongs to which bank?",
+   "options": [
+    "Punjab National Bank",
+    "Union Bank of India",
+    "Bank of Baroda",
+    "Canara Bank"
+   ],
+   "answer": "A",
+   "explanation": "PNB, founded in 1894 in Lahore, uses this tagline. Bank of Baroda uses 'India's International Bank'. Source: PNB / Wikipedia.",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "4060bbdc7e",
+   "q": "The International Atomic Energy Agency (IAEA) is headquartered in:",
+   "options": [
+    "The Hague",
+    "Paris",
+    "Vienna",
+    "Geneva"
+   ],
+   "answer": "C",
+   "explanation": "IAEA is based in Vienna, Austria; OPEC is also headquartered in Vienna. Source: IAEA.",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "562913c01d",
+   "q": "OPEC, the organisation of petroleum exporting countries, has its headquarters in which city?",
+   "options": [
+    "Dubai",
+    "Riyadh",
+    "Geneva",
+    "Vienna"
+   ],
+   "answer": "D",
+   "explanation": "OPEC moved its HQ from Geneva to Vienna in 1965. Source: OPEC.",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "152dbc65b1",
+   "q": "The Food and Agriculture Organization (FAO) has its headquarters in:",
+   "options": [
+    "Nairobi",
+    "Paris",
+    "Rome",
+    "Geneva"
+   ],
+   "answer": "C",
+   "explanation": "FAO is based in Rome; WFP and IFAD are also in Rome. Source: FAO.",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "1a93db0b29",
+   "q": "The United Nations Environment Programme (UNEP) is headquartered in:",
+   "options": [
+    "Geneva",
+    "Nairobi",
+    "Vienna",
+    "Bonn"
+   ],
+   "answer": "B",
+   "explanation": "UNEP is headquartered in Nairobi, Kenya. Source: UNEP.",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "9e87d58ec8",
+   "q": "Interpol, the international criminal police organisation, has its general secretariat in:",
+   "options": [
+    "Brussels",
+    "Paris",
+    "The Hague",
+    "Lyon"
+   ],
+   "answer": "D",
+   "explanation": "Interpol is headquartered in Lyon, France. Source: Interpol.",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "f133760502",
+   "q": "The Organisation for Economic Co-operation and Development (OECD) is headquartered in:",
+   "options": [
+    "London",
+    "Paris",
+    "Brussels",
+    "Geneva"
+   ],
+   "answer": "B",
+   "explanation": "OECD is based in Paris; FATF and the IEA are also in Paris. Source: OECD.",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "0ebff1ec59",
+   "q": "The African Union (AU), which India's G20 presidency brought in as a permanent member in 2023, has its headquarters in:",
+   "options": [
+    "Addis Ababa",
+    "Johannesburg",
+    "Nairobi",
+    "Abuja"
+   ],
+   "answer": "A",
+   "explanation": "The AU is headquartered in Addis Ababa, Ethiopia. Source: African Union.",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "static"
+  },
+  {
+   "id": "cadeecf09a",
+   "q": "Uzbekistan, which joined the New Development Bank in June 2026, has which capital?",
+   "options": [
+    "Astana",
+    "Samarkand",
+    "Tashkent",
+    "Bishkek"
+   ],
+   "answer": "C",
+   "explanation": "Tashkent is the capital and the currency is the Uzbekistani som. Source: Wikipedia (Uzbekistan).",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "static"
+  },
+  {
+   "id": "5d4a362a53",
+   "q": "UPI went live in Greece in June 2026. What is the currency of Greece?",
+   "options": [
+    "Euro",
+    "Zloty",
+    "Lira",
+    "Drachma"
+   ],
+   "answer": "A",
+   "explanation": "Greece uses the euro, having adopted it in 2001; its capital is Athens. Source: Wikipedia (Greece).",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "static"
+  },
+  {
+   "id": "030b36b767",
+   "q": "What is the currency of Bangladesh?",
+   "options": [
+    "Rufiyaa",
+    "Rupee",
+    "Ngultrum",
+    "Taka"
+   ],
+   "answer": "D",
+   "explanation": "Bangladesh's capital is Dhaka and its currency the taka. Source: Wikipedia (Bangladesh).",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "1975eef19e",
+   "q": "What is the capital of Brazil, which hosted COP30 in Belem in November 2025?",
+   "options": [
+    "Belem",
+    "Sao Paulo",
+    "Brasilia",
+    "Rio de Janeiro"
+   ],
+   "answer": "C",
+   "explanation": "Brasilia has been the capital since 1960; the currency is the real. Source: Wikipedia (Brazil).",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "static"
+  },
+  {
+   "id": "67ef2e9ee4",
+   "q": "What is the currency of South Africa, which hosted the G20 summit in Johannesburg in 2025?",
+   "options": [
+    "Naira",
+    "Rand",
+    "Shilling",
+    "Dollar"
+   ],
+   "answer": "B",
+   "explanation": "South Africa's currency is the rand; its executive capital is Pretoria. Source: Wikipedia (South Africa).",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static-news",
+   "event_date": "static"
+  },
+  {
+   "id": "6ed65c2dad",
+   "q": "Hemis National Park, known for the snow leopard, is in:",
+   "options": [
+    "Uttarakhand",
+    "Himachal Pradesh",
+    "Ladakh",
+    "Sikkim"
+   ],
+   "answer": "C",
+   "explanation": "Hemis National Park is in Ladakh and is among the largest national parks in South Asia. Source: Wikipedia (Hemis National Park).",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "ae97e496c9",
+   "q": "Bhitarkanika National Park, famous for saltwater crocodiles, is in which state?",
+   "options": [
+    "Tamil Nadu",
+    "Odisha",
+    "Andhra Pradesh",
+    "West Bengal"
+   ],
+   "answer": "B",
+   "explanation": "Bhitarkanika is in Kendrapara district, Odisha, and is a Ramsar site. Source: Wikipedia (Bhitarkanika).",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "614c6f50bb",
+   "q": "Betla National Park, part of Palamu Tiger Reserve, is in which state?",
+   "options": [
+    "Chhattisgarh",
+    "Jharkhand",
+    "Bihar",
+    "Odisha"
+   ],
+   "answer": "B",
+   "explanation": "Betla National Park is in Latehar district, Jharkhand. Source: Wikipedia (Betla National Park).",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "5ba5ebbef8",
+   "q": "Nameri Tiger Reserve, on the Jia Bhoroli river, is in which state?",
+   "options": [
+    "Assam",
+    "Nagaland",
+    "Arunachal Pradesh",
+    "Manipur"
+   ],
+   "answer": "A",
+   "explanation": "Nameri National Park lies in Sonitpur district, Assam, at the foothills of the Eastern Himalayas. Source: Wikipedia (Nameri).",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "37afb32c72",
+   "q": "Gir National Park, the home of the Asiatic lion, is in which state?",
+   "options": [
+    "Gujarat",
+    "Rajasthan",
+    "Madhya Pradesh",
+    "Maharashtra"
+   ],
+   "answer": "A",
+   "explanation": "Gir in Saurashtra is the last natural habitat of the Asiatic lion. Source: Wikipedia (Gir Forest National Park).",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "58cc024f28",
+   "q": "Hirakud Dam, one of the longest earthen dams in the world, is built on which river?",
+   "options": [
+    "Mahanadi",
+    "Krishna",
+    "Brahmaputra",
+    "Godavari"
+   ],
+   "answer": "A",
+   "explanation": "Hirakud Dam is near Sambalpur, Odisha, on the Mahanadi. Source: Wikipedia (Hirakud Dam).",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "06d32f4694",
+   "q": "Sardar Sarovar Dam, in Gujarat, is built on which river?",
+   "options": [
+    "Sabarmati",
+    "Tapti",
+    "Mahi",
+    "Narmada"
+   ],
+   "answer": "D",
+   "explanation": "Sardar Sarovar Dam is at Kevadia (Ekta Nagar) on the Narmada. Source: Wikipedia (Sardar Sarovar Dam).",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "04dc4d25ea",
+   "q": "Nagarjuna Sagar Dam, between Telangana and Andhra Pradesh, is built on which river?",
+   "options": [
+    "Tungabhadra",
+    "Godavari",
+    "Penna",
+    "Krishna"
+   ],
+   "answer": "D",
+   "explanation": "Nagarjuna Sagar on the Krishna is among the world's largest masonry dams. Source: Wikipedia (Nagarjuna Sagar Dam).",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "b73467112c",
+   "q": "Idukki Arch Dam in Kerala is built on which river?",
+   "options": [
+    "Chaliyar",
+    "Bharathappuzha",
+    "Pamba",
+    "Periyar"
+   ],
+   "answer": "D",
+   "explanation": "Idukki Dam is a double-curvature arch dam on the Periyar. Source: Wikipedia (Idukki Dam).",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "ab1ec23f6f",
+   "q": "Which is the longest river of peninsular India?",
+   "options": [
+    "Mahanadi",
+    "Krishna",
+    "Kaveri",
+    "Godavari"
+   ],
+   "answer": "D",
+   "explanation": "Godavari (about 1,465 km) is the longest peninsular river, called 'Dakshin Ganga'. Source: Wikipedia (Godavari River).",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "ad2434b416",
+   "q": "Eden Gardens, the oldest functioning international cricket stadium in India, is in which city?",
+   "options": [
+    "Delhi",
+    "Kolkata",
+    "Mumbai",
+    "Chennai"
+   ],
+   "answer": "B",
+   "explanation": "Eden Gardens was built in 1864 and is home to the Cricket Association of Bengal. Source: Wikipedia (Eden Gardens).",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "e513dda674",
+   "q": "The M. A. Chidambaram Stadium, popularly called Chepauk, is in:",
+   "options": [
+    "Chennai",
+    "Hyderabad",
+    "Bengaluru",
+    "Kochi"
+   ],
+   "answer": "A",
+   "explanation": "Chepauk is the home ground of Chennai Super Kings. Source: Wikipedia (M. A. Chidambaram Stadium).",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "34724f1c19",
+   "q": "Lavani is a popular folk dance of which state?",
+   "options": [
+    "Maharashtra",
+    "Gujarat",
+    "Goa",
+    "Karnataka"
+   ],
+   "answer": "A",
+   "explanation": "Lavani is a Maharashtrian folk form known for dholki rhythm. Source: Wikipedia (Lavani).",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "762acf4493",
+   "q": "Ghoomar is a traditional folk dance of which state?",
+   "options": [
+    "Gujarat",
+    "Punjab",
+    "Rajasthan",
+    "Haryana"
+   ],
+   "answer": "C",
+   "explanation": "Ghoomar is performed by women in swirling ghagras, originally by the Bhil tribe. Source: Wikipedia (Ghoomar).",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "ea73c49852",
+   "q": "Yakshagana is a traditional theatre form of which state?",
+   "options": [
+    "Tamil Nadu",
+    "Karnataka",
+    "Kerala",
+    "Andhra Pradesh"
+   ],
+   "answer": "B",
+   "explanation": "Yakshagana is popular in coastal Karnataka. Source: Wikipedia (Yakshagana).",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  },
+  {
+   "id": "a1ae983f03",
+   "q": "The Cheraw, or bamboo dance, belongs to which state?",
+   "options": [
+    "Nagaland",
+    "Tripura",
+    "Manipur",
+    "Mizoram"
+   ],
+   "answer": "D",
+   "explanation": "Cheraw is performed with bamboo staves; Chapchar Kut is a Mizo festival. Source: Wikipedia (Cheraw).",
+   "likely": 3,
+   "topic": "sg-static",
+   "medium": false,
+   "kind": "static",
+   "event_date": "static"
+  }
+ ]
+}

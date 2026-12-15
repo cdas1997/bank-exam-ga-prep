@@ -1,0 +1,441 @@
+{
+ "verdicts": [
+  {
+   "id": "dbbe429d9f",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "cbc772439f",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "70ec831376",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "e08d7c4813",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "8507d2db2f",
+   "verdict": "fix",
+   "note": "2011 Census claim not confirmed for 132nd Bill; removed. 2051 confirmed (PRS).",
+   "fix": {
+    "explanation": "The Bill extends the freeze on each state's share of seats until the readjustment after 2051, while raising every state's seats by 50% at the first delimitation. It also provides one-third reservation for women. Source: PRS Legislative Research, Dec 2026."
+   }
+  },
+  {
+   "id": "6a7bc88c2a",
+   "verdict": "fix",
+   "note": "Removed unverified rotation detail.",
+   "fix": {
+    "explanation": "Women's one-third reservation in the Lok Sabha and State/UT Assemblies takes effect after the first delimitation following the Bill's commencement. Source: PRS Legislative Research, Dec 2026."
+   }
+  },
+  {
+   "id": "92f9dc47f7",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "db966a57bd",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "364e54253c",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "90476714ea",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "88ad2e17e0",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "7c896e7de5",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "37b8d81c7a",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "12d6b479ad",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "6eb52e5f8d",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "2fed9c8b33",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "37e807517f",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "e74c77da02",
+   "verdict": "fix",
+   "note": "Removed unverified 'six days a week'.",
+   "fix": {
+    "explanation": "The 16-coach Bengaluru-Mumbai Vande Bharat Sleeper was flagged off at SMVT Bengaluru; its stops include Guntakal, Kalaburagi, Solapur and Pune. Vaishnaw called it India's third Vande Bharat Sleeper. Source: Newsonair (All India Radio), 1 Nov 2026."
+   }
+  },
+  {
+   "id": "1f6885a509",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "a80d14594b",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "81567ec9c3",
+   "verdict": "fix",
+   "note": "Application/certificate numbers could not be confirmed (registry shows app 1228 inconsistent); removed.",
+   "fix": {
+    "explanation": "Mohanthal, a gram-flour sweet offered at the Ambaji temple (Banaskantha district, Gujarat), was registered as a GI in Class 30 on the application of the Shree Arasuri Ambaji Mata Devsthan Trust. The certificate was handed over on 11 October 2026, the first day of Sharadiya Navratri. Source: Adda247 / Manorama Yearbook, Oct 2026."
+   }
+  },
+  {
+   "id": "e199690110",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "48e236df2f",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "05d31f2908",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "1dd7cd0be6",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "2a14acb19a",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "0b23603dbc",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "8a60e11cab",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "7ec64f31cf",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "6dd3ee098f",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "3e109ba9d6",
+   "verdict": "fix",
+   "note": "25 Aug in-force date and '16 tribunals' unverified; assent 13 Aug confirmed (Bar & Bench).",
+   "fix": {
+    "q": "The Tribunals Reforms Act, 2026, which received the President's assent in August 2026, replaced the Tribunals Reforms Act of which year?",
+    "explanation": "The 2026 Act repeals the Tribunals Reforms Act, 2021 and creates a National Tribunals Commission. It received assent on 13 August 2026. Source: Bar & Bench, Aug 2026."
+   }
+  },
+  {
+   "id": "82c1b7d18e",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "a178074081",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "c4e3411617",
+   "verdict": "fix",
+   "note": "Removed unverified 'Rs 10,000 crore more in third year'.",
+   "fix": {
+    "explanation": "The Cabinet on 9 December 2026 continued MDoNER's Central Sector Schemes for 2026-27 to 2030-31, merging PM-DevINE, NESIDS-Roads and NESIDS-OTRI into PM-DevINE 2.0, with an initial outlay of Rs 20,000 crore. Source: Newsonair (All India Radio), 9 Dec 2026."
+   }
+  },
+  {
+   "id": "67f41d6612",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "611ad10a61",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "035d4ab76a",
+   "verdict": "fix",
+   "note": "Split confirmed; trimmed trivia.",
+   "fix": {
+    "explanation": "The 92 GWh viability gap funding scheme (about Rs 14,500 crore) splits into 60 GWh pumped storage, 30 GWh battery storage and 2 GWh other technologies. Source: Indian Infrastructure, Nov 2026."
+   }
+  },
+  {
+   "id": "9030ae5bd2",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "9166c381d2",
+   "verdict": "fix",
+   "note": "Scheme targets lithium and nickel; '24 minerals processing' claim corrected.",
+   "fix": {
+    "explanation": "The five-year capex support scheme (Rs 2,814 crore) gives a capital subsidy for lithium and nickel processing plants. Rs 4,371 crore is the VISTAR statistics scheme approved the same day. Source: PM India / India TV News, 4 Nov 2026."
+   }
+  },
+  {
+   "id": "8c4443834f",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "94a9c1ebc7",
+   "verdict": "fix",
+   "note": "Summit under way on 15 Dec; 'attended' changed to announced participation (AIR 12 Dec).",
+   "fix": {
+    "explanation": "The US holds the 2026 G20 presidency and hosts the 21st Leaders' Summit at Trump National Doral, Miami, on 14-15 December 2026, the first US-hosted G20 summit since 2009. PM Modi said he would take part at President Trump's invitation. The 2025 summit was in Johannesburg. Source: All India Radio (newsonair), 12 Dec 2026."
+   }
+  },
+  {
+   "id": "4bb24349e3",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "1cdb62b4f5",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "cedeebf8fc",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "244852b245",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "8bab5bc8c7",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "60302f2fc8",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "d51155c300",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "ace881224c",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "707cd70a7f",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "b1da5106bc",
+   "verdict": "fix",
+   "note": "Removed unverified EU Council 9 Dec claim.",
+   "fix": {
+    "explanation": "Negotiations were concluded at the political level on 27 January 2026. Talks were first launched in 2007. Source: European Commission, Jan 2026."
+   }
+  },
+  {
+   "id": "e6e237c028",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "ba919d40fa",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "577b94419e",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "552e6e7d4f",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "514926c923",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "c2dd1ad31e",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "7c449ab013",
+   "verdict": "fix",
+   "note": "Sources disagree on which/how many parties objected; softened.",
+   "fix": {
+    "explanation": "The proposed 'Antalya Pact' was not adopted at COP31, which closed on 22 November 2026, amid divisions over fossil-fuel transition and climate finance; the EU was among the objectors. Source: Carbon Brief / IISD, Nov 2026."
+   }
+  },
+  {
+   "id": "c49090cc5d",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "e36974dfd0",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "79705f933b",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "ab2cf17c5f",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "45cb85f242",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "c6b6662575",
+   "verdict": "drop",
+   "note": "USD 5bn India-Uzbekistan trade target rests on one source (Euronews); could not verify within search budget."
+  },
+  {
+   "id": "b30366496c",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "0e46c509aa",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "91822eefbd",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "f126254165",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "a2ca101f0d",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "fe2c4ba21f",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "8c0cc398d5",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "2aaffbaba7",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "0292e054bf",
+   "verdict": "fix",
+   "note": "Corrected: 125th anniversary was 2012, not 2011.",
+   "fix": {
+    "explanation": "It marks Ramanujan's birth anniversary (22 December 1887). PM Manmohan Singh announced it in December 2011, and 2012, his 125th birth anniversary year, was observed as National Mathematical Year. Source: Wikipedia, accessed Dec 2026."
+   }
+  },
+  {
+   "id": "26e93e6753",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "2f955c33ad",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "e01ba63877",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "9da5e61fd3",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "6c412b0377",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "fc856e6d7c",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  },
+  {
+   "id": "320bffeae4",
+   "verdict": "ok",
+   "note": "Verified by search or stable knowledge."
+  }
+ ]
+}

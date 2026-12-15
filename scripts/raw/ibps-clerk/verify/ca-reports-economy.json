@@ -1,0 +1,440 @@
+{
+ "verdicts": [
+  {
+   "key": "ca-reports",
+   "q": "India ranked at which position among 122 countries in the Global Hunger Index 2026?",
+   "verdict": "ok",
+   "note": "GHI 100th, score 24.1 per Outlook; blind agrees."
+  },
+  {
+   "key": "ca-reports",
+   "q": "Global Hunger Index 2026 is published by Concern Worldwide and which German organisation?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "ca-reports",
+   "q": "India's Global Hunger Index 2026 score of 24.1 places it in which severity category?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "ca-reports",
+   "q": "Which of these South Asian countries was ranked 106th in the Global Hunger Index 2026, below India?",
+   "verdict": "ok",
+   "note": "Pakistan 106th per Outlook; blind agrees."
+  },
+  {
+   "key": "ca-reports",
+   "q": "In the Global Innovation Index 2026, released on 30 September 2026, what was India's rank among 139 economies?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "ca-reports",
+   "q": "Which country topped the Global Innovation Index 2026?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "ca-reports",
+   "q": "The Global Innovation Index is published by which organisation, headquartered in Geneva?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "ca-reports",
+   "q": "What is India's rank in the World Economic Forum's Global Gender Gap Index 2026?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "ca-reports",
+   "q": "Which country is ranked first in the Global Gender Gap Index 2026?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "ca-reports",
+   "q": "UNDP's Human Development Report 2026, released on 1 December 2026, ranks India at which position among 193 countries?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "ca-reports",
+   "q": "In the Human Development Report 2026, India moved into which HDI category for the first time?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "ca-reports",
+   "q": "The Human Development Report is published by which UN body?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "ca-reports",
+   "q": "Climate Change Performance Index 2027, released in November 2026, ranks India at which position?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "ca-reports",
+   "q": "In the Climate Change Performance Index 2027, how many of the top positions were left empty because no country performed well enough?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "ca-reports",
+   "q": "The Climate Change Performance Index is published by Germanwatch, NewClimate Institute and which network?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "ca-reports",
+   "q": "India ranked 127th among 163 countries in the Global Peace Index 2026. Which organisation publishes this index?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "ca-reports",
+   "q": "Which country is ranked the most peaceful in the Global Peace Index 2026?",
+   "verdict": "ok",
+   "note": "Iceland tops GPI 2026 (IEP poster/report, Outlook Traveller); blind agrees."
+  },
+  {
+   "key": "ca-reports",
+   "q": "What is India's rank in the Global Peace Index 2026 among 163 countries?",
+   "verdict": "ok",
+   "note": "India 127th of 163, score 2.409 confirmed; blind agrees."
+  },
+  {
+   "key": "ca-reports",
+   "q": "In the World Press Freedom Index 2026 by Reporters Without Borders, India's rank out of 180 countries is",
+   "verdict": "ok",
+   "note": "India 157th of 180, down from 151st (The Wire, Scroll, News Minute); blind agrees."
+  },
+  {
+   "key": "ca-reports",
+   "q": "The World Happiness Report 2026 ranks India at which position among 147 countries?",
+   "verdict": "fix",
+   "note": "WHR 2026 India 116th confirmed (Deccan Herald, Telangana Today); sources differ on country count (147 vs 140), so count removed.",
+   "fix": {
+    "q": "The World Happiness Report 2026 ranks India at which position?"
+   }
+  },
+  {
+   "key": "ca-reports",
+   "q": "UN SDSN's Sustainable Development Report 2026 ranks India 94th among 167 countries. Which country is first?",
+   "verdict": "fix",
+   "note": "Finland first and India 94th confirmed (SDR 2026 PDF, Drishti); country count given as 167 or 169 in sources, so removed.",
+   "fix": {
+    "q": "UN SDSN's Sustainable Development Report 2026 ranks India 94th. Which country is first?"
+   }
+  },
+  {
+   "key": "ca-reports",
+   "q": "In Transparency International's Corruption Perceptions Index 2025, released in February 2026, India ranked at which position among 182 countries?",
+   "verdict": "ok",
+   "note": "India 91st of 182, score 39, released 10 Feb 2026 (NewsGram, Insights, GKToday). Blind agrees (A)."
+  },
+  {
+   "key": "ca-reports",
+   "q": "Who topped the M3M Hurun India Rich List 2026, released on 23 September 2026, with a wealth of Rs 9.23 lakh crore?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "ca-reports",
+   "q": "Who is the richest woman in the M3M Hurun India Rich List 2026, ranked fifth overall with Rs 2.79 lakh crore?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "ca-reports",
+   "q": "How many Indian billionaires were counted in the Hurun India Rich List 2026, a record?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "ca-reports",
+   "q": "Which country tops the Henley Passport Index 2026 (January edition) with visa-free access to 192 destinations?",
+   "verdict": "ok",
+   "note": "Singapore 1st with 192, India 80th up from 85th (Business Today, Henley release); blind agrees."
+  },
+  {
+   "key": "ca-reports",
+   "q": "Which country ranked first in the World Economic Forum's Travel and Tourism Development Index 2026, in which India ranked 31st?",
+   "verdict": "fix",
+   "note": "Blind A (guess) is wrong; key D right: Japan 1st, US 2nd, India 31st of 110 (Business Today, Outlook Business, WEF report page). Sources split on 'nine places' (39th in 2024 implies eight), so explanation reworded.",
+   "fix": {
+    "explanation": "India rose to 31st among 110 economies, from 39th in the 2024 edition. Japan is first, followed by the United States and Spain. Source: World Economic Forum, 25 Sep 2026."
+   }
+  },
+  {
+   "key": "ca-reports",
+   "q": "As of the RBI's Financial Stability Report released in July 2026, scheduled commercial banks' gross NPA ratio in March 2026 was about",
+   "verdict": "fix",
+   "note": "Blind A (guess) wrong; key C right: FSR released 30 June 2026 (RBI press release prid 63050) says SCB GNPA 1.8% in Mar 2026, multi-decadal low. Question said July: corrected to June; unverified CRAR figure removed.",
+   "fix": {
+    "q": "As per the RBI's Financial Stability Report released in June 2026, scheduled commercial banks' gross NPA ratio in March 2026 was about",
+    "explanation": "GNPA fell to 1.8%, a multi-decadal low, and is projected at 1.9% by March 2028 in the baseline. The FSR is released twice a year (June and December). Source: RBI FSR, 30 Jun 2026.",
+    "event_date": "2026-06-30"
+   }
+  },
+  {
+   "key": "bf-economy",
+   "q": "In the MPC meeting of 2-4 December 2026, the RBI raised the policy repo rate to",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "bf-economy",
+   "q": "By how many basis points did the RBI raise the repo rate on 4 December 2026?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "bf-economy",
+   "q": "In its December 2026 policy, the RBI's MPC retained which monetary policy stance?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "bf-economy",
+   "q": "After the RBI's policy of 4 December 2026, the Standing Deposit Facility (SDF) rate stands at",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "bf-economy",
+   "q": "After the RBI's policy of 4 December 2026, the Marginal Standing Facility (MSF) rate and Bank Rate are",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "bf-economy",
+   "q": "In its December 2026 policy, the RBI projected India's real GDP growth for FY27 at",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "bf-economy",
+   "q": "In its December 2026 policy, the RBI projected CPI inflation for FY27 at",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "bf-economy",
+   "q": "How many members does the Monetary Policy Committee (MPC) of the RBI have?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "bf-economy",
+   "q": "In the RBI's inflation targeting framework, the upper tolerance limit for CPI inflation is",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "bf-economy",
+   "q": "India's real GDP growth for Q2 FY27 (July-September 2026), released on 30 November 2026, was",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "bf-economy",
+   "q": "India's real GDP growth for Q1 FY27 (April-June 2026), released on 31 August 2026, was",
+   "verdict": "ok",
+   "note": "Q1 FY27 7.8% confirmed (PIB 31 Aug 2026, ICRA); blind agrees."
+  },
+  {
+   "key": "bf-economy",
+   "q": "What was India's nominal GDP growth in Q2 FY27 (July-September 2026)?",
+   "verdict": "ok",
+   "note": "Nominal Q1 10.3% also confirmed by PIB; blind agrees."
+  },
+  {
+   "key": "bf-economy",
+   "q": "GDP estimates in India are released by the National Statistics Office, which functions under which ministry?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "bf-economy",
+   "q": "Real GVA growth of the manufacturing sector in Q2 FY27 (July-September 2026) was",
+   "verdict": "ok",
+   "note": "Q1 manufacturing 9.2% confirmed (Outlook Business); blind agrees."
+  },
+  {
+   "key": "bf-economy",
+   "q": "India's retail inflation based on CPI for November 2026, released on 14 December 2026, was",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "bf-economy",
+   "q": "India's CPI inflation for October 2026 was 6.09%. This was the first time in about two years that it crossed which level?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "bf-economy",
+   "q": "Food inflation in India in November 2026 (CPI) was",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "bf-economy",
+   "q": "The new CPI series released from January 2026 uses which base year?",
+   "verdict": "fix",
+   "note": "Base 2024=100 confirmed (PIB 12 Feb 2026, ThePrint). Series was released on 12 Feb 2026 with January 2026 data, so wording and date corrected.",
+   "fix": {
+    "q": "The new CPI series, which begins with data for January 2026, uses which base year?",
+    "explanation": "MoSPI shifted the CPI base year from 2012 to 2024; the first release, on 12 Feb 2026, put January 2026 inflation at 2.75%. Source: PIB, 12 Feb 2026.",
+    "event_date": "2026-02-12"
+   }
+  },
+  {
+   "key": "bf-economy",
+   "q": "India's WPI-based wholesale inflation for November 2026, released on 14 December 2026, was",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "bf-economy",
+   "q": "The Wholesale Price Index data in India is released by which ministry?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "bf-economy",
+   "q": "Gross GST collection in November 2026 was about",
+   "verdict": "fix",
+   "note": "Rs 2,16,548 crore confirmed (AIR, Outlook Business). Option changed to the official rounding of 2.16; no other option is close.",
+   "fix": {
+    "options": [
+     "Rs 1.70 lakh crore",
+     "Rs 1.96 lakh crore",
+     "Rs 2.16 lakh crore",
+     "Rs 2.45 lakh crore"
+    ],
+    "fact": "Nov 2026 gross GST was Rs 2.16 lakh crore (Rs 2,16,548 crore)."
+   }
+  },
+  {
+   "key": "bf-economy",
+   "q": "On which date did GST come into effect in India?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "bf-economy",
+   "q": "GST was introduced by which Constitution Amendment Act?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "bf-economy",
+   "q": "Under the GST rate changes effective 22 September 2025, which two rates were merged into the 5% and 18% slabs?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "bf-economy",
+   "q": "As of the week ended 4 December 2026, India's foreign exchange reserves stood at about",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "bf-economy",
+   "q": "India's all-time high forex reserves, touched in the week ended 4 September 2026, were about",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "bf-economy",
+   "q": "In its World Economic Outlook of October 2026, the IMF projected India's growth for FY27 at",
+   "verdict": "ok",
+   "note": "IMF Oct 2026 raised FY27 to 7.0% from 6.4% (OneIndia, Moneylife, DD News); blind agrees."
+  },
+  {
+   "key": "bf-economy",
+   "q": "In its India Development Update of October 2026, the World Bank raised India's FY27 growth forecast to",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "bf-economy",
+   "q": "The Union Budget 2026-27 estimated the fiscal deficit for 2026-27 at what percentage of GDP?",
+   "verdict": "ok",
+   "note": "FD 4.3% BE vs 4.4% RE confirmed (Scroll, Tribune); blind agrees."
+  },
+  {
+   "key": "bf-economy",
+   "q": "Union Budget 2026-27 set public capital expenditure at",
+   "verdict": "ok",
+   "note": "Capex Rs 12.2 lakh crore confirmed (Scroll, Business Standard); blind agrees."
+  },
+  {
+   "key": "bf-economy",
+   "q": "In Budget 2026-27, central government debt is estimated at what percentage of GDP?",
+   "verdict": "ok",
+   "note": "Debt 55.6% vs 56.1% RE confirmed (Business Standard, Federal); blind agrees."
+  },
+  {
+   "key": "bf-economy",
+   "q": "How many high-speed rail corridors were announced in the Union Budget 2026-27?",
+   "verdict": "ok",
+   "note": "Seven HSR corridors confirmed (Business Today, The Week); blind agrees."
+  },
+  {
+   "key": "bf-economy",
+   "q": "Union Budget 2026-27, presented on 1 February 2026, was which consecutive Union Budget of Finance Minister Nirmala Sitharaman?",
+   "verdict": "ok",
+   "note": "Ninth Budget confirmed (Outlook Business, Organiser); blind agrees."
+  },
+  {
+   "key": "bf-economy",
+   "q": "The new Income-tax Act, 2025 came into force from",
+   "verdict": "ok",
+   "note": "Income-tax Act 2025 in force from 1 Apr 2026 (well established; source cited); blind agrees."
+  },
+  {
+   "key": "bf-economy",
+   "q": "The Economic Survey 2025-26, tabled on 29 January 2026, projected India's real GDP growth for FY27 in the range of",
+   "verdict": "ok",
+   "note": "6.8-7.2% confirmed (Business Today, Scroll); FY26 7.4% confirmed; blind agrees."
+  },
+  {
+   "key": "bf-economy",
+   "q": "The Economic Survey 2025-26 was presented by which Chief Economic Adviser?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "bf-economy",
+   "q": "Who chaired the 16th Finance Commission, whose recommendations cover 2026-31?",
+   "verdict": "ok",
+   "note": "Panagariya chaired 16th FC (well known); blind agrees."
+  },
+  {
+   "key": "bf-economy",
+   "q": "The 16th Finance Commission recommended states' share in the divisible pool of central taxes for 2026-31 at",
+   "verdict": "ok",
+   "note": "41% retained (Business Standard, PRS); blind agrees."
+  },
+  {
+   "key": "bf-economy",
+   "q": "Under which Article of the Constitution does the President constitute the Finance Commission?",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  },
+  {
+   "key": "bf-economy",
+   "q": "At its meeting of 5-7 October 2026, the RBI's MPC raised the repo rate by 25 bps to",
+   "verdict": "ok",
+   "note": "Blind solver agrees (high); cited source consistent."
+  }
+ ]
+}

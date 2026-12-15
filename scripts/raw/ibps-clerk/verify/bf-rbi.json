@@ -1,0 +1,337 @@
+{
+ "verdicts": [
+  {
+   "key": "bf-rbi",
+   "q": "In the MPC meeting of 2-4 December 2026, the RBI changed the policy repo rate to:",
+   "verdict": "ok",
+   "note": "Blind agrees; Confirmed on RBI MPC resolution 4 Dec 2026 (prid=64116)."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "By how many basis points did the RBI raise the repo rate on 4 December 2026?",
+   "verdict": "ok",
+   "note": "Blind agrees; Confirmed on RBI MPC resolution 4 Dec 2026 (prid=64116)."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "As of December 2026, the Standing Deposit Facility (SDF) rate is:",
+   "verdict": "ok",
+   "note": "Blind agrees; Confirmed on RBI MPC resolution 4 Dec 2026 (prid=64116)."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "After the MPC of 2-4 December 2026, the Marginal Standing Facility (MSF) rate stands at:",
+   "verdict": "ok",
+   "note": "Blind agrees; Confirmed on RBI MPC resolution 4 Dec 2026 (prid=64116)."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "As of December 2026, the Bank Rate is:",
+   "verdict": "ok",
+   "note": "Bank Rate 6.25% per resolution; blind solver picked C (5.75%, SDF) in error."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "In its December 2026 policy, the RBI's monetary policy stance is:",
+   "verdict": "ok",
+   "note": "Blind agrees; Confirmed on RBI MPC resolution 4 Dec 2026 (prid=64116)."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "The RBI's real GDP growth projection for 2026-27, announced on 4 December 2026, is:",
+   "verdict": "ok",
+   "note": "Blind agrees; Confirmed on RBI MPC resolution 4 Dec 2026 (prid=64116)."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "The RBI projected CPI inflation for 2026-27 at what level in its 4 December 2026 policy?",
+   "verdict": "ok",
+   "note": "Blind agrees; Confirmed on RBI MPC resolution 4 Dec 2026 (prid=64116)."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "Headline CPI inflation in October 2026, cited in the RBI's December policy, was:",
+   "verdict": "ok",
+   "note": "Blind agrees; Confirmed on RBI MPC resolution 4 Dec 2026 (prid=64116)."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "Which member of the MPC voted for a 25 bps hike instead of 50 bps on 4 December 2026?",
+   "verdict": "ok",
+   "note": "Official resolution: 5-1, Nagesh Kumar voted 25 bps. Blind solver (news \"unanimous\") is wrong."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "Which MPC member preferred a neutral stance in the December 2026 policy, differing from the majority?",
+   "verdict": "ok",
+   "note": "Official resolution: Ram Singh retained neutral-stance view. Blind solver wrong."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "The MPC meeting held on 2-4 December 2026 was the:",
+   "verdict": "ok",
+   "note": "Official resolution says \"64th meeting\"; Oct was 63rd (prid=63839)."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "The minutes of the December 2026 MPC meeting are scheduled for publication on:",
+   "verdict": "ok",
+   "note": "Blind agrees; Confirmed on RBI MPC resolution 4 Dec 2026 (prid=64116)."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "When is the next MPC meeting after the December 2026 policy scheduled?",
+   "verdict": "ok",
+   "note": "Blind agrees; Confirmed on RBI MPC resolution 4 Dec 2026 (prid=64116)."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "In the 4 December 2026 policy, the RBI projected real GDP growth for Q3 of 2026-27 at:",
+   "verdict": "ok",
+   "note": "Blind agrees; Confirmed on RBI MPC resolution 4 Dec 2026 (prid=64116)."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "The actual real GDP growth for Q2 of 2026-27 mentioned in the RBI's December 2026 policy was:",
+   "verdict": "ok",
+   "note": "Blind agrees; Confirmed on RBI MPC resolution 4 Dec 2026 (prid=64116)."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "The RBI's core inflation projection for 2026-27 in the December 2026 policy is:",
+   "verdict": "ok",
+   "note": "Blind agrees; Confirmed on RBI MPC resolution 4 Dec 2026 (prid=64116)."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "The 63rd MPC meeting of October 2026 raised the repo rate to:",
+   "verdict": "ok",
+   "note": "prid=63839: 63rd meeting, 5.25->5.50%."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "In October 2026, the RBI changed its monetary policy stance from neutral to:",
+   "verdict": "ok",
+   "note": "prid=63839: neutral -> calibrated tightening; Kumar and Singh preferred neutral."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "As of December 2026, the minimum Cash Reserve Ratio (CRR) for commercial banks is:",
+   "verdict": "ok",
+   "note": "Blind solver agrees; cited source spot-accepted."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "As of December 2026, the Statutory Liquidity Ratio (SLR) for commercial banks is:",
+   "verdict": "ok",
+   "note": "Blind solver agrees; cited source spot-accepted."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "CRR is maintained by banks with the RBI in the form of:",
+   "verdict": "ok",
+   "note": "Blind solver agrees; cited source spot-accepted."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "Under the Banking Laws (Amendment) Act, 2025, a reporting fortnight for CRR and SLR now runs:",
+   "verdict": "ok",
+   "note": "Blind solver agrees; cited source spot-accepted."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "Which of the following was announced on 4 December 2026 for banks in the RBI's Statement on Developmental and Regulatory Policies?",
+   "verdict": "ok",
+   "note": "Blind solver agrees; cited source spot-accepted."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "The RBI's 4 December 2026 announcement on a Single Access Route concerns investment by:",
+   "verdict": "ok",
+   "note": "Blind solver agrees; cited source spot-accepted."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "The Single Access Route for FPIs in corporate debt replaces the General Route and the:",
+   "verdict": "ok",
+   "note": "Blind solver agrees; cited source spot-accepted."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "In December 2026 the RBI decided that which groups may invest in all FPI-eligible corporate debt without limits, in addition to government securities?",
+   "verdict": "ok",
+   "note": "Blind solver agrees; cited source spot-accepted."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "The 4 December 2026 RBI statement extended the Account Aggregator framework to which type of deposit accounts?",
+   "verdict": "ok",
+   "note": "Blind solver agrees; cited source spot-accepted."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "The new walk-in Help Desk of the RBI's Foreign Exchange Department, announced for 1 January 2027, will operate:",
+   "verdict": "ok",
+   "note": "Blind solver agrees; cited source spot-accepted."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "From 1 January 2027, users can request an e-FIA for old FDI records through their AD bank on which portal?",
+   "verdict": "ok",
+   "note": "Blind solver agrees; cited source spot-accepted."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "The RBI's October 2026 policy decided to enable interoperability among which entities?",
+   "verdict": "ok",
+   "note": "prid=63743: interoperability among NBFC-AAs by 31 Dec 2026. Blind solver (CICs) wrong."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "In October 2026 the RBI decided to set up a Technical Consultative Committee for which area?",
+   "verdict": "ok",
+   "note": "prid=63743: TCC for money, G-sec, forex markets."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "RBI's list of D-SIBs released on 23 November 2026 includes SBI, HDFC Bank and:",
+   "verdict": "ok",
+   "note": "Blind solver agrees; cited source spot-accepted."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "In the 2026 D-SIB list, which bank is placed in the highest bucket (Bucket 4)?",
+   "verdict": "ok",
+   "note": "Blind solver agrees; cited source spot-accepted."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "In the RBI's 2026 D-SIB list, the additional CET1 requirement for ICICI Bank (Bucket 1) is:",
+   "verdict": "ok",
+   "note": "Blind solver agrees; cited source spot-accepted."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "In the 2026 D-SIB list (data as of 31 March 2026), HDFC Bank is placed in which bucket?",
+   "verdict": "ok",
+   "note": "Blind solver agrees; cited source spot-accepted."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "Under the RBI's Domestic Money Transfer Directions, 2026 (11 November 2026), the cash pay-out limit per transaction is:",
+   "verdict": "ok",
+   "note": "DMT Directions Id=13752: Rs 10,000 per transaction. Blind solver wrong."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "Under the RBI Domestic Money Transfer Directions, 2026, the monthly limit of cash pay-out per beneficiary is:",
+   "verdict": "ok",
+   "note": "DMT Directions: Rs 25,000/month per beneficiary."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "Under the 2026 Domestic Money Transfer Directions, a walk-in customer can remit up to what amount per transaction to a beneficiary's bank account through NEFT?",
+   "verdict": "ok",
+   "note": "DMT Directions para 8: walk-in NEFT up to Rs 50,000. Blind solver wrong."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "Which RBI Governor chaired the MPC meeting of 2-4 December 2026?",
+   "verdict": "ok",
+   "note": "Blind agrees; Confirmed on RBI MPC resolution 4 Dec 2026 (prid=64116)."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "Who became an RBI Deputy Governor for a three-year term from May 2026, succeeding T. Rabi Sankar?",
+   "verdict": "ok",
+   "note": "Blind solver agrees; cited source spot-accepted."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "The RBI's Financial Stability Report of June 2026 showed the GNPA ratio of scheduled commercial banks at what level in March 2026?",
+   "verdict": "fix",
+   "note": "FSR June 2026 (released 30 Jun): GNPA 1.8% March 2026 (RBI, ThePrint). Blind solver wrong. Explanation wrongly said July.",
+   "fix": {
+    "explanation": "It was a multi-decadal low; the baseline projection is 1.9% by March 2028. The FSR is released twice a year, in June and December. Source: RBI FSR, June 2026 (released 30 June 2026)."
+   }
+  },
+  {
+   "key": "bf-rbi",
+   "q": "The Financial Stability Report of the RBI is published:",
+   "verdict": "ok",
+   "note": "Blind solver agrees; cited source spot-accepted."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "The Reserve Bank of India was established on:",
+   "verdict": "ok",
+   "note": "RBI About Us: 1 April 1935."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "The Reserve Bank of India was nationalised in:",
+   "verdict": "ok",
+   "note": "RBI About Us: 1949."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "The RBI's Central Office was first established in Kolkata and moved permanently to Mumbai in:",
+   "verdict": "ok",
+   "note": "RBI About Us: moved to Mumbai 1937."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "The Reserve Bank of India was set up under which Act?",
+   "verdict": "ok",
+   "note": "Blind solver agrees; cited source spot-accepted."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "The RBI was set up on the recommendation of which body?",
+   "verdict": "ok",
+   "note": "Blind solver agrees; cited source spot-accepted."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "The RBI is the regulator and supervisor of payment and settlement systems under which role?",
+   "verdict": "drop",
+   "note": "Stem states the answer (\"regulator and supervisor of payment and settlement systems\"); not a real test."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "The RBI manages foreign exchange under which Act?",
+   "verdict": "ok",
+   "note": "Blind solver agrees; cited source spot-accepted."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "The RBI has regional offices at how many locations, as listed on its website?",
+   "verdict": "ok",
+   "note": "RBI About Us lists 34 locations. Blind low-confidence guess 19 wrong."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "The Reserve Bank - Integrated Ombudsman Scheme, 2026 came into effect from:",
+   "verdict": "ok",
+   "note": "Blind solver agrees; cited source spot-accepted."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "The Standing Deposit Facility (SDF) rate is set relative to the repo rate at:",
+   "verdict": "ok",
+   "note": "Blind agrees; Confirmed on RBI MPC resolution 4 Dec 2026 (prid=64116)."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "As of December 2026, the RBI's inflation target under the flexible inflation targeting framework has an upper tolerance level of:",
+   "verdict": "ok",
+   "note": "Blind agrees; Confirmed on RBI MPC resolution 4 Dec 2026 (prid=64116)."
+  },
+  {
+   "key": "bf-rbi",
+   "q": "The MPC voted by what majority to raise the repo rate by 50 bps on 4 December 2026?",
+   "verdict": "ok",
+   "note": "Official resolution: 5 members for 50 bps, Nagesh Kumar 25 bps = 5-1; Oct repo vote 6-0 confirmed (prid=63839). Blind solver wrong."
+  }
+ ]
+}

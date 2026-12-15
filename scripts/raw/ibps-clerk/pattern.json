@@ -1,0 +1,682 @@
+{
+ "rubric": "Score each candidate fact 1-5 for the chance it is asked in IBPS Clerk (CRP CSA-XVI) Mains GA on 27 Dec 2026 (40 questions, 50 marks = 1.25 marks each, 20 minutes = about 30 seconds a question, penalty 0.25 of the question's marks = 0.3125 per wrong answer). Start from the base score, then apply the modifiers. Clerk GA is shorter, easier and more one-line than PO GA: expect direct 'what / who / where / which' questions, few long statement sets, and a large static share.\n\n5 (very likely): (a) the latest RBI MPC (4 Dec 2026: repo 6.00%, SDF 5.75%, MSF and Bank Rate 6.25%, calibrated tightening, FY27 GDP 7.5% and CPI 5.3%) or the Q2 FY27 GDP print (7.9%); (b) a headline Nov-Dec 2026 event with a single clean answer (IDBI Bank sale to Fairfax, G20 Miami, HDFC Bank's new CEO); (c) an evergreen static-banking or static-days fact asked in two or more Clerk-level papers in 2025-26 (LRS, DICGC Rs 5 lakh, RTGS, NPS launch year, Human Solidarity Day on 20 Dec, GST rate structure).\n\n4 (likely): a Cabinet scheme approved Oct-Dec 2026 (outlay, ministry, capacity); a fresh RBI direction with a number (Domestic Money Transfer limits, D-SIB list, FPI Single Access Route, bank general-purpose bonds); monthly data releases (UPI Nov, GST Nov, Oct CPI 6.09%); a named index rank released in the window (GHI 2026: 100th); Nobel, Booker and Asian Games results; any item that SBI Clerk (26-27 Nov 2026) or IBPS PO (4 Oct 2026) already asked, because IBPS often reuses a fact from another angle.\n\n3 (possible): a Jun-Sep 2026 regulatory or scheme item that has had no follow-up (NBFC Upper Layer list, ECL directions, FI-Index, PM Surya Sarovar); awards and festivals (IFFI, National Film Awards); trade pacts in progress (India-EU FTA); standard static GK (national parks, tiger reserves, HQs, capitals, currencies) and acronym expansions; RBI/regulator heads.\n\n2 (less likely): single-source or recall-only items; technical Basel or FEMA details; a second-tier appointment; sports results from before Sep 2026; anything whose sources conflict.\n\n1 (unlikely): routine meetings, unconfirmed answers, live or moving figures (the Nov CPI figure was unavailable; a Dec 2026 FSR if not yet published), items with no corroborating source.\n\nModifiers:\n- +1 if the fact or its static parent was asked in 2 or more exams in 2025-26 (GST rates, EPFO limits, floating solar, NPS, PMJJBY, Human Solidarity Day, Nobel Peace, IDBI stake).\n- +1 if it is a one-line fact with an unambiguous answer (Clerk style); +1 if the fact fits the statement-based 'which is NOT' form, which is rarer at Clerk level and only worth adding for 2-4 questions of the set.\n- -1 if older than 6 months and no follow-up news; -1 if the source is a single recall or sources disagree on the figure.\n- Cap at 5; floor at 1.\n\nExpected mix of 40 questions (2025 IBPS Clerk: 40 questions, about 24-28 current-tagged, 3-4 static banking, 4-7 static GK; SBI Clerk Nov 2026: 55-65% static): about 24-26 questions news-hooked (RBI and banking 9-11, economy and schemes 6-7, other current affairs 9-10) and 14-16 static or static-with-a-hook (static banking and financial terms 5-6, static GK 5-6, days and acronyms 3-4). Questions from the last 6 weeks (Nov to 15 Dec): 3-8; from Aug to Oct: 8-12; from Jan to Jul: 8-12; static: 14-16.\n\nTopic-mix rationale (40): ca-* 20 (national 4, international 3, appointments 2, awards 2, books 1, sports 3, science 2, reports 2, days 1); bf-* 15 (rbi 4, regulators 2, terms 2, schemes 3, economy 3, intl-orgs 1); sg-static 5. Reasons: (1) the 2025 IBPS Clerk paper had about 11 national-affairs items (Arattai, EPFO, GST, Mig La Pass, Omkareshwar, Viksit Bharat Buildathon, Starmer's visit), so national is the largest current-affairs bucket; (2) RBI is 4 because the Oct and Dec 2026 hikes, the DMT directions, D-SIB list and FPI route give plenty of fresh material, but Clerk asks fewer RBI circular questions than PO; (3) bf-terms and bf-schemes carry the Clerk static-banking family (NPS, PMJJBY, SHG-BLP, UTI, SARFAESI, SCORES) and so are deliberately weighted above bf-regulators; (4) sg-static is held at 5 because SBI Clerk's 26-27 Nov papers were more than half static, but IBPS Clerk 2025 was only about 7 of 40, so 5 plus static items inside ca-days, bf-terms and bf-schemes gives a 14-16 static total. Suggested merges if the question writers want fewer files: ca-books into ca-awards (books are asked as prize winners), ca-days into sg-static, bf-intl-orgs into ca-reports (World Bank, IMF publications) - counts then add: awards+books 3, static+days 6, reports+intl-orgs 3.",
+ "topic_mix": {
+  "ca-national": 4,
+  "ca-international": 3,
+  "ca-appointments": 2,
+  "ca-awards": 2,
+  "ca-books": 1,
+  "ca-sports": 3,
+  "ca-science": 2,
+  "ca-reports": 2,
+  "ca-days": 1,
+  "bf-rbi": 4,
+  "bf-regulators": 2,
+  "bf-terms": 2,
+  "bf-schemes": 3,
+  "bf-economy": 3,
+  "bf-intl-orgs": 1,
+  "sg-static": 5
+ },
+ "pattern": "CONFIRMED FROM THE OFFICIAL NOTIFICATION. IBPS's Notification for CRP-CSA-XVI (vacancies of 2027-28), dated 01 Aug 2026 (https://www.ibps.in/wp-content/uploads/Notification_CRP_CSA_XVI-Final.pdf, listed at https://www.ibps.in/index.php/clerical-cadre-xvi/), section D 'Structure of Examination', Main Examination (Objective Test), reads (text extracted from the PDF, not paraphrased): 1 General/Financial Awareness - 40 questions - 50 maximum marks - 20 minutes; 2 General English - 40 - 40 - 35 minutes; 3 Reasoning Ability - 40 - 60 - 35 minutes; 4 Quantitative Aptitude - 40 - 50 - 35 minutes; Total 160 questions, 200 marks, 125 minutes. The tests are marked 'NOT BY SEQUENCE' and each is 'separately timed'. The notification adds that any change in structure will be intimated on www.ibps.in and that details come in an Information Handout with the call letters.\n\nSo the sites that say 160 / 200 / 125 minutes and GA 40 questions, 50 marks, 20 minutes are right (Oliveboard page opened directly, Careers360 page opened directly, PW and PracticeMock per search snippets). The '155 questions / 120 minutes' version (Aglasem; search snippets also attributed 155 to Testbook and Oliveboard, but the Oliveboard page I opened gives 160) is the previous cycle's pattern, where Quantitative Aptitude had 35 questions and 30 minutes; the XVI notification has Quant at 40 questions and 35 minutes. One site (notification24.in) lists GA as 50 questions and is wrong for this cycle. The older 50-question/35-minute GA format that appears in some listings is also outdated.\n\nMarking: GA carries 50 marks for 40 questions, so 1.25 marks per question. Section E of the notification: 'one fourth or 0.25 of the marks assigned to that question will be deducted as penalty' for a wrong answer, applicable to both Prelims and Mains, and no penalty for a blank. For GA that works out to 0.3125 per wrong answer (derived by me from the notification wording; no source states 0.3125). Oliveboard says '1 mark per correct answer' for both stages, which does not square with the per-test marks in the official table; Careers360 also says 1 mark and a 0.25 penalty. Treat those as simplifications. A minimum score in each test and a minimum total score are required (Section F).\n\nThe corrigendum dated 29 Sep 2026 (https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_29.09.2026.pdf) only updates indicative vacancies in Annexure I and states 'all other terms and conditions ... remain unchanged', so the pattern was not altered.\n\nNOT CONFIRMED: the exam date. The notification only says Main Examination 'December, 2026' (tentative schedule: Prelims October 2026, result November 2026, Mains call letter November 2026); the 27 December 2026 date is given by Testbook and in the task, but I did not find an IBPS document that names it. I also could not confirm the medium, which varies by state (English and Hindi plus the state language), or the exact distribution of GA topics, which IBPS never publishes. The syllabus wording 'General/Financial Awareness' is unchanged in the table (it did not add the 'Digital & Financial Awareness incl. RBI circulars' title used for PO Mains 2026).\n\nPractical consequence: GA is only 20 minutes for 40 questions, about 30 seconds each, so recalled Clerk papers are almost all one-liners; long statement or match-the-following items would be too slow. Candidates can attempt GA first or last because tests are separately timed and are not sequential.",
+ "research": [
+  {
+   "key": "past-papers",
+   "summary": "- Papers analysed (AffairsCloud lists, plus Smartkeeda and Oliveboard for 2025): IBPS Clerk Mains 7 Oct 2023, 13 Oct 2024 and 29 Nov 2025. All were 40 GA questions (50 marks); recalls collected 38 to 45 questions (AffairsCloud counts above 40 because it merges shifts or lists extras). Official answers do not exist; every list is memory-based and some answers differ across sites.\n- Current vs static, 2023 (AffairsCloud tags, 45 collected): current affairs 34 (76%), current-static banking and finance 2, static banking 5, current-static GK 4. 2024 (45 collected): current affairs 42 (93%), current-static banking 1, current-static GK 2, but 'current' there includes items such as FATF headquarters (Paris) and the Animal Welfare Board HQ, which are static facts hooked to the news. 2025 (AffairsCloud, 38 collected): current 28, static GK 7, static banking 3 (74/18/8). Smartkeeda's stricter 2025 labels on 40: current affairs 24 (60%), BA and FA static 3, general knowledge 5, 'uncertain' 3, 'missed' 5. Practical split for IBPS Clerk: about 60-75% news-hooked and 25-40% static or static banking. SBI Clerk Nov 2026 was far more static (see recent-exams).\n- Recency window: 2023 mostly the last 4 months before the exam (Feb to Oct 2023 range) with 6 items from 2022. 2024: 22 of 45 came after June 2024 and about 20 from Aug-Sep 2024 (the 2 months before a 13 Oct exam); only about 3 items were from the last 4-6 weeks (UPI tax-payment limit 19 Sep, e-governance awards 6 Sep, capex projection 1-2 Sep). 2025: of 24 current items Smartkeeda found, 20 came from Mar-Nov 2025 and 11 from Oct 2025 or later (Mig La Pass road, Starmer's 8-9 Oct visit, UNTCC conclave 14-16 Oct, World Para Athletics, SGB redemption 23 Oct, Wildlife Week, Sultan of Johor Cup, Viksit Bharat Buildathon, IUCN Congress), while a few came from Dec 2024 (SEBI exchange exit, Human Solidarity Day, Omkareshwar floating solar) and Feb 2025 (Ronaldo). Rule of thumb: 55-70% from the last 3-4 months, 15-25% from the last 6 weeks, 10-20% older than 6 months.\n- Formats: overwhelmingly one-line 'what / who / where / which' questions. Statement-based or 'which is NOT' items are rare (2025: 'which is not a financial inclusion scheme'; 'items attracting 18% GST - all of the above'; 'which animals are associated with conservation initiatives'). 2024 had more number questions (bulk FD limit Rs 3 crore, UPI Lite offline limit Rs 500, UPI tax payments Rs 5 lakh, HFC liquid assets 14%, employer NPS share 14%, micro-enterprise investment Rs 1 crore). Acronym-letter questions are common ('H' in NHIS, 'B' in NBSL).\n- Recurring areas: Banking/financial (NPS, PMJJBY, SHG linkage, SEBI SCORES, UTI, Gold Monetisation Scheme, mutual fund terms, NPCI and UPI limits, financial education strategy); national schemes and regulation (EPFO, GST, e-governance, ABHA ID, Budget); awards and books (Booker, National Film Awards); sports (Paris 2024 medallist, Ronaldo, World Para Athletics, hockey cups); environment and static GK (national parks, GI tags, wetlands, tiger reserves); international (a visiting PM, UN bodies).\n- Answer conflicts to avoid: IBPS Clerk 2025 'first bank to join PCAF' (AffairsCloud: Union Bank of India; Oliveboard: SBI); NSG founding year (1984 vs 1986); SEBI exit exchange (ICEX vs Calcutta Stock Exchange); UNHRC term ('2 years' vs 2026-2028); Nirmala Sitharaman's second portfolio (Corporate Affairs in all lists, accurate).\n- Sources: https://affairscloud.com/ga-questions-asked-in-ibps-clerk-mains-exam-2023-october-7/ ; https://affairscloud.com/ga-questions-asked-in-ibps-clerk-mains-exam-2024-october-13/ ; https://affairscloud.com/ga-questions-asked-in-ibps-clerk-mains-exam-2025-november-29/ ; https://www.smartkeeda.com/blog/ga-questions-asked-in-ibps-clerk-mains-exam-2025 ; https://www.oliveboard.in/blog/ga-questions-asked-in-ibps-clerk-mains-exam-2025/"
+  },
+  {
+   "key": "recent-exams",
+   "summary": "- SBI Clerk Mains 26-27 Nov 2026 (the closest paper to this exam, 3-4 weeks earlier; GA 50 questions in the SBI pattern): recalls on careerpower (3 sessions: 27 Nov Shift 1, 20 questions; 26 Nov Shift 2, 50 questions with answers; 26 Nov Shift 1, 39 questions) and PracticeMock (42 of 50). By careerpower's own tags the 26 Nov Shift 2 paper was about 18 current and 32 static (36/64); PracticeMock tagged its 42 as 15 current, 21 static GK, 6 banking. So SBI Clerk was static-heavy: Aravalli, tiger reserves, UNESCO sites, capitals, currencies, HQs, polity and acronym expansions. Current items were the ones to expect again: Arjun Tendulkar's IPL 2026 team (Lucknow Super Giants), PFRDA regulating NPS, PM E-DRIVE, Next-Gen GST pillars, Skydo's Canada payment licence, Mission Mausam, Digital Bharat Nidhi, BRICS chair handover from Brazil, Agri VISTAAR, NBBL's Bharat Connect, SAHI and BODH at the AI Summit, India's WTO envoy, the Physics and Peace Nobels, Bhutan's PM, Asian Games, UPI Circle, Global Fintech Fest venue, IDBI stake, BNP Paribas's home country, India's Asian Games rank. Many recalled answers are unconfirmed. URLs: https://careerpower.in/blog/ga-questions-asked-in-sbi-clerk-mains-exam-2026 ; https://www.practicemock.com/blog/ga-questions-asked-in-sbi-clerk-mains-exam-2026/amp/ ; https://www.adda247.com/exams/bank/ga-questions-asked-in-sbi-clerk-mains-exam-2026/ (one Adda247 list covers a 29 Oct 2026 backlog exam, not the 26-27 Nov paper).\n- IBPS PO Mains 4 Oct 2026 (AffairsCloud, 46 of 50 recalled): 37 current-tagged, 9 static banking. About 9 of 46 came from Sep 2026 (PACT e-FAST India, Bhu-Aadhaar 14 digits, LIC-ICICI 9.99%, NIPL-Uzbekistan, archer Dhiraj Bommadevara, TRISHNA, ORV Sagar Manthan, Space Summit France, National Film Awards venue, Swachh Vayu Sarvekshan top city Lucknow); about 12 from Jun-Aug 2026; 6 from Jan-Mar 2026 (India-EU FTA, e-Kuber DEAF, FASTag annual pass, Budget HSR corridors); static banking such as CDES per-bag incentive, LAF reverse repo, TDS payments, UCB PSL 60%, DRI Rs 20,000. Other exams in the same window that hint at what IBPS will ask: facts asked there that are likely to reappear from another angle in Clerk are RBI's CERSAI role in CKYC, NDS-OM and ULI ownership by RBI, the 40% GST rate, the 'digital arrest' scam, Samudra Manthan's ministry, PNB-Army credit cards. URL: https://affairscloud.com/ga-questions-asked-in-ibps-po-mains-exam-2026-october-4/ .\n- IBPS RRB Clerk Mains 1 Feb 2026: 40 GA questions for 40 marks, mostly current affairs and banking awareness (Adda247 search summary). IBPS RRB PO Mains 28 Dec 2025 covered in the earlier PO study. No lists were found for IBPS RRB PO Nov/Dec 2026, IBPS SO Mains 2026, or any RBI Assistant 2026 papers beyond those in the PO study (RBI Assistant Jun 2026, SBI PO Sep 2026, SBI CBO Mar 2026, LIC HFL Jun 2026, RBI Grade B Jun 2026, SEBI Grade A Jan 2026) - see /Users/chandan/Documents/IBPSPO/scripts/raw/pattern.json for those.\n- Facts asked in more than one 2025-26 paper: GST slab and rate structure (IBPS Clerk 2025, IBPS PO 2026, SBI Clerk 2026); PMJJBY (IBPS Clerk 2025 entry age, SBI Clerk 2026 premium); NPS (IBPS Clerk 2025 launch dates; SBI Clerk 2026 regulator); EPFO ceiling and claim limits (IBPS Clerk 2025, news Sep 2026); floating solar (Omkareshwar in 2025 Clerk; PM Surya Sarovar in SBI PO); Human Solidarity Day on 20 Dec (IBPS Clerk 2025, SBI Clerk 2026); Nobel Peace (SBI Clerk); IDBI stake and LIC's 9.99% approvals (IBPS PO, SBI Clerk); NPCI subsidiaries (IBPS Clerk 2024, SBI Clerk 2026); BRICS hosts (SBI PO, SBI Clerk); Aravalli and tiger reserves (two SBI Clerk sessions).\n- Window rule for 27 Dec: IBPS PO (4 Oct) took roughly 20% of its current-affairs questions from the 4 weeks before the exam and Clerk 2025 took about 25% from the last 6 weeks. Applying that, news from 1 Nov to 15 Dec 2026 is fair game: RBI Dec MPC, Q2 GDP, Nov UPI and GST data, IDBI sale approval (Oct), HDFC Bank CEO, DMT directions, D-SIB list, Nobel (Oct) and Booker (Nov), IFFI, Cabinet approvals of 4 and 25 Nov, G20 Miami, COP31.\n- What could not be found: Nov 2026 CPI (due 14 Dec), the outcome of the G20 Miami summit and the 16 Dec India-EU signing, GII and CCPI 2026 ranks, any Dec 2026 Cabinet decision, any Nov-Dec 2026 appointment of a regulator head. Search results for sports in Dec 2026 were noisy and were not used."
+  }
+ ],
+ "facts": [
+  {
+   "area": "RBI monetary policy",
+   "fact": "The 64th MPC (2-4 Dec 2026, announced 4 Dec) raised the policy repo rate by 50 bps to 6.00% (from 5.50%) and retained the stance of calibrated tightening. SDF 5.75%, MSF 6.25%, Bank Rate 6.25%. Vote 5-1 on the rate: Dr Nagesh Kumar wanted 25 bps; Prof. Ram Singh dissented on the stance (wanted neutral). Governor Sanjay Malhotra.",
+   "date": "4 Dec 2026",
+   "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+   "score": 5,
+   "why": "5/5. The latest MPC before the exam and the first 50 bps move since Sep 2022 (Deccan Herald). Rate, corridor and stance are the first things any Clerk paper on 27 Dec will test. Sources agree on 6.00%; Business Standard's 'unanimous' conflicts with the RBI text (5-1). The meeting number '64th' is inferred from Oct being the 63rd and is not stated in the page I read."
+  },
+  {
+   "area": "RBI monetary policy",
+   "fact": "Dec 2026 MPC projections: FY27 real GDP 7.5% (Q3 7.5%, Q4 7.1%; Q1 FY28 7.2%, Q2 FY28 7.3%). FY27 CPI inflation 5.3% (Q3 6.3%, Q4 6.1%; Q1 FY28 5.8%, Q2 FY28 5.3%); core inflation 4.3%. RBI noted Q2 FY27 actual GDP growth of 7.9% and Oct 2026 CPI of 6.1%. Drishti IAS reports the previous figures as GDP 7.1% and CPI 5.2%.",
+   "date": "4 Dec 2026",
+   "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+   "score": 5,
+   "why": "5/5. Projections were asked in IBPS 2023 and SBI PO Sep 2026 ('why GDP raised to 6.7%'). Read from the RBI release page; previous-values column from Drishti (https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026) and agrees with the Oct minutes."
+  },
+  {
+   "area": "RBI monetary policy",
+   "fact": "The 63rd MPC (5-7 Oct 2026) raised the repo rate by 25 bps to 5.50%, vote 6-0, and changed the stance from neutral to calibrated tightening (4-2: Nagesh Kumar and Ram Singh wanted neutral). SDF 5.25%, MSF and Bank Rate 5.75%. Projections then: FY27 GDP 7.1% (from 6.7%), CPI 5.2%, core 4.4%. Drishti calls it the first hike since Feb 2023. Minutes published 21 Oct 2026.",
+   "date": "7 Oct 2026 (minutes 21 Oct)",
+   "source_url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63839",
+   "score": 4,
+   "why": "4/5. Superseded by December but a likely 'stance' or 'how many bps in two meetings' angle (5.25% -> 5.50% -> 6.00%, 75 bps in total). Minutes page is the RBI primary text. The announcement date within 5-7 Oct was not shown on the page; Drishti's page is dated 9 Oct."
+  },
+  {
+   "area": "RBI monetary policy",
+   "fact": "Next MPC meeting is 3-5 Feb 2027; the Dec 2026 minutes are due 18 Dec 2026. Earlier 2026 policy dates: Aug 3-5 meeting (62nd) held repo at 5.25% for the fourth review in a row.",
+   "date": "18 Dec 2026 / 3-5 Feb 2027",
+   "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+   "score": 2,
+   "why": "2/5. Calendar trivia is rarely asked. The Aug 5.25% hold is in the earlier PO study (https://www.forbesindia.com/article/news/rbi-mpc-live-updates-august-2026-repo-rate-sanjay-malhotra-policy-announcement-liveblog/2996705/1) and is only useful for 'what was the repo rate before the hikes'."
+  },
+  {
+   "area": "RBI regulation - Dec 2026 statement",
+   "fact": "Statement on Developmental and Regulatory Policies (4 Dec 2026), item 1: banks may issue general-purpose bonds in India, in addition to regulatory-capital debt and long-term infrastructure/affordable-housing bonds, subject to guardrails; draft directions to follow. Drishti adds a proposed omnibus framework for rupee general-purpose bonds by commercial banks and SFBs from 1 Apr 2027 (not on the RBI page).",
+   "date": "4 Dec 2026",
+   "source_url": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2752&prid=64118",
+   "score": 4,
+   "why": "4/5. Fresh (11 days before exam) and a clean 'what can banks now issue' question. The 1 Apr 2027 date is Drishti-only; the RBI page gives no effective date. Treat as single-sourced."
+  },
+  {
+   "area": "RBI regulation - Dec 2026 statement",
+   "fact": "Item 2: the Account Aggregator framework will be extended to financial information on deposit accounts held jointly by two or more individuals and on accounts held by legal entities (draft amendment directions to follow).",
+   "date": "4 Dec 2026",
+   "source_url": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2752&prid=64118",
+   "score": 3,
+   "why": "3/5. AA functions were asked in SBI PO 2026; Sahamati was recognised as SRO for AAs (Jun 2026, PO study). A natural statement-based item."
+  },
+  {
+   "area": "RBI regulation - Dec 2026 statement",
+   "fact": "Item 3: a Single Access Route (SAR) for fresh FPI investment in corporate debt securities (excluding money market instruments) replaces the General Route and the Voluntary Retention Route (VRR), with no investment ceilings, issue-wise limits or minimum residual maturity. NRIs and OCIs may invest in all FPI-eligible corporate debt without limits; other PROIs may invest without registering as FPIs. Existing VRR investments continue until their retention period ends.",
+   "date": "4 Dec 2026",
+   "source_url": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2752&prid=64118",
+   "score": 4,
+   "why": "4/5. Concrete named routes make a 'which route replaces General Route and VRR' question easy to frame; also fits 'which is NOT' (money market instruments excluded). Rupee-defence context (see rupee fact)."
+  },
+  {
+   "area": "RBI regulation - Dec 2026 statement",
+   "fact": "Items 4-5 (FEMA): from 1 Jan 2027 the RBI Foreign Exchange Department will run a walk-in Help Desk (3:30-4:30 pm on working days), quarterly trade-body meetings, dedicated email IDs and a monthly one-hour virtual interface; these supplement PRAVAAH and the Complaint Management System. Physical FC-GPRs filed with the RBI between 1 Jun 2000 and 31 Aug 2018 have been digitised, and from 1 Jan 2027 users can request an e-FIA via their AD bank on the FIRMS portal.",
+   "date": "4 Dec 2026",
+   "source_url": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2752&prid=64118",
+   "score": 3,
+   "why": "3/5. PRAVAAH was asked in IBPS PO 2025 and RBI Grade B 2026, so any new mention revives it; FIRMS and e-FIA are niche. Numbers (3:30-4:30 pm) are too fine for Clerk."
+  },
+  {
+   "area": "RBI circular - FX",
+   "fact": "10 Oct 2026 FX measures (A.P. (DIR Series) Circulars 25 and 26): cancelled INR FX derivatives cannot be rebooked; the no-underlying-exposure hedging threshold falls from USD 100 million to USD 5 million; banks must hold a cash Foreign Exchange Risk Reserve of 20% of INR notional for INR derivatives above USD 2 million that hedge current-account exposures where the client buys foreign currency. A special dollar window was also set up for three state-run oil marketing companies (Business Today).",
+   "date": "10 Oct 2026",
+   "source_url": "https://www.bankingfinance.in/rbi-circular-for-november-2026.html",
+   "score": 3,
+   "why": "3/5. Technical for Clerk, but the rupee story is major news. Circular numbers from bankingfinance.in; the oil-company window is from Business Today (https://www.businesstoday.in/latest/economy/story/rbis-rupee-defence-special-dollar-window-for-oil-firms-tighter-forex-derivative-rules-560793-2026-10-10)."
+  },
+  {
+   "area": "Economy - rupee",
+   "fact": "Around 8 Oct 2026 the rupee was within about 0.2% of its record low of about 96.97 per dollar (set in May 2026) and closed at 96.73 on 9 Oct. Forex reserves were about USD 734 billion, about USD 51 billion below the Sep 2026 record of USD 785.70 billion. Reported record-low figures vary by source (96.96 intraday; 96.82 or 96.86 closing).",
+   "date": "8-10 Oct 2026",
+   "source_url": "https://www.businesstoday.in/latest/economy/story/rupee-near-record-low-why-rbis-multiple-defences-are-losing-effectiveness-560381-2026-10-08",
+   "score": 2,
+   "why": "2/5. Exact levels are unstable and sources disagree; the safe Clerk question is 'record forex reserves peaked at about USD 785.7 bn in Sep'. Not re-checked for December levels."
+  },
+  {
+   "area": "RBI circular - payments",
+   "fact": "RBI Domestic Money Transfer Directions, 2026 (circular RBI/DPSS/2026-27/476, 11 Nov 2026, effective immediately) replace the 5 Oct 2011 and 24 Jul 2024 circulars. Limits carried over: cash pay-out Rs 10,000 per transaction and Rs 25,000 per beneficiary per month; NEFT walk-in Rs 50,000 per transaction; Business Correspondents and ATMs Rs 5,000 per transaction and Rs 25,000 per remitter per month. Card-to-card transfers excluded; Additional Factor of Authentication needed for every transaction.",
+   "date": "11 Nov 2026",
+   "source_url": "https://foxmandal.in/news/rbi-issues-domestic-money-transfer-directions-2026/",
+   "score": 4,
+   "why": "4/5. A fresh numeric-limit RBI direction, the highest-yield template. Single-sourced (a law-firm summary; RBI primary text not read), so check numbers before use."
+  },
+  {
+   "area": "RBI list",
+   "fact": "RBI 2026 list of D-SIBs (press release dated 23 Nov 2026, data as of 31 Mar 2026): SBI, HDFC Bank and ICICI Bank remain D-SIBs. Buckets and additional CET1 as % of RWA: SBI bucket 4 (0.80%), HDFC Bank bucket 2 (0.40%), ICICI Bank bucket 1 (0.20%). Same as the 2025 list (released 2 Dec 2025).",
+   "date": "23 Nov 2026",
+   "source_url": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2&prid=64025",
+   "score": 4,
+   "why": "4/5. Released 3-4 weeks before the exam; 'which banks are D-SIBs' and 'which has the highest surcharge' are one-liners. Bucket numbers came from a search summary of the RBI page; the date rests on the RBI listing only."
+  },
+  {
+   "area": "RBI circular - capital",
+   "fact": "Eleventh Amendment Directions, 2026 (23 Oct): implements the Basel Committee's Leverage Ratio 2017 standard, effective 1 Apr 2027 (draft 7 Aug 2026). Second Amendment Directions (23 Oct) set the timeline for the Basel III Standardised Approach to operational risk. Basel III market-risk directions came on 22 Sep (PO study).",
+   "date": "23 Oct 2026",
+   "source_url": "https://www.bankingfinance.in/rbi-circular-for-november-2026.html",
+   "score": 2,
+   "why": "2/5. Basel questions are usually 'which Basel norm introduced LCR/leverage' for Clerk; the 2026 amendments themselves are too technical. Leverage ratio as a Basel III element is the static hook."
+  },
+  {
+   "area": "RBI circular - e-banking",
+   "fact": "Draft Amendment Directions on 'Preventive Safeguards for Electronic Banking Transactions' were issued for public comment on 23 Nov 2026; they build on the 24 Jun 2026 amendment that tightened customer liability for unauthorised electronic transactions.",
+   "date": "23 Nov 2026",
+   "source_url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?Id=24130",
+   "score": 3,
+   "why": "3/5. Customer-liability limits are a repeat IBPS theme. Draft status and the fragmentary snippet (RBI Monetary & Credit Information Review) mean no numbers are confirmed."
+  },
+  {
+   "area": "RBI circular - securitisation",
+   "fact": "Securitisation amendment directions for commercial banks, SFBs, NBFCs and AIFIs are listed with a 23 Nov 2026 date, with SFB, commercial-bank and payments-bank KYC amendments dated 27 Nov 2026 on the RBI site.",
+   "date": "23-27 Nov 2026",
+   "source_url": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2&prid=64028",
+   "score": 1,
+   "why": "1/5. Only dates were seen in a search snippet; no content read. Do not write questions from this without reading the circulars."
+  },
+  {
+   "area": "RBI event",
+   "fact": "PM Modi inaugurated the RBI Data Centre and Cybersecurity Training Institute in Bhubaneswar (reported 25 Oct 2026).",
+   "date": "25 Oct 2026",
+   "source_url": "https://www.bankingfinance.in/rbi-circular-for-november-2026.html",
+   "score": 2,
+   "why": "2/5. Single-sourced event line from an aggregator. 'Where is X located' is a possible one-liner."
+  },
+  {
+   "area": "RBI engagement",
+   "fact": "On 23 Nov 2026 the RBI Governor met NBFC leaders and urban co-operative bank heads; the 31st Standing Advisory Committee on MSME credit flow met in Kolkata on 27 Nov 2026.",
+   "date": "23-27 Nov 2026",
+   "source_url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?Id=24130",
+   "score": 1,
+   "why": "1/5. Routine meetings; no recall evidence. Listed only because the RBI bulletin lists them."
+  },
+  {
+   "area": "Digital payments - UPI",
+   "fact": "NPCI's 0.4% MDR on select person-to-merchant UPI payments above Rs 2,000 (capped at Rs 300; P2P, payments up to Rs 2,000 and small merchants exempt) was due from 15 Oct 2026 but NPCI's UPI and Services Steering Committee deferred it on 13 Oct 2026 to 'immediately post Diwali', date to be notified separately. No new date had been published in the sources seen; one report floated 1 Jan 2027.",
+   "date": "13 Oct 2026",
+   "source_url": "https://www.deccanherald.com/india/mdr-on-upi-deferred-until-after-diwali-npci-4181482",
+   "score": 4,
+   "why": "4/5. The rate, cap and exemptions are the framing; the deferral is the latest status. Do not write 'effective 15 Oct' as fact. 1 Jan 2027 is unconfirmed. Original rule details: https://www.scconline.com/blog/post/2026/09/19/upi-mdr-rules-explained-upi-remains-free-for-users-merchant-payments-above-rs-2000/"
+  },
+  {
+   "area": "Digital payments - UPI",
+   "fact": "UPI volume: Aug 2026 24.51 bn transactions (Rs 29.82 lakh crore); Oct 2026 record 25.47 bn (Rs 31.53 lakh crore); Nov 2026 24.72 bn worth Rs 31.13 lakh crore (about +21% volume, +18% value year on year), with a record daily average of 824 million payments worth Rs 1.04 lakh crore. Nov volume was 2.9% below October (30 vs 31 days).",
+   "date": "1 Dec 2026",
+   "source_url": "https://www.businesstoday.in/latest/trends/photo/upi-in-november-about-9500-payments-every-second-and-a-record-824-million-a-day-570538-2026-12-01",
+   "score": 4,
+   "why": "4/5. UPI numbers are asked every year and the Dec 1 release is the freshest. Several outlets agree on 24.72 bn / Rs 31.13 lakh crore; the Oct figures come from a comparison line in the same coverage."
+  },
+  {
+   "area": "Digital payments - UPI",
+   "fact": "At Global Fintech Fest 2026 (7th edition, Mumbai, 8-11 Sep; Jio World Centre per PracticeMock) NPCI unveiled UPI Tap & Pay (up to Rs 5,000 without PIN), MyUPI (AI support and control platform on NPCI's FiMI small language model, with a Safety Switch and UPI Number Delink), RuPay credit cards on UPI abroad (initial corridors France, Mauritius, UAE, US) and urban transit payment pilots. PM Modi inaugurated; UPI marked 10 years in Aug 2026.",
+   "date": "8-11 Sep 2026",
+   "source_url": "https://inc42.com/buzz/gff-2026-npci-unveils-unified-ticketing-takes-rupay-credit-card-on-upi-to-us-uae/",
+   "score": 4,
+   "why": "4/5. SBI Clerk 26 Nov asked the Global Fintech Fest venue and UPI Circle; IBPS PO asked NIPL-Uzbekistan. Inc42 is secondary; the PIB/PM speech is at https://www.pmindia.gov.in/en/news_updates/pms-address-during-inauguration-of-global-fintech-fest-gff-2026-in-mumbai/ . Rs 5,000 PIN-free threshold single-sourced."
+  },
+  {
+   "area": "Digital payments - UPI",
+   "fact": "NIPL (NPCI International) signed with Uzbekistan's NIPC (HUMO) on 30 Aug 2026 so Indian travellers can pay by scanning UZQR codes; reported as the 11th country (count unconfirmed). Asked in IBPS PO Mains 4 Oct 2026.",
+   "date": "30 Aug 2026",
+   "source_url": "https://www.business-standard.com/finance/news/upi-transactions-august-2026-record-volume-npci-126090100506_1.html",
+   "score": 3,
+   "why": "3/5. Already asked once (IBPS PO Q19, AffairsCloud), so a different angle (country count, NIPL's parent) is the risk. '11 countries' appeared in SBI PO recalls but coaching answers disagree on the count."
+  },
+  {
+   "area": "Digital payments - NPCI",
+   "fact": "NPCI Bharat BillPay Ltd (NBBL) is an NPCI subsidiary; Bharat Connect is the platform launched by NBBL. Both were asked in recalls (SBI Clerk 26 Nov Shift 1 and Shift 2; IBPS Clerk 2024 asked what 'B' in NBBL stands for: BHIM per the recall).",
+   "date": "26 Nov 2026 (SBI Clerk)",
+   "source_url": "https://careerpower.in/blog/ga-questions-asked-in-sbi-clerk-mains-exam-2026",
+   "score": 4,
+   "why": "4/5. Asked in two Clerk-level exams (IBPS 2024, SBI Clerk 2026) and NPCI-subsidiary was listed in SBI Clerk 26 Nov Shift 1. The IBPS 2024 recall answer 'BHIM' looks wrong (NBBL is Bharat BillPay) so check before using."
+  },
+  {
+   "area": "Bank ownership",
+   "fact": "The Union Cabinet approved on 14 Oct 2026 the sale of a 60.72% controlling stake in IDBI Bank to a Fairfax Financial Holdings subsidiary for about Rs 52,878 crore at Rs 81 per share (Government of India selling 30.48%, LIC 30.24%). After the deal the Government is to hold about 15% and LIC about 19%. The first round failed because offers were below the reserve price of Rs 94.42 a share. The share purchase agreement was the next step; no completion reported.",
+   "date": "14 Oct 2026",
+   "source_url": "https://www.businesstoday.in/latest/corporate/story/centre-approves-fairfax-financials-rs52878-crore-bid-for-60-72-stake-in-idbi-bank-561590-2026-10-14",
+   "score": 5,
+   "why": "5/5. SBI Clerk 26 Nov Shift 1 asked 'Government stake in IDBI Bank', and a Clerk paper loves 'who bought / what stake'. Approved but not closed, so phrase questions as 'approved'."
+  },
+  {
+   "area": "Bank leadership",
+   "fact": "HDFC Bank named Anup Bagchi (ex-ICICI Bank) MD & CEO for three years from 27 Oct 2026 to 26 Oct 2029 after RBI approval (also cleared under Section 35B of the Banking Regulation Act); he became additional director from 2 Oct. Sashidhar Jagdishan retired on 26 Oct 2026 after declining reappointment. Shareholder approval was still needed at the time of the reports.",
+   "date": "1 Oct 2026",
+   "source_url": "https://www.businesstoday.in/latest/corporate/story/hdfc-bank-appoints-anup-bagchi-as-md-ceo-for-three-year-term-from-october-27-559151-2026-10-01",
+   "score": 4,
+   "why": "4/5. A named top-bank CEO change that 'who heads X' and 'who replaced whom' questions favour; the new CEO has been in office about 7 weeks by the exam. Shareholder approval not confirmed in sources seen."
+  },
+  {
+   "area": "Bank leadership",
+   "fact": "South Indian Bank: Mahesh Muralidhar Pai (ex-Canara Bank CGM) approved by RBI (7 Jul 2026) as MD & CEO for 3 years from 1 Oct 2026. LIC MD & CEO is R. Doraiswamy (asked in SBI PO 2026).",
+   "date": "7 Jul 2026",
+   "source_url": "https://www.indiainfoline.com/news/companies/lic-appoints-r-doraiswamy-as-new-md-ceo",
+   "score": 2,
+   "why": "2/5. Carried from the PO study; smaller bank. LIC CEO is the one that has been asked."
+  },
+  {
+   "area": "Bank stake approvals",
+   "fact": "RBI approved LIC to hold up to 9.99% in ICICI Bank (letter 4 Sep 2026; LIC about 4.35%) and, per the PO study, up to 9.99% in HDFC Bank (Aug 2026; LIC about 4.11%). Each approval is valid for one year. Asked in IBPS PO Mains 4 Oct 2026 (Q13).",
+   "date": "4 Sep 2026",
+   "source_url": "https://www.businessworld.in/article/lic-gets-rbi-nod-to-raise-icici-bank-stake-to-9-99-623797",
+   "score": 3,
+   "why": "3/5. Already asked in the PO paper, so the same question may recur in Clerk with HDFC Bank as the answer; keep both banks distinct."
+  },
+  {
+   "area": "RBI appointments",
+   "fact": "Rohit Jain became RBI Deputy Governor for 3 years from 3 May 2026, succeeding T. Rabi Sankar; Swaminathan J was reappointed Deputy Governor (2 years from 26 Jun 2026); Poonam Gupta and S.C. Murmu are the other DGs; Suman Ray joined as Executive Director from 1 Sep 2026 (DICGC and Premises departments).",
+   "date": "3 May 2026",
+   "source_url": "https://www.drishtiias.com/state-pcs-current-affairs/rohit-jain-appointed-as-rbi-deputy-governor",
+   "score": 3,
+   "why": "3/5. Carried from the PO study; Dr Poonam Gupta voted in the Dec MPC (confirmed in the RBI release as an MPC member)."
+  },
+  {
+   "area": "Regulator heads",
+   "fact": "Heads asked or in force: SEBI Chairman Tuhin Kanta Pandey (from Mar 2025, 3 years); IRDAI Chairman Ajay Seth (3-year term from Sep 2025); PFRDA chair Sivasubramanian Ramann (Jun 2025); World Bank ED for India Neelkanth Mishra (approved 4 Jun 2026). No November 2026 changes found for SEBI, IRDAI, PFRDA, NABARD, SIDBI or EXIM.",
+   "date": "2025-2026",
+   "source_url": "https://www.business-standard.com/industry/news/ajay-seth-appointed-irdai-chairman-for-three-year-term-125072400850_1.html",
+   "score": 3,
+   "why": "3/5. 'Who heads X' recurs in every 2026 paper (SEBI chair, NSE MD, CCI chair in RBI Asst; LIC CEO and World Bank ED in SBI PO). Status is from 2025 articles and was not re-verified for Dec 2026."
+  },
+  {
+   "area": "RBI circular - customer protection",
+   "fact": "The Reserve Bank - Integrated Ombudsman Scheme (RB-IOS), 2026 took effect on 1 Jul 2026, replacing RB-IOS 2021. No cap on disputed amount; the Ombudsman can award up to Rs 30 lakh for consequential loss plus up to Rs 3 lakh for harassment and expenses; NBFCs with assets of Rs 100 crore and above and certain others are covered.",
+   "date": "1 Jul 2026",
+   "source_url": "https://www.angelone.in/news/personal-finance/rbi-to-roll-out-new-integrated-ombudsman-scheme-from-july-1-2026-what-bank-customers-should-know",
+   "score": 5,
+   "why": "5/5 (carried from the PO study, not re-verified). Asked in SBI CBO Mar 2026 and SBI PO Sep 2026 (the 2021 version) and the PO rubric rates it 5; 'One Nation One Ombudsman' and the 2021 launch are easy Clerk one-liners. +1 repeat modifier."
+  },
+  {
+   "area": "RBI circular - digital fraud",
+   "fact": "RBI's final digital-fraud compensation framework (24 Jun 2026): small-value frauds with net loss up to Rs 50,000; victim gets 85% of net loss or Rs 25,000, whichever is lower, once in a lifetime; report within 5 days to the bank and to NCRP/helpline 1930; RBI funds 65%, remitter and beneficiary banks 10% each; start deferred from 1 Jul 2026 to 1 Jan 2027.",
+   "date": "24 Jun 2026",
+   "source_url": "https://www.business-standard.com/industry/banking/rbi-finalises-fraud-compensation-framework-for-victims-of-digital-fraud-126062401240_1.html",
+   "score": 4,
+   "why": "4/5 (carried). 1930 helpline and 'digital arrest scam' (asked in IBPS PO Mains Oct 2026, Q18) tie to it; the 1 Jan 2027 start is days after the exam so it is still 'upcoming'."
+  },
+  {
+   "area": "RBI regulation - NBFC",
+   "fact": "RBI's 2026-27 Upper Layer NBFC list (6 Aug 2026) has 17 entities (up from 15); REC, PFC, IRFC and HUDCO were added; Tata Sons stays on the list. Threshold is assets of Rs 1 lakh crore or more (per another source).",
+   "date": "6 Aug 2026",
+   "source_url": "https://www.thestatesman.com/business/rbi-expands-upper-layer-nbfc-list-to-17-for-fy27-retains-tata-sons-status-1503625214.html",
+   "score": 3,
+   "why": "3/5 (carried). Four months old; no Clerk recall yet."
+  },
+  {
+   "area": "RBI circular - provisioning",
+   "fact": "RBI Asset Classification, Provisioning and Income Recognition Directions, 2026 (27 Apr 2026): Expected Credit Loss approach with 3 stages from 1 Apr 2027; more than 30 days past due is presumed Stage 2; SFBs, payments banks, local area banks and RRBs excluded.",
+   "date": "27 Apr 2026",
+   "source_url": "https://www.legal500.com/intelligence/india/finance-and-banking/rbi-notifies-reserve-bank-of-india-commercial-banks-%E2%80%93-asset-classification-provisioning-and-income-recognition-directions-2026",
+   "score": 3,
+   "why": "3/5 (carried). Over 6 months old and technical; the 90-day NPA rule (asked in SBI CBO and SBI PO) is the likelier static hook."
+  },
+  {
+   "area": "RBI report",
+   "fact": "RBI Financial Stability Report (Jun 2026, released 18 Jul 2026): scheduled commercial banks' GNPA 1.8% in Mar 2026 (multi-decade low), CRAR 17.7%, CET1 15.3%; baseline GNPA about 1.9% by Mar 2028. The next FSR (Dec 2026) was not found at the time of writing.",
+   "date": "18 Jul 2026",
+   "source_url": "https://currentaffairs.adda247.com/rbi-financial-stability-report-2026-top-takeaways-you-should-know/",
+   "score": 3,
+   "why": "3/5 (carried). If a Dec 2026 FSR is published before 27 Dec its GNPA would replace this figure; none was found."
+  },
+  {
+   "area": "RBI index",
+   "fact": "RBI Financial Inclusion Index (FI-Index) was 70.0 in Mar 2026 (67.0 in Mar 2025); 97 indicators; weights Access 35%, Usage 45%, Quality 20% (released Jul 2026).",
+   "date": "Jul 2026",
+   "source_url": "https://www.bankingfinance.in/rbi-news-for-july-2026.html",
+   "score": 3,
+   "why": "3/5 (carried). Financial inclusion is a Clerk favourite (2025 Clerk asked 'which is not a financial inclusion scheme')."
+  },
+  {
+   "area": "Static banking (evergreen)",
+   "fact": "LRS limit USD 2,50,000 per financial year; RTGS minimum Rs 2 lakh and UTR of 22 characters; CD minimum maturity 7 days; DICGC insures up to Rs 5 lakh per depositor per bank (risk-based premium from 1 Apr 2026); NPA after 90 days; payments banks cannot issue KCC; SDF is overnight and was introduced in 2022.",
+   "date": "evergreen",
+   "source_url": "https://www.cenfa.org/risk-based-premium-for-deposit-insurance-what-it-means-for-banks/",
+   "score": 5,
+   "why": "5/5 (carried). Asked across IBPS PO 2024-25 and SBI PO/SBI CBO 2026; +1 repeat modifier. DICGC premium line from CENFA; the rest were asked per recalls cited in the PO study."
+  },
+  {
+   "area": "Static banking - Clerk repeat",
+   "fact": "Static banking items asked in IBPS Clerk Mains 29 Nov 2025 (per recalls): NPS launched 1 Jan 2004 and opened to all citizens voluntarily from 1 May 2009; first mutual fund in India UTI (1963); SEBI's SCORES; NABARD's SHG-Bank Linkage Programme (launched 1992); PMJJBY entry age 18-50 (cover to 55 if renewed); 'Make in India' is not a financial inclusion scheme; Jeevan Pramaan is a digital life certificate; Short-Term Gold Deposit tenure 1-3 years.",
+   "date": "29 Nov 2025",
+   "source_url": "https://www.oliveboard.in/blog/ga-questions-asked-in-ibps-clerk-mains-exam-2025/",
+   "score": 4,
+   "why": "4/5. IBPS Clerk tends to repeat the same static-banking family each year (NPS, PMJJBY, SHG, SEBI). SBI Clerk 26 Nov 2026 asked PMJJBY premium (Rs 436 per recall), APY age limit, SHG maximum loan and Sukanya age, so the family is live. +1 repeat modifier; the 2025 numbers are from recalls with some answer conflicts (see research)."
+  },
+  {
+   "area": "Static banking - SBI Clerk 2026",
+   "fact": "SBI Clerk 26 Nov Shift 2 static banking items (careerpower recall answers): minimum age for a minor to operate a bank account independently 10; Jan Dhan accounts get a RuPay card; last demonetisation 2016; CCIL started foreign transactions 2002; Syama Prasad Mukherji Rurban Mission 300 clusters; commercial bank not in RBI's Second Schedule Sonali Bank; World Bank Group institution IFC; 'E' in SARFAESI is Enforcement; PMI is Purchasing Managers' Index.",
+   "date": "26 Nov 2026",
+   "source_url": "https://careerpower.in/blog/ga-questions-asked-in-sbi-clerk-mains-exam-2026",
+   "score": 3,
+   "why": "3/5. Single-source recall (careerpower); several answers are memory-based and unconfirmed, e.g. the Rurban cluster count. Useful as a signal of the Clerk-level static-banking depth, not as verified facts. Minor-account age 10 matches RBI's rule per recall only."
+  },
+  {
+   "area": "Economy data",
+   "fact": "India's real GDP grew 7.9% in Q2 FY27 (Jul-Sep 2026), NSO data released 30 Nov 2026, up from 7.8% in Q1 and below 8.1% a year earlier. Beat the RBI's 7.2% projection and the Finance Ministry's about 7.35%. Nominal GDP +12.5% (series high); manufacturing +9.3%; investment +10.4% in real terms; agriculture weak; H1 FY27 real growth 7.9%, nominal 11.4%.",
+   "date": "30 Nov 2026",
+   "source_url": "https://www.outlookindia.com/national/indias-gdp-grows-79-in-q2-as-manufacturing-services-power-expansion",
+   "score": 5,
+   "why": "5/5. The latest quarterly print before the exam and it is cited in the RBI statement. Sources agree on 7.9%; the RBI's Q2 projection is reported as 7.2% in most sources (one says 6.4%), so avoid that comparison in a question."
+  },
+  {
+   "area": "Economy data",
+   "fact": "India's real GDP grew 7.8% in Q1 FY27 (Apr-Jun 2026), NSO release 31 Aug 2026 (nominal 10.3%, GVA 8.2%, manufacturing 9.2%).",
+   "date": "31 Aug 2026",
+   "source_url": "https://www.business-standard.com/amp/markets/capital-market-news/india-s-gdp-expands-7-8-in-q1fy27-nominal-growth-tops-10-126083101003_1.html",
+   "score": 3,
+   "why": "3/5 (carried). Superseded by Q2 but a 'compare the two quarters' item is possible."
+  },
+  {
+   "area": "Economy data",
+   "fact": "CPI inflation for October 2026 was 6.09%, the 9th consecutive monthly rise and above the RBI's 6% upper tolerance limit for the first time in about two years; food inflation 8.94%. November 2026 CPI was due on 14 Dec 2026 but no figure was found. (Aug 2026: 4.82%, base year 2024 since the Jan 2026 release.)",
+   "date": "16 Nov 2026",
+   "source_url": "https://theprint.in/economy/indias-october-retail-inflation-breaches-rbis-6-ceiling-odds-of-december-repo-rate-hike-rise/3097181/",
+   "score": 4,
+   "why": "4/5. Breaching the 2-6% band explains the hikes, so the band (4% target, 2-6% tolerance) and the 6.09% print are likely. The Nov print should be looked up before the question set is finalised; none of the searches returned it."
+  },
+  {
+   "area": "Economy data",
+   "fact": "Gross GST collection in November 2026 was Rs 2,16,548 crore, up 27.2% from Rs 1,70,276 crore a year earlier (some outlets round to Rs 2.17 lakh crore). Domestic Rs 1,51,850 crore (+22.2%), imports Rs 64,697 crore (+40.7%), refunds above Rs 38,865 crore. October was about Rs 2.31 lakh crore (one analysis); April-November 2026 Rs 16.94 lakh crore (+14.8%).",
+   "date": "1 Dec 2026",
+   "source_url": "https://newsonair.gov.in/gross-gst-collections-rise-over-27-to-%E2%82%B92-16-lakh-crore-in-november/",
+   "score": 4,
+   "why": "4/5. Monthly GST is a standard figure and the +27.2% is unusually large. Provisional government figures; October value is from a single analysis."
+  },
+  {
+   "area": "Economy data - IMF",
+   "fact": "IMF World Economic Outlook (Oct 2026): India 7.0% for FY27 (up from 6.4% in July) and 7.0% for FY28 (up from 6.7%); consumer inflation about 5.0% in FY27 and 4.4% in FY28; global growth 3.1% in 2026 and 3.4% in 2027. The July 2026 WEO had projected 3.0% for global growth in 2026 (asked in IBPS PO Mains 4 Oct 2026).",
+   "date": "13-14 Oct 2026",
+   "source_url": "https://ddnews.gov.in/en/imf-raises-indias-growth-forecast-to-7-for-2026-keeps-it-among-fastest-growing-major-economies/",
+   "score": 4,
+   "why": "4/5. IMF projections were asked in IBPS 2023 and IBPS PO Oct 2026. Some outlets present 7% as a calendar-2026 figure while most use fiscal-year framing; avoid the year label in a question."
+  },
+  {
+   "area": "Union Budget",
+   "fact": "Union Budget 2026-27 (1 Feb 2026): fiscal deficit 4.3% of GDP (FY26 RE 4.4%); capex Rs 12.2 lakh crore (from Rs 11.2 lakh crore); central debt 55.6% of GDP with about 50% (+/-1) targeted by Mar 2031; 7 high-speed rail 'growth connector' corridors (asked: Hyderabad-Chennai pair in IBPS PO Oct 2026).",
+   "date": "1 Feb 2026",
+   "source_url": "https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf",
+   "score": 2,
+   "why": "2/5 (carried). 10+ months old; -1 for no new hook, +1 because the HSR corridor question was asked in IBPS PO Oct 2026."
+  },
+  {
+   "area": "Trade",
+   "fact": "India-EU FTA: negotiations concluded 27 Jan 2026; formal signing was reported as likely on 16 Dec 2026 in Brussels (PTI-cited official) with entry into force expected in 2027 (EU ambassador). The signing had not been confirmed by any source seen. India-US: interim framework announced Feb 2026 (US tariff on Indian goods cut from 50% to 18%); three-day talks 30 Nov-2 Dec 2026 on the first phase; full agreement unsigned; a USTR report proposed up to 25% tariffs with a 17% cap if a deal is signed.",
+   "date": "27 Jan 2026 / 16 Dec 2026",
+   "source_url": "https://www.vinetur.com/en/20261123111708/india-and-the-eu-are-likely-to-sign-a-free-trade-agreement-on-dec-16.html",
+   "score": 4,
+   "why": "4/5. A 16 Dec signing falls 11 days before the exam and trade pacts were asked in RBI Grade B, LIC HFL and SBI CBO in 2026. Status is uncertain, so write questions on the Jan conclusion (the EU as partner) not the signing date. India-US figures are from search summaries of White House and press coverage."
+  },
+  {
+   "area": "Trade",
+   "fact": "India-UK CETA came into force on 15 Jul 2026 (duty-free access for about 99% of India's exports to the UK) and the India-Oman CEPA was signed on 18 Dec 2025.",
+   "date": "15 Jul 2026",
+   "source_url": "https://www.investindia.gov.in/blogs/indias-fta-guide-cepa-tepa-ceta-eu-deals-explained",
+   "score": 3,
+   "why": "3/5 (carried). Asked in RBI Grade B, LIC HFL and SBI CBO in 2026."
+  },
+  {
+   "area": "Labour",
+   "fact": "The Cabinet raised the EPFO wage ceiling for mandatory coverage from Rs 15,000 to Rs 25,000 a month (approved 16 Sep 2026, effective 17 Sep); the EPS monthly cap rises from Rs 1,250 to Rs 2,083. IBPS Clerk 2025 asked that EPFO raised the auto-settlement limit for advance claims from Rs 1 lakh to Rs 5 lakh.",
+   "date": "16 Sep 2026",
+   "source_url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-enhancement-of-epfo-wage-ceiling-from-rs-15000-to-rs-25000-per-month/",
+   "score": 4,
+   "why": "4/5 (carried). EPFO figures were asked in the previous Clerk paper; both limits can be tested together. +1 repeat modifier."
+  },
+  {
+   "area": "Cabinet scheme",
+   "fact": "Cabinet (4 Nov 2026): viability gap funding scheme for grid-scale energy storage, Rs 14,500 crore, FY27-FY31, supporting 92 GWh of new storage capacity.",
+   "date": "4 Nov 2026",
+   "source_url": "https://www.businesstoday.in/india/story/cabinet-approves-rs-14500-cr-energy-storage-scheme-rs-4371-cr-vistar-plan-850-fast-track-courts-cleared-565711-2026-11-04",
+   "score": 4,
+   "why": "4/5. Outlay and capacity are the usual blank-fill. Ministry not named in the source (Power/MNRE not confirmed)."
+  },
+  {
+   "area": "Cabinet scheme",
+   "fact": "Cabinet (4 Nov 2026): VISTAR (Viksit Bharat Initiative for Statistical Transformation, Analytics & Research), Rs 4,371.10 crore, FY27-FY31, MoSPI; 59 surveys planned in the 16th Finance Commission cycle (from 43); supports the eighth Economic Census and a National Statistical Business Register.",
+   "date": "4 Nov 2026",
+   "source_url": "https://www.businesstoday.in/india/story/cabinet-approves-rs-14500-cr-energy-storage-scheme-rs-4371-cr-vistar-plan-850-fast-track-courts-cleared-565711-2026-11-04",
+   "score": 4,
+   "why": "4/5. SBI Clerk asked 'V' in BHAVYA-type acronym questions in other 2026 papers, so acronym-letter questions are plausible; the acronym here is VISTAR."
+  },
+  {
+   "area": "Cabinet scheme",
+   "fact": "Cabinet (4 Nov 2026): capital-expenditure support scheme for critical mineral processing, Rs 2,814 crore, 5 years FY27-FY31; 850 fast-track courts approved for child abuse and rape cases (outlay not stated in the source).",
+   "date": "4 Nov 2026",
+   "source_url": "https://www.businesstoday.in/india/story/cabinet-approves-rs-14500-cr-energy-storage-scheme-rs-4371-cr-vistar-plan-850-fast-track-courts-cleared-565711-2026-11-04",
+   "score": 3,
+   "why": "3/5. Secondary items of the same briefing."
+  },
+  {
+   "area": "Cabinet scheme",
+   "fact": "Cabinet (25 Nov 2026): Scheme for Enhancement of the Construction and Infrastructure Equipment (CIE) Manufacturing Ecosystem, Rs 11,000 crore over 8 years (FY27-FY34), Ministry of Heavy Industries, seven equipment categories (e.g. tunnel boring machines, excavators, cranes), sales-linked incentive plus a testing-facility grant.",
+   "date": "25 Nov 2026",
+   "source_url": "https://newsonair.gov.in/cabinet-approves-%e2%82%b911000-crore-scheme-to-boost-construction-equipment-manufacturing/",
+   "score": 4,
+   "why": "4/5. Latest large scheme approval; ministry and outlay are the template. All India Radio source; PIB text not read."
+  },
+  {
+   "area": "Cabinet approvals",
+   "fact": "Cabinet (25 Nov 2026): second container terminal at Kamarajar Port, Tamil Nadu (PPP, Rs 4,288 crore, 2 million TEUs a year, 111 acres); greenfield airport at Doloo, Silchar, Assam (Rs 2,014 crore); continuation of the Postal Operations Scheme (Rs 1,041 crore per AIR, Rs 1,141 crore per another source; FY27-FY31) and Estates Management Scheme for the Department of Posts (Rs 1,491 crore).",
+   "date": "25 Nov 2026",
+   "source_url": "https://newsonair.gov.in/cabinet-approves-%e2%82%b911000-crore-scheme-to-boost-construction-equipment-manufacturing/",
+   "score": 3,
+   "why": "3/5. Postal Operations outlay conflicts between sources (1,041 vs 1,141); do not use that number. Port and airport location are the safer questions."
+  },
+  {
+   "area": "Cabinet scheme",
+   "fact": "PM Surya Sarovar Yojana (floating solar with storage; approved 31 Jul 2026; Rs 5,070 crore; 5,000 MW; MNRE; SECI) and PM-KISAN extension to 2030-31 (Rs 3.15 lakh crore; Rs 6,000 a year in 3 instalments).",
+   "date": "31 Jul 2026",
+   "source_url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-pradhan-mantri-surya-sarovar-yojana-pm-ssy-for-development-of-floating-solar-photovoltaic-projects-with-energy-storage-systems-with-a-total-outlay-of-rs-5070-crore/",
+   "score": 3,
+   "why": "3/5 (carried). SBI PO asked the scheme name; IBPS Clerk 2025 asked the Omkareshwar floating solar project (Madhya Pradesh), so floating-solar is a repeat family."
+  },
+  {
+   "area": "Cabinet scheme",
+   "fact": "Modified UDAN (Regional Connectivity Scheme) Rs 28,840 crore was reported by newsonair under a 26 Mar 2026 date; a search summary placed it on 19 Nov 2026, so the approval date is unsettled. Semicon 2.0 was approved on 15 Jul 2026 with an outlay reported as Rs 1,27,500 crore (the Budget figure for Semiconductor Mission 2.0 was Rs 40,000 crore in the PO study; sources conflict).",
+   "date": "Mar-Jul 2026",
+   "source_url": "https://newsonair.gov.in/cabinet-approves-modified-udan-with-%e2%82%b928840-crore-outlay/",
+   "score": 2,
+   "why": "2/5. Dates and outlays conflict; kept only so the question writers know not to rely on them. PMAY-G extension to FY2028-29 was asked in SBI Clerk (recall; no source read)."
+  },
+  {
+   "area": "Scheme recall",
+   "fact": "SBI Clerk and IBPS PO 2026 scheme recalls: PM E-DRIVE (EV scheme), Mission Mausam (Ministry of Earth Sciences), Agri VISTAAR (agri platform), Digital Bharat Nidhi ('N' = Nidhi), SAHI and BODH launched at the AI Impact Summit by the Health Minister, Jan Samarth Portal (credit-linked schemes), Samudra Manthan (Ministry of Petroleum and Natural Gas), SHATAYU ('H' = Holistic), RBSK 2.0 (ages 0-18), Bhu-Aadhaar/ULPIN 14 digits.",
+   "date": "Nov 2026 / Oct 2026",
+   "source_url": "https://careerpower.in/blog/ga-questions-asked-in-sbi-clerk-mains-exam-2026",
+   "score": 3,
+   "why": "3/5. Each item is a single-source recall answer (careerpower, AffairsCloud https://affairscloud.com/ga-questions-asked-in-ibps-po-mains-exam-2026-october-4/). Acronym-letter questions repeat across SBI and IBPS, so they are worth writing, but verify each from PIB."
+  },
+  {
+   "area": "Tax / GST",
+   "fact": "The 56th GST Council structure: a special 40% rate for luxury and sin goods; SBI Clerk 26 Nov asked the number of GST slabs (recall answer 4), the pillars of 'Next-Gen GST' (recall answer 7) and the GST on horse racing (40%); IBPS Clerk 2025 asked which items attract 18% (answer 'all of the above'). IBPS PO Oct 2026 asked which category attracts the 40% rate (luxury and sin goods).",
+   "date": "Sep 2025 - Nov 2026",
+   "source_url": "https://affairscloud.com/ga-questions-asked-in-ibps-po-mains-exam-2026-october-4/",
+   "score": 4,
+   "why": "4/5. GST slabs were asked in three exams in 12 months (+1 repeat). The 'Next-Gen GST 7 pillars' and slab count answers are unverified recalls. Never ask the Clerk reader to choose between 4 and 5 slabs without checking."
+  },
+  {
+   "area": "Tax",
+   "fact": "New-regime standard deduction for salaried individuals Rs 75,000 (SBI Clerk 26 Nov Shift 1 recall); Income-tax Act 2025 in force from 1 Apr 2026 (Form 16 becomes Form 130, Form 26AS becomes Form 168).",
+   "date": "1 Apr 2026",
+   "source_url": "https://upstox.com/news/personal-finance/tax/form-16-becomes-form-130-for-salaried-employees-key-faqs-all-you-need-to-know/article-191108/",
+   "score": 3,
+   "why": "3/5. Form renames were asked in RBI Grade B. The Rs 75,000 figure is a recall answer from practicemock and was not verified against the Budget documents."
+  },
+  {
+   "area": "Economy - CPSE",
+   "fact": "CPCL became India's 28th Navratna CPSE (19 Jun 2026); IBPS PO Oct 2026 asked 'Navratna under the Petroleum Ministry upgraded from Miniratna Category-I' with the answer given as ONGC Videsh. The two sources disagree on the company.",
+   "date": "Jun 2026",
+   "source_url": "https://www.bankersadda.com/ga-questions-asked-in-sbi-po-mains-exam-2026/",
+   "score": 2,
+   "why": "2/5. Conflict between the SBI PO recall (CPCL) and the IBPS PO recall (OVL); do not write this question until verified from DPE."
+  },
+  {
+   "area": "International summit",
+   "fact": "The 21st G20 Leaders' Summit was scheduled for 14-15 Dec 2026 at Trump National Doral, Miami (first US-hosted G20 summit in 17 years); PM Modi was to attend at President Trump's invitation and address all three sessions (economic growth and deregulation, innovation, energy abundance). Outcome documents were not found at the time of writing.",
+   "date": "14-15 Dec 2026",
+   "source_url": "https://newsonair.gov.in/miami-pm-modi-to-participate-in-g20-leaders-summit-on-invitation-of-president-trump/",
+   "score": 4,
+   "why": "4/5. Happening 12 days before the exam; the US host and Miami venue are the safest facts. The summit result was unavailable, so nothing beyond the schedule is verified. Prior G20 host: South Africa (Johannesburg 2025)."
+  },
+  {
+   "area": "International summit",
+   "fact": "COP31 was held in Antalya, Turkiye and closed on 22 Nov 2026 after a two-day extension without the headline 'Antalya Pact' cover decision; the EU and five others objected; disputes included fossil-fuel phase-out and climate finance. Australia ran the negotiations while Turkiye held the presidency (Climate Home News, Sep 2026).",
+   "date": "22 Nov 2026",
+   "source_url": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya-",
+   "score": 3,
+   "why": "3/5. Summit host questions are routine; the outcome narrative is contested across sources (some say procedural agreements, some say partial deals). Host city is safe; outcome is not."
+  },
+  {
+   "area": "International summit",
+   "fact": "India hosted the 18th BRICS Summit at Bharat Mandapam, New Delhi on 12-13 Sep 2026 (India's 4th chair; theme 'Building for Resilience, Innovation, Cooperation and Sustainability'). SBI Clerk 26 Nov Shift 2 asked which country BRICS chairmanship shifted from to India (Brazil, 17th summit in Rio).",
+   "date": "12-13 Sep 2026",
+   "source_url": "https://www.business-standard.com/india-news/brics-summit-2026-india-chairship-new-delhi-global-south-priorities-themes-126090901024_1.html",
+   "score": 4,
+   "why": "4/5. Asked in SBI PO (first and 17th summits) and SBI Clerk (handover from Brazil). +1 repeat modifier, -1 age (3 months) = 4."
+  },
+  {
+   "area": "International summit",
+   "fact": "India AI Impact Summit 2026 was held at Bharat Mandapam, New Delhi (Feb 2026), billed as the first major AI summit in the Global South; PM Modi outlined the M.A.N.A.V. vision for AI. SBI Clerk asked which minister launched SAHI and BODH at the AI Summit.",
+   "date": "Feb 2026",
+   "source_url": "https://www.thestatesman.com/india/pm-modi-inaugurates-india-ai-impact-summit-2026-1503559171.html",
+   "score": 3,
+   "why": "3/5. 10 months old but in a 2026 Clerk paper; 'M.A.N.A.V.' expansion is not verified here."
+  },
+  {
+   "area": "International - IFIs",
+   "fact": "IMF-World Bank summit (Annual Meetings, Oct 2026) was asked in SBI Clerk 27 Nov Shift 1 (no detail recalled). IMF Oct 2026 WEO figures are in the economy facts; World Bank headquarters, Global Economic Prospects publisher and India's ED (Neelkanth Mishra) were asked in SBI PO / RBI Assistant 2026.",
+   "date": "Oct 2026",
+   "source_url": "https://www.bankersadda.com/ga-questions-asked-in-sbi-po-mains-exam-2026/",
+   "score": 3,
+   "why": "3/5. Venue and date of the Oct 2026 meetings were not verified in this study; do not write a venue question."
+  },
+  {
+   "area": "International - appointments",
+   "fact": "India's ambassador/permanent representative to the WTO is Dr Senthil Pandian C (SBI Clerk 26 Nov Shift 2 recall); India was elected to the UN Human Rights Council for 2026-2028 (term from 1 Jan 2026, asked in IBPS Clerk 2025).",
+   "date": "Nov 2026 / Oct 2025",
+   "source_url": "https://careerpower.in/blog/ga-questions-asked-in-sbi-clerk-mains-exam-2026",
+   "score": 2,
+   "why": "2/5. WTO envoy is a single recall; UNHRC term appears as '2 years' in AffairsCloud and 2026-2028 in Smartkeeda, which conflict."
+  },
+  {
+   "area": "Sports",
+   "fact": "Asian Games 2026 (Aichi-Nagoya, Japan, 19 Sep-4 Oct): India finished 4th with 85 medals (21 gold, 27 silver, 37 bronze), 21 fewer than its record 106 at Hangzhou 2022 (also 4th). China topped with 169 golds (341 medals), Japan 83 golds, South Korea 39. Silver/bronze splits for China and Japan differ by outlet.",
+   "date": "3-4 Oct 2026",
+   "source_url": "https://www.outlookindia.com/sports/others/india-final-medal-tally-asian-games-2026-fourth-place-standings-gold-silver-bronze-count-aichi-nagoya",
+   "score": 4,
+   "why": "4/5. SBI Clerk 26-27 Nov asked the Asian Games gold medallist and India's rank. Final tally is now fixed (the PO study warned the live tally was moving). Host Japan, 4th rank and 21 golds are consistent across outlets."
+  },
+  {
+   "area": "Sports",
+   "fact": "India finished 4th with 39 medals (13 gold, 17 silver, 9 bronze) at the 2026 Commonwealth Games in Glasgow; the 2030 Commonwealth Games host is Ahmedabad. Spain won the 2026 FIFA World Cup (beat Argentina 1-0 after extra time, 19 Jul 2026; Rodri Golden Ball). India won the 2026 Men's T20 World Cup (beat New Zealand by 96 runs in Ahmedabad, 8 Mar 2026).",
+   "date": "Mar-Aug 2026",
+   "source_url": "https://www.espn.com/commonwealth-games/story/_/id/49509606/india-commonwealth-games-2026-live-updates-scores-news-results-commentary-schedule-timings-august-02-sunday-cwg-glasgow",
+   "score": 3,
+   "why": "3/5 (carried from the PO study). SBI Clerk recalled 'In which CWG Neeraj Chopra won gold' (2018 per recall) and 'Arjun Tendulkar IPL 2026 team' (Lucknow Super Giants per recall)."
+  },
+  {
+   "area": "Sports",
+   "fact": "SBI Clerk 26 Nov recalls: Durand Cup is football; Gayatri Gopichand won the Arjuna Award in badminton; the ICC Hall of Fame question; Smriti Mandhana as Women's cricket captain (the source marked this answer unconfirmed).",
+   "date": "Nov 2026",
+   "source_url": "https://www.practicemock.com/blog/ga-questions-asked-in-sbi-clerk-mains-exam-2026/amp/",
+   "score": 2,
+   "why": "2/5. Mostly recall-only; the Durand Cup sport was an easy one-liner. Not enough corroboration for further use."
+  },
+  {
+   "area": "Sports",
+   "fact": "The 2025 World Para Athletics Championships (India 10th after winning 22 medals), the Sultan of Johor Cup 2025 (hockey), and Cristiano Ronaldo as the all-time international goal scorer were asked in IBPS Clerk Mains 29 Nov 2025 (all in the 4-6 weeks before that exam).",
+   "date": "Oct 2025",
+   "source_url": "https://affairscloud.com/ga-questions-asked-in-ibps-clerk-mains-exam-2025-november-29/",
+   "score": 2,
+   "why": "2/5. Shows IBPS Clerk draws minor sports events from the last 6 weeks; the 2025 events themselves are stale for Dec 2026 (-1)."
+  },
+  {
+   "area": "Awards",
+   "fact": "2026 Nobel Prizes: Physics (announced 6 Oct) Francis Halzen for the IceCube Neutrino Observatory and high-energy astrophysical neutrinos; Chemistry (7 Oct) Henri B. Kagan and Kenso Soai for non-linear effects and autocatalysis in asymmetric synthesis; Medicine (5 Oct) Karl Deisseroth, Peter Hegemann and Georg Nagel (optogenetics); Literature (8 Oct) Anne Carson; Peace (9 Oct) Navanethem 'Navi' Pillay; Economics (12 Oct) Robert E. Hall and Michael Woodford.",
+   "date": "5-12 Oct 2026",
+   "source_url": "https://vajiramandravi.com/current-affairs/nobel-prize-2026/",
+   "score": 4,
+   "why": "4/5. SBI Clerk asked both 'Physics Nobel' and 'Nobel Peace Prize' in two sessions; the Physics laureate name rests on one source (Vajiram) and the Peace laureate on that source plus the SBI Clerk recall; check at nobelprize.org before writing options. No India link was found."
+  },
+  {
+   "area": "Awards - books",
+   "fact": "The 2026 Booker Prize went to M. John Harrison for 'The End of Everything' (announced 9 Nov 2026 at Old Billingsgate, London; GBP 50,000; unanimous decision). At 81 he is the oldest winner and the first science fiction writer to win. IBPS Clerk 2025 asked the 2025 International Booker winner (Heart Lamp by Banu Mushtaq); IBPS PO 2024 asked the Booker prize money (GBP 50,000).",
+   "date": "9 Nov 2026",
+   "source_url": "https://www.thestar.com.my/news/world/2026/11/10/british-writer-john-harrison-wins-2026-booker-prize-for-039the-end-of-everything039",
+   "score": 4,
+   "why": "4/5. Books and authors came up in the last two Clerk papers (Booker in 2025, Dalrymple and others in PO). Sources agree on title, author and date."
+  },
+  {
+   "area": "Awards",
+   "fact": "57th IFFI (Goa) closed on 28 Nov 2026: Golden Peacock to 'Aqui' (dir. Tiago Guedes); Rishab Shetty Best Actor for 'Kantara: Chapter 1'; Volker Schlondorff named Silver Peacock Best Director for 'Visitation'.",
+   "date": "28 Nov 2026",
+   "source_url": "https://www.gktoday.in/iffi-2026-announces-winners-at-goa-closing-ceremony/",
+   "score": 3,
+   "why": "3/5. The Golden Peacock winner is the natural one-liner; GKToday, Screen Daily and Adda247 agree on Aqui and Shetty. No Clerk recall has asked IFFI yet."
+  },
+  {
+   "area": "Awards",
+   "fact": "72nd National Film Awards presented 22 Sep 2026 at Ekta Nagar (Kevadia), Gujarat, the first outside Delhi: Best Feature Film 'Article 370'; Best Actor shared by Mammootty and Kartik Aaryan; Best Actress Yami Gautam; Dadasaheb Phalke Award to Anant Nag. Asked in IBPS PO Oct 2026 (venue) and SBI Clerk 26 Nov Shift 1 (National Film Award).",
+   "date": "22 Sep 2026",
+   "source_url": "https://en.wikipedia.org/wiki/72nd_National_Film_Awards",
+   "score": 3,
+   "why": "3/5 (carried). Asked in two exams in the window (+1) but the PO paper already took the venue angle."
+  },
+  {
+   "area": "Reports and indices",
+   "fact": "Global Hunger Index 2026: India ranks 100th of 122 countries with a score of 24.1 ('serious'); child wasting is the highest in South Asia. India was 102nd of 123 in 2025. Sri Lanka 53rd, Nepal 72nd, Bangladesh 84th, Pakistan 106th, Afghanistan 108th. Published by Welthungerhilfe and Concern Worldwide; the Government rejected the index as 'a deeply flawed measure'.",
+   "date": "Oct 2026",
+   "source_url": "https://www.outlookindia.com/national/india-ranks-100th-in-global-hunger-index-behind-bangladesh-and-nepal-but-ahead-of-pakistan",
+   "score": 4,
+   "why": "4/5. India's rank in a named index is a standing template and GHI was released with World Food Day in the window; sources agree on 100th. Publisher names are from the search summary."
+  },
+  {
+   "area": "Reports and indices",
+   "fact": "UN SDSN Sustainable Development Report 2026: India 94th of 167 (best ever; 99th before), score 68.3, Finland first. WEF Travel & Tourism Development Index 2026: India 31st of 110 (up 9), Japan first. Swachh Vayu Sarvekshan 2026 top city above 10 lakh population: Lucknow (IBPS PO Oct 2026 recall).",
+   "date": "Jun-Sep 2026",
+   "source_url": "https://forumias.com/blog/un-sustainable-development-goals-sdg-index-2026/",
+   "score": 3,
+   "why": "3/5 (carried). Older than 3 months; the GHI rank is fresher. WEF TTDI URL: https://www.businesstoday.in/latest/world/story/india-jumps-9-spots-to-rank-31st-in-wef-travel-tourism-index-2026-japan-tops-list-557948-2026-09-26"
+  },
+  {
+   "area": "Reports and indices",
+   "fact": "Index of Core Industries: the SBI Clerk 26 Nov Shift 1 recall asks for the 'new/9th sector' (reported answer Iron Ore, unconfirmed); the Index of Core Industries is a monthly index and SBI Clerk also asked 'Purchasing Managers' Index' expansion. GII 2026 and Climate Change Performance Index 2026 India ranks were not found.",
+   "date": "Nov 2026",
+   "source_url": "https://www.practicemock.com/blog/ga-questions-asked-in-sbi-clerk-mains-exam-2026/amp/",
+   "score": 2,
+   "why": "2/5. Reported answer unconfirmed; do not use the 9th-sector claim. CCPI normally appears in November and GII in September but no rank was verified."
+  },
+  {
+   "area": "Science and space",
+   "fact": "Gaganyaan G1 (first uncrewed LVM3 mission with Vyommitra) slipped from Dec 2026; reports on 20-23 Nov said it could move to Feb 2027, and ISRO Chairman V. Narayanan said on 24 Nov that the launch vehicle is ready and work is on the orbital module. No confirmed launch date.",
+   "date": "23-24 Nov 2026",
+   "source_url": "https://www.businesstoday.in/science/story/when-will-indians-fly-to-space-isros-gaganyaan-mission-may-face-another-launch-delay-568958-2026-11-23",
+   "score": 2,
+   "why": "2/5. Slipping launch dates are not question fodder and sources conflict; keep as a distractor. Other space facts asked in IBPS PO Oct 2026: TRISHNA (ISRO with CNES, France), International Space Summit 2026 host France, ORV Sagar Manthan built by GRSE."
+  },
+  {
+   "area": "Defence and security",
+   "fact": "Items asked in recent exam papers (recalls): UN Troop Contributing Countries' Chiefs Conclave 2025 in New Delhi (14-16 Oct 2025, Indian Army), CISF secures major seaports (IBPS PO Oct 2026), Rajnath Singh as Defence Minister (SBI Clerk), 'digital arrest' scam (IBPS PO Oct 2026), Project Himank (BRO) at Mig La Pass (IBPS Clerk 2025).",
+   "date": "2025-2026",
+   "source_url": "https://affairscloud.com/ga-questions-asked-in-ibps-clerk-mains-exam-2025-november-29/",
+   "score": 2,
+   "why": "2/5. Mostly stale 2025 items; the CISF and digital-arrest lines are 2026 recalls from AffairsCloud."
+  },
+  {
+   "area": "Environment",
+   "fact": "IUCN World Conservation Congress is held every 4 years (asked IBPS Clerk 2025; 2025 edition in Abu Dhabi per Smartkeeda); 'Project Dolphin, Sloth Bear, Gharial, tigers outside reserves' were Wildlife Week 2025 initiatives; NAMERI (Assam) and Satpura (Madhya Pradesh) tiger reserves were asked in SBI Clerk Nov 2026.",
+   "date": "Oct 2025 / Nov 2026",
+   "source_url": "https://www.smartkeeda.com/blog/ga-questions-asked-in-ibps-clerk-mains-exam-2025",
+   "score": 2,
+   "why": "2/5. Static-with-hook environment items; the Clerk papers tend to take one environment question each."
+  },
+  {
+   "area": "Important days",
+   "fact": "International Human Solidarity Day is 20 December (asked in IBPS Clerk 2025 and SBI Clerk 26 Nov 2026 recalls); World Human Rights Day 10 December (SBI Clerk 27 Nov Shift 1); World Peace Day 21 September (SBI Clerk 26 Nov Shift 2); World Humanitarian Day (SBI Clerk 26 Nov Shift 1); World Water Day 22 March (IBPS PO Oct 2026).",
+   "date": "20 Dec",
+   "source_url": "https://careerpower.in/blog/ga-questions-asked-in-sbi-clerk-mains-exam-2026",
+   "score": 5,
+   "why": "5/5. Human Solidarity Day was asked in two consecutive Clerk-level exams and falls 7 days before 27 Dec (+1 repeat). Dates are quoted from recall answers; the UN dates are standard. Other late-December days were not checked in this study."
+  },
+  {
+   "area": "Static GK - geography",
+   "fact": "Static GK asked in SBI Clerk and IBPS Clerk recalls: Betla National Park (Jharkhand); Satpura Tiger Reserve (Madhya Pradesh); NAMERI Tiger Reserve (Assam); Aravalli highest peak Guru Shikhar (Rajasthan); Modhera Sun Temple (Gujarat; Modhera village is a solar village per the recall); Kaziranga and Manas (Assam, UNESCO); Alphonso mango (Ratnagiri and Devgad, Maharashtra); Rubber Board HQ Kottayam; Bhoirymbong spice plant (Meghalaya); Sambhar Lake is not freshwater; Amazon does not flow in India; the recall answer 'barley is not a Rabi crop' looks wrong (barley is normally classed as Rabi).",
+   "date": "2025-2026",
+   "source_url": "https://careerpower.in/blog/ga-questions-asked-in-sbi-clerk-mains-exam-2026",
+   "score": 3,
+   "why": "3/5. Static GK is a bigger share in Clerk than in PO (SBI Clerk Shift 2: 32 of 50 recalled were static by careerpower's tags). Several answers (barley, Sambhar Lake) are recall-only and at least the barley one looks wrong, so write only from standard references."
+  },
+  {
+   "area": "Static GK - polity and HQs",
+   "fact": "HQs and polity items asked in SBI Clerk Nov 2026 recalls: ICJ at The Hague; WHO HQ; NDDB HQ in Gujarat; the President, Lok Sabha and Rajya Sabha form Parliament; High Court judges are appointed by the President; 22 languages in the Eighth Schedule; Rajya Sabha seats vary by state; first Defence Minister Sardar Baldev Singh; Orange Economy = creative economy; Pattnaik as sand artist. IBPS Clerk 2025: NSG established 1984 vs 1986 (sources disagree), Tarapur as India's first nuclear plant, Antrix/NSIL as ISRO companies.",
+   "date": "2025-2026",
+   "source_url": "https://www.practicemock.com/blog/ga-questions-asked-in-sbi-clerk-mains-exam-2026/amp/",
+   "score": 3,
+   "why": "3/5. Mixed recall quality. The NSG year conflicts between AffairsCloud (1984) and Oliveboard (1986): do not write that question without a primary check."
+  },
+  {
+   "area": "Static GK - economy and orgs",
+   "fact": "UN was formed after World War II (SBI Clerk); IFC is a World Bank Group institution; ASEAN is the South-East Asian association; FATF HQ is Paris (IBPS Clerk 2024); FCI, FATF, GI ('Geographical') expansions asked in SBI Clerk 27 Nov Shift 1; Hong Kong currency and France's euro were asked as currency one-liners; BNP Paribas is French (asked SBI PO and SBI Clerk).",
+   "date": "2024-2026",
+   "source_url": "https://www.practicemock.com/blog/ga-questions-asked-in-sbi-clerk-mains-exam-2026/amp/",
+   "score": 3,
+   "why": "3/5. Acronym expansions and HQ/currency one-liners are very common at Clerk level; the key is to write each as a short direct question."
+  }
+ ]
+}

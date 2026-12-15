@@ -1,0 +1,647 @@
+{
+ "verdicts": [
+  {
+   "key": "bf-schemes",
+   "q": "Pradhan Mantri Jan Dhan Yojana (PMJDY), the national mission for financial inclusion, was launched on which date?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "As per the PMJDY progress report (data as on 16 September 2026), the total number of Jan Dhan beneficiaries stood at about:",
+   "verdict": "fix",
+   "note": "Blind D wrong: PIB/DFS put accounts at 59.09 cr (19 Aug 2026); News On AIR (19 Oct 2026) and DFS-portal reports give 59.31 cr. Key C right; exact '16 Sep' date not confirmable so q reworded.",
+   "fix": {
+    "q": "As per PMJDY data reported in late 2026, the total number of Jan Dhan beneficiaries stood at about:",
+    "explanation": "PMJDY crossed 59 crore accounts in 2026: 59.09 crore on 19 Aug 2026 (12th anniversary, deposits about Rs 3.17 lakh crore), and the DFS portal later showed 59.31 crore. PIB gave 58.63 crore on 1 Jul 2026. Source: PIB; News On AIR, Oct 2026."
+   }
+  },
+  {
+   "key": "bf-schemes",
+   "q": "As per 2026 PMJDY data, women account holders make up about what share of all Jan Dhan accounts?",
+   "verdict": "fix",
+   "note": "Women share confirmed ~55.7% (32.92 cr of 59.09 cr, 19 Aug 2026; PIB 1 Jul 2026: 55.74%). Explanation reworded to sourced figures.",
+   "fix": {
+    "explanation": "Women hold about 55.7% of PMJDY accounts: 32.92 crore of 59.09 crore as on 19 Aug 2026 (PIB had 55.74% on 1 Jul 2026). Source: PIB, 2026."
+   }
+  },
+  {
+   "key": "bf-schemes",
+   "q": "The RuPay debit card given to a PMJDY account holder carries free accident insurance cover of how much for accounts opened after 28 August 2018?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "The overdraft facility available on a PMJDY account is up to:",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "In January 2026 the Union Cabinet approved continuing Atal Pension Yojana (APY) up to which financial year?",
+   "verdict": "ok",
+   "note": "Agrees with blind; consistent with cited official/news sources (unchanged 2026 data)."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "As on 19 January 2026, over how many crore subscribers had enrolled in Atal Pension Yojana?",
+   "verdict": "ok",
+   "note": "Agrees with blind; consistent with cited official/news sources (unchanged 2026 data)."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "The entry age for joining Atal Pension Yojana (APY) is:",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "Which of the following is NOT correct about Atal Pension Yojana (APY)?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "What is the annual premium for the Rs 2 lakh life cover under Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "What is the annual premium of Pradhan Mantri Suraksha Bima Yojana (PMSBY), which gives Rs 2 lakh accident death cover?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "PMJJBY, PMSBY and Atal Pension Yojana were all launched on which date?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "Mudra (Micro Units Development and Refinance Agency) is a subsidiary of which institution?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "Under PM Mudra Yojana, loans up to Rs 50,000 fall in which category?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "Under PM Mudra Yojana, the 'Tarun Plus' category covers loans of what size?",
+   "verdict": "ok",
+   "note": "Blind C wrong: Tarun Plus is Rs 10-20 lakh (Budget 2024-25, notified Oct 2024)."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "In November 2026 the Union Cabinet extended the Credit Guarantee Fund for Micro Units (CGFMU) under PM Mudra Yojana up to:",
+   "verdict": "ok",
+   "note": "Blind C wrong: Cabinet 11 Nov 2026 extended CGFMU to 31 Mar 2031 with Rs 5,000 cr corpus (calcguru, Swarajya, DD News)."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "Stand-Up India, launched in April 2016, supports loans to which group of entrepreneurs?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "In November 2026 the Union Cabinet extended Stand-Up India for five years, up to:",
+   "verdict": "ok",
+   "note": "Agrees with blind; consistent with cited official/news sources (unchanged 2026 data)."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "The Cabinet decision of 11 November 2026 extending Stand-Up India came with a credit guarantee corpus of:",
+   "verdict": "ok",
+   "note": "Blind B wrong: Stand-Up India extension carries Rs 4,111 cr corpus (Swarajya, UNI, 11 Nov 2026); Rs 5,000 cr is CGFMU's."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "PM SVANidhi, launched in June 2020, provides working-capital loans to whom?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "Under the restructured PM SVANidhi (lending till 31 March 2030), the three loan tranches are:",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "Street vendors repaying their second PM SVANidhi loan can get a UPI-linked RuPay credit card with a limit of:",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "For the October-December 2026 quarter, the interest rate on Sukanya Samriddhi Yojana was kept at:",
+   "verdict": "ok",
+   "note": "Agrees with blind; consistent with cited official/news sources (unchanged 2026 data)."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "What is the maximum amount that can be deposited in a Sukanya Samriddhi account in a financial year?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "The Public Provident Fund (PPF) interest rate for the October-December 2026 quarter was:",
+   "verdict": "ok",
+   "note": "Agrees with blind; consistent with cited official/news sources (unchanged 2026 data)."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "What is the maturity period of a Public Provident Fund (PPF) account?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "The Senior Citizens' Savings Scheme (SCSS) interest rate for October-December 2026 quarter is:",
+   "verdict": "ok",
+   "note": "Agrees with blind; consistent with cited official/news sources (unchanged 2026 data)."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "What is the maximum amount an individual can deposit in the Senior Citizens' Savings Scheme (SCSS)?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "The National Savings Certificate (NSC) earns what interest rate in the October-December 2026 quarter?",
+   "verdict": "ok",
+   "note": "Agrees with blind; consistent with cited official/news sources (unchanged 2026 data)."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "The Kisan Vikas Patra (KVP) interest rate in the October-December 2026 quarter is:",
+   "verdict": "ok",
+   "note": "Agrees with blind; consistent with cited official/news sources (unchanged 2026 data)."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "Pradhan Mantri Awas Yojana-Urban 2.0 aims to support how many urban families with housing?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "As reported on 20 November 2026, total sanctions under PMAY-Urban 2.0 had crossed:",
+   "verdict": "ok",
+   "note": "Blind C wrong: 11th CSMC (19 Nov 2026) took PMAY-U 2.0 sanctions past 24 lakh (~24.15 lakh) per News On AIR and PIB; 18 lakh was the Aug 2026 level."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "Pradhan Mantri Awas Yojana-Gramin (PMAY-G) is implemented by which ministry?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "In the 22nd instalment of PM-KISAN released on 13 March 2026 from Guwahati, about how many crore farmers received Rs 2,000 each?",
+   "verdict": "ok",
+   "note": "Confirmed by PIB doc and News On AIR: Rs 18,640 cr to 9.32 cr farmers, 13 Mar 2026."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "In July 2026 the Cabinet approved continuing PM-KISAN to 2030-31 with an outlay of:",
+   "verdict": "fix",
+   "note": "Confirmed Rs 3,15,614 cr (PIB briefing 31 Jul 2026, Tribune, Deccan Herald). Explanation lacked the outlay.",
+   "fix": {
+    "explanation": "On 31 Jul 2026 the Cabinet extended PM-KISAN for FY 2026-27 to 2030-31 with an outlay of Rs 3,15,614 crore (about Rs 3.15 lakh crore). It gives Rs 6,000 a year in three DBT instalments of Rs 2,000. Source: PIB/PMIndia, 31 Jul 2026."
+   }
+  },
+  {
+   "key": "bf-schemes",
+   "q": "PM Vishwakarma, launched on 17 September 2023, provides collateral-free loans in two tranches of:",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "The PM Vishwakarma scheme is implemented by which ministry?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "PM Surya Sarovar Yojana, approved by the Cabinet in July 2026 with Rs 5,070 crore, supports which type of project?",
+   "verdict": "fix",
+   "note": "Confirmed Rs 5,070 cr, 5,000 MW floating solar with storage (PMIndia, PIB briefing). SECI implementer not verified; removed.",
+   "fix": {
+    "explanation": "The MNRE scheme, approved on 31 Jul 2026, targets 5,000 MW of floating solar PV projects with energy storage, selected through tariff-based competitive bidding. Source: PMIndia / PIB, 31 Jul 2026."
+   }
+  },
+  {
+   "key": "bf-schemes",
+   "q": "On 4 November 2026 the Cabinet approved a viability gap funding scheme for grid-scale energy storage with an outlay of:",
+   "verdict": "ok",
+   "note": "Agrees with blind. Rs 14,500 cr for 92 GWh, FY27-31 (pv-magazine, Mercom, PSU Watch, Drishti). One Swarajya outlier says 17,500, not an option."
+  },
+  {
+   "key": "bf-schemes",
+   "q": "The PM-KISAN scheme, giving Rs 6,000 a year to farmer families, was launched in which year?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Which city is the headquarters of UCO Bank?",
+   "verdict": "ok",
+   "note": "Agrees with blind; static fact correct (spot-checked)."
+  },
+  {
+   "key": "sg-static",
+   "q": "The headquarters of Bank of Maharashtra is in which city?",
+   "verdict": "ok",
+   "note": "Agrees with blind; static fact correct (spot-checked)."
+  },
+  {
+   "key": "sg-static",
+   "q": "Punjab & Sind Bank has its headquarters in:",
+   "verdict": "ok",
+   "note": "Agrees with blind; static fact correct (spot-checked)."
+  },
+  {
+   "key": "sg-static",
+   "q": "Canara Bank has its headquarters in which city?",
+   "verdict": "ok",
+   "note": "Agrees with blind; static fact correct (spot-checked)."
+  },
+  {
+   "key": "sg-static",
+   "q": "Karnataka Bank, a private sector bank, is headquartered in:",
+   "verdict": "ok",
+   "note": "Agrees with blind; static fact correct (spot-checked)."
+  },
+  {
+   "key": "sg-static",
+   "q": "Jammu & Kashmir Bank has its registered headquarters in:",
+   "verdict": "ok",
+   "note": "Agrees with blind; static fact correct (spot-checked)."
+  },
+  {
+   "key": "sg-static",
+   "q": "The Insurance Regulatory and Development Authority of India (IRDAI) is headquartered in:",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Where is the headquarters of the Pension Fund Regulatory and Development Authority (PFRDA)?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "India Post Payments Bank (IPPB) has its headquarters in:",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "IDBI Bank, whose majority stake the Cabinet cleared for sale to Fairfax in October 2026, is headquartered in:",
+   "verdict": "ok",
+   "note": "CCEA 14 Oct 2026 approved 60.72% IDBI stake sale to Fairfax entity for Rs 52,878 cr (DD News, Moneylife); HQ Mumbai."
+  },
+  {
+   "key": "sg-static",
+   "q": "Bandhan Bank has its headquarters in which city?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "The tagline 'The Name You Can Bank Upon' belongs to which bank?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Which bank uses the tagline 'Together We Can'?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "The World Trade Organization (WTO) is headquartered in which city?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "The International Atomic Energy Agency (IAEA) is headquartered in:",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "OPEC, the organisation of petroleum exporting countries, has its headquarters in which city?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "The Food and Agriculture Organization (FAO) has its headquarters in:",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "The United Nations Environment Programme (UNEP) is headquartered in:",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Interpol, the international criminal police organisation, has its general secretariat in:",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "The International Civil Aviation Organization (ICAO) is headquartered in:",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "The International Solar Alliance (ISA), co-founded by India and France, has its headquarters in:",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "The Organisation for Economic Co-operation and Development (OECD) is headquartered in:",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "The African Union (AU), which India's G20 presidency brought in as a permanent member in 2023, has its headquarters in:",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Kerala was renamed 'Keralam' with effect from 25 August 2026. What is its capital?",
+   "verdict": "ok",
+   "note": "Premise verified: Kerala (Alteration of Name) Act 2026, passed 11-12 Aug, notified effective 25 Aug 2026 (Onmanorama, News On AIR, TNM). Capital Thiruvananthapuram."
+  },
+  {
+   "key": "sg-static",
+   "q": "Port Blair, capital of the Andaman and Nicobar Islands, was renamed in 2024 as:",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Uzbekistan, which joined the New Development Bank in June 2026, has which capital?",
+   "verdict": "ok",
+   "note": "Premise verified: Uzbekistan joined NDB as 10th member, June 2026 (ndb.int)."
+  },
+  {
+   "key": "sg-static",
+   "q": "UPI went live in Greece in June 2026. What is the currency of Greece?",
+   "verdict": "ok",
+   "note": "Premise verified: UPI live in Greece via NIPL-Eurobank, 30 Jun 2026 (Business Today)."
+  },
+  {
+   "key": "sg-static",
+   "q": "What is the currency of Bangladesh?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "What is the capital of Turkey?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "What is the capital of Australia?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "What is the capital of Brazil, which hosted COP30 in Belem in November 2025?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "What is the currency of South Africa, which hosted the G20 summit in Johannesburg in 2025?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Kaziranga National Park, famous for the one-horned rhinoceros, is in which state?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Keibul Lamjao, the world's only floating national park, is in which state?",
+   "verdict": "ok",
+   "note": "Agrees with blind; static fact correct (spot-checked)."
+  },
+  {
+   "key": "sg-static",
+   "q": "Hemis National Park, known for the snow leopard, is in:",
+   "verdict": "ok",
+   "note": "Agrees with blind; static fact correct (spot-checked)."
+  },
+  {
+   "key": "sg-static",
+   "q": "Bhitarkanika National Park, famous for saltwater crocodiles, is in which state?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Betla National Park, part of Palamu Tiger Reserve, is in which state?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Nameri Tiger Reserve, on the Jia Bhoroli river, is in which state?",
+   "verdict": "ok",
+   "note": "Agrees with blind; static fact correct (spot-checked)."
+  },
+  {
+   "key": "sg-static",
+   "q": "Gir National Park, the home of the Asiatic lion, is in which state?",
+   "verdict": "ok",
+   "note": "Agrees with blind; static fact correct (spot-checked)."
+  },
+  {
+   "key": "sg-static",
+   "q": "Hirakud Dam, one of the longest earthen dams in the world, is built on which river?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Sardar Sarovar Dam, in Gujarat, is built on which river?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Nagarjuna Sagar Dam, between Telangana and Andhra Pradesh, is built on which river?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Idukki Arch Dam in Kerala is built on which river?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Which is the longest river of peninsular India?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "The Narendra Modi Stadium, venue of the 8 March 2026 T20 World Cup final, is in which city?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Eden Gardens, the oldest functioning international cricket stadium in India, is in which city?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "The M. A. Chidambaram Stadium, popularly called Chepauk, is in:",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Barabati Stadium is in which Indian city?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Lavani is a popular folk dance of which state?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Ghoomar is a traditional folk dance of which state?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Yakshagana is a traditional theatre form of which state?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "The Cheraw, or bamboo dance, belongs to which state?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Bathukamma, a floral festival, is the state festival of:",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Bihu is the main festival of which state?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Who was the first woman President of India?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Who was the first Chief Election Commissioner of India?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Who became the first Indian astronaut to visit the International Space Station, in 2025?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Who was the first Indian Governor of the Reserve Bank of India?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Who was independent India's first Finance Minister?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "India's first satellite, launched in 1975, was named:",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "Which Article of the Constitution provides for the Election Commission of India?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "The Finance Commission is constituted under which Article of the Constitution?",
+   "verdict": "ok",
+   "note": "Agrees with blind; static fact correct (spot-checked)."
+  },
+  {
+   "key": "sg-static",
+   "q": "The Comptroller and Auditor General of India (CAG) is provided for in which Article?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  },
+  {
+   "key": "sg-static",
+   "q": "The GST Council was created under which Article of the Constitution?",
+   "verdict": "ok",
+   "note": "Agrees with blind; static fact correct (spot-checked)."
+  },
+  {
+   "key": "sg-static",
+   "q": "Which of the following is NOT a constitutional body?",
+   "verdict": "ok",
+   "note": "Agrees with blind; key correct per own knowledge/cited source."
+  }
+ ]
+}

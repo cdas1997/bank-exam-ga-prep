@@ -1,0 +1,1000 @@
+{
+ "batches": [
+  {
+   "key": "bf-rbi",
+   "name": "RBI updates & monetary policy",
+   "questions": [
+    {
+     "q": "In the MPC meeting of 2-4 December 2026, the RBI changed the policy repo rate to:",
+     "options": [
+      "5.75%",
+      "6.00%",
+      "6.25%",
+      "5.50%"
+     ],
+     "answer": "B",
+     "explanation": "The MPC raised the repo rate by 50 bps from 5.50% to 6.00%. SDF is 5.75% and MSF and Bank Rate 6.25%. Source: RBI, 4 Dec 2026.",
+     "likely": 5,
+     "fact": "Dec 2026 MPC set repo rate at 6.00%.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "By how many basis points did the RBI raise the repo rate on 4 December 2026?",
+     "options": [
+      "50 bps",
+      "25 bps",
+      "35 bps",
+      "75 bps"
+     ],
+     "answer": "A",
+     "explanation": "The hike of 50 bps took repo from 5.50% to 6.00%, its largest since 2022. In October 2026 the hike was 25 bps. Source: RBI, 4 Dec 2026.",
+     "likely": 5,
+     "fact": "Dec 2026 hike was 50 bps.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "As of December 2026, the Standing Deposit Facility (SDF) rate is:",
+     "options": [
+      "5.50%",
+      "6.00%",
+      "6.25%",
+      "5.75%"
+     ],
+     "answer": "D",
+     "explanation": "SDF is 25 bps below the repo rate, so 5.75%. MSF and Bank Rate are 6.25%. Source: RBI, 4 Dec 2026.",
+     "likely": 5,
+     "fact": "SDF rate after Dec 2026 MPC is 5.75%.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "After the MPC of 2-4 December 2026, the Marginal Standing Facility (MSF) rate stands at:",
+     "options": [
+      "5.75%",
+      "6.00%",
+      "6.25%",
+      "6.50%"
+     ],
+     "answer": "C",
+     "explanation": "MSF is 25 bps above the repo rate: 6.25%. The Bank Rate is aligned with it. Source: RBI, 4 Dec 2026.",
+     "likely": 5,
+     "fact": "MSF rate is 6.25%.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "As of December 2026, the Bank Rate is:",
+     "options": [
+      "6.00%",
+      "6.25%",
+      "5.75%",
+      "6.50%"
+     ],
+     "answer": "B",
+     "explanation": "The Bank Rate is aligned with the MSF rate, which is repo plus 25 bps, so 6.25%. Source: RBI, 4 Dec 2026.",
+     "likely": 4,
+     "fact": "Bank Rate is 6.25%.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "In its December 2026 policy, the RBI's monetary policy stance is:",
+     "options": [
+      "Calibrated tightening",
+      "Neutral",
+      "Accommodative",
+      "Withdrawal of accommodation"
+     ],
+     "answer": "A",
+     "explanation": "The stance was retained as calibrated tightening; it had been changed from neutral in October 2026. Prof. Ram Singh preferred a neutral stance. Source: RBI, 4 Dec 2026.",
+     "likely": 5,
+     "fact": "Stance retained as calibrated tightening in Dec 2026.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "The RBI's real GDP growth projection for 2026-27, announced on 4 December 2026, is:",
+     "options": [
+      "7.1%",
+      "7.9%",
+      "6.8%",
+      "7.5%"
+     ],
+     "answer": "D",
+     "explanation": "The projection was raised from 7.1% in October to 7.5%. Q2 FY27 actual growth was 7.9%. Source: RBI, 4 Dec 2026.",
+     "likely": 5,
+     "fact": "FY27 GDP growth projection 7.5%.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "The RBI projected CPI inflation for 2026-27 at what level in its 4 December 2026 policy?",
+     "options": [
+      "4.8%",
+      "5.2%",
+      "5.3%",
+      "6.1%"
+     ],
+     "answer": "C",
+     "explanation": "CPI inflation for FY27 is projected at 5.3% (October policy: 5.2%). October 2026 CPI was 6.1%, above the 6% tolerance limit. Source: RBI, 4 Dec 2026.",
+     "likely": 5,
+     "fact": "FY27 CPI projection 5.3%.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "Headline CPI inflation in October 2026, cited in the RBI's December policy, was:",
+     "options": [
+      "5.5%",
+      "6.1%",
+      "4.5%",
+      "6.8%"
+     ],
+     "answer": "B",
+     "explanation": "CPI rose to 6.1% from 5.5% in September, breaching the 6% upper tolerance level for the first time in two years. The inflation target is 4% with a 2% band either side. Source: RBI, 4 Dec 2026.",
+     "likely": 4,
+     "fact": "Oct 2026 CPI 6.1%.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "Which member of the MPC voted for a 25 bps hike instead of 50 bps on 4 December 2026?",
+     "options": [
+      "Dr. Nagesh Kumar",
+      "Prof. Ram Singh",
+      "Dr. Poonam Gupta",
+      "Saugata Bhattacharya"
+     ],
+     "answer": "A",
+     "explanation": "The decision was 5-1; Dr. Nagesh Kumar preferred 25 bps. Prof. Ram Singh voted for 50 bps but preferred a neutral stance. Source: RBI, 4 Dec 2026.",
+     "likely": 4,
+     "fact": "Nagesh Kumar dissented on the rate.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "Which MPC member preferred a neutral stance in the December 2026 policy, differing from the majority?",
+     "options": [
+      "Dr. Nagesh Kumar",
+      "Indranil Bhattacharyya",
+      "Dr. Poonam Gupta",
+      "Prof. Ram Singh"
+     ],
+     "answer": "D",
+     "explanation": "Prof. Ram Singh retained a neutral-stance view; the other five backed calibrated tightening. Source: RBI, 4 Dec 2026.",
+     "likely": 3,
+     "fact": "Ram Singh preferred neutral stance.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "The MPC meeting held on 2-4 December 2026 was the:",
+     "options": [
+      "62nd meeting",
+      "63rd meeting",
+      "64th meeting",
+      "65th meeting"
+     ],
+     "answer": "C",
+     "explanation": "The October 2026 meeting was the 63rd. The Governor chairs the six-member MPC. Source: RBI, 4 Dec 2026.",
+     "likely": 3,
+     "fact": "Dec 2026 MPC was the 64th.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "The minutes of the December 2026 MPC meeting are scheduled for publication on:",
+     "options": [
+      "11 December 2026",
+      "18 December 2026",
+      "25 December 2026",
+      "4 January 2027"
+     ],
+     "answer": "B",
+     "explanation": "Minutes are published on the 14th day after the meeting. The next MPC meeting is 3-5 February 2027. Source: RBI, 4 Dec 2026.",
+     "likely": 2,
+     "fact": "Minutes due 18 Dec 2026.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "When is the next MPC meeting after the December 2026 policy scheduled?",
+     "options": [
+      "3-5 February 2027",
+      "1-3 February 2027",
+      "3-5 April 2027",
+      "8-10 February 2027"
+     ],
+     "answer": "A",
+     "explanation": "The RBI announced 3-5 February 2027 for the next meeting. Source: RBI, 4 Dec 2026.",
+     "likely": 2,
+     "fact": "Next MPC 3-5 Feb 2027.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "In the 4 December 2026 policy, the RBI projected real GDP growth for Q3 of 2026-27 at:",
+     "options": [
+      "7.1%",
+      "6.9%",
+      "7.9%",
+      "7.5%"
+     ],
+     "answer": "D",
+     "explanation": "Q3 FY27 is projected at 7.5% and Q4 at 7.1%. Source: RBI, 4 Dec 2026.",
+     "likely": 2,
+     "fact": "Q3 FY27 GDP projection 7.5%.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "The actual real GDP growth for Q2 of 2026-27 mentioned in the RBI's December 2026 policy was:",
+     "options": [
+      "7.2%",
+      "8.1%",
+      "7.9%",
+      "7.5%"
+     ],
+     "answer": "C",
+     "explanation": "Q2 FY27 (Jul-Sep 2026) growth was 7.9%, above the RBI's earlier projection of 7.2%. Source: RBI, 4 Dec 2026.",
+     "likely": 5,
+     "fact": "Q2 FY27 GDP growth 7.9%.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "The RBI's core inflation projection for 2026-27 in the December 2026 policy is:",
+     "options": [
+      "4.5%",
+      "4.3%",
+      "5.3%",
+      "3.8%"
+     ],
+     "answer": "B",
+     "explanation": "Core inflation is projected at 4.3% for FY27, against headline 5.3%. Source: RBI, 4 Dec 2026.",
+     "likely": 2,
+     "fact": "Core CPI projection 4.3%.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "The 63rd MPC meeting of October 2026 raised the repo rate to:",
+     "options": [
+      "5.50%",
+      "5.25%",
+      "5.75%",
+      "6.00%"
+     ],
+     "answer": "A",
+     "explanation": "A 25 bps hike took repo from 5.25% to 5.50%; the stance changed from neutral to calibrated tightening. Source: RBI, 7 Oct 2026.",
+     "likely": 3,
+     "fact": "Oct 2026 MPC repo 5.50%.",
+     "event_date": "2026-10-07",
+     "kind": "news",
+     "source_url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63839",
+     "second_source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "confidence": "high"
+    },
+    {
+     "q": "In October 2026, the RBI changed its monetary policy stance from neutral to:",
+     "options": [
+      "Accommodative",
+      "Withdrawal of accommodation",
+      "Calibrated easing",
+      "Calibrated tightening"
+     ],
+     "answer": "D",
+     "explanation": "The change came with a 25 bps repo hike to 5.50%; two members (Nagesh Kumar and Ram Singh) preferred neutral. Source: RBI, 7 Oct 2026.",
+     "likely": 3,
+     "fact": "Oct 2026 stance changed to calibrated tightening.",
+     "event_date": "2026-10-07",
+     "kind": "news",
+     "source_url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63839",
+     "second_source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "confidence": "high"
+    },
+    {
+     "q": "As of December 2026, the minimum Cash Reserve Ratio (CRR) for commercial banks is:",
+     "options": [
+      "3.5%",
+      "4.0%",
+      "3.0%",
+      "3.75%"
+     ],
+     "answer": "C",
+     "explanation": "CRR was cut in phases to 3.0% of NDTL from the fortnight beginning 29 Nov 2025. SLR stays at 18%. Source: RBI CRR and SLR Directions, updated 27 Nov 2026.",
+     "likely": 4,
+     "fact": "CRR is 3.0% of NDTL.",
+     "event_date": "2026-11-27",
+     "kind": "static-news",
+     "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13160",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "As of December 2026, the Statutory Liquidity Ratio (SLR) for commercial banks is:",
+     "options": [
+      "20%",
+      "18%",
+      "16%",
+      "21.5%"
+     ],
+     "answer": "B",
+     "explanation": "SLR is 18% of NDTL; the RBI may specify it up to 40%. CRR is 3%. Source: RBI CRR and SLR Directions, updated 27 Nov 2026.",
+     "likely": 4,
+     "fact": "SLR is 18%.",
+     "event_date": "2026-11-27",
+     "kind": "static-news",
+     "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13160",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "CRR is maintained by banks with the RBI in the form of:",
+     "options": [
+      "Cash",
+      "Gold",
+      "Government securities",
+      "Foreign currency"
+     ],
+     "answer": "A",
+     "explanation": "CRR is held as cash with the RBI, earning no interest; SLR is held in liquid assets such as G-secs, cash and gold. Source: RBI, CRR and SLR Directions.",
+     "likely": 3,
+     "fact": "CRR is held as cash with RBI.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13160",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Under the Banking Laws (Amendment) Act, 2025, a reporting fortnight for CRR and SLR now runs:",
+     "options": [
+      "From Saturday to Friday every two weeks",
+      "From 1st to 14th and 15th to month-end",
+      "From the 1st to 10th and 11th to month-end",
+      "From the 1st to 15th and 16th to month-end"
+     ],
+     "answer": "D",
+     "explanation": "The new definition has applied since 15 December 2025 and banks file Form A fortnightly. Source: RBI, CRR and SLR Directions.",
+     "likely": 2,
+     "fact": "Fortnight defined as 1st-15th and 16th-end.",
+     "event_date": "2025-12-15",
+     "kind": "static-news",
+     "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13160",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "Which of the following was announced on 4 December 2026 for banks in the RBI's Statement on Developmental and Regulatory Policies?",
+     "options": [
+      "Banks must cut MCLR by 25 bps",
+      "CRR raised to 3.5%",
+      "Banks may issue general-purpose bonds in India",
+      "Banks barred from issuing AT1 bonds"
+     ],
+     "answer": "C",
+     "explanation": "Banks can now issue general-purpose bonds subject to guardrails, in addition to regulatory-capital and infrastructure bonds; draft directions will follow. Source: RBI, 4 Dec 2026.",
+     "likely": 4,
+     "fact": "Banks to be allowed general-purpose bonds.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2752&prid=64118",
+     "second_source_url": "https://newsonair.gov.in/rbi-announces-additional-measures-to-ease-foreign-investment-in-india/",
+     "confidence": "high"
+    },
+    {
+     "q": "The RBI's 4 December 2026 announcement on a Single Access Route concerns investment by:",
+     "options": [
+      "FPIs in equity shares",
+      "FPIs in corporate debt securities",
+      "NRIs in bank deposits",
+      "Banks in government securities"
+     ],
+     "answer": "B",
+     "explanation": "The Single Access Route replaces the General Route and Voluntary Retention Route for fresh FPI investment in corporate debt, with no investment ceilings. Source: RBI, 4 Dec 2026.",
+     "likely": 4,
+     "fact": "Single Access Route for FPIs in corporate debt.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2752&prid=64118",
+     "second_source_url": "https://newsonair.gov.in/rbi-announces-additional-measures-to-ease-foreign-investment-in-india/",
+     "confidence": "high"
+    },
+    {
+     "q": "The Single Access Route for FPIs in corporate debt replaces the General Route and the:",
+     "options": [
+      "Voluntary Retention Route",
+      "Fully Accessible Route",
+      "Medium Term Route",
+      "Special Rupee Route"
+     ],
+     "answer": "A",
+     "explanation": "VRR investments already made continue until their retention period ends. Source: RBI, 4 Dec 2026.",
+     "likely": 3,
+     "fact": "SAR replaces General Route and VRR.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2752&prid=64118",
+     "second_source_url": "https://newsonair.gov.in/rbi-announces-additional-measures-to-ease-foreign-investment-in-india/",
+     "confidence": "high"
+    },
+    {
+     "q": "In December 2026 the RBI decided that which groups may invest in all FPI-eligible corporate debt without limits, in addition to government securities?",
+     "options": [
+      "Only resident individuals",
+      "Only FIIs registered with SEBI",
+      "Only banks",
+      "NRIs and OCIs"
+     ],
+     "answer": "D",
+     "explanation": "NRIs and OCIs get limit-free access; other PROIs can invest without registering as FPIs. Source: RBI, 4 Dec 2026.",
+     "likely": 3,
+     "fact": "NRIs and OCIs may invest in corporate debt without limits.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2752&prid=64118",
+     "second_source_url": "https://newsonair.gov.in/rbi-announces-additional-measures-to-ease-foreign-investment-in-india/",
+     "confidence": "high"
+    },
+    {
+     "q": "The 4 December 2026 RBI statement extended the Account Aggregator framework to which type of deposit accounts?",
+     "options": [
+      "Only fixed deposits of senior citizens",
+      "Only minor accounts",
+      "Jointly held accounts and accounts of legal entities",
+      "Only NRO accounts"
+     ],
+     "answer": "C",
+     "explanation": "Financial information on deposit accounts held by two or more individuals and by legal entities can now be shared via AA. Draft amendments will follow. Source: RBI, 4 Dec 2026.",
+     "likely": 3,
+     "fact": "AA framework extended to joint and legal-entity accounts.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2752&prid=64118",
+     "second_source_url": "https://newsonair.gov.in/rbi-announces-additional-measures-to-ease-foreign-investment-in-india/",
+     "confidence": "high"
+    },
+    {
+     "q": "The new walk-in Help Desk of the RBI's Foreign Exchange Department, announced for 1 January 2027, will operate:",
+     "options": [
+      "10:00 am to 11:00 am on all days",
+      "3:30 pm to 4:30 pm on working days",
+      "2:00 pm to 5:00 pm on Saturdays",
+      "9:00 am to 10:00 am on working days"
+     ],
+     "answer": "B",
+     "explanation": "It is at the Central Office and all Regional Offices of the FED; PRAVAAH and CMS stay available. Source: RBI, 4 Dec 2026.",
+     "likely": 2,
+     "fact": "FED help desk 3:30-4:30 pm.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2752&prid=64118",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "From 1 January 2027, users can request an e-FIA for old FDI records through their AD bank on which portal?",
+     "options": [
+      "FIRMS",
+      "PRAVAAH",
+      "SARAL",
+      "CIMS"
+     ],
+     "answer": "A",
+     "explanation": "Physical FC-GPRs filed between 1 June 2000 and 31 August 2018 have been digitised; e-FIA stands for electronic Foreign Investment Acknowledgement. Source: RBI, 4 Dec 2026.",
+     "likely": 2,
+     "fact": "e-FIA via FIRMS portal.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2752&prid=64118",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The RBI's October 2026 policy decided to enable interoperability among which entities?",
+     "options": [
+      "Payments banks",
+      "Credit information companies",
+      "Small finance banks",
+      "NBFC-Account Aggregators"
+     ],
+     "answer": "D",
+     "explanation": "Interoperability among NBFC-AAs is to be implemented by 31 December 2026; depositories can also add bank deposit data to the CAS via AAs. Source: RBI, 7 Oct 2026.",
+     "likely": 3,
+     "fact": "Oct 2026: NBFC-AA interoperability.",
+     "event_date": "2026-10-07",
+     "kind": "news",
+     "source_url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63743",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "In October 2026 the RBI decided to set up a Technical Consultative Committee for which area?",
+     "options": [
+      "Digital Payments",
+      "Rural Credit",
+      "Financial Markets",
+      "Cyber Security"
+     ],
+     "answer": "C",
+     "explanation": "It will be a forum for engagement with participants in money, G-sec and forex markets. Source: RBI, 7 Oct 2026.",
+     "likely": 2,
+     "fact": "TCC for Financial Markets.",
+     "event_date": "2026-10-07",
+     "kind": "news",
+     "source_url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63743",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "RBI's list of D-SIBs released on 23 November 2026 includes SBI, HDFC Bank and:",
+     "options": [
+      "Axis Bank",
+      "ICICI Bank",
+      "Punjab National Bank",
+      "Bank of Baroda"
+     ],
+     "answer": "B",
+     "explanation": "Same three banks as in 2025; data as of 31 March 2026. D-SIBs must hold extra CET1 over the capital conservation buffer. Source: RBI, 23 Nov 2026.",
+     "likely": 4,
+     "fact": "D-SIBs are SBI, HDFC Bank, ICICI Bank.",
+     "event_date": "2026-11-23",
+     "kind": "news",
+     "source_url": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2&prid=64025",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "In the 2026 D-SIB list, which bank is placed in the highest bucket (Bucket 4)?",
+     "options": [
+      "State Bank of India",
+      "HDFC Bank",
+      "ICICI Bank",
+      "Punjab National Bank"
+     ],
+     "answer": "A",
+     "explanation": "SBI's additional CET1 requirement is 0.80% of RWA. HDFC Bank is in Bucket 2 (0.40%). Source: RBI, 23 Nov 2026.",
+     "likely": 4,
+     "fact": "SBI is in Bucket 4 of D-SIB.",
+     "event_date": "2026-11-23",
+     "kind": "news",
+     "source_url": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2&prid=64025",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "In the RBI's 2026 D-SIB list, the additional CET1 requirement for ICICI Bank (Bucket 1) is:",
+     "options": [
+      "0.40% of RWA",
+      "0.60% of RWA",
+      "1.00% of RWA",
+      "0.20% of RWA"
+     ],
+     "answer": "D",
+     "explanation": "Buckets 1 to 5 carry 0.20%, 0.40%, 0.60%, 0.80% and 1.00%. Source: RBI, 23 Nov 2026.",
+     "likely": 3,
+     "fact": "ICICI Bank Bucket 1, 0.20% CET1.",
+     "event_date": "2026-11-23",
+     "kind": "news",
+     "source_url": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2&prid=64025",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "In the 2026 D-SIB list (data as of 31 March 2026), HDFC Bank is placed in which bucket?",
+     "options": [
+      "Bucket 1",
+      "Bucket 3",
+      "Bucket 2",
+      "Bucket 4"
+     ],
+     "answer": "C",
+     "explanation": "HDFC Bank must hold additional CET1 of 0.40% of RWA. Source: RBI, 23 Nov 2026.",
+     "likely": 3,
+     "fact": "HDFC Bank is in Bucket 2.",
+     "event_date": "2026-11-23",
+     "kind": "news",
+     "source_url": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2&prid=64025",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Under the RBI's Domestic Money Transfer Directions, 2026 (11 November 2026), the cash pay-out limit per transaction is:",
+     "options": [
+      "Rs 5,000",
+      "Rs 10,000",
+      "Rs 25,000",
+      "Rs 50,000"
+     ],
+     "answer": "B",
+     "explanation": "The monthly cap is Rs 25,000 per beneficiary. The directions repeal the 2011 and July 2024 circulars. Source: RBI, 11 Nov 2026.",
+     "likely": 4,
+     "fact": "DMT cash pay-out Rs 10,000 per transaction.",
+     "event_date": "2026-11-11",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13752",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Under the RBI Domestic Money Transfer Directions, 2026, the monthly limit of cash pay-out per beneficiary is:",
+     "options": [
+      "Rs 25,000",
+      "Rs 10,000",
+      "Rs 50,000",
+      "Rs 1,00,000"
+     ],
+     "answer": "A",
+     "explanation": "The per-transaction cash pay-out limit is Rs 10,000. Source: RBI, 11 Nov 2026.",
+     "likely": 4,
+     "fact": "DMT monthly cash pay-out limit Rs 25,000 per beneficiary.",
+     "event_date": "2026-11-11",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13752",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "Under the 2026 Domestic Money Transfer Directions, a walk-in customer can remit up to what amount per transaction to a beneficiary's bank account through NEFT?",
+     "options": [
+      "Rs 10,000",
+      "Rs 25,000",
+      "Rs 2,00,000",
+      "Rs 50,000"
+     ],
+     "answer": "D",
+     "explanation": "The limit was retained from the earlier framework. Source: RBI, 11 Nov 2026.",
+     "likely": 3,
+     "fact": "NEFT walk-in limit Rs 50,000.",
+     "event_date": "2026-11-11",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13752",
+     "second_source_url": "https://www.sarkaritel.com/?p=420955",
+     "confidence": "medium"
+    },
+    {
+     "q": "Which RBI Governor chaired the MPC meeting of 2-4 December 2026?",
+     "options": [
+      "Shaktikanta Das",
+      "Urjit Patel",
+      "Sanjay Malhotra",
+      "Raghuram Rajan"
+     ],
+     "answer": "C",
+     "explanation": "Sanjay Malhotra is the 26th Governor of the RBI. Source: RBI, 4 Dec 2026.",
+     "likely": 4,
+     "fact": "Sanjay Malhotra is RBI Governor.",
+     "event_date": "2026-12-04",
+     "kind": "static-news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India",
+     "confidence": "high"
+    },
+    {
+     "q": "Who became an RBI Deputy Governor for a three-year term from May 2026, succeeding T. Rabi Sankar?",
+     "options": [
+      "Swaminathan J",
+      "Rohit Jain",
+      "S. C. Murmu",
+      "Rajeshwar Rao"
+     ],
+     "answer": "B",
+     "explanation": "Rohit Jain was earlier an Executive Director at the RBI. The RBI Act provides for four Deputy Governors. Source: Drishti IAS, May 2026.",
+     "likely": 3,
+     "fact": "Rohit Jain is DG from May 2026.",
+     "event_date": "2026-05-03",
+     "kind": "news",
+     "source_url": "https://www.drishtiias.com/state-pcs-current-affairs/rohit-jain-appointed-as-rbi-deputy-governor",
+     "second_source_url": "https://rbi.org.in/scripts/deputygovernors.aspx",
+     "confidence": "medium"
+    },
+    {
+     "q": "The RBI's Financial Stability Report of June 2026 showed the GNPA ratio of scheduled commercial banks at what level in March 2026?",
+     "options": [
+      "1.8%",
+      "2.2%",
+      "2.6%",
+      "3.4%"
+     ],
+     "answer": "A",
+     "explanation": "It was a multi-decadal low; the baseline projection is 1.9% by March 2028. The FSR is released twice a year, in June and December. Source: RBI FSR, July 2026.",
+     "likely": 3,
+     "fact": "SCB GNPA 1.8% in Mar 2026.",
+     "event_date": "2026-07-18",
+     "kind": "news",
+     "source_url": "https://www.kotakneo.com/news/regulations/rbi-financial-stability-report-bank-npas-below-2-percent-fy28/",
+     "second_source_url": "https://rbi.org.in/scripts/PublicationReportDetails.aspx?ID=1325",
+     "confidence": "medium"
+    },
+    {
+     "q": "The Financial Stability Report of the RBI is published:",
+     "options": [
+      "Once a year",
+      "Every quarter",
+      "Every month",
+      "Twice a year"
+     ],
+     "answer": "D",
+     "explanation": "Editions come out in June and December. Source: RBI.",
+     "likely": 3,
+     "fact": "FSR is half-yearly.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://rbi.org.in/scripts/PublicationReportDetails.aspx?ID=1324",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The Reserve Bank of India was established on:",
+     "options": [
+      "1 January 1949",
+      "1 April 1934",
+      "1 April 1935",
+      "26 January 1950"
+     ],
+     "answer": "C",
+     "explanation": "It was set up under the RBI Act, 1934. It was nationalised on 1 January 1949. Source: RBI.",
+     "likely": 5,
+     "fact": "RBI established 1 Apr 1935.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.rbi.org.in/Scripts/AboutusDisplay.aspx",
+     "second_source_url": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India",
+     "confidence": "high"
+    },
+    {
+     "q": "The Reserve Bank of India was nationalised in:",
+     "options": [
+      "1935",
+      "1949",
+      "1955",
+      "1969"
+     ],
+     "answer": "B",
+     "explanation": "Nationalisation on 1 January 1949 made the Government fully the owner. 14 major banks were nationalised in 1969. Source: RBI.",
+     "likely": 4,
+     "fact": "RBI nationalised in 1949.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.rbi.org.in/Scripts/AboutusDisplay.aspx",
+     "second_source_url": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India",
+     "confidence": "high"
+    },
+    {
+     "q": "The RBI's Central Office was first established in Kolkata and moved permanently to Mumbai in:",
+     "options": [
+      "1937",
+      "1935",
+      "1947",
+      "1949"
+     ],
+     "answer": "A",
+     "explanation": "The RBI's headquarters are in Mumbai. Source: RBI.",
+     "likely": 3,
+     "fact": "Central Office moved to Mumbai in 1937.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.rbi.org.in/Scripts/AboutusDisplay.aspx",
+     "second_source_url": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India",
+     "confidence": "high"
+    },
+    {
+     "q": "The Reserve Bank of India was set up under which Act?",
+     "options": [
+      "Banking Regulation Act, 1949",
+      "Companies Act, 1956",
+      "FEMA, 1999",
+      "Reserve Bank of India Act, 1934"
+     ],
+     "answer": "D",
+     "explanation": "The Act came into force in 1935. Banking Regulation Act is of 1949. Source: RBI.",
+     "likely": 4,
+     "fact": "RBI Act, 1934.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.rbi.org.in/Scripts/AboutusDisplay.aspx",
+     "second_source_url": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India",
+     "confidence": "high"
+    },
+    {
+     "q": "The RBI was set up on the recommendation of which body?",
+     "options": [
+      "Narasimham Committee",
+      "Kelkar Committee",
+      "Hilton Young Commission",
+      "Nachiket Mor Committee"
+     ],
+     "answer": "C",
+     "explanation": "The 1926 Royal Commission on Indian Currency and Finance, known as the Hilton Young Commission, recommended a central bank. Source: Wikipedia.",
+     "likely": 3,
+     "fact": "Hilton Young Commission recommended RBI.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India",
+     "second_source_url": "https://www.rbi.org.in/Scripts/AboutusDisplay.aspx",
+     "confidence": "medium"
+    },
+    {
+     "q": "The RBI is the regulator and supervisor of payment and settlement systems under which role?",
+     "options": [
+      "Banker to SEBI",
+      "Regulator of payment and settlement systems",
+      "Issuer of equity shares",
+      "Insurance regulator"
+     ],
+     "answer": "B",
+     "explanation": "Other functions include issuing currency, being banker to government and banks, and managing forex under FEMA, 1999. Source: RBI.",
+     "likely": 2,
+     "fact": "RBI functions.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.rbi.org.in/Scripts/AboutusDisplay.aspx",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The RBI manages foreign exchange under which Act?",
+     "options": [
+      "FEMA, 1999",
+      "FERA, 1973",
+      "SEBI Act, 1992",
+      "Banking Regulation Act, 1949"
+     ],
+     "answer": "A",
+     "explanation": "FEMA replaced FERA in 1999. Source: RBI.",
+     "likely": 3,
+     "fact": "RBI manages forex under FEMA 1999.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.rbi.org.in/Scripts/AboutusDisplay.aspx",
+     "second_source_url": "",
+     "confidence": "high"
+    },
+    {
+     "q": "The RBI has regional offices at how many locations, as listed on its website?",
+     "options": [
+      "19",
+      "28",
+      "50",
+      "34"
+     ],
+     "answer": "D",
+     "explanation": "The RBI's Central Office is in Mumbai. Source: RBI.",
+     "likely": 2,
+     "fact": "RBI regional offices at 34 locations.",
+     "event_date": "static",
+     "kind": "static",
+     "source_url": "https://www.rbi.org.in/Scripts/AboutusDisplay.aspx",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "The Reserve Bank - Integrated Ombudsman Scheme, 2026 came into effect from:",
+     "options": [
+      "1 April 2026",
+      "1 January 2026",
+      "1 July 2026",
+      "1 October 2026"
+     ],
+     "answer": "C",
+     "explanation": "It replaced RB-IOS 2021 and has no cap on disputed amount. Source: Angel One, 2026.",
+     "likely": 3,
+     "fact": "RB-IOS 2026 effective 1 Jul 2026.",
+     "event_date": "2026-07-01",
+     "kind": "news",
+     "source_url": "https://www.angelone.in/news/personal-finance/rbi-to-roll-out-new-integrated-ombudsman-scheme-from-july-1-2026-what-bank-customers-should-know",
+     "second_source_url": "",
+     "confidence": "medium"
+    },
+    {
+     "q": "The Standing Deposit Facility (SDF) rate is set relative to the repo rate at:",
+     "options": [
+      "25 bps above",
+      "25 bps below",
+      "50 bps below",
+      "50 bps above"
+     ],
+     "answer": "B",
+     "explanation": "MSF is 25 bps above repo, so the corridor is 5.75% to 6.25% around repo 6.00% as of Dec 2026. Source: RBI, 4 Dec 2026.",
+     "likely": 4,
+     "fact": "SDF is repo minus 25 bps.",
+     "event_date": "2026-12-04",
+     "kind": "static-news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "As of December 2026, the RBI's inflation target under the flexible inflation targeting framework has an upper tolerance level of:",
+     "options": [
+      "6%",
+      "5%",
+      "7%",
+      "8%"
+     ],
+     "answer": "A",
+     "explanation": "Target is 4% with a band of 2-6%. October 2026 CPI of 6.1% breached the upper limit. Source: RBI, 4 Dec 2026.",
+     "likely": 4,
+     "fact": "Upper tolerance 6%.",
+     "event_date": "2026-12-04",
+     "kind": "static-news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026",
+     "confidence": "high"
+    },
+    {
+     "q": "The MPC voted by what majority to raise the repo rate by 50 bps on 4 December 2026?",
+     "options": [
+      "6-0",
+      "4-2",
+      "3-3",
+      "5-1"
+     ],
+     "answer": "D",
+     "explanation": "Five members backed 50 bps; Dr. Nagesh Kumar wanted 25 bps. In October 2026 the repo vote was 6-0. Source: RBI, 4 Dec 2026.",
+     "likely": 3,
+     "fact": "Dec 2026 rate vote was 5-1.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+     "second_source_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026",
+     "confidence": "high"
+    }
+   ]
+  }
+ ]
+}

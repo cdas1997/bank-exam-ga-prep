@@ -1,10 +1,52 @@
 import { loadBank } from '@/lib/bank';
-import { ExamKey, type Exam, type ExamInfo } from '@/lib/types';
+import { ExamKey, type Exam, type ExamInfo, type PaperSpec } from '@/lib/types';
 import ibpsPoRaw from './bank.json';
+import ibpsClerkRaw from './ibps-clerk-bank.json';
 import { defineExam } from './define';
 import niclRaw from './nicl-bank.json';
 import sbiClerkRaw from './sbi-clerk-bank.json';
 import { WBPSC_INFO } from './wbpsc/config';
+
+/** The Mains GA section of CRP CSA-XVI: 40 questions, 50 marks, 20 minutes (IBPS notification, 1 Aug 2026). */
+const IBPS_CLERK_GA_PAPER: PaperSpec = { questions: 40, seconds: 20 * 60, noun: 'GA section', short: 'GA', sections: [] };
+
+const ibpsClerk = defineExam(
+  {
+    key: ExamKey.IbpsClerk,
+    name: 'IBPS Clerk Mains 2026',
+    brand: 'IBPS Clerk GA Prep',
+    body: 'IBPS',
+    section: 'General / Financial Awareness',
+    dateLabel: '27 Dec 2026',
+    endDate: '2026-12-27',
+    syllabus: 'Current Affairs, Banking & Financial Awareness and Static GK',
+    rankedAgainst: 'past IBPS Clerk Mains papers and the 2026 SBI Clerk and IBPS PO Mains',
+    examDayTip: 'Exam day. Read your mistakes once in Revision mode, then stop and rest.',
+    fullMockBlurb: '40 questions with the topic mix of the real GA section, against a 20-minute clock.',
+    guide: [
+      {
+        title: 'Take one or two full sets a day',
+        note: '10 sets of 40 questions, 20 minutes each, with the topic mix of the real section. Reattempt any set you score low on.',
+      },
+      {
+        title: 'Review every wrong and skipped question',
+        note: 'Each answer comes with the key fact and the facts an examiner could ask next.',
+      },
+      {
+        title: 'Read the Q&A topic by topic',
+        note: 'All 400 questions with answers, to read like a revision book or print as a PDF.',
+      },
+      {
+        title: 'Come back here to see what to fix',
+        note: 'Weak topics, your pace, and the marks you lose to wrong guesses.',
+      },
+    ],
+    marking: { right: 1.25, wrong: 0.3125 },
+    paper: IBPS_CLERK_GA_PAPER,
+    pdf: { prefix: 'ibps-clerk-ga-qa', title: 'IBPS Clerk Mains GA Q and A' },
+  },
+  loadBank(ibpsClerkRaw),
+);
 
 const sbiClerk = defineExam(
   {
@@ -116,10 +158,10 @@ const ibpsPo = defineExam(
 );
 
 /** Courses whose questions ship in the main bundle. */
-export const BUNDLED_EXAMS: readonly Exam[] = [sbiClerk, niclAssistant, ibpsPo];
+export const BUNDLED_EXAMS: readonly Exam[] = [ibpsClerk, sbiClerk, niclAssistant, ibpsPo];
 
 /** Latest exam first. */
-export const EXAMS: readonly ExamInfo[] = [WBPSC_INFO, ...BUNDLED_EXAMS];
+export const EXAMS: readonly ExamInfo[] = [ibpsClerk, WBPSC_INFO, sbiClerk, niclAssistant, ibpsPo];
 
 const loaded = new Map<ExamKey, Exam>(BUNDLED_EXAMS.map((e) => [e.key, e]));
 

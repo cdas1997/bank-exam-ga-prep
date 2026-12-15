@@ -1,0 +1,334 @@
+{
+ "batches": [
+  {
+   "key": "ca-national",
+   "name": "National affairs & schemes in the news",
+   "questions": [
+    {
+     "q": "The Viksit Bharat G RAM G Act, which came into force on 1 July 2026, guarantees every eligible rural household how many days of wage employment a year?",
+     "options": [
+      "100 days",
+      "125 days",
+      "150 days",
+      "120 days"
+     ],
+     "answer": "B",
+     "explanation": "The Act raises the guarantee from 100 to 125 days of unskilled manual work per rural household. It replaced the MGNREGA, 2005, which stands repealed. Source: Newsonair (All India Radio), 1 Jul 2026.",
+     "likely": 4,
+     "fact": "VB-G RAM G Act guarantees 125 days of rural wage employment a year.",
+     "event_date": "2026-07-01",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/vb-g-ram-g-act-comes-into-force-shivraj-singh-chouhan-calls-it-historic-milestone/",
+     "second_source_url": "https://www.business-standard.com/india-news/vb-g-ram-g-replacing-mgnrega-to-come-into-force-across-india-from-july-1-126051100540_1.html",
+     "confidence": "high"
+    },
+    {
+     "q": "The VB-G RAM G Act, in force from 1 July 2026, repealed which earlier law?",
+     "options": [
+      "National Food Security Act, 2013",
+      "Right to Information Act, 2005",
+      "Mahatma Gandhi National Rural Employment Guarantee Act, 2005",
+      "Deen Dayal Antyodaya Yojana Act, 2011"
+     ],
+     "answer": "C",
+     "explanation": "With the new Act in force, the MGNREGA, 2005 stands repealed; e-KYC verified MGNREGA job cards stay valid. The Rural Development Ministry (Shivraj Singh Chouhan) administers it. Source: Newsonair (All India Radio), 1 Jul 2026.",
+     "likely": 4,
+     "fact": "VB-G RAM G Act replaced MGNREGA from 1 July 2026.",
+     "event_date": "2026-07-01",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/vb-g-ram-g-act-comes-into-force-shivraj-singh-chouhan-calls-it-historic-milestone/",
+     "second_source_url": "https://www.business-standard.com/india-news/vb-g-ram-g-replacing-mgnrega-to-come-into-force-across-india-from-july-1-126051100540_1.html",
+     "confidence": "high"
+    },
+    {
+     "q": "On 1 November 2026, Railway Minister Ashwini Vaishnaw flagged off a Vande Bharat Sleeper train between Bengaluru and which city?",
+     "options": [
+      "Hyderabad",
+      "Chennai",
+      "Goa",
+      "Mumbai"
+     ],
+     "answer": "D",
+     "explanation": "The 16-coach Bengaluru-Mumbai Vande Bharat Sleeper was flagged off at SMVT Bengaluru and runs six days a week with stops such as Guntakal, Kalaburagi, Solapur and Pune. Source: Newsonair (All India Radio), 1 Nov 2026.",
+     "likely": 3,
+     "fact": "Bengaluru-Mumbai Vande Bharat Sleeper flagged off 1 Nov 2026.",
+     "event_date": "2026-11-01",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/union-minister-ashwini-vaishnaw-flags-off-bengaluru-mumbai-vande-bharat-sleeper-train-in-karnataka/",
+     "second_source_url": "https://www.siasat.com/bengaluru-mumbai-vande-bharat-sleeper-express-flagged-off-3568051/",
+     "confidence": "high"
+    },
+    {
+     "q": "The Bengaluru-Mumbai Vande Bharat Sleeper, flagged off on 1 November 2026, covers the journey in about:",
+     "options": [
+      "12 hours",
+      "16 hours",
+      "20 hours",
+      "10 hours"
+     ],
+     "answer": "B",
+     "explanation": "The journey takes about 16 hours, with eight scheduled stops including Pune and Kalyan. It offers First AC, AC 2-tier and AC 3-tier berths. Source: Newsonair (All India Radio), 1 Nov 2026.",
+     "likely": 2,
+     "fact": "The Bengaluru-Mumbai Vande Bharat Sleeper takes about 16 hours.",
+     "event_date": "2026-11-01",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/union-minister-ashwini-vaishnaw-flags-off-bengaluru-mumbai-vande-bharat-sleeper-train-in-karnataka/",
+     "second_source_url": "https://www.siasat.com/bengaluru-mumbai-vande-bharat-sleeper-express-flagged-off-3568051/",
+     "confidence": "high"
+    },
+    {
+     "q": "India's first Vande Bharat Sleeper train, flagged off by PM Modi at Malda Town on 17 January 2026, runs between Howrah and:",
+     "options": [
+      "Patna",
+      "Guwahati (Kamakhya)",
+      "Bhubaneswar",
+      "Ranchi"
+     ],
+     "answer": "B",
+     "explanation": "The Howrah-Guwahati (Kamakhya) service covers about 958 km in roughly 14 hours at a maximum speed of 180 kmph. Source: PM India, 17 Jan 2026.",
+     "likely": 3,
+     "fact": "First Vande Bharat Sleeper runs Howrah-Guwahati (Kamakhya), flagged off 17 Jan 2026.",
+     "event_date": "2026-01-17",
+     "kind": "news",
+     "source_url": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-lays-foundation-stone-of-multiple-rail-and-road-infrastructure-projects-worth-more-than-%E2%82%B93250-crore-at-malda-west-bengal/",
+     "second_source_url": "https://www.thestatesman.com/india/india-gets-its-first-vande-bharat-sleeper-pm-modi-flags-off-howrah-guwahati-train-from-west-bengals-malda-1503542073.html",
+     "confidence": "high"
+    },
+    {
+     "q": "The six-lane Nitish Setu, dedicated by PM Modi on 21 November 2026, is built over which river?",
+     "options": [
+      "Ganga",
+      "Gandak",
+      "Kosi",
+      "Son"
+     ],
+     "answer": "A",
+     "explanation": "The bridge links Kachchi Dargah in Patna district with Bidupur in Vaishali district and eases traffic on Mahatma Gandhi Setu and JP Setu. It is named after former CM Nitish Kumar. Source: Newsonair (All India Radio), 21 Nov 2026.",
+     "likely": 3,
+     "fact": "Nitish Setu is a six-lane bridge over the Ganga in Bihar, inaugurated 21 Nov 2026.",
+     "event_date": "2026-11-21",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/pm-modi-inaugurates-nitish-setu-projects-worth-%e2%82%b934000-crore-in-bihar-2/",
+     "second_source_url": "https://www.deccanchronicle.com/amp/nation/current-affairs/bihar-pm-modi-inaugurates-nitish-setu-over-river-ganga-in-vaishali-2006590",
+     "confidence": "high"
+    },
+    {
+     "q": "The Nitish Setu inaugurated in Bihar on 21 November 2026 links Kachchi Dargah in Patna district with Bidupur in which district?",
+     "options": [
+      "Saran",
+      "Muzaffarpur",
+      "Begusarai",
+      "Vaishali"
+     ],
+     "answer": "D",
+     "explanation": "Bidupur lies in Vaishali district across the Ganga from Patna. PM Modi launched projects worth over Rs 34,000 crore at the event, including the second 660 MW unit of Buxar Thermal Power Project. Source: Newsonair (All India Radio), 21 Nov 2026.",
+     "likely": 2,
+     "fact": "Nitish Setu connects Patna district with Vaishali district.",
+     "event_date": "2026-11-21",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/pm-modi-inaugurates-nitish-setu-projects-worth-%e2%82%b934000-crore-in-bihar-2/",
+     "second_source_url": "https://www.deccanchronicle.com/amp/nation/current-affairs/bihar-pm-modi-inaugurates-nitish-setu-over-river-ganga-in-vaishali-2006590",
+     "confidence": "high"
+    },
+    {
+     "q": "Ambaji Mohanthal Prasad, which received a Geographical Indication (GI) tag in October 2026, belongs to which state?",
+     "options": [
+      "Rajasthan",
+      "Madhya Pradesh",
+      "Gujarat",
+      "Maharashtra"
+     ],
+     "answer": "C",
+     "explanation": "Mohanthal, a gram-flour sweet offered at the Ambaji temple, was registered in Class 30 on an application of the Shree Arasuri Ambaji Mata Devsthan Trust; the certificate was presented on 11 October 2026. Source: Adda247, Oct 2026.",
+     "likely": 3,
+     "fact": "Ambaji Mohanthal Prasad (Gujarat) got a GI tag in October 2026.",
+     "event_date": "2026-10-11",
+     "kind": "news",
+     "source_url": "https://currentaffairs.adda247.com/ambaji-mohanthal-gets-gi-tag-gujarats-famous-temple-prasad-receives-recognition/",
+     "second_source_url": "https://www.manoramayearbook.in/current-affairs/india/2026/10/13/ambaji-temple-mohanthal-prasad-gi-tag.html",
+     "confidence": "high"
+    },
+    {
+     "q": "Who was sworn in as Bihar's first Chief Minister from the BJP on 15 April 2026?",
+     "options": [
+      "Samrat Choudhary",
+      "Sushil Kumar Modi",
+      "Nityanand Rai",
+      "Vijay Kumar Sinha"
+     ],
+     "answer": "A",
+     "explanation": "He succeeded Nitish Kumar, who resigned a day earlier; the oath was at Lok Bhavan, Patna, and two JD(U) leaders became Deputy CMs. Source: Business Standard, 15 Apr 2026.",
+     "likely": 3,
+     "fact": "Samrat Choudhary became Bihar's first BJP CM on 15 Apr 2026.",
+     "event_date": "2026-04-15",
+     "kind": "news",
+     "source_url": "https://www.business-standard.com/india-news/bjp-s-samrat-choudhary-sworn-in-as-bihar-cm-succeeds-nitish-kumar-126041500346_1.html",
+     "second_source_url": "https://www.onmanorama.com/news/india/2026/04/15/bihar-chief-minister-samrat-choudhary.html",
+     "confidence": "high"
+    },
+    {
+     "q": "Who administered the oath of office to Samrat Choudhary as Bihar Chief Minister on 15 April 2026?",
+     "options": [
+      "Governor Arif Mohammed Khan",
+      "Governor Rajendra Arlekar",
+      "Governor Syed Ata Hasnain",
+      "Governor Phagu Chauhan"
+     ],
+     "answer": "C",
+     "explanation": "Governor Syed Ata Hasnain, a retired Lieutenant General, administered the oath at Lok Bhavan, Patna. Source: The Statesman, 15 Apr 2026.",
+     "likely": 2,
+     "fact": "Governor Syed Ata Hasnain swore in Bihar CM Samrat Choudhary.",
+     "event_date": "2026-04-15",
+     "kind": "news",
+     "source_url": "https://www.thestatesman.com/india/samrat-choudhary-bihar-cm-oath-first-bjp-chief-minister-1503581864.html",
+     "second_source_url": "https://www.onmanorama.com/news/india/2026/04/15/bihar-chief-minister-samrat-choudhary.html",
+     "confidence": "high"
+    },
+    {
+     "q": "Commercial flight operations at Noida International Airport, Jewar (Uttar Pradesh) began on 15 June 2026 with an IndiGo flight from:",
+     "options": [
+      "Delhi",
+      "Lucknow",
+      "Kanpur",
+      "Jaipur"
+     ],
+     "answer": "B",
+     "explanation": "IndiGo flight 6E-2278 from Lucknow landed at Jewar; Civil Aviation Minister Ram Mohan Naidu cut the ribbon. PM Modi had inaugurated the airport on 28 March 2026. Source: Newsonair (All India Radio), 15 Jun 2026.",
+     "likely": 2,
+     "fact": "Noida International Airport's first commercial flight, from Lucknow, was on 15 Jun 2026.",
+     "event_date": "2026-06-15",
+     "kind": "news",
+     "source_url": "https://newsonair.gov.in/noida-international-airport-in-jewar-begins-commercial-flight-operations-this-morning/",
+     "second_source_url": "https://www.businesstoday.in/amp/india/story/inaugural-flight-from-lucknow-lands-at-jewar-airport-indigo-kickstarts-ops-akasa-air-to-begin-soon-536804-2026-06-15",
+     "confidence": "high"
+    },
+    {
+     "q": "What is the theme of the 45th India International Trade Fair (IITF 2026) held at Bharat Mandapam, New Delhi in November 2026?",
+     "options": [
+      "Vikas aur Virasat",
+      "Atmanirbhar Bharat",
+      "Viksit Bharat at 2047",
+      "Vocal for Local"
+     ],
+     "answer": "A",
+     "explanation": "IITF is organised by the India Trade Promotion Organisation (ITPO). Partner States in 2026 were Bihar, Maharashtra, Rajasthan and Uttar Pradesh. Source: Drishti IAS, Nov 2026.",
+     "likely": 3,
+     "fact": "IITF 2026 theme is 'Vikas aur Virasat'.",
+     "event_date": "2026-11-14",
+     "kind": "news",
+     "source_url": "https://www.drishtiias.com/state-pcs-current-affairs/45th-india-international-trade-fair-2026-inaugurated",
+     "second_source_url": "https://www.oneindia.com/india/iitf-2026-india-international-trade-fair-bharat-mandapam-012-8245263.html",
+     "confidence": "high"
+    },
+    {
+     "q": "The India International Trade Fair is organised every November by which body?",
+     "options": [
+      "FICCI",
+      "ITPO",
+      "CII",
+      "APEDA"
+     ],
+     "answer": "B",
+     "explanation": "The India Trade Promotion Organisation (ITPO) organises IITF at Bharat Mandapam, New Delhi; the 45th edition was held in November 2026. Source: IBEF, 2026.",
+     "likely": 3,
+     "fact": "ITPO organises IITF.",
+     "event_date": "2026-11-14",
+     "kind": "static-news",
+     "source_url": "https://www.ibef.org/news/iitf-2026-india-gears-up-for-major-trade-show-with-global-participation",
+     "second_source_url": "https://www.oneindia.com/india/iitf-2026-india-international-trade-fair-bharat-mandapam-012-8245263.html",
+     "confidence": "high"
+    },
+    {
+     "q": "The India Biennale 2026, a 108-day art festival opened in Delhi in December 2026 with Purana Qila as its anchor venue, has which theme?",
+     "options": [
+      "Tat Tvam Asi",
+      "Vasudhaiva Kutumbakam",
+      "Satyam Shivam Sundaram",
+      "Sarve Bhavantu Sukhinah"
+     ],
+     "answer": "A",
+     "explanation": "The theme 'Tat Tvam Asi - You Are That' is from the Upanishads. The Ministry of Culture organises the festival, which runs 4 Dec 2026 to 21 Mar 2027 across about 22 Delhi venues including the Red Fort. Source: Outlook Traveller, Dec 2026.",
+     "likely": 3,
+     "fact": "India Biennale 2026 theme is 'Tat Tvam Asi'.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.outlooktraveller.com/News/india-biennale-2026-delhis-historic-monuments-to-host-108-day-art-festival",
+     "second_source_url": "https://www.newsbytesapp.com/news/india/india-biennale-2026-overview/story",
+     "confidence": "high"
+    },
+    {
+     "q": "The India Biennale 2026 is organised by which Union Ministry?",
+     "options": [
+      "Ministry of Tourism",
+      "Ministry of Education",
+      "Ministry of Information and Broadcasting",
+      "Ministry of Culture"
+     ],
+     "answer": "D",
+     "explanation": "The Ministry of Culture organises the 108-day festival (4 Dec 2026 to 21 Mar 2027) at Purana Qila and other Delhi monuments. PM Modi inaugurated it in December 2026. Source: Outlook Traveller, Dec 2026.",
+     "likely": 2,
+     "fact": "Ministry of Culture organises the India Biennale 2026.",
+     "event_date": "2026-12-04",
+     "kind": "news",
+     "source_url": "https://www.outlooktraveller.com/News/india-biennale-2026-delhis-historic-monuments-to-host-108-day-art-festival",
+     "second_source_url": "https://www.newsbytesapp.com/news/india/india-biennale-2026-overview/story",
+     "confidence": "high"
+    },
+    {
+     "q": "The year-long nationwide commemoration of 150 years of Vande Mataram, which had its closing phase on 1-7 November 2026, began on:",
+     "options": [
+      "15 August 2025",
+      "7 November 2025",
+      "26 January 2026",
+      "2 October 2025"
+     ],
+     "answer": "B",
+     "explanation": "PM Modi inaugurated it on 7 November 2025 at Indira Gandhi Indoor Stadium, Delhi; it ran to 7 November 2026 in four phases. The song was written by Bankim Chandra Chatterjee. Source: PIB backgrounder, Nov 2025.",
+     "likely": 3,
+     "fact": "The 150 years of Vande Mataram celebration ran 7 Nov 2025 to 7 Nov 2026.",
+     "event_date": "2026-11-07",
+     "kind": "news",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2186984",
+     "second_source_url": "https://newsonair.gov.in/railways-marks-fourth-phase-of-150-years-of-vande-mataram-celebrations/",
+     "confidence": "high"
+    },
+    {
+     "q": "On 2 November 2026 the Supreme Court allowed certified green crackers in Delhi-NCR only on which dates, with the full ban restored from 9 November?",
+     "options": [
+      "5 and 6 November 2026",
+      "7 and 8 November 2026",
+      "6 to 8 November 2026",
+      "8 and 9 November 2026"
+     ],
+     "answer": "B",
+     "explanation": "The bench of Justices M.M. Sundresh and Prasanna B. Varale permitted only certified green crackers for Diwali on 7 and 8 November, in the Arjun Gopal case. The ban on firecrackers returned from 9 November. Source: SCC Online, 4 Nov 2026.",
+     "likely": 3,
+     "fact": "SC allowed green crackers in Delhi-NCR on 7-8 Nov 2026; ban restored from 9 Nov.",
+     "event_date": "2026-11-02",
+     "kind": "news",
+     "source_url": "https://www.scconline.com/blog/post/2026/11/04/supreme-court-green-crackers-delhi-ncr-diwali-2026/",
+     "second_source_url": "https://www.livelaw.in/top-stories/supreme-court-allows-certified-green-crackers-in-delhi-ncr-for-diwali-on-nov-7-8-year-round-ban-to-resume-on-nov-9-556915",
+     "confidence": "high"
+    },
+    {
+     "q": "In the suo motu digital arrest scam case, the Supreme Court bench led by CJI Surya Kant said in October 2026 that RBI rules should require banks to:",
+     "options": [
+      "Block all online transfers above Rs 50,000",
+      "Compensate victims at least the amount lost where due diligence fails",
+      "Reimburse only 50% of the loss",
+      "Hand fraud cases to the CBI automatically"
+     ],
+     "answer": "B",
+     "explanation": "The bench (CJI Surya Kant, Justices Joymalya Bagchi and V. Mohana) said institutions should compensate at least the amount lost where their due diligence failed. The court had asked RBI earlier to frame a banking SOP. Source: Verdictum, Oct 2026.",
+     "likely": 3,
+     "fact": "SC proposed RBI rules making banks compensate digital arrest victims at least the amount lost.",
+     "event_date": "2026-10-29",
+     "kind": "news",
+     "source_url": "https://www.verdictum.in/app-lite/supreme-court/rbi-rules-must-banks-compensate-victims-not-less-amount-lost-due-diligence-fails-1624758?hasShare=1",
+     "second_source_url": "https://www.deccanchronicle.com/legalnews/sc-calls-for-banks-to-compensate-digital-fraud-victims-for-losses-1999944",
+     "confidence": "medium"
+    }
+   ]
+  }
+ ]
+}

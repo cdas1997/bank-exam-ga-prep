@@ -1,0 +1,291 @@
+{
+ "verdicts": [
+  {
+   "key": "ca-appointments",
+   "q": "As of December 2026, who is the Chief Election Commissioner of India?",
+   "verdict": "ok",
+   "note": "Confirmed: Gyanesh Kumar 26th CEC since 19 Feb 2025, term to Jan 2029; no change found (ThePrint, newsonair). Blind B agrees."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "In the governors' reshuffle of 12 October 2026, who was appointed Governor of Keralam, moving from Sikkim?",
+   "verdict": "ok",
+   "note": "Confirmed by newsonair (official) + ThePrint/Outlook: Mathur Sikkim->Keralam, 12 Oct 2026. Blind A agrees. Kept as one of three governor questions."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "In October 2026 Rajendra Vishwanath Arlekar was moved from Keralam to which state as Governor?",
+   "verdict": "fix",
+   "note": "Key was B (Karnataka) but explanation and all sources (newsonair, ThePrint, Drishti) say Tamil Nadu = A. Blind A is right.",
+   "fix": {
+    "answer": "A"
+   }
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Dushyant Gautam was appointed Governor of which state in the October 2026 reshuffle of six Governors?",
+   "verdict": "drop",
+   "note": "Fact correct (Gautam -> Sikkim, newsonair/Outlook) but dropped as near-duplicate from same reshuffle per writer note; blind D was wrong."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Dr. Sudha Yadav was appointed Governor of which state on 12 October 2026?",
+   "verdict": "ok",
+   "note": "Sudha Yadav -> Karnataka confirmed (Deccan Herald, newsonair, Logical Indian). Blind B wrong. Kept as third governor question."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Braj Mohan Ram was appointed Governor of which state in October 2026?",
+   "verdict": "drop",
+   "note": "Key D (Uttarakhand) wrong; Odisha is C (news24, newsonair). Dropped anyway as near-duplicate of same reshuffle."
+  },
+  {
+   "key": "ca-appointments",
+   "q": "In March 2026, who was appointed Lieutenant Governor of Delhi, a former Indian Ambassador to the United States?",
+   "verdict": "fix",
+   "note": "Sandhu Delhi LG confirmed (President's communique 5 Mar 2026, ThePrint, lg.delhi.gov.in still lists him). Blind A agrees. Reshuffle was announced 5 Mar, not 6 Mar.",
+   "fix": {
+    "explanation": "Taranjit Singh Sandhu, India's Ambassador to the US from 2020 to January 2024, was named Delhi LG in the reshuffle announced on 5 March 2026, replacing V. K. Saxena, who moved to Ladakh. Kavinder Gupta moved from Ladakh LG to Governor of Himachal Pradesh and Shiv Pratap Shukla became Telangana Governor. Source: President's Secretariat press communique / ThePrint, March 2026."
+   }
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Who was appointed Governor of Telangana in the March 2026 reshuffle?",
+   "verdict": "fix",
+   "note": "Key C (Kavinder Gupta) contradicts explanation; Shukla = B (Siasat, ThePrint, Wikipedia; still governor in Nov-Dec 2026). Blind B right. Date fixed to 5 Mar.",
+   "fix": {
+    "answer": "B",
+    "explanation": "Shiv Pratap Shukla, earlier Governor of Himachal Pradesh, was named Governor of Telangana in the reshuffle announced on 5 March 2026, succeeding Jishnu Dev Varma; he was sworn in on 11 March 2026. Kavinder Gupta, earlier Ladakh LG, became Governor of Himachal Pradesh. Source: ThePrint / Siasat, March 2026."
+   }
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Who was appointed the 29th Chief of the Air Staff of the Indian Air Force, taking charge on 31 October 2026?",
+   "verdict": "fix",
+   "note": "Key D (Walia) contradicts explanation; Ashutosh Dixit = C, confirmed by Republic, Daily Pioneer, Devdiscourse, Siasat (took charge 31 Oct 2026, 29th CAS). Blind A (Kapoor) wrong. Unverified Walia claim removed from explanation.",
+   "fix": {
+    "answer": "C",
+    "explanation": "Air Chief Marshal Ashutosh Dixit, Vice Chief of Air Staff since 1 July 2026, took charge as the 29th Chief of the Air Staff on 31 October 2026, succeeding Air Chief Marshal A. P. Singh on his retirement. Source: Republic World / The Pioneer, 31 Oct 2026."
+   }
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Who took charge as Vice Chief of the Army Staff on 1 July 2026, as Lt Gen Dhiraj Seth became Army chief?",
+   "verdict": "fix",
+   "note": "Key C (Pushkar) contradicts explanation; Sandeep Jain = B, confirmed by PIB (MoD, 1 Jul 2026) and newsonair. Blind A wrong. Unverified Southern Command successor claim removed.",
+   "fix": {
+    "answer": "B",
+    "explanation": "Lt Gen Sandeep Jain, earlier GOC-in-C Southern Command, assumed charge as Vice Chief of the Army Staff on 1 July 2026, as Gen Dhiraj Seth took over as Chief of the Army Staff. Source: PIB (Ministry of Defence) / All India Radio, 1 Jul 2026."
+   }
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Who assumed charge as the 48th Vice Chief of the Naval Staff on 29 May 2026?",
+   "verdict": "fix",
+   "note": "Key D contradicts explanation; Kochhar = C (Tribune, newsonair, The Week, 29 May 2026). Blind C right.",
+   "fix": {
+    "answer": "C"
+   }
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Who took charge as Chairman of ONGC on 7 December 2026, succeeding Arun Kumar Singh?",
+   "verdict": "fix",
+   "note": "Sunil Kumar took charge 7 Dec 2026 (PSU Watch, Indian Masterminds, Reuters-based reports). Blind C wrong. Option B was the predecessor named in stem; replaced with Subhash Kumar (former ONGC CMD).",
+   "fix": {
+    "options": [
+     "Sunil Kumar",
+     "Subhash Kumar",
+     "Pankaj Kumar",
+     "Ashok Kumar Panda"
+    ]
+   }
+  },
+  {
+   "key": "ca-appointments",
+   "q": "Who took charge as Chairman and Managing Director of the Steel Authority of India Limited (SAIL) in May 2026?",
+   "verdict": "fix",
+   "note": "Key B contradicts explanation; Panda = A (SAIL disclosure via Angel One, The Statesman, PSU Watch; 9 May 2026). Blind A right.",
+   "fix": {
+    "answer": "A"
+   }
+  },
+  {
+   "key": "ca-appointments",
+   "q": "On 1 December 2026 the Appointments Committee of the Cabinet approved Dr. Jagannath Nayak as head of which organisation?",
+   "verdict": "fix",
+   "note": "Key B (ISRO) wrong; DRDO = A (DD News, Drishti, Swarajya). Blind A right. Sources split 1 vs 2 Dec, so stem date generalised; unverified 'rank of Secretary' removed (Defence Secretary retains DDR&D charge).",
+   "fix": {
+    "answer": "A",
+    "q": "In December 2026 the Appointments Committee of the Cabinet approved Dr. Jagannath Nayak as head of which organisation?",
+    "explanation": "Dr. Jagannath Nayak, Director General (Missiles and Strategic Systems), Hyderabad, was appointed DRDO Chairman. The post had been vacant since Dr. Samir V. Kamat's extended tenure ended in May 2026; Defence Secretary Rajesh Kumar Singh had held additional charge. Source: DD News / Indian Masterminds, Dec 2026."
+   }
+  },
+  {
+   "key": "ca-awards",
+   "q": "The Nobel Foundation set the 2026 Nobel Prize money at how much per full prize?",
+   "verdict": "ok",
+   "note": "Nobel Foundation press release and prize-money page: SEK 12 million for 2026; Malay Mail/Gulf News agree. Blind A agrees."
+  },
+  {
+   "key": "ca-awards",
+   "q": "Who chaired the judging panel of the Booker Prize 2026?",
+   "verdict": "fix",
+   "note": "Mary Beard chair confirmed (Booker press release via search, Lithub, Book Riot). Blind A agrees. Explanation named the Booker winner (asked in another file) - removed.",
+   "fix": {
+    "explanation": "The 2026 Booker Prize judging panel was chaired by classicist, writer and broadcaster Mary Beard. The winner receives GBP 50,000. Source: The Booker Prizes press release / Lithub, Sep 2026."
+   }
+  },
+  {
+   "key": "ca-awards",
+   "q": "Which author's novel 'John of John' was shortlisted for the Booker Prize 2026?",
+   "verdict": "fix",
+   "note": "Key D (Marlon James) contradicts explanation; Douglas Stuart = C (Booker site, Book Riot, KQED). Blind C right.",
+   "fix": {
+    "answer": "C"
+   }
+  },
+  {
+   "key": "ca-awards",
+   "q": "Which author's novel 'The Disappearers' was on the Booker Prize 2026 shortlist?",
+   "verdict": "fix",
+   "note": "Key C (Douglas Stuart) contradicts explanation; Marlon James = B (Lithub, Book Riot). Blind B right.",
+   "fix": {
+    "answer": "B"
+   }
+  },
+  {
+   "key": "ca-awards",
+   "q": "Which novel won the International Booker Prize 2026, announced on 19 May 2026?",
+   "verdict": "fix",
+   "note": "Key B contradicts explanation; Taiwan Travelogue = A (NPR, Booker site, Euronews, 19 May 2026). Blind A right.",
+   "fix": {
+    "answer": "A"
+   }
+  },
+  {
+   "key": "ca-awards",
+   "q": "'Taiwan Travelogue', winner of the International Booker Prize 2026, is the first winning work translated from which language?",
+   "verdict": "fix",
+   "note": "Key D (Japanese) wrong; Mandarin Chinese = C (NPR, Euronews; Booker says Taiwanese Mandarin). Blind C right. Stem named the winner and gave away the previous question; reworded.",
+   "fix": {
+    "answer": "C",
+    "q": "The International Booker Prize 2026 went to the first winning work translated from which language?"
+   }
+  },
+  {
+   "key": "ca-awards",
+   "q": "The International Booker Prize 2026 carries GBP 50,000, shared equally between the author and translator. How much does each receive?",
+   "verdict": "drop",
+   "note": "Key C (20,000) wrong, should be 25,000 (B); stem is trivial arithmetic and names a split that gives the answer away. Dropped as low-value."
+  },
+  {
+   "key": "ca-awards",
+   "q": "In 2026 the Booker Prize was won by M. John Harrison, aged 81. What distinction does this give him?",
+   "verdict": "drop",
+   "note": "Stem names the Booker 2026 winner (M. John Harrison), which another file asks; 'oldest-ever' rests on press only. Dropped per writer note."
+  },
+  {
+   "key": "ca-awards",
+   "q": "Tommy Koh, a 2026 Ramon Magsaysay Awardee, is from which country?",
+   "verdict": "fix",
+   "note": "Key B (Malaysia) wrong and contradicts explanation; Singapore = A (GMA, Manila Bulletin, NUS info kit). Blind A right.",
+   "fix": {
+    "answer": "A"
+   }
+  },
+  {
+   "key": "ca-awards",
+   "q": "Runa Khan, a 2026 Ramon Magsaysay Awardee from Bangladesh, founded which NGO?",
+   "verdict": "fix",
+   "note": "Key C (BRAC) wrong; Friendship = B (GMA, Prothom Alo). Blind B right.",
+   "fix": {
+    "answer": "B"
+   }
+  },
+  {
+   "key": "ca-awards",
+   "q": "Which AI researcher was among the 2026 Right Livelihood Award laureates announced in Stockholm on 30 September 2026?",
+   "verdict": "fix",
+   "note": "Key B (Fei-Fei Li) wrong; Timnit Gebru = A (Euronews, Democracy Now, AP/ABC). Blind A right.",
+   "fix": {
+    "answer": "A"
+   }
+  },
+  {
+   "key": "ca-awards",
+   "q": "Jalila Haider, a 2026 Right Livelihood laureate known for defending minorities such as the Hazara community, is a lawyer from which country?",
+   "verdict": "fix",
+   "note": "Key D (Afghanistan) wrong; Pakistan = C (Arab News, Euronews, AP). Blind C right.",
+   "fix": {
+    "answer": "C"
+   }
+  },
+  {
+   "key": "ca-awards",
+   "q": "The Georgian Young Lawyers' Association won the 2026 Right Livelihood Award. What is notable about it?",
+   "verdict": "drop",
+   "note": "'First from Georgia since 1980' found only in one outlet (Common Dreams) in my checks; could not get a second/official confirmation, and option B is a giveaway non-sequitur. Blind A matches key but guessed (low)."
+  },
+  {
+   "key": "ca-awards",
+   "q": "Who won the European Parliament's Sakharov Prize for Freedom of Thought 2026, announced on 22 October 2026?",
+   "verdict": "fix",
+   "note": "Key D (RSF) wrong; ICC = C (ICC official statement 22 Oct 2026, UNRIC, Al Jazeera). Blind B (Lissu) wrong.",
+   "fix": {
+    "answer": "C"
+   }
+  },
+  {
+   "key": "ca-awards",
+   "q": "What is the prize money of the European Parliament's Sakharov Prize for Freedom of Thought?",
+   "verdict": "fix",
+   "note": "Key B (25,000) wrong; EUR 50,000 = A (European Parliament, UNRIC). Blind A right.",
+   "fix": {
+    "answer": "A"
+   }
+  },
+  {
+   "key": "ca-awards",
+   "q": "Veteran Kannada actor Anant Nag was announced in September 2026 as recipient of which honour for 2024?",
+   "verdict": "ok",
+   "note": "PIB/newsonair 16 Sep 2026 + Outlook: Anant Nag, Dadasaheb Phalke Award for 2024. Blind A agrees."
+  },
+  {
+   "key": "ca-awards",
+   "q": "Which Indian lunar mission was honoured with the 2026 Goddard Astronautics Award?",
+   "verdict": "fix",
+   "note": "Key B (Mangalyaan) wrong; Chandrayaan-3 = A (newsonair, AIAA citation via Gulf News/Statesman). Blind A right.",
+   "fix": {
+    "answer": "A"
+   }
+  },
+  {
+   "key": "ca-awards",
+   "q": "How many athletes received the Arjuna Award in the National Sports Awards 2025 cycle, announced in August 2026?",
+   "verdict": "fix",
+   "note": "Key D (15) wrong; 17 = C (PIB MYAS, ThePrint, WION). Blind C right.",
+   "fix": {
+    "answer": "C"
+   }
+  },
+  {
+   "key": "ca-awards",
+   "q": "India's highest sporting honour, the Khel Ratna, is named after which sportsperson since its 2021 renaming?",
+   "verdict": "fix",
+   "note": "Key C (Milkha Singh) wrong; Major Dhyan Chand = B (renamed 2021). Blind B right.",
+   "fix": {
+    "answer": "B"
+   }
+  },
+  {
+   "key": "ca-awards",
+   "q": "In how many languages were the Sahitya Akademi Awards for 2025, announced on 16 March 2026, given?",
+   "verdict": "fix",
+   "note": "Key B (22) wrong; 24 = A (newsonair, DD News, Outlook, 16 Mar 2026). Blind A right.",
+   "fix": {
+    "answer": "A"
+   }
+  }
+ ]
+}
